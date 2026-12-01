@@ -16,6 +16,8 @@ order: 22
 <li>Conversione a 32 bit, latenza di andata e ritorno sotto 1 ms, nessun DSP a bordo. Prezzi da 2.499 € a 3.299 €.</li>
 </ul></div>
 
+<figure class="fig-plugin"><img src="/.netlify/images?url=https%3A%2F%2Faudient.com%2Fwp-content%2Fuploads%2F2026%2F08%2Fhorizon32-1.png&amp;w=1400&amp;q=82" srcset="/.netlify/images?url=https%3A%2F%2Faudient.com%2Fwp-content%2Fuploads%2F2026%2F08%2Fhorizon32-1.png&amp;w=800&amp;q=82 800w, /.netlify/images?url=https%3A%2F%2Faudient.com%2Fwp-content%2Fuploads%2F2026%2F08%2Fhorizon32-1.png&amp;w=1400&amp;q=82 1400w" sizes="(max-width: 760px) 100vw, 760px" alt="Interfaccia audio Thunderbolt Audient Horizon 32 in formato rack" loading="lazy" decoding="async"><figcaption>Audient Horizon 32: un’unità rack, Thunderbolt 3, nessun DSP proprietario. <span class="credit">Immagine: <a href="https://audient.com/products/audio-interfaces/horizon-range/" rel="noopener" target="_blank">Audient</a>, materiale stampa</span></figcaption></figure>
+
 Audient la definisce il più grande investimento in ricerca e sviluppo della sua storia. L’idea di fondo: i Mac con Apple silicon sono abbastanza veloci da far girare i plug-in nativi a bassa latenza, quindi un ecosistema DSP proprietario non serve più.
 
 <figure><img src="/assets/img/news/horizon-it.svg" alt="Grafico ingressi e uscite: Horizon 8P 24 e 32, Horizon 16 34 e 34, Horizon 32 50 e 50" width="960" height="540" loading="lazy" decoding="async"><figcaption>Ingressi e uscite dei tre modelli. Grafica originale.</figcaption></figure>

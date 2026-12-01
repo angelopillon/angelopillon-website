@@ -17,6 +17,8 @@ order: 19
 <li>Beide kommen mit macOS 27 Golden Gate: Prüf DAW, Plug-ins und Treiber, bevor du sie für bezahlte Arbeit nutzt.</li>
 </ul></div>
 
+<figure class="fig-plugin"><img src="/.netlify/images?url=https%3A%2F%2Fwww.apple.com%2Fv%2Fmacbook-pro%2Fb%2Fimages%2Fmeta%2Fmbp_splitter__c9bpyxdvy6eu_og.png%3F202611182015&amp;w=1400&amp;q=82" srcset="/.netlify/images?url=https%3A%2F%2Fwww.apple.com%2Fv%2Fmacbook-pro%2Fb%2Fimages%2Fmeta%2Fmbp_splitter__c9bpyxdvy6eu_og.png%3F202611182015&amp;w=800&amp;q=82 800w, /.netlify/images?url=https%3A%2F%2Fwww.apple.com%2Fv%2Fmacbook-pro%2Fb%2Fimages%2Fmeta%2Fmbp_splitter__c9bpyxdvy6eu_og.png%3F202611182015&amp;w=1400&amp;q=82 1400w" sizes="(max-width: 760px) 100vw, 760px" alt="Die neuen MacBook Pro von Apple" loading="lazy" decoding="async"><figcaption>Die zwei MacBook-Pro-Wege im November: M6 und das neue Touchscreen-Modell. <span class="credit">Bild: <a href="https://www.apple.com/macbook-pro/" rel="noopener" target="_blank">Apple</a>, Pressematerial</span></figcaption></figure>
+
 Ende Oktober hat Apple zwei MacBook-Pro-Modelle im Abstand von einem Tag vorgestellt. Beide werden seit 6. November 2026 ausgeliefert.
 
 <figure><img src="/assets/img/news/mac-de.svg" alt="Einstiegspreise: MacBook Pro M6 1.999 Dollar, MacBook Pro mit Touchscreen M5 Pro 2.899 Dollar, M5 Max 4.499 Dollar" width="960" height="540" loading="lazy" decoding="async"><figcaption>US-Einstiegspreise, 14-Zoll-Modelle. Eigene Grafik.</figcaption></figure>

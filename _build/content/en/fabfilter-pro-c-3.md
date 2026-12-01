@@ -17,6 +17,8 @@ order: 25
 <li>Auto Threshold, up to 32x oversampling, Atmos support up to 9.1.6. Price $199.</li>
 </ul></div>
 
+<figure class="fig-plugin"><img src="/.netlify/images?url=https%3A%2F%2Fwww.fabfilter.com%2Fimg%2Fproducts%2Fpro-c-3-highlight-drive-fallback.jpg&amp;w=1400&amp;q=82" srcset="/.netlify/images?url=https%3A%2F%2Fwww.fabfilter.com%2Fimg%2Fproducts%2Fpro-c-3-highlight-drive-fallback.jpg&amp;w=800&amp;q=82 800w, /.netlify/images?url=https%3A%2F%2Fwww.fabfilter.com%2Fimg%2Fproducts%2Fpro-c-3-highlight-drive-fallback.jpg&amp;w=1400&amp;q=82 1400w" sizes="(max-width: 760px) 100vw, 760px" alt="Detail of the FabFilter Pro-C 3 interface with the Character modes" loading="lazy" decoding="async"><figcaption>Pro-C 3: the Tube, Diode and Bright Character modes and the Drive control. <span class="credit">Image: <a href="https://www.fabfilter.com/products/pro-c-3-compressor-plug-in" rel="noopener" target="_blank">FabFilter</a>, press material</span></figcaption></figure>
+
 For years Pro-C 2 was the default compressor in countless sessions: transparent when needed, with different styles for vocals, buses and mastering. Pro-C 3 keeps the interface and widens the range.
 
 <figure><img src="/assets/img/news/proc3-en.svg" alt="Chart: compression styles grew from 8 in Pro-C 2 to 14 in Pro-C 3, with 3 Character modes, 32x oversampling and Atmos 9.1.6" width="960" height="540" loading="lazy" decoding="async"><figcaption>Pro-C 3 in numbers. Original graphic.</figcaption></figure>

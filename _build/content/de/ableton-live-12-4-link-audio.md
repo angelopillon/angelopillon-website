@@ -17,6 +17,8 @@ order: 24
 <li>In Live Suite arbeitet die Stem-Trennung auf einer Zeitauswahl und kann Stems zu einem einzigen Clip zusammenfassen.</li>
 </ul></div>
 
+<figure class="fig-plugin"><img src="/.netlify/images?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F6%2F6c%2FAbleton_Live_12_Interface.png%2F1920px-Ableton_Live_12_Interface.png&amp;w=1400&amp;q=82" srcset="/.netlify/images?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F6%2F6c%2FAbleton_Live_12_Interface.png%2F1920px-Ableton_Live_12_Interface.png&amp;w=800&amp;q=82 800w, /.netlify/images?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F6%2F6c%2FAbleton_Live_12_Interface.png%2F1920px-Ableton_Live_12_Interface.png&amp;w=1400&amp;q=82 1400w" sizes="(max-width: 760px) 100vw, 760px" alt="Oberfläche von Ableton Live 12 in der Arrangement-Ansicht" loading="lazy" decoding="async"><figcaption>Ableton Live 12: 12.4 ist ein kostenloses Update für Besitzer von Live 12. <span class="credit">Foto: <a href="https://commons.wikimedia.org/wiki/File:Ableton_Live_12_Interface.png" rel="noopener" target="_blank">Blazerhub</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/" rel="noopener" target="_blank">CC0</a>, via Wikimedia Commons</span></figcaption></figure>
+
 Ableton Link synchronisiert seit Jahren Tempo und Phase zwischen Apps und Geräten. Mit Version 12.4 überträgt es auch Audio.
 
 <figure><img src="/assets/img/news/ableton-de.svg" alt="Schema von Link Audio: Live 12.4 in der Mitte, über das Netz mit Push, Move, Note und einem weiteren Rechner mit Live verbunden" width="960" height="540" loading="lazy" decoding="async"><figcaption>Link Audio im lokalen Netz. Eigene Grafik.</figcaption></figure>

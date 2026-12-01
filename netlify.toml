@@ -3,7 +3,7 @@
   publish = "."
 
 [images]
-  remote_images = ["https://upload\\.wikimedia\\.org/.*", "https://nugenaudio\\.com/.*", "https://www\\.pspaudioware\\.com/.*", "https://cms\\.acondigital\\.com/.*", "https://media\\.wavescdn\\.com/.*", "https://static\\.musikhack\\.com/.*", "https://www\\.mixonline\\.com/.*"]
+  remote_images = ["https://upload\\.wikimedia\\.org/.*", "https://nugenaudio\\.com/.*", "https://www\\.pspaudioware\\.com/.*", "https://cms\\.acondigital\\.com/.*", "https://media\\.wavescdn\\.com/.*", "https://static\\.musikhack\\.com/.*", "https://www\\.mixonline\\.com/.*", "https://cms\\.manley\\.com/.*", "https://codwaves\\.com/.*", "https://oeksound\\.com/.*", "https://www\\.uaudio\\.com/.*", "https://ikmultimedia\\.com/.*", "https://s1\\.files\\.sonarworks\\.com/.*", "https://cdn\\.gearnews\\.com/.*", "https://raw\\.githubusercontent\\.com/.*", "https://izotope\\.com/.*", "https://www\\.apple\\.com/.*", "https://edge\\.sitecorecloud\\.io/.*", "https://cdn\\.builder\\.io/.*", "https://audient\\.com/.*", "https://www\\.fabfilter\\.com/.*"]
 
 [[headers]]
   for = "/*"

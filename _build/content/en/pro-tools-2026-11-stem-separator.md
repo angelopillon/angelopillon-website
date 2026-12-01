@@ -17,6 +17,8 @@ order: 17
 <li>The Stem Separator splits a file into up to six stems, runs locally and is included in every tier.</li>
 </ul></div>
 
+<figure class="fig-plugin"><img src="/.netlify/images?url=https%3A%2F%2Fedge.sitecorecloud.io%2Favidtech-d6a2e9a9%2Fmedia%2Fimages%2Fall-products-page-images%2Fpt_1000x750.jpg&amp;w=1400&amp;q=82" srcset="/.netlify/images?url=https%3A%2F%2Fedge.sitecorecloud.io%2Favidtech-d6a2e9a9%2Fmedia%2Fimages%2Fall-products-page-images%2Fpt_1000x750.jpg&amp;w=800&amp;q=82 800w, /.netlify/images?url=https%3A%2F%2Fedge.sitecorecloud.io%2Favidtech-d6a2e9a9%2Fmedia%2Fimages%2Fall-products-page-images%2Fpt_1000x750.jpg&amp;w=1400&amp;q=82 1400w" sizes="(max-width: 760px) 100vw, 760px" alt="Monitor with a Pro Tools session open" loading="lazy" decoding="async"><figcaption>Pro Tools, the studio standard, updates to version 2026.11. <span class="credit">Image: <a href="https://www.avid.com/pro-tools" rel="noopener" target="_blank">Avid</a>, press material</span></figcaption></figure>
+
 Avid previewed Extensions at IBC 2026. Version 2026.11 makes them public, together with built-in stem separation and support for MIDI Polyphonic Expression.
 
 <figure><img src="/assets/img/news/protools-en.svg" alt="Diagram: a stereo mix split by the Pro Tools Stem Separator into six stems: vocals, drums, bass, guitar, keys, other" width="960" height="540" loading="lazy" decoding="async"><figcaption>The Pro Tools 2026.11 Stem Separator. Original graphic.</figcaption></figure>

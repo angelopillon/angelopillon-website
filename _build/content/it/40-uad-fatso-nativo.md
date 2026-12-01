@@ -16,6 +16,8 @@ order: 20
 <li>Prezzo introduttivo 79 $ fino al 31 dicembre 2026, poi 149 $. Upgrade da Apollo DSP a 2,99 $. Incluso in UAD Spark Studio.</li>
 </ul></div>
 
+<figure class="fig-plugin"><img src="/.netlify/images?url=https%3A%2F%2Fwww.uaudio.com%2Fcdn%2Fshop%2Ffiles%2Fempirical_labs_fatso__tape__simulator_gallery_1.png&amp;w=1400&amp;q=82" srcset="/.netlify/images?url=https%3A%2F%2Fwww.uaudio.com%2Fcdn%2Fshop%2Ffiles%2Fempirical_labs_fatso__tape__simulator_gallery_1.png&amp;w=800&amp;q=82 800w, /.netlify/images?url=https%3A%2F%2Fwww.uaudio.com%2Fcdn%2Fshop%2Ffiles%2Fempirical_labs_fatso__tape__simulator_gallery_1.png&amp;w=1400&amp;q=82 1400w" sizes="(max-width: 760px) 100vw, 760px" alt="Interfacce dei plugin Empirical Labs FATSO di Universal Audio" loading="lazy" decoding="async"><figcaption>FATSO Jr. e FATSO Sr. di Universal Audio, ora anche in versione nativa. <span class="credit">Immagine: <a href="https://www.uaudio.com/products/fatso" rel="noopener" target="_blank">Universal Audio</a>, materiale stampa</span></figcaption></figure>
+
 Il FATSO, Full Analog Tape Simulator and Optimizer, è un processore di Empirical Labs progettato da Dave Derr. Mette in una sola scatola saturazione tipo nastro, colore del trasformatore e compressione. Universal Audio lo ha sviluppato con lo stesso Derr.
 
 <figure><img src="/assets/img/news/fatso-it.svg" alt="Percorso del segnale del FATSO: input, Warmth, Tranny, compressore a quattro modalità, output" width="960" height="540" loading="lazy" decoding="async"><figcaption>Il percorso del segnale, semplificato. Grafica originale.</figcaption></figure>
