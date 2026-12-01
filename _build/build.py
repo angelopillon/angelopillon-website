@@ -369,14 +369,15 @@ def float_html():
 
 def hub_img(a):
     """First real photo of an article, resized for a hub card; None when the article has no picture."""
-    im = a["soup"].find("img")
+    im = a["soup"].select_one("figure.fig-web img, figure.fig-plugin img") or a["soup"].find("img")
     if not im or not im.get("src"):
         return None
     src = im["src"]
     if src.startswith("/.netlify/images"):
         src = re.sub(r"([?&](?:amp;)?)w=\d+", r"\1w=720", src)
     fig = im.find_parent("figure")
-    return dict(src=src, alt=im.get("alt", ""), contain=bool(fig and "fig-plugin" in fig.get("class", [])))
+    photo = bool(fig and "fig-web" in fig.get("class", []))
+    return dict(src=src, alt=im.get("alt", ""), contain=not photo)
 
 
 def post_cover(a):
