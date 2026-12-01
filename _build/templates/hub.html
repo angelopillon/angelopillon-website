@@ -10,16 +10,18 @@
     <input class="input" id="hub-q" type="search" placeholder="{{ h.search }}" data-hub-search autocomplete="off">
     <span class="hub-count" data-tpl="{{ h.count_tpl }}"></span>
   </div>
-  <div class="chips" role="group" aria-label="{{ h.filter }}" style="margin-bottom:24px">
+  <div class="chips hub-chips" role="group" aria-label="{{ h.filter }}">
     <button class="chip" type="button" data-filter="all" aria-pressed="true">{{ h.all }}</button>
     {% for c in cats %}<button class="chip" type="button" data-filter="{{ c.id }}" data-cat="{{ c.id }}" aria-pressed="false">{{ c.label }}</button>{% endfor %}
   </div>
-  <div class="rule-list">
-    {% for p in posts %}<a class="post-row" href="{{ p.href }}" data-row data-cat="{{ p.cats }}" data-text="{{ p.search }}">
-      <span class="cap" data-cat="{{ p.cat }}">{{ p.cat_label }}</span>
-      <h2>{{ p.title }}</h2>
-      <time datetime="{{ p.date }}">{{ p.date_label }}</time>
-      <p>{{ p.dek }}</p>
+  <div class="journal">
+    {% for p in posts %}<a class="jcard" href="{{ p.href }}" data-row data-cat="{{ p.cats }}" data-text="{{ p.search }}">
+      <span class="jcard__media{% if not p.img %} jcard__media--trace{% elif p.img.contain %} jcard__media--ui{% endif %}">{% if p.img %}<img src="{{ p.img.src }}" alt="" loading="{{ 'eager' if loop.index < 4 else 'lazy' }}" decoding="async">{% else %}{{ p.cover }}{% endif %}</span>
+      <span class="jcard__body">
+        <span class="jcard__meta"><span>{{ p.cat_label }}</span><time datetime="{{ p.date }}">{{ p.date_label }}</time></span>
+        <h2 class="jcard__title">{{ p.title }}</h2>
+        <p class="jcard__dek">{{ p.dek }}</p>
+      </span>
     </a>
     {% endfor %}
   </div>

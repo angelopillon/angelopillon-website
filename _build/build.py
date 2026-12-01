@@ -264,6 +264,7 @@ def article_pages(arts):
             if any(x["cat"] == c or (c == "tutorial" and x["tutorial"]) for x in L):
                 cats_present.append(dict(id=c, label=S.CATS[c][lang]))
         posts = [dict(href=x["path"], title=x["title"], dek=x["dek"], cat=x["cat"], cat_label=x["cat_label"], date=x["date"], date_label=x["date_label"],
+                      img=hub_img(x), cover=post_cover(x), minutes=x["minutes"],
                       cats=" ".join(sorted({x["cat"]} | ({"tutorial"} if x["tutorial"] else set()))), search=(x["title"] + " " + x["dek"] + " " + x["description"] + " " + x["cat_label"]).lower()) for x in L]
         main = env.get_template("hub.html").render(ui=ui, h=h, cats=cats_present, posts=posts, hub_langs=hub_langs)
         jl = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": h["h1"], "description": h["description"], "inLanguage": lang, "url": SITE + hub_path,
@@ -364,6 +365,18 @@ def float_html():
     if CFG.get("telegram"):
         out.append(f'<a href="https://t.me/{CFG["telegram"]}" rel="noopener" target="_blank" aria-label="Telegram">{SVG_ICONS["telegram"]}</a>')
     return Markup("".join(out)) if out else None
+
+
+def hub_img(a):
+    """First real photo of an article, resized for a hub card; None when the article has no picture."""
+    im = a["soup"].find("img")
+    if not im or not im.get("src"):
+        return None
+    src = im["src"]
+    if src.startswith("/.netlify/images"):
+        src = re.sub(r"([?&](?:amp;)?)w=\d+", r"\1w=720", src)
+    fig = im.find_parent("figure")
+    return dict(src=src, alt=im.get("alt", ""), contain=bool(fig and "fig-plugin" in fig.get("class", [])))
 
 
 def post_cover(a):
