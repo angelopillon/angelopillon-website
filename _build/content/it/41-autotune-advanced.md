@@ -16,6 +16,8 @@ order: 21
 <li>Costa 450 $ in licenza perpetua. Graph Mode e armonie restano su AutoTune Pro 11.</li>
 </ul></div>
 
+<figure class="fig-plugin"><img src="/.netlify/images?url=https%3A%2F%2Fcdn.builder.io%2Fapi%2Fv1%2Fimage%2Fassets%252F9bd26040e4844544a21668382dbe8ded%252F51fb90818a0e4eedb2af7135b8120943%3Fformat%3Dwebp%26quality%3D100%26width%3D2000&amp;w=1400&amp;q=82" srcset="/.netlify/images?url=https%3A%2F%2Fcdn.builder.io%2Fapi%2Fv1%2Fimage%2Fassets%252F9bd26040e4844544a21668382dbe8ded%252F51fb90818a0e4eedb2af7135b8120943%3Fformat%3Dwebp%26quality%3D100%26width%3D2000&amp;w=800&amp;q=82 800w, /.netlify/images?url=https%3A%2F%2Fcdn.builder.io%2Fapi%2Fv1%2Fimage%2Fassets%252F9bd26040e4844544a21668382dbe8ded%252F51fb90818a0e4eedb2af7135b8120943%3Fformat%3Dwebp%26quality%3D100%26width%3D2000&amp;w=1400&amp;q=82 1400w" sizes="(max-width: 760px) 100vw, 760px" alt="Interfaccia del plugin Antares AutoTune Advanced" loading="lazy" decoding="async"><figcaption>AutoTune Advanced, il nuovo top di gamma di Antares. <span class="credit">Immagine: <a href="https://www.antarestech.com/products/pitch-correction/advanced" rel="noopener" target="_blank">Antares Audio Technologies</a>, materiale stampa</span></figcaption></figure>
+
 Ad AutoTune si rimprovera da sempre di appiattire la voce: quando la correzione è veloce, anche il vibrato diventa una linea dritta. AutoTune Advanced nasce per risolvere proprio questo.
 
 <figure><img src="/assets/img/news/autotune-it.svg" alt="Tabella: funzioni di AutoTune, AutoTune Pro 11 e AutoTune Advanced con i prezzi" width="960" height="540" loading="lazy" decoding="async"><figcaption>La gamma AutoTune a fine 2026. Grafica originale.</figcaption></figure>

@@ -16,6 +16,8 @@ order: 23
 <li>Licenze, abbonamenti e supporto di Ozone, RX, Neutron e Nectar restano attivi.</li>
 </ul></div>
 
+<figure class="fig-plugin"><img src="/.netlify/images?url=https%3A%2F%2Fizotope.com%2Fcdn%2Fshop%2Ffiles%2F6086e3111370-Ozone-Story-mastering-tech.png&amp;w=1400&amp;q=82" srcset="/.netlify/images?url=https%3A%2F%2Fizotope.com%2Fcdn%2Fshop%2Ffiles%2F6086e3111370-Ozone-Story-mastering-tech.png&amp;w=800&amp;q=82 800w, /.netlify/images?url=https%3A%2F%2Fizotope.com%2Fcdn%2Fshop%2Ffiles%2F6086e3111370-Ozone-Story-mastering-tech.png&amp;w=1400&amp;q=82 1400w" sizes="(max-width: 760px) 100vw, 760px" alt="Elenco dei moduli di iZotope Ozone" loading="lazy" decoding="async"><figcaption>Ozone, il prodotto iZotope più usato nel mastering, passa sotto Boris FX. <span class="credit">Immagine: <a href="https://www.izotope.com/en/products/ozone.html" rel="noopener" target="_blank">iZotope</a>, materiale stampa</span></figcaption></figure>
+
 È stato un anno intenso per uno dei gruppi più grandi del software audio. Native Instruments, che dal 2023 comprendeva iZotope, Plugin Alliance e Brainworx, a gennaio è entrata in una procedura di insolvenza preliminare. A maggio è stato annunciato l’accordo per la vendita a inMusic. Poi il catalogo si è diviso.
 
 <figure><img src="/assets/img/news/izotope-it.svg" alt="Linea del tempo 2026: insolvenza di NI a gennaio, accordo con inMusic a maggio, chiusura il 30 giugno, Boris FX acquisisce iZotope il 2 luglio, Plugin Alliance e Brainworx al fondatore il 15 luglio" width="960" height="540" loading="lazy" decoding="async"><figcaption>Sei mesi che hanno diviso il catalogo. Grafica originale.</figcaption></figure>

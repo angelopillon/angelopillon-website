@@ -17,6 +17,8 @@ order: 16
 <li>It needs an Apple silicon Mac running macOS 26.1 or later.</li>
 </ul></div>
 
+<figure class="fig-plugin"><img src="/.netlify/images?url=https%3A%2F%2Fwww.apple.com%2Fv%2Flogic-pro%2Fn%2Fimages%2Foverview%2Fwelcome%2Fhero_endframe__dc7irycb3gia_medium_2x.jpg&amp;w=1400&amp;q=82" srcset="/.netlify/images?url=https%3A%2F%2Fwww.apple.com%2Fv%2Flogic-pro%2Fn%2Fimages%2Foverview%2Fwelcome%2Fhero_endframe__dc7irycb3gia_medium_2x.jpg&amp;w=800&amp;q=82 800w, /.netlify/images?url=https%3A%2F%2Fwww.apple.com%2Fv%2Flogic-pro%2Fn%2Fimages%2Foverview%2Fwelcome%2Fhero_endframe__dc7irycb3gia_medium_2x.jpg&amp;w=1400&amp;q=82 1400w" sizes="(max-width: 760px) 100vw, 760px" alt="MacBook Pro showing the Logic Pro interface" loading="lazy" decoding="async"><figcaption>Logic Pro 13 on MacBook Pro. <span class="credit">Image: <a href="https://www.apple.com/logic-pro/" rel="noopener" target="_blank">Apple</a>, press material</span></figcaption></figure>
+
 Apple announced the November Creator Studio update on 27 October. Logic Pro 13 followed on 5 November, the year’s second major release after Logic Pro 12 in January.
 
 <figure><img src="/assets/img/news/logic-en.svg" alt="Timeline of Logic Pro in 2026: version 12 in January, 12.3 with granular Alchemy, version 13 in November" width="960" height="540" loading="lazy" decoding="async"><figcaption>Logic Pro’s three milestones in 2026. Original graphic.</figcaption></figure>

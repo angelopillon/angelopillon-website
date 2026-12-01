@@ -16,6 +16,8 @@ order: 24
 <li>In Live Suite la separazione degli stem lavora su una selezione di tempo e può unire gli stem in una sola clip.</li>
 </ul></div>
 
+<figure class="fig-plugin"><img src="/.netlify/images?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F6%2F6c%2FAbleton_Live_12_Interface.png%2F1920px-Ableton_Live_12_Interface.png&amp;w=1400&amp;q=82" srcset="/.netlify/images?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F6%2F6c%2FAbleton_Live_12_Interface.png%2F1920px-Ableton_Live_12_Interface.png&amp;w=800&amp;q=82 800w, /.netlify/images?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F6%2F6c%2FAbleton_Live_12_Interface.png%2F1920px-Ableton_Live_12_Interface.png&amp;w=1400&amp;q=82 1400w" sizes="(max-width: 760px) 100vw, 760px" alt="Interfaccia di Ableton Live 12 nella vista Arrangement" loading="lazy" decoding="async"><figcaption>Ableton Live 12: la 12.4 è un aggiornamento gratuito per chi ha già la versione 12. <span class="credit">Foto: <a href="https://commons.wikimedia.org/wiki/File:Ableton_Live_12_Interface.png" rel="noopener" target="_blank">Blazerhub</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/" rel="noopener" target="_blank">CC0</a>, via Wikimedia Commons</span></figcaption></figure>
+
 Ableton Link sincronizza tempo e fase tra app e dispositivi da anni. Con la versione 12.4 trasporta anche l’audio.
 
 <figure><img src="/assets/img/news/ableton-it.svg" alt="Schema di Link Audio: Live 12.4 al centro collegato via rete a Push, Move, Note e un altro computer con Live" width="960" height="540" loading="lazy" decoding="async"><figcaption>Link Audio sulla rete locale. Grafica originale.</figcaption></figure>
