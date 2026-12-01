@@ -376,7 +376,8 @@ def hub_img(a):
     if src.startswith("/.netlify/images"):
         src = re.sub(r"([?&](?:amp;)?)w=\d+", r"\1w=720", src)
     fig = im.find_parent("figure")
-    photo = bool(fig and "fig-web" in fig.get("class", []))
+    cls = fig.get("class", []) if fig else []
+    photo = "fig-web" in cls or "fig-plugin--wide" in cls or "fig-plugin--strip" in cls
     return dict(src=src, alt=im.get("alt", ""), contain=not photo)
 
 
