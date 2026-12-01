@@ -870,7 +870,7 @@ def write_netlify():
   publish = "."
 
 [images]
-  remote_images = ["https://upload\\\\.wikimedia\\\\.org/.*", "https://nugenaudio\\\\.com/.*", "https://www\\\\.pspaudioware\\\\.com/.*", "https://cms\\\\.acondigital\\\\.com/.*", "https://media\\\\.wavescdn\\\\.com/.*", "https://static\\\\.musikhack\\\\.com/.*"]
+  remote_images = ["https://upload\\\\.wikimedia\\\\.org/.*", "https://nugenaudio\\\\.com/.*", "https://www\\\\.pspaudioware\\\\.com/.*", "https://cms\\\\.acondigital\\\\.com/.*", "https://media\\\\.wavescdn\\\\.com/.*", "https://static\\\\.musikhack\\\\.com/.*", "https://www\\\\.mixonline\\\\.com/.*"]
 
 [[headers]]
   for = "/*"
