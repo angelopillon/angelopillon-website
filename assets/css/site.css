@@ -1674,3 +1674,9 @@ figure.fig-plugin--strip img{ aspect-ratio:3/1; object-fit:cover; }
   .hub-chips::-webkit-scrollbar{ display:none; }
   .hub-chips .chip{ flex:none; }
 }
+@media (max-width:720px){
+  .lang-seg{ flex-wrap:nowrap; max-width:100%; }
+  .lang-seg a{ padding:8px 13px; font-size:.875rem; gap:6px; }
+  .lang-seg small{ display:none; }
+  .hub-tools .hub-count{ display:none; }
+}
