@@ -1635,3 +1635,4 @@ a.ah-adm:hover .ah-adm__more{ text-decoration:underline; }
   .hdr{ gap:20px; }
   .nav{ gap:20px; }
 }
+figure.fig-plugin img{ aspect-ratio:auto; object-fit:contain; background:transparent; border-radius:10px; }
