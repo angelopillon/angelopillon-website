@@ -1,0 +1,10 @@
+{% macro card(t, open_label, cls="", tag="h2") -%}
+<a class="tcard {{ cls }}" href="{{ t.href }}">
+  <span class="tcard__face" aria-hidden="true">{{ t.face }}</span>
+  <span class="tcard__body">
+    <{{ tag }} class="tcard__name">{{ t.name }}</{{ tag }}>
+    <span class="tcard__text">{{ t.short }}</span>
+    <span class="tcard__foot"><span class="tcard__read">{{ t.mini }}</span><span class="tcard__go">{{ open_label }}<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span>
+  </span>
+</a>
+{%- endmacro %}

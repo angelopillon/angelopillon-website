@@ -26,6 +26,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import og  # noqa: E402
 import strings as S  # noqa: E402
 import tools as TL  # noqa: E402
+import tool_faces as TF  # noqa: E402
 import services as SV  # noqa: E402
 import brand  # noqa: E402
 import about as AB  # noqa: E402
@@ -70,6 +71,27 @@ def ld(obj):
     return Markup(json.dumps(obj, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/"))
 
 
+ADS = CFG.get("adsense") or {}
+ADS_DEMO = os.environ.get("AP_ADS_DEMO") == "1"
+
+
+def ads_on():
+    """AdSense is live only with a publisher id, and never in previews."""
+    return bool(ADS.get("client")) and not PREVIEW
+
+
+def ad_unit(slot_key, label):
+    """One labelled ad space for the tool pages. Empty unless AdSense is configured (or AP_ADS_DEMO=1 for screenshots)."""
+    if ads_on() and ADS.get(slot_key):
+        ins = (f'<ins class="adsbygoogle" style="display:block" data-ad-client="{H.escape(ADS["client"])}" data-ad-slot="{H.escape(ADS[slot_key])}" '
+               f'data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({{}});</script>')
+    elif ADS_DEMO:
+        ins = '<div class="adbox__demo">AdSense 728 × 90 / responsive</div>'
+    else:
+        return Markup("")
+    return Markup(f'<aside class="adbox" aria-label="{H.escape(label)}"><span class="adbox__label">{H.escape(label)}</span>{ins}</aside>')
+
+
 def ui_for(lang):
     u = dict(S.UI[lang])
     u["home"] = S.HOMES[lang]
@@ -112,6 +134,7 @@ def add_page(**kw):
     kw.setdefault("alt_key", None)
     kw.setdefault("lastmod", TODAY)
     kw.setdefault("noindex", False)
+    kw.setdefault("ads", False)
     kw.setdefault("og_title", kw["title"].split(" | ")[0])
     PAGES.append(kw)
 
@@ -304,7 +327,7 @@ def tool_section(lang, key):
 
 
 def tool_list(lang):
-    return [dict(href=t["path"][lang], name=t["name"][lang], short=t["short"][lang], mini=t["mini"][lang], id=t["id"]) for t in TL.TOOLS]
+    return [dict(href=t["path"][lang], name=t["name"][lang], short=t["short"][lang], mini=t["mini"][lang], id=t["id"], face=Markup(TF.face(t["id"], lang))) for t in TL.TOOLS]
 
 
 def tool_pages():
@@ -314,8 +337,9 @@ def tool_pages():
             L = TL.L[lang][t["id"]]
             frag = env.get_template(f"tools/{t['id']}.html").render(L=L)
             explain = tool_section(lang, t["id"])
-            others = [o for o in tool_list(lang) if o["id"] != t["id"]][:4]
+            others = [o for o in tool_list(lang) if o["id"] != t["id"]][:3]
             main = env.get_template("tool.html").render(ui=ui, t=dict(name=t["name"][lang], h1=t["h1"][lang], lead=t["lead"][lang]), ui_html=Markup(frag), explain=Markup(explain),
+                                                       ad_after=ad_unit("slot_after_tool", ui["ad_label"]), ad_end=ad_unit("slot_end", ui["ad_label"]),
                                                        others=others, i18n_json=Markup(json.dumps(L, ensure_ascii=False).replace("</", "<\\/")))
             jl = [{"@context": "https://schema.org", "@type": "WebApplication", "name": t["h1"][lang], "description": t["description"][lang], "url": SITE + t["path"][lang], "inLanguage": lang,
                    "applicationCategory": "MultimediaApplication", "operatingSystem": "Any (web browser)", "isAccessibleForFree": True,
@@ -324,7 +348,7 @@ def tool_pages():
             scripts = ["/assets/js/tools/common.js", f"/assets/js/tools/{t['js']}"]
             if t["id"] in ("meter", "stereo", "ab", "streaming"):
                 scripts.insert(1, "/assets/js/dsp.js")
-            add_page(path=t["path"][lang], lang=lang, title=t["title"][lang], description=t["description"][lang], main=main, alt_key="tool-" + t["id"], nav_current="tools",
+            add_page(path=t["path"][lang], lang=lang, title=t["title"][lang], description=t["description"][lang], main=main, alt_key="tool-" + t["id"], nav_current="tools", ads=True,
                      scripts=scripts, jsonld=jl, og_image=f"/assets/og/{lang}-tool-{t['id']}.png", og_title=t["h1"][lang],
                      og_args=dict(title=t["h1"][lang], kicker=ui["tools_label"], readout=t["mini"][lang]))
         h = TL.HUB[lang]
@@ -664,7 +688,18 @@ def service_pages(arts):
 # ---------------------------------------------------------------- legal + 404
 def legal_pages():
     for lang, path, crumb, h1 in (("en", "/privacy-policy", "Privacy", "Privacy and cookie policy"), ("it", "/it/privacy", "Privacy", "Privacy e cookie policy")):
-        body = md_file(B / f"content/legal/privacy.{lang}.md")
+        src = (B / f"content/legal/privacy.{lang}.md").read_text()
+        if ads_on():
+            ads_md = (B / f"content/legal/ads.{lang}.md").read_text()
+            src = src.replace("\n## 8. ", "\n" + ads_md + "\n## 8. ", 1)
+            src = src.replace("Le funzioni pubblicitarie non sono attive e i dati non vengono usati per mostrarti annunci.", "Le funzioni pubblicitarie di Analytics non sono attive: questi dati statistici non vengono usati per mostrarti annunci.")
+            src = src.replace("Advertising features are not enabled, and the data is not used to show you ads.", "Analytics advertising features are not enabled: these statistics are not used to show you ads.")
+            src = src.replace("Google for analytics if you accept them,", "Google for analytics if you accept them and for the ads on the tool pages,")
+            src = src.replace("Netlify, Inc. per l’hosting e il modulo di contatto, Google per le statistiche se le accetti,", "Netlify, Inc. per l’hosting e il modulo di contatto, Google per le statistiche se le accetti e per gli annunci sulle pagine degli strumenti,")
+        tmp = B / f".privacy.{lang}.tmp.md"
+        tmp.write_text(src)
+        body = md_file(tmp)
+        tmp.unlink()
         main = env.get_template("page.html").render(ui=ui_for(lang), p=dict(crumb=crumb, h1=h1, lead=None, body=Markup(body)))
         add_page(path=path, lang=lang, title=h1 + " | Angelo Pillon", description={"en": "How angelopillon.com handles personal data, cookies and the browser tools, under the GDPR.", "it": "Come angelopillon.com tratta dati personali, cookie e strumenti nel browser, secondo il GDPR."}[lang],
                  main=main, alt_key="privacy", og_image=f"/assets/og/{lang}-home.png")
@@ -779,7 +814,7 @@ def render_all():
         html = base.render(lang=p["lang"], ui=ui, title=p["title"], description=p["description"], canonical=canonical, alternates=alts, og_type=p["og_type"],
                            og_title=p["og_title"], og_image=SITE + p["og_image"], main=Markup(p["main"]), jsonld=[ld(j) for j in p["jsonld"]], body_class=p["body_class"],
                            nav_current=p["nav_current"], lang_links=lang_links(p, groups), progress=p["progress"], v=V, year=TODAY[:4], piva=CFG.get("piva"),
-                           ga=None if PREVIEW else CFG.get("ga4"), sw=not PREVIEW, scripts=scripts, contact_float=float_html(), noindex=p["noindex"])
+                           ga=None if PREVIEW else CFG.get("ga4"), sw=not PREVIEW, adsense=ADS.get("client") if ads_on() else None, page_ads=p["ads"] and ads_on(), scripts=scripts, contact_float=float_html(), noindex=p["noindex"])
         f = file_for(p["path"])
         dest = OUT / f
         dest.parent.mkdir(parents=True, exist_ok=True)
@@ -875,6 +910,15 @@ self.addEventListener("activate", e => e.waitUntil((async () => {
 <body><main class="wrap notfound"><h1 class="t-h1">You are offline.</h1><p class="t-lead">The tools you opened before still work offline. <span lang="it">Sei offline: gli strumenti già aperti funzionano anche senza rete.</span></p>
 <div class="btn-row"><a class="btn" href="/loudness-meter">LUFS meter</a><a class="btn btn--ghost" href="/tools/">Tools</a><a class="btn btn--ghost" href="/it/strumenti/">Strumenti</a></div></main></body></html>"""
     (OUT / "offline.html").write_text(off)
+
+
+def write_ads_txt():
+    f = ROOT / "ads.txt"
+    if ads_on() and OUT == ROOT:
+        pub = ADS["client"].replace("ca-", "")
+        f.write_text(f"google.com, {pub}, DIRECT, f08c47fec0942fa0\n")
+    elif f.exists() and OUT == ROOT:
+        f.unlink()
 
 
 def write_netlify():
@@ -1064,6 +1108,7 @@ def main():
     write_llms()
     write_manifest_sw()
     write_netlify()
+    write_ads_txt()
     print(f"{len(PAGES)} pages -> {OUT}")
 
 

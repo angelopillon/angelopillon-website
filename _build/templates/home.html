@@ -1,3 +1,4 @@
+{% from "_tool_card.html" import card %}
 {% import "_units.html" as u %}{# Home, November 2026: Apple-style. Native scroll, nothing pinned or scrubbed.
    Champagne gold for actions and links. What moves does so inside its own box and only on screen:
    the VU needles and tape reels of the analog units, and the client globe (three.js, loaded lazily). #}
@@ -267,7 +268,8 @@
     <div class="ah-tools" id="tools">
       <h3>{{ s.tl_h2 }}</h3>
       <p>{{ s.tl_intro }}</p>
-      <nav aria-label="{{ s.tl_h2 }}">{% for t in tools %}<a href="{{ t.href }}">{{ t.name }}</a>{% endfor %}</nav>
+      <div class="tgrid tgrid--4">{% for t in tools if t.id in ("meter", "stereo", "streaming", "camelot") %}{{ card(t, s.open, "tcard--compact", "h4") }}{% endfor %}</div>
+      <p class="ah-tools__all"><a class="ah-more" href="{{ tools_href }}">{{ s.tl_all }}</a></p>
     </div>
   </div>
 </section>
