@@ -193,10 +193,10 @@ for lang in ("en", "it"):
         L[lang][k] = dict(COMMON[lang], **PLAT_NOTES[lang], **L[lang][k])
 
 HUB = {
-    "en": dict(h1="Free audio tools", lead="Seven tools I use every day, rebuilt to run in your browser. Your audio is processed on your computer and never uploaded.",
+    "en": dict(eyebrow="Studio instruments, in your browser", facts=[("7", "Tools"), ("0 MB", "Uploaded"), ("ITU-R BS.1770-4", "Loudness standard"), ("Free", "No sign-up")], h1="Free audio tools", lead="Seven tools I use every day, rebuilt to run in your browser. Your audio is processed on your computer and never uploaded.",
                other="Italiano:", other_label="strumenti in italiano", other_href="/it/strumenti/", other_lang="it",
                title="Free audio tools for mixing and mastering | Angelo Pillon", description="Free browser tools for producers and engineers: LUFS meter, stereo and phase analyzer, A/B reference player, delay calculator, kick tuning, streaming loudness and Camelot wheel."),
-    "it": dict(h1="Strumenti audio gratuiti", lead="Sette strumenti che uso ogni giorno, rifatti per girare nel browser. L’audio viene elaborato sul tuo computer e non viene mai caricato.",
+    "it": dict(eyebrow="Gli strumenti dello studio, nel tuo browser", facts=[("7", "Strumenti"), ("0 MB", "Caricati"), ("ITU-R BS.1770-4", "Standard di loudness"), ("Gratis", "Senza registrazione")], h1="Strumenti audio gratuiti", lead="Sette strumenti che uso ogni giorno, rifatti per girare nel browser. L’audio viene elaborato sul tuo computer e non viene mai caricato.",
                other="English:", other_label="tools in English", other_href="/tools/", other_lang="en",
                title="Strumenti audio gratuiti per mix e mastering | Angelo Pillon", description="Strumenti gratuiti nel browser per produttori e fonici: misuratore LUFS, analizzatore di fase, confronto A/B, calcolatore delay, accordatura kick, loudness streaming e ruota di Camelot."),
 }

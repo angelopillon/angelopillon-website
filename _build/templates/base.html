@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="{{ lang }}"{% if ga %} data-ga="{{ ga }}"{% endif %}{% if sw %} data-sw="1"{% endif %}>
+<html lang="{{ lang }}"{% if page_ads %} data-ads="1"{% endif %}{% if ga %} data-ga="{{ ga }}"{% endif %}{% if sw %} data-sw="1"{% endif %}>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -29,6 +29,9 @@
 <link rel="alternate" type="application/rss+xml" title="{{ ui.feed_title }}" href="{{ ui.feed_href }}">
 <link rel="preload" href="/assets/fonts/mona-sans-vf.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/css/site.css?v={{ v }}">
+{% if adsense %}<meta name="google-adsense-account" content="{{ adsense }}">
+{% endif %}{% if page_ads %}<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={{ adsense }}" crossorigin="anonymous"></script>
+{% endif %}
 {% for ld in jsonld %}<script type="application/ld+json">{{ ld }}</script>
 {% endfor %}</head>
 <body class="{{ body_class }}">

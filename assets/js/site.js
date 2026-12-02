@@ -52,7 +52,8 @@
   function showConsent(v) { if (consentEl) consentEl.hidden = !v; }
   var consent = recall("ap_consent");
   if (consent === "yes") loadAnalytics();
-  else if (consent === null && consentEl) setTimeout(function () { showConsent(true); }, 700);
+  /* on the tool pages with ads, Google's certified consent message asks first: no second banner on top of it */
+  else if (consent === null && consentEl && !root.hasAttribute("data-ads")) setTimeout(function () { showConsent(true); }, 700);
   $$("[data-consent]").forEach(function (b) {
     b.addEventListener("click", function () {
       var yes = b.getAttribute("data-consent") === "yes";
