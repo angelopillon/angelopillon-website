@@ -1,0 +1,74 @@
+# For each tool: three "how to use" steps and the questions people actually type into Google.
+steps_h: How to use it
+faq_h: Frequently asked questions
+meter:
+  steps:
+    - [Drop your file, "WAV, AIFF, FLAC or MP3: the meter decodes it in your browser and uploads nothing."]
+    - [Read the numbers, "Integrated, short-term and momentary LUFS, true peak, LRA, key and tempo, with the loudness curve over time."]
+    - [Check the platforms, "See how much Spotify, Apple Music and YouTube turn your master up or down, and compare it with a reference."]
+  faq:
+    - ["How many LUFS should a song be for Spotify?", "Spotify normalizes to −14 LUFS integrated: a louder master is turned down, a quieter one is raised only as far as its peaks allow. Electronic and club music is often mastered between −9 and −7 LUFS, knowing streaming will turn it down."]
+    - ["Is this LUFS meter free?", "Yes, it is free, with no sign-up and no file limit. It also works offline after your first visit."]
+    - ["Are my files uploaded to a server?", "No. Decoding and analysis run on your computer through the Web Audio API, so unreleased music never leaves your device."]
+    - ["What true peak ceiling should a master use?", "With a proper true peak limiter, a ceiling between −0.3 and −0.2 dBTP stays safe after AAC or Ogg encoding. Going down to −1 dBTP gives away loudness for no real benefit."]
+    - ["How accurate is the meter?", "It follows ITU-R BS.1770-4 with K-weighting, gating and four-times oversampled true peak: a 997 Hz stereo sine at −20 dBFS reads −20.0 LUFS, like a reference meter."]
+stereo:
+  steps:
+    - [Load your mix or master, "The analysis runs in your browser and uploads nothing."]
+    - [Read correlation and bands, "Average and lowest correlation, mid/side width and mono compatibility, overall and in six bands from sub to air."]
+    - [Listen in mono, "Switch between stereo, mono and side while the vectorscope shows where the image opens up or cancels."]
+  faq:
+    - ["What does negative phase correlation mean?", "That the two channels are largely out of phase: summed to mono, those parts lose level or disappear. Correlation that stays below zero is a problem to fix in the mix."]
+    - ["How do I check if my mix is mono compatible?", "Look at how much loudness the track loses when summed to mono and at the correlation per band: below 200 Hz the low end should be close to mono, especially for vinyl and club systems."]
+    - ["What is a good correlation value?", "Between +0.3 and +0.9 for most music. Close to +1 the track is nearly mono; close to zero it is very wide and needs a mono check."]
+    - ["Is the stereo analyzer free?", "Yes, free and with no sign-up. Your file stays on your computer."]
+ab:
+  steps:
+    - [Load your track and a reference, "Any two files: your mix or master and a commercial track in the same genre."]
+    - [Match the loudness, "The tool measures both in LUFS and brings them to the same perceived level."]
+    - [Switch without a gap, "Flip between A and B with the A, B or X keys, blind if you like, without the playback stopping."]
+  faq:
+    - ["Why compare at equal loudness?", "Because the louder track always sounds better: more bass, more detail, more impact. Only at the same loudness do you hear real differences in tonal balance, dynamics and space."]
+    - ["How do I choose a reference track?", "A track in your genre, with a sound you like and a similar arrangement, from a good quality source. Genre fit matters more than how famous it is."]
+    - ["Can I do a blind test?", "Yes: blind mode hides which track is playing and reveals it only at the end."]
+    - ["Are my files uploaded?", "No, everything runs in the browser, so you can use it with unreleased music."]
+delay:
+  steps:
+    - [Type the BPM or tap it, "Enter the tempo of the track or tap it, the space bar works too."]
+    - [Read the times in milliseconds, "Straight, dotted and triplet notes, from a whole note to a 1/64."]
+    - [Copy a value, "One click copies it: paste it into your delay, your reverb pre-delay or your compressor release."]
+  faq:
+    - ["How do you convert BPM to milliseconds?", "A quarter note lasts 60,000 divided by the BPM: at 120 BPM that is 500 ms. An eighth is half of that, a dotted note is one and a half times, a triplet two thirds."]
+    - ["What pre-delay should I use on a vocal reverb?", "A tempo-synced pre-delay, often a 1/64 or 1/32, separates the vocal from the reverb and keeps it upfront without making it dry."]
+    - ["How do I set a compressor release in time?", "The calculator gives a release tied to the BPM, so the compressor breathes with the groove instead of pumping out of time."]
+    - ["Does it work for LFOs and sidechain?", "Yes: it shows tempo-synced LFO rates, sidechain ducking and gate hold times."]
+tuning:
+  steps:
+    - [Pick the key of the track, "Key and mode, major or minor, with the A4 reference if it is not 440 Hz."]
+    - [Find the low notes, "The chart shows root, third and fifth between 25 and 130 Hz with their exact frequency."]
+    - [Tune by ear, "Play the reference tone and tune your kick and 808 in your sampler."]
+  faq:
+    - ["How do you tune a kick or an 808?", "Bring the fundamental of the kick or 808 onto a note of the key, usually the root or the fifth. The low end then stops beating against the bass and the track stays full and in tune."]
+    - ["What frequency is F1?", "With A4 at 440 Hz, F1 is about 43.7 Hz. The chart shows every note between 25 and 130 Hz."]
+    - ["How do I convert Hz to a note?", "Type the frequency into the converter: you get the closest note and the offset in cents."]
+    - ["Does an 808 always need tuning?", "When it plays like a bassline, yes. A very short, percussive kick can get away without it, but tuning it makes the low end cleaner."]
+streaming:
+  steps:
+    - [Enter LUFS and true peak, "Or measure a file directly in your browser."]
+    - [Read each platform’s gain, "Spotify, Apple Music, YouTube, Tidal, Amazon Music and Deezer, with the level your master will play at."]
+    - [Check the peaks, "See where the peaks land after normalization and whether Spotify’s limiter kicks in."]
+  faq:
+    - ["How much does Spotify turn down a loud master?", "Spotify brings everything to −14 LUFS: a master at −8 LUFS plays 6 dB quieter than it was made. In Loud mode the reference is −11 LUFS with a limiter."]
+    - ["What loudness does Apple Music use?", "Apple Music normalizes to −16 LUFS with Sound Check on, so it turns loud masters down the most."]
+    - ["Does YouTube turn quiet songs up?", "No: YouTube, Tidal, Amazon Music and Deezer turn down tracks louder than their reference but do not raise quieter ones."]
+    - ["Should I master to −14 LUFS?", "Not necessarily. The right level depends on the genre: a dense, loud master is only turned down, and its energy stays. What counts is how it sounds, not the number."]
+camelot:
+  steps:
+    - [Pick a key or a code, "Click the wheel or choose a key and mode."]
+    - [See the compatible keys, "Adjacent keys, the relative key, the energy boost and the semitone change light up."]
+    - [Plan your set, "Use the move type to build a harmonic sequence that never clashes."]
+  faq:
+    - ["What is the Camelot wheel?", "A system that gives every key a code from 1A to 12B: neighbouring numbers are compatible, A marks minor keys and B major keys. DJs use it to mix in key."]
+    - ["Which keys are compatible with 8A?", "8A is A minor: it mixes with 7A, 9A and its relative 8B. Moving to 10A is an energy boost."]
+    - ["What is an energy boost in harmonic mixing?", "A jump of two positions up the wheel: the key stays close but the next track sounds brighter and more driven."]
+    - ["Is the Camelot wheel free?", "Yes, free with no sign-up, and it works on a phone too."]

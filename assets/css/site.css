@@ -1781,3 +1781,15 @@ figure.fig-plugin--strip img{ aspect-ratio:3/1; object-fit:cover; }
 .adbox .adsbygoogle[data-ad-status="unfilled"]{ display:none!important; }
 .adbox:has(.adsbygoogle[data-ad-status="unfilled"]){ display:none; }
 @media print{ .adbox{ display:none!important; } }
+
+/* tool pages: how to use it, and the questions people search for */
+.tsteps{ margin:clamp(48px, 6vw, 80px) 0 0; }
+.tsteps h2, .tfaq h2{ font-size:clamp(1.5rem, 2.4vw, 2rem); font-weight:600; letter-spacing:-.02em; margin-bottom:22px; }
+.tsteps ol{ display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); gap:16px; margin:0; padding:0; list-style:none; }
+.tsteps li{ padding:24px 24px 26px; border-radius:22px; background:var(--tile-fill); box-shadow:var(--tile-edge); }
+.tsteps__n{ display:inline-flex; align-items:center; justify-content:center; width:30px; height:30px; border-radius:50%; box-shadow:inset 0 0 0 1px rgba(212,178,106,.6); color:var(--accent); font-size:.875rem; font-weight:500; font-variant-numeric:tabular-nums; }
+.tsteps h3{ margin:16px 0 6px; font-size:1.125rem; font-weight:600; letter-spacing:-.015em; }
+.tsteps p{ margin:0; color:var(--ink-2); font-size:.9375rem; line-height:1.5; }
+.tfaq{ max-width:var(--measure); margin-top:clamp(56px, 7vw, 88px); }
+.tfaq .faq div p{ margin:0; color:var(--ink-2); text-align:justify; -webkit-hyphens:auto; hyphens:auto; }
+@media (max-width:760px){ .tsteps ol{ grid-template-columns:1fr; } }
