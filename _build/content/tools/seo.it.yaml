@@ -1,0 +1,74 @@
+# Per ogni strumento: tre passaggi "come si usa" e le domande che la gente scrive davvero su Google.
+steps_h: Come si usa
+faq_h: Domande frequenti
+meter:
+  steps:
+    - [Trascina il file, "WAV, AIFF, FLAC o MP3: il misuratore lo decodifica nel browser, senza caricarlo da nessuna parte."]
+    - [Leggi i numeri, "LUFS integrati, short-term e momentary, true peak, LRA, tonalità e BPM, con la curva della loudness nel tempo."]
+    - [Confronta con le piattaforme, "Vedi di quanto Spotify, Apple Music e YouTube alzano o abbassano il master, e confrontalo con una reference."]
+  faq:
+    - ["Quanti LUFS deve avere un brano per Spotify?", "Spotify normalizza a −14 LUFS integrati: un master più forte viene abbassato, uno più basso viene alzato solo finché i picchi lo permettono. Per la musica elettronica e il club si masterizza spesso tra −9 e −7 LUFS, sapendo che in streaming verrà abbassato."]
+    - ["Il misuratore LUFS è gratuito?", "Sì, è gratuito, senza registrazione e senza limiti di file. Funziona anche offline dopo la prima visita."]
+    - ["I miei file vengono caricati su un server?", "No. Decodifica e analisi avvengono sul tuo computer con la Web Audio API: la musica inedita non lascia mai il tuo dispositivo."]
+    - ["Quale true peak usare nel master?", "Con un buon limiter true peak un tetto tra −0,3 e −0,2 dBTP è sicuro anche dopo la codifica in AAC o Ogg. Scendere a −1 dBTP regala loudness senza un vero vantaggio."]
+    - ["Il misuratore è preciso?", "Segue la ITU-R BS.1770-4 con pesatura K, gating e true peak sovracampionato quattro volte: una sinusoide stereo a 997 Hz a −20 dBFS legge −20,0 LUFS, come un misuratore di riferimento."]
+stereo:
+  steps:
+    - [Carica il mix o il master, "L’analisi gira nel browser e non carica nulla."]
+    - [Guarda correlazione e bande, "Correlazione media e minima, ampiezza mid/side e compatibilità mono, in totale e su sei bande, dal sub all’aria."]
+    - [Ascolta in mono, "Passa da stereo a mono e side mentre il vettorscopio mostra dove l’immagine si apre o si cancella."]
+  faq:
+    - ["Cosa significa correlazione di fase negativa?", "Che i due canali sono in buona parte in controfase: sommati in mono quelle parti perdono livello o spariscono. Una correlazione stabilmente sotto lo zero è un problema da risolvere nel mix."]
+    - ["Come controllo se il mio mix è compatibile mono?", "Guarda quanta loudness perde il brano sommato in mono e la correlazione per banda: sotto i 200 Hz le basse dovrebbero essere quasi mono, soprattutto per vinile e impianti da club."]
+    - ["Che valore di correlazione è buono?", "Tra +0,3 e +0,9 per la maggior parte della musica. Vicino a +1 il brano è quasi mono, vicino a zero è molto largo e va ascoltato in mono."]
+    - ["L’analizzatore stereo è gratuito?", "Sì, gratuito e senza registrazione. Il file resta sul tuo computer."]
+ab:
+  steps:
+    - [Carica il tuo brano e una reference, "Due file qualsiasi: il tuo mix o master e un brano commerciale dello stesso genere."]
+    - [Allinea la loudness, "Lo strumento misura i LUFS e porta i due brani allo stesso livello percepito."]
+    - [Confronta senza pause, "Passa da A a B con i tasti A, B o X, anche alla cieca, senza interruzioni nella riproduzione."]
+  faq:
+    - ["Perché confrontare a pari loudness?", "Perché il brano più forte sembra sempre migliore: più basse, più dettaglio, più impatto. Solo alla stessa loudness senti davvero differenze di equilibrio tonale, dinamica e spazio."]
+    - ["Come scelgo una traccia di riferimento?", "Un brano dello stesso genere, con un suono che ti piace e un arrangiamento simile, da una fonte di buona qualità. Conta più la coerenza di genere che la fama del brano."]
+    - ["Posso fare un test alla cieca?", "Sì: la modalità alla cieca nasconde quale brano stai ascoltando e lo svela solo alla fine."]
+    - ["I file vengono caricati?", "No, tutto avviene nel browser. Puoi usarlo anche con musica inedita."]
+delay:
+  steps:
+    - [Inserisci i BPM o batti il tempo, "Scrivi il tempo del brano o usa il tap tempo, anche con la barra spaziatrice."]
+    - [Leggi i tempi in millisecondi, "Note normali, puntate e terzinate, dall’intero alla sessantaquattresima."]
+    - [Copia il valore, "Un clic su un valore lo copia: incollalo nel delay, nel pre-delay del riverbero o nel release del compressore."]
+  faq:
+    - ["Come si convertono i BPM in millisecondi?", "Una nota da un quarto dura 60.000 diviso i BPM: a 120 BPM sono 500 ms. Un ottavo è la metà, una nota puntata vale una volta e mezza, una terzina due terzi."]
+    - ["Che pre-delay usare sul riverbero della voce?", "Un pre-delay a tempo, spesso un sessantaquattresimo o un trentaduesimo, stacca la voce dal riverbero e la tiene davanti senza renderla secca."]
+    - ["Come imposto il release del compressore a tempo?", "Il calcolatore indica un release legato ai BPM: il compressore respira con il groove invece di pompare fuori tempo."]
+    - ["Funziona anche per LFO e sidechain?", "Sì: mostra la velocità degli LFO a tempo, il ducking del sidechain e l’hold del gate."]
+tuning:
+  steps:
+    - [Scegli la tonalità del brano, "Tonalità e modo, maggiore o minore, con il riferimento del La4 se non è 440 Hz."]
+    - [Trova le note basse, "La tabella mostra fondamentale, terza e quinta tra 25 e 130 Hz con la frequenza esatta."]
+    - [Accorda a orecchio, "Ascolta il tono di riferimento e accorda kick e 808 nel tuo campionatore."]
+  faq:
+    - ["Come si accorda un kick o un 808?", "Si porta la fondamentale del kick o dell’808 su una nota della tonalità, di solito la fondamentale o la quinta. Così le basse non battono con il basso e il brano resta pieno e intonato."]
+    - ["Che frequenza ha un Fa1?", "Con il La4 a 440 Hz un Fa1 è circa 43,7 Hz. La tabella mostra tutte le note tra 25 e 130 Hz."]
+    - ["Come converto Hz in nota?", "Inserisci la frequenza nel convertitore: ottieni la nota più vicina e lo scarto in cent."]
+    - ["L’808 deve essere sempre accordato?", "Quando suona come una linea di basso, sì. Un kick molto corto e percussivo può anche non esserlo, ma accordarlo rende le basse più pulite."]
+streaming:
+  steps:
+    - [Inserisci LUFS e true peak, "Oppure misura direttamente un file nel browser."]
+    - [Guarda il guadagno di ogni piattaforma, "Spotify, Apple Music, YouTube, Tidal, Amazon Music e Deezer, con il livello a cui suonerà il master."]
+    - [Controlla i picchi, "Vedi dove finiscono i picchi dopo la normalizzazione e se il limiter di Spotify entra in gioco."]
+  faq:
+    - ["Quanto abbassa Spotify un master forte?", "Spotify porta tutto a −14 LUFS: un master a −8 LUFS suona 6 dB più basso di come è stato fatto. In modalità Loud il riferimento è −11 LUFS con un limiter."]
+    - ["Che loudness usa Apple Music?", "Apple Music normalizza a −16 LUFS con Sound Check attivo: è la piattaforma che abbassa di più."]
+    - ["YouTube alza i brani troppo bassi?", "No: YouTube, Tidal, Amazon Music e Deezer abbassano i brani più forti del riferimento ma non alzano quelli più bassi."]
+    - ["Conviene masterizzare a −14 LUFS?", "Non necessariamente. Il target giusto dipende dal genere: un master denso e forte viene solo abbassato, mentre la sua energia resta. Conta che suoni bene, non il numero."]
+camelot:
+  steps:
+    - [Scegli una tonalità o un codice, "Clicca sulla ruota o scegli tonalità e modo."]
+    - [Guarda le tonalità compatibili, "Si accendono le tonalità adiacenti, la relativa, l’energy boost e il cambio di semitono."]
+    - [Pianifica il set, "Usa il tipo di passaggio per costruire una sequenza armonica che non stona."]
+  faq:
+    - ["Cos’è la ruota di Camelot?", "È un sistema che dà a ogni tonalità un codice da 1A a 12B: i numeri vicini sono compatibili, A indica le minori e B le maggiori. Serve ai DJ per mixare in armonia."]
+    - ["Quali tonalità sono compatibili con 8A?", "8A è La minore: si mixa con 7A, 9A e con la relativa 8B. Il passaggio a 10A è un energy boost."]
+    - ["Cos’è un energy boost nel mixaggio armonico?", "È un salto di due posizioni sulla ruota, in su: la tonalità resta vicina ma il brano successivo suona più luminoso e carico."]
+    - ["La ruota di Camelot è gratuita?", "Sì, gratuita e senza registrazione, funziona anche da telefono."]

@@ -330,21 +330,37 @@ def tool_list(lang):
     return [dict(href=t["path"][lang], name=t["name"][lang], short=t["short"][lang], mini=t["mini"][lang], id=t["id"], face=Markup(TF.face(t["id"], lang))) for t in TL.TOOLS]
 
 
+def tool_seo(lang):
+    f = B / f"content/tools/seo.{lang}.yaml"
+    return yaml.safe_load(f.read_text()) if f.exists() else {}
+
+
 def tool_pages():
     for lang in ("en", "it"):
         ui = ui_for(lang)
+        SEO = tool_seo(lang)
         for t in TL.TOOLS:
             L = TL.L[lang][t["id"]]
+            ts = SEO.get(t["id"], {})
+            seo = dict(steps_h=SEO.get("steps_h"), faq_h=SEO.get("faq_h"), steps=ts.get("steps", []), faq=ts.get("faq", []))
             frag = env.get_template(f"tools/{t['id']}.html").render(L=L)
             explain = tool_section(lang, t["id"])
             others = [o for o in tool_list(lang) if o["id"] != t["id"]][:3]
             main = env.get_template("tool.html").render(ui=ui, t=dict(name=t["name"][lang], h1=t["h1"][lang], lead=t["lead"][lang]), ui_html=Markup(frag), explain=Markup(explain),
-                                                       ad_after=ad_unit("slot_after_tool", ui["ad_label"]), ad_end=ad_unit("slot_end", ui["ad_label"]),
+                                                       seo=seo, ad_after=ad_unit("slot_after_tool", ui["ad_label"]), ad_end=ad_unit("slot_end", ui["ad_label"]),
                                                        others=others, i18n_json=Markup(json.dumps(L, ensure_ascii=False).replace("</", "<\\/")))
             jl = [{"@context": "https://schema.org", "@type": "WebApplication", "name": t["h1"][lang], "description": t["description"][lang], "url": SITE + t["path"][lang], "inLanguage": lang,
                    "applicationCategory": "MultimediaApplication", "operatingSystem": "Any (web browser)", "isAccessibleForFree": True,
-                   "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "author": PERSON},
+                   "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "author": PERSON,
+                   "browserRequirements": "Requires a modern browser with the Web Audio API", "screenshot": f"{SITE}/assets/og/{lang}-tool-{t['id']}.png",
+                   "featureList": [x[0] for x in seo["steps"]]},
                   crumbs_ld([(ui["home_label"], S.HOMES[lang]), (ui["tools_label"], ui["tools_href"]), (t["name"][lang], t["path"][lang])])]
+            if seo["faq"]:
+                jl.append({"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": lang,
+                           "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in seo["faq"]]})
+            if seo["steps"]:
+                jl.append({"@context": "https://schema.org", "@type": "HowTo", "name": seo["steps_h"] + ": " + t["name"][lang], "inLanguage": lang, "tool": {"@type": "HowToTool", "name": t["h1"][lang]},
+                           "step": [{"@type": "HowToStep", "position": i + 1, "name": a, "text": b} for i, (a, b) in enumerate(seo["steps"])]})
             scripts = ["/assets/js/tools/common.js", f"/assets/js/tools/{t['js']}"]
             if t["id"] in ("meter", "stereo", "ab", "streaming"):
                 scripts.insert(1, "/assets/js/dsp.js")
@@ -852,6 +868,9 @@ def write_llms():
     lines += ["", "## Services", ""]
     for l in S.LANGS:
         lines += [f"- [{SV.PAGES[l][k]['name']} ({l})]({SITE}{SV.PAGES[l][k]['path']})" for k in SV.ORDER]
+    lines += ["", "## Free audio tools (run in the browser, nothing is uploaded)", ""]
+    for l in ("en", "it"):
+        lines += [f"- [{t['h1'][l]}]({SITE}{t['path'][l]}): {t['short'][l]}" for t in TL.TOOLS]
     lines += ["", "## Contact", "", f"- Website: {SITE}/ (contact form on every home page)", f"- SoundBetter: {CFG['soundbetter']}", ""]
     (OUT / "llms.txt").write_text("\n".join(lines), encoding="utf-8")
 
