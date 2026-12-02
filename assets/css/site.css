@@ -1793,3 +1793,11 @@ figure.fig-plugin--strip img{ aspect-ratio:3/1; object-fit:cover; }
 .tfaq{ max-width:var(--measure); margin-top:clamp(56px, 7vw, 88px); }
 .tfaq .faq div p{ margin:0; color:var(--ink-2); text-align:justify; -webkit-hyphens:auto; hyphens:auto; }
 @media (max-width:760px){ .tsteps ol{ grid-template-columns:1fr; } }
+
+/* phones: a narrow column cannot justify without holes between the words,
+   so discursive text runs left-aligned there; tablets and desktops stay justified */
+@media (max-width:760px){
+  .prose p, .prose li, .ah-cols p, .ah-about__text > p, .faq details > div p, .ah-tools > p, .rvp-group__head p, .tfaq .faq div p{
+    text-align:left!important; -webkit-hyphens:manual; hyphens:manual;
+  }
+}
