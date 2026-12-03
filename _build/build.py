@@ -80,6 +80,11 @@ def ads_on():
     return bool(ADS.get("client")) and not PREVIEW
 
 
+def ads_live():
+    """Ad units on the pages: needs the publisher id and at least one ad unit."""
+    return ads_on() and bool(ADS.get("slot_after_tool") or ADS.get("slot_end"))
+
+
 def ad_unit(slot_key, label):
     """One labelled ad space for the tool pages. Empty unless AdSense is configured (or AP_ADS_DEMO=1 for screenshots)."""
     if ads_on() and ADS.get(slot_key):
@@ -705,7 +710,7 @@ def service_pages(arts):
 def legal_pages():
     for lang, path, crumb, h1 in (("en", "/privacy-policy", "Privacy", "Privacy and cookie policy"), ("it", "/it/privacy", "Privacy", "Privacy e cookie policy")):
         src = (B / f"content/legal/privacy.{lang}.md").read_text()
-        if ads_on():
+        if ads_live():
             ads_md = (B / f"content/legal/ads.{lang}.md").read_text()
             src = src.replace("\n## 8. ", "\n" + ads_md + "\n## 8. ", 1)
             src = src.replace("Le funzioni pubblicitarie non sono attive e i dati non vengono usati per mostrarti annunci.", "Le funzioni pubblicitarie di Analytics non sono attive: questi dati statistici non vengono usati per mostrarti annunci.")
@@ -830,7 +835,7 @@ def render_all():
         html = base.render(lang=p["lang"], ui=ui, title=p["title"], description=p["description"], canonical=canonical, alternates=alts, og_type=p["og_type"],
                            og_title=p["og_title"], og_image=SITE + p["og_image"], main=Markup(p["main"]), jsonld=[ld(j) for j in p["jsonld"]], body_class=p["body_class"],
                            nav_current=p["nav_current"], lang_links=lang_links(p, groups), progress=p["progress"], v=V, year=TODAY[:4], piva=CFG.get("piva"),
-                           ga=None if PREVIEW else CFG.get("ga4"), sw=not PREVIEW, adsense=ADS.get("client") if ads_on() else None, page_ads=p["ads"] and ads_on(), scripts=scripts, contact_float=float_html(), noindex=p["noindex"])
+                           ga=None if PREVIEW else CFG.get("ga4"), sw=not PREVIEW, adsense=ADS.get("client") if ads_on() else None, page_ads=p["ads"] and ads_live(), scripts=scripts, contact_float=float_html(), noindex=p["noindex"])
         f = file_for(p["path"])
         dest = OUT / f
         dest.parent.mkdir(parents=True, exist_ok=True)
