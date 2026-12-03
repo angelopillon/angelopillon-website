@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" data-ga="G-Y0FEM4JQLD" data-sw="1">
+<html lang="en" data-ads="1" data-ga="G-Y0FEM4JQLD" data-sw="1">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -29,8 +29,9 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="alternate" type="application/rss+xml" title="Angelo Pillon, studio journal" href="/feed.xml">
 <link rel="preload" href="/assets/fonts/mona-sans-vf.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/site.css?v=202612031129">
+<link rel="stylesheet" href="/assets/css/site.css?v=202612031135">
 <meta name="google-adsense-account" content="ca-pub-1931563231268808">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1931563231268808" crossorigin="anonymous"></script>
 
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Online LUFS meter","description":"Measure integrated, short-term and momentary LUFS, oversampled true peak, LRA, key and tempo in your browser. See how Spotify, Apple Music and YouTube will play your master.","url":"https://angelopillon.com/loudness-meter","inLanguage":"en","applicationCategory":"MultimediaApplication","operatingSystem":"Any (web browser)","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"author":{"@type":"Person","@id":"https://angelopillon.com/#angelo","name":"Angelo Pillon","givenName":"Angelo","familyName":"Pillon","jobTitle":"Sound engineer, mix and mastering engineer","url":"https://angelopillon.com/","sameAs":["https://www.fiverr.com/angelopillon","https://pro.fiverr.com/freelancers/angelopillon","https://soundbetter.com/profiles/618271-angelo-pillon"],"image":"https://angelopillon.com/assets/img/angelo-240.jpg","knowsAbout":["Audio mixing","Audio mastering","Stem mastering","Analog mastering","Loudness (LUFS)","Apple Digital Masters"],"alumniOf":{"@type":"CollegeOrUniversity","name":"Conservatorio di Musica Benedetto Marcello di Venezia","url":"https://www.conservatoriovenezia.net","sameAs":"https://en.wikipedia.org/wiki/Conservatorio_di_Musica_Benedetto_Marcello_di_Venezia"},"hasCredential":{"@type":"EducationalOccupationalCredential","name":"Apple Digital Masters","credentialCategory":"certification","recognizedBy":{"@type":"Organization","name":"Apple"}},"hasOccupation":[{"@type":"Occupation","name":"Sound engineer"},{"@type":"Occupation","name":"Mixing engineer"},{"@type":"Occupation","name":"Mastering engineer"}],"workLocation":[{"@type":"Place","name":"Milano","address":{"@type":"PostalAddress","addressLocality":"Milano","addressCountry":"IT"}},{"@type":"Place","name":"Friuli","address":{"@type":"PostalAddress","addressRegion":"Friuli-Venezia Giulia","addressCountry":"IT"}}],"knowsLanguage":["it","en","de","es"],"address":{"@type":"PostalAddress","addressLocality":"Milano","addressCountry":"IT"}},"browserRequirements":"Requires a modern browser with the Web Audio API","screenshot":"https://angelopillon.com/assets/og/en-tool-meter.png","featureList":["Drop your file","Read the numbers","Check the platforms"]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://angelopillon.com/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://angelopillon.com/tools/"},{"@type":"ListItem","position":3,"name":"LUFS meter","item":"https://angelopillon.com/loudness-meter"}]}</script>
@@ -133,7 +134,7 @@
   <div class="table-scroll" style="margin-top:16px"><table class="vtable" data-compare hidden><thead><tr><th>Measure</th><th class="r">Your track</th><th class="r">Reference</th><th class="r">Difference</th></tr></thead><tbody></tbody></table></div>
 </div>
 <div class="btn-row" style="margin-top:16px" data-results hidden><button class="btn btn--ghost btn--small" type="button" data-copy-report>Copy report</button></div>
-  
+  <aside class="adbox" aria-label="Advertisement"><span class="adbox__label">Advertisement</span><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-1931563231268808" data-ad-slot="8662380533" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({});</script></aside>
   <section class="tsteps" aria-labelledby="h-steps">
     <h2 id="h-steps">How to use it</h2>
     <ol><li><span class="tsteps__n" aria-hidden="true">1</span><h3>Drop your file</h3><p>WAV, AIFF, FLAC or MP3: the meter decodes it in your browser and uploads nothing.</p></li><li><span class="tsteps__n" aria-hidden="true">2</span><h3>Read the numbers</h3><p>Integrated, short-term and momentary LUFS, true peak, LRA, key and tempo, with the loudness curve over time.</p></li><li><span class="tsteps__n" aria-hidden="true">3</span><h3>Check the platforms</h3><p>See how much Spotify, Apple Music and YouTube turn your master up or down, and compare it with a reference.</p></li></ol>
@@ -161,7 +162,7 @@
     <h2 id="h-faq">Frequently asked questions</h2>
     <div class="faq"><details open><summary>How many LUFS should a song be for Spotify?</summary><div><p>Spotify normalizes to −14 LUFS integrated: a louder master is turned down, a quieter one is raised only as far as its peaks allow. Electronic and club music is often mastered between −9 and −7 LUFS, knowing streaming will turn it down.</p></div></details><details><summary>Is this LUFS meter free?</summary><div><p>Yes, it is free, with no sign-up and no file limit. It also works offline after your first visit.</p></div></details><details><summary>Are my files uploaded to a server?</summary><div><p>No. Decoding and analysis run on your computer through the Web Audio API, so unreleased music never leaves your device.</p></div></details><details><summary>What true peak ceiling should a master use?</summary><div><p>With a proper true peak limiter, a ceiling between −0.3 and −0.2 dBTP stays safe after AAC or Ogg encoding. Going down to −1 dBTP gives away loudness for no real benefit.</p></div></details><details><summary>How accurate is the meter?</summary><div><p>It follows ITU-R BS.1770-4 with K-weighting, gating and four-times oversampled true peak: a 997 Hz stereo sine at −20 dBFS reads −20.0 LUFS, like a reference meter.</p></div></details></div>
   </section>
-  
+  <aside class="adbox" aria-label="Advertisement"><span class="adbox__label">Advertisement</span><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-1931563231268808" data-ad-slot="5167269919" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({});</script></aside>
   <div class="related trel">
     <h2>Other free tools</h2>
     <div class="tgrid tgrid--3">
@@ -228,11 +229,11 @@
   <div class="btn-row"><button class="btn btn--small" type="button" data-consent="yes">Accept</button><button class="btn btn--ghost btn--small" type="button" data-consent="no">Decline</button></div>
 </aside>
 
-<script src="/assets/js/site.js?v=202612031129" defer></script>
-<script src="/assets/js/motion.js?v=202612031129" defer></script>
-<script src="/assets/js/tools/common.js?v=202612031129" defer></script>
-<script src="/assets/js/dsp.js?v=202612031129" defer></script>
-<script src="/assets/js/tools/meter.js?v=202612031129" defer></script>
+<script src="/assets/js/site.js?v=202612031135" defer></script>
+<script src="/assets/js/motion.js?v=202612031135" defer></script>
+<script src="/assets/js/tools/common.js?v=202612031135" defer></script>
+<script src="/assets/js/dsp.js?v=202612031135" defer></script>
+<script src="/assets/js/tools/meter.js?v=202612031135" defer></script>
 
 </body>
 </html>
