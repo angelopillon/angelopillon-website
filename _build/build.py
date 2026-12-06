@@ -86,7 +86,7 @@ def ads_live():
 
 
 def ad_unit(slot_key, label):
-    """One labelled ad space for the tool pages. Empty unless AdSense is configured (or AP_ADS_DEMO=1 for screenshots)."""
+    """One labelled ad space for the articles. Empty unless AdSense is configured (or AP_ADS_DEMO=1 for screenshots)."""
     if ads_on() and ADS.get(slot_key):
         ins = (f'<ins class="adsbygoogle" style="display:block" data-ad-client="{H.escape(ADS["client"])}" data-ad-slot="{H.escape(ADS[slot_key])}" '
                f'data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({{}});</script>')
@@ -95,6 +95,23 @@ def ad_unit(slot_key, label):
     else:
         return Markup("")
     return Markup(f'<aside class="adbox" aria-label="{H.escape(label)}"><span class="adbox__label">{H.escape(label)}</span>{ins}</aside>')
+
+
+SKIP_AD_HEADS = {"domande frequenti", "frequently asked questions", "häufige fragen", "faq", "fonti", "sources", "quellen"}
+
+
+def article_body_with_ad(soup, label):
+    """Article HTML with one ad space before the content h2 closest to the middle of the text (never before FAQ or sources)."""
+    html = str(soup)
+    ad = str(ad_unit("slot_after_tool", label))
+    if not ad:
+        return html
+    heads = [h for h in soup.find_all("h2") if h.get("id") and h.get_text(" ", strip=True).lower() not in SKIP_AD_HEADS]
+    if len(heads) < 3:
+        return html
+    mark = f'<h2 id="{heads[len(heads) // 2]["id"]}"'
+    i = html.find(mark)
+    return html[:i] + ad + html[i:] if i > 0 else html
 
 
 def ui_for(lang):
@@ -290,7 +307,7 @@ def article_pages(arts):
             lang_note = None
             vers = by_group[a["group"]]
             translations = [dict(code=l, name=S.LANG_NAMES[l], href=vers[l]["path"], current=(l == lang)) for l in ART_LANGS if l in vers]
-            main = tpl.render(translations=translations, tr_label=S.ART_TR_LABEL[lang], a=dict(a, updated_label=S.date_label(a["updated"], lang) if a.get("updated") else None), ui=ui, crumbs=crumbs, toc=a["toc"], body=Markup(str(a["soup"])),
+            main = tpl.render(translations=translations, tr_label=S.ART_TR_LABEL[lang], a=dict(a, updated_label=S.date_label(a["updated"], lang) if a.get("updated") else None), ui=ui, crumbs=crumbs, toc=a["toc"], body=Markup(article_body_with_ad(a["soup"], ui["ad_label"])), ad_end=ad_unit("slot_end", ui["ad_label"]),
                               related=[dict(href=r["path"], title=r["title"], cat=r["cat"], cat_label=r["cat_label"], minutes=r["minutes"]) for r in related],
                               prev=dict(href=prev["path"], title=prev["title"]) if prev else None, next=dict(href=nxt["path"], title=nxt["title"]) if nxt else None,
                               share_text=quote(a["title"] + " " + SITE + a["path"], safe=""), share_url=quote(SITE + a["path"], safe=""), share_title=quote(a["title"], safe=""),
@@ -319,7 +336,7 @@ def article_pages(arts):
                            "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": ans}} for q, ans in qa]})
             st = a.get("seo_title") or a["title"]
             page_title = st + " | Angelo Pillon" if len(st) <= 54 else st
-            add_page(path=a["path"], lang=lang, title=page_title, description=a["description"], main=main, og_type="article", alt_key="art:" + a["group"],
+            add_page(path=a["path"], lang=lang, title=page_title, description=a["description"], main=main, og_type="article", alt_key="art:" + a["group"], ads=True,
                      og_image=f"/assets/og/{lang}-{a['slug']}.png", og_title=a["title"], jsonld=jl, nav_current="articles", progress=True, lastmod=a.get("updated") or a["date"],
                      og_args=dict(title=a["title"], kicker=a["cat_label"] + (" · Tutorial" if a["tutorial"] and a["cat"] != "tutorial" else ""), cat=a["cat"], readout="angelopillon.com" + (" · " + str(a["minutes"]) + " min")),
                      feed=dict(lang=lang, title=a["title"], description=a["description"], date=a["date"], path=a["path"]))
@@ -404,7 +421,7 @@ def tool_pages():
             explain = tool_section(lang, t["id"])
             others = [o for o in tool_list(lang) if o["id"] != t["id"]][:3]
             main = env.get_template("tool.html").render(ui=ui, t=dict(name=t["name"][lang], h1=t["h1"][lang], lead=t["lead"][lang]), ui_html=Markup(frag), explain=Markup(explain),
-                                                       seo=seo, ad_after=ad_unit("slot_after_tool", ui["ad_label"]), ad_end=ad_unit("slot_end", ui["ad_label"]),
+                                                       seo=seo, ad_after=Markup(""), ad_end=Markup(""),
                                                        others=others, i18n_json=Markup(json.dumps(L, ensure_ascii=False).replace("</", "<\\/")))
             jl = [{"@context": "https://schema.org", "@type": "WebApplication", "name": t["h1"][lang], "description": t["description"][lang], "url": SITE + t["path"][lang], "inLanguage": lang,
                    "applicationCategory": "MultimediaApplication", "operatingSystem": "Any (web browser)", "isAccessibleForFree": True,
@@ -421,7 +438,7 @@ def tool_pages():
             scripts = ["/assets/js/tools/common.js", f"/assets/js/tools/{t['js']}"]
             if t["id"] in ("meter", "stereo", "ab", "streaming"):
                 scripts.insert(1, "/assets/js/dsp.js")
-            add_page(path=t["path"][lang], lang=lang, title=t["title"][lang], description=t["description"][lang], main=main, alt_key="tool-" + t["id"], nav_current="tools", ads=True,
+            add_page(path=t["path"][lang], lang=lang, title=t["title"][lang], description=t["description"][lang], main=main, alt_key="tool-" + t["id"], nav_current="tools", ads=False,
                      scripts=scripts, jsonld=jl, og_image=f"/assets/og/{lang}-tool-{t['id']}.png", og_title=t["h1"][lang],
                      og_args=dict(title=t["h1"][lang], kicker=ui["tools_label"], readout=t["mini"][lang]))
         h = TL.HUB[lang]
@@ -767,8 +784,8 @@ def legal_pages():
             src = src.replace("\n## 8. ", "\n" + ads_md + "\n## 8. ", 1)
             src = src.replace("Le funzioni pubblicitarie non sono attive e i dati non vengono usati per mostrarti annunci.", "Le funzioni pubblicitarie di Analytics non sono attive: questi dati statistici non vengono usati per mostrarti annunci.")
             src = src.replace("Advertising features are not enabled, and the data is not used to show you ads.", "Analytics advertising features are not enabled: these statistics are not used to show you ads.")
-            src = src.replace("Google for analytics if you accept them,", "Google for analytics if you accept them and for the ads on the tool pages,")
-            src = src.replace("Netlify, Inc. per l’hosting e il modulo di contatto, Google per le statistiche se le accetti,", "Netlify, Inc. per l’hosting e il modulo di contatto, Google per le statistiche se le accetti e per gli annunci sulle pagine degli strumenti,")
+            src = src.replace("Google for analytics if you accept them,", "Google for analytics if you accept them and for the ads on the articles,")
+            src = src.replace("Netlify, Inc. per l’hosting e il modulo di contatto, Google per le statistiche se le accetti,", "Netlify, Inc. per l’hosting e il modulo di contatto, Google per le statistiche se le accetti e per gli annunci negli articoli,")
         tmp = B / f".privacy.{lang}.tmp.md"
         tmp.write_text(src)
         body = md_file(tmp)

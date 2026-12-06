@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="de" data-ga="G-Y0FEM4JQLD" data-sw="1">
+<html lang="de" data-ads="1" data-ga="G-Y0FEM4JQLD" data-sw="1">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -30,8 +30,9 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="alternate" type="application/rss+xml" title="Angelo Pillon, Studio-Journal" href="/de/feed.xml">
 <link rel="preload" href="/assets/fonts/mona-sans-vf.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/site.css?v=202612061305">
+<link rel="stylesheet" href="/assets/css/site.css?v=202612061803">
 <meta name="google-adsense-account" content="ca-pub-1931563231268808">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1931563231268808" crossorigin="anonymous"></script>
 
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"True Peak: warum −1 dBTP keine Regel ist und was ich stattdessen prüfe","description":"Was True Peak ist, woher der Rat zu −1 dBTP kommt, warum ich mit einem True-Peak-Limiter bei −0,3/−0,2 dBTP liefere und wie du die Datei nach der Codierung prüfst.","inLanguage":"de","datePublished":"2026-01-21","dateModified":"2026-01-21","author":{"@type":"Person","@id":"https://angelopillon.com/#angelo","name":"Angelo Pillon","givenName":"Angelo","familyName":"Pillon","jobTitle":"Sound engineer, mix and mastering engineer","url":"https://angelopillon.com/","sameAs":["https://www.fiverr.com/angelopillon","https://pro.fiverr.com/freelancers/angelopillon","https://soundbetter.com/profiles/618271-angelo-pillon"],"image":"https://angelopillon.com/assets/img/angelo-240.jpg","knowsAbout":["Audio mixing","Audio mastering","Stem mastering","Analog mastering","Loudness (LUFS)","Apple Digital Masters"],"alumniOf":{"@type":"CollegeOrUniversity","name":"Conservatorio di Musica Benedetto Marcello di Venezia","url":"https://www.conservatoriovenezia.net","sameAs":"https://en.wikipedia.org/wiki/Conservatorio_di_Musica_Benedetto_Marcello_di_Venezia"},"hasCredential":{"@type":"EducationalOccupationalCredential","name":"Apple Digital Masters","credentialCategory":"certification","recognizedBy":{"@type":"Organization","name":"Apple"}},"hasOccupation":[{"@type":"Occupation","name":"Sound engineer"},{"@type":"Occupation","name":"Mixing engineer"},{"@type":"Occupation","name":"Mastering engineer"}],"workLocation":[{"@type":"Place","name":"Milano","address":{"@type":"PostalAddress","addressLocality":"Milano","addressCountry":"IT"}},{"@type":"Place","name":"Friuli","address":{"@type":"PostalAddress","addressRegion":"Friuli-Venezia Giulia","addressCountry":"IT"}}],"knowsLanguage":["it","en","de","es"],"address":{"@type":"PostalAddress","addressLocality":"Milano","addressCountry":"IT"}},"publisher":{"@type":"Person","@id":"https://angelopillon.com/#angelo","name":"Angelo Pillon","givenName":"Angelo","familyName":"Pillon","jobTitle":"Sound engineer, mix and mastering engineer","url":"https://angelopillon.com/","sameAs":["https://www.fiverr.com/angelopillon","https://pro.fiverr.com/freelancers/angelopillon","https://soundbetter.com/profiles/618271-angelo-pillon"],"image":"https://angelopillon.com/assets/img/angelo-240.jpg","knowsAbout":["Audio mixing","Audio mastering","Stem mastering","Analog mastering","Loudness (LUFS)","Apple Digital Masters"],"alumniOf":{"@type":"CollegeOrUniversity","name":"Conservatorio di Musica Benedetto Marcello di Venezia","url":"https://www.conservatoriovenezia.net","sameAs":"https://en.wikipedia.org/wiki/Conservatorio_di_Musica_Benedetto_Marcello_di_Venezia"},"hasCredential":{"@type":"EducationalOccupationalCredential","name":"Apple Digital Masters","credentialCategory":"certification","recognizedBy":{"@type":"Organization","name":"Apple"}},"hasOccupation":[{"@type":"Occupation","name":"Sound engineer"},{"@type":"Occupation","name":"Mixing engineer"},{"@type":"Occupation","name":"Mastering engineer"}],"workLocation":[{"@type":"Place","name":"Milano","address":{"@type":"PostalAddress","addressLocality":"Milano","addressCountry":"IT"}},{"@type":"Place","name":"Friuli","address":{"@type":"PostalAddress","addressRegion":"Friuli-Venezia Giulia","addressCountry":"IT"}}],"knowsLanguage":["it","en","de","es"],"address":{"@type":"PostalAddress","addressLocality":"Milano","addressCountry":"IT"}},"mainEntityOfPage":"https://angelopillon.com/de/artikel/true-peak-minus-1-dbtp","image":"https://angelopillon.com/assets/og/de-true-peak-minus-1-dbtp.png","articleSection":"Lautheit","wordCount":884}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Start","item":"https://angelopillon.com/de/"},{"@type":"ListItem","position":2,"name":"Artikel","item":"https://angelopillon.com/de/artikel/"},{"@type":"ListItem","position":3,"name":"True Peak: warum −1 dBTP keine Regel ist und was ich stattdessen prüfe","item":"https://angelopillon.com/de/artikel/true-peak-minus-1-dbtp"}]}</script>
@@ -119,7 +120,7 @@
 <p><strong>Das dB, das du freilässt, hat einen Preis.</strong> Bei gleicher integrierter Lautheit bedeutet eine um 0,7 dB niedrigere Obergrenze, dass der Limiter 0,7 dB mehr Reduktion auf den Peaks leisten muss. Bei einem Dance- oder Rap-Track heißt das etwas weichere Transienten, eine Kick, die etwas weniger schlägt. Wo es keine Normalisierung gibt, etwa auf Beatport, im Club oder bei DJ-Dateien, ist es auch weniger Lautstärke.</p>
 <p><strong>Ein Teil des Hörens ist nicht mehr verlustbehaftet.</strong> Seit 2025 bietet Spotify Premium-Abonnenten Lossless an, Apple Music, Tidal und Amazon Music tun das seit Jahren. Wer in FLAC oder ALAC hört, bekommt den Master ohne verlustbehaftete Codierung, und dort gibt es das Problem wachsender Peaks nicht.</p>
 <blockquote class="pull">Die Reserve soll die codierte Version schützen. Also ist es richtig, die codierte Version zu prüfen, statt die Reserve nach Augenmaß zu wählen.</blockquote>
-<h2 id="was-ich-stattdessen-prufe">Was ich stattdessen prüfe</h2>
+<aside class="adbox" aria-label="Anzeige"><span class="adbox__label">Anzeige</span><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-1931563231268808" data-ad-slot="8662380533" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({});</script></aside><h2 id="was-ich-stattdessen-prufe">Was ich stattdessen prüfe</h2>
 <ol>
 <li><strong>True-Peak-Limiter mit Oversampling, Obergrenze bei −0,3/−0,2 dBTP.</strong> Der Limiter muss die Peaks zwischen den Samples erkennen, nicht nur die Samples.</li>
 <li><strong>Messung des Masters mit einem True-Peak-Meter.</strong> Der <a href="/loudness-meter">LUFS-Meter</a> tastet vierfach über, wie es die BS.1770 vorsieht, und markiert Peaks über der Schwelle.</li>
@@ -133,6 +134,7 @@
 <h2 id="so-prufst-du-deinen-master">So prüfst du deinen Master</h2>
 <p>Zieh die Datei in den <a href="/loudness-meter">LUFS-Meter</a> und schau dir den True Peak zusammen mit der integrierten Lautheit an. Öffne dann den <a href="/tools/streaming-loudness-calculator">Streaming-Lautheitsrechner</a>: Er zeigt dir, wo die Peaks nach der Normalisierung jeder Plattform landen. Für das ganze Bild zu den Pegeln setzt der Artikel über <a href="/de/artikel/lufs-streaming-2026">LUFS und Streaming 2026</a> hier an.</p>
 <div class="callout"><p><strong>Ein lauter Master, der auch nach der Codierung sauber bleibt.</strong> Mastering ab $60, Prüfung der codierten Dateien inklusive.</p><a class="cta" href="/de/#contact">Projekt starten</a></div>
+        <aside class="adbox" aria-label="Anzeige"><span class="adbox__label">Anzeige</span><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-1931563231268808" data-ad-slot="5167269919" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({});</script></aside>
         <aside class="author-box" aria-label="Über den Autor">
           <img src="/assets/img/angelo-240.jpg" alt="Angelo Pillon" width="88" height="88" loading="lazy">
           <div>
@@ -193,8 +195,8 @@
   <div class="btn-row"><button class="btn btn--small" type="button" data-consent="yes">Akzeptieren</button><button class="btn btn--ghost btn--small" type="button" data-consent="no">Ablehnen</button></div>
 </aside>
 
-<script src="/assets/js/site.js?v=202612061305" defer></script>
-<script src="/assets/js/motion.js?v=202612061305" defer></script>
+<script src="/assets/js/site.js?v=202612061803" defer></script>
+<script src="/assets/js/motion.js?v=202612061803" defer></script>
 
 </body>
 </html>
