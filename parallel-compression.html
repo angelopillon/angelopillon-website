@@ -30,7 +30,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="alternate" type="application/rss+xml" title="Angelo Pillon, studio journal" href="/feed.xml">
 <link rel="preload" href="/assets/fonts/mona-sans-vf.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/site.css?v=202612061301">
+<link rel="stylesheet" href="/assets/css/site.css?v=202612061305">
 <meta name="google-adsense-account" content="ca-pub-1931563231268808">
 
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Parallel compression: density and energy without losing the transients","description":"What parallel compression is, how to set it up on drums, vocals, bass and guitars, how much to blend in and which mistakes to avoid, with studio settings.","inLanguage":"en","datePublished":"2026-11-21","dateModified":"2026-11-21","author":{"@type":"Person","@id":"https://angelopillon.com/#angelo","name":"Angelo Pillon","givenName":"Angelo","familyName":"Pillon","jobTitle":"Sound engineer, mix and mastering engineer","url":"https://angelopillon.com/","sameAs":["https://www.fiverr.com/angelopillon","https://pro.fiverr.com/freelancers/angelopillon","https://soundbetter.com/profiles/618271-angelo-pillon"],"image":"https://angelopillon.com/assets/img/angelo-240.jpg","knowsAbout":["Audio mixing","Audio mastering","Stem mastering","Analog mastering","Loudness (LUFS)","Apple Digital Masters"],"alumniOf":{"@type":"CollegeOrUniversity","name":"Conservatorio di Musica Benedetto Marcello di Venezia","url":"https://www.conservatoriovenezia.net","sameAs":"https://en.wikipedia.org/wiki/Conservatorio_di_Musica_Benedetto_Marcello_di_Venezia"},"hasCredential":{"@type":"EducationalOccupationalCredential","name":"Apple Digital Masters","credentialCategory":"certification","recognizedBy":{"@type":"Organization","name":"Apple"}},"hasOccupation":[{"@type":"Occupation","name":"Sound engineer"},{"@type":"Occupation","name":"Mixing engineer"},{"@type":"Occupation","name":"Mastering engineer"}],"workLocation":[{"@type":"Place","name":"Milano","address":{"@type":"PostalAddress","addressLocality":"Milano","addressCountry":"IT"}},{"@type":"Place","name":"Friuli","address":{"@type":"PostalAddress","addressRegion":"Friuli-Venezia Giulia","addressCountry":"IT"}}],"knowsLanguage":["it","en","de","es"],"address":{"@type":"PostalAddress","addressLocality":"Milano","addressCountry":"IT"}},"publisher":{"@type":"Person","@id":"https://angelopillon.com/#angelo","name":"Angelo Pillon","givenName":"Angelo","familyName":"Pillon","jobTitle":"Sound engineer, mix and mastering engineer","url":"https://angelopillon.com/","sameAs":["https://www.fiverr.com/angelopillon","https://pro.fiverr.com/freelancers/angelopillon","https://soundbetter.com/profiles/618271-angelo-pillon"],"image":"https://angelopillon.com/assets/img/angelo-240.jpg","knowsAbout":["Audio mixing","Audio mastering","Stem mastering","Analog mastering","Loudness (LUFS)","Apple Digital Masters"],"alumniOf":{"@type":"CollegeOrUniversity","name":"Conservatorio di Musica Benedetto Marcello di Venezia","url":"https://www.conservatoriovenezia.net","sameAs":"https://en.wikipedia.org/wiki/Conservatorio_di_Musica_Benedetto_Marcello_di_Venezia"},"hasCredential":{"@type":"EducationalOccupationalCredential","name":"Apple Digital Masters","credentialCategory":"certification","recognizedBy":{"@type":"Organization","name":"Apple"}},"hasOccupation":[{"@type":"Occupation","name":"Sound engineer"},{"@type":"Occupation","name":"Mixing engineer"},{"@type":"Occupation","name":"Mastering engineer"}],"workLocation":[{"@type":"Place","name":"Milano","address":{"@type":"PostalAddress","addressLocality":"Milano","addressCountry":"IT"}},{"@type":"Place","name":"Friuli","address":{"@type":"PostalAddress","addressRegion":"Friuli-Venezia Giulia","addressCountry":"IT"}}],"knowsLanguage":["it","en","de","es"],"address":{"@type":"PostalAddress","addressLocality":"Milano","addressCountry":"IT"}},"mainEntityOfPage":"https://angelopillon.com/parallel-compression","image":"https://angelopillon.com/assets/og/en-parallel-compression.png","articleSection":"Tutorial","wordCount":1120}</script>
@@ -161,7 +161,7 @@
 <li><div><h3 id="compare-at-matched-volume">Compare at matched volume</h3><p>The bus adds level: compare it with the mix without the parallel and it will always win because it is louder. Pull the overall level down slightly when you engage it, then judge.</p></div></li>
 </ol>
 <h2 id="instrument-by-instrument">Instrument by instrument</h2>
-<table tabindex="0">
+<table class="t-stack" tabindex="0">
 <thead>
 <tr>
 <th>Instrument</th>
@@ -172,34 +172,34 @@
 </thead>
 <tbody>
 <tr>
-<td>Drums</td>
-<td>FET like the 1176, Distressor</td>
-<td>fast attack and release, high ratio, 15-20 dB of reduction</td>
-<td>15-30%</td>
+<td data-label="Instrument">Drums</td>
+<td data-label="Typical compressor">FET like the 1176, Distressor</td>
+<td data-label="Starting settings">fast attack and release, high ratio, 15-20 dB of reduction</td>
+<td data-label="Blend">15-30%</td>
 </tr>
 <tr>
-<td>Vocals</td>
-<td>FET like the 1176</td>
-<td>medium-fast attack, 8:1 ratio, 8-12 dB of reduction</td>
-<td>10-25%</td>
+<td data-label="Instrument">Vocals</td>
+<td data-label="Typical compressor">FET like the 1176</td>
+<td data-label="Starting settings">medium-fast attack, 8:1 ratio, 8-12 dB of reduction</td>
+<td data-label="Blend">10-25%</td>
 </tr>
 <tr>
-<td>Bass</td>
-<td>optical or FET</td>
-<td>4-8:1 ratio, 6-10 dB of reduction</td>
-<td>20-40%</td>
+<td data-label="Instrument">Bass</td>
+<td data-label="Typical compressor">optical or FET</td>
+<td data-label="Starting settings">4-8:1 ratio, 6-10 dB of reduction</td>
+<td data-label="Blend">20-40%</td>
 </tr>
 <tr>
-<td>Guitars</td>
-<td>Distressor, FET</td>
-<td>fast attack, some saturation</td>
-<td>10-20%</td>
+<td data-label="Instrument">Guitars</td>
+<td data-label="Typical compressor">Distressor, FET</td>
+<td data-label="Starting settings">fast attack, some saturation</td>
+<td data-label="Blend">10-20%</td>
 </tr>
 <tr>
-<td>Mix bus</td>
-<td>gentle VCA</td>
-<td>slow attack, 3-5 dB of reduction</td>
-<td>5-15%, rarely</td>
+<td data-label="Instrument">Mix bus</td>
+<td data-label="Typical compressor">gentle VCA</td>
+<td data-label="Starting settings">slow attack, 3-5 dB of reduction</td>
+<td data-label="Blend">5-15%, rarely</td>
 </tr>
 </tbody>
 </table>
@@ -281,8 +281,8 @@
   <div class="btn-row"><button class="btn btn--small" type="button" data-consent="yes">Accept</button><button class="btn btn--ghost btn--small" type="button" data-consent="no">Decline</button></div>
 </aside>
 
-<script src="/assets/js/site.js?v=202612061301" defer></script>
-<script src="/assets/js/motion.js?v=202612061301" defer></script>
+<script src="/assets/js/site.js?v=202612061305" defer></script>
+<script src="/assets/js/motion.js?v=202612061305" defer></script>
 
 </body>
 </html>

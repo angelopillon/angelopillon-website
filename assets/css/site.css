@@ -1801,3 +1801,15 @@ figure.fig-plugin--strip img{ aspect-ratio:3/1; object-fit:cover; }
     text-align:left!important; -webkit-hyphens:manual; hyphens:manual;
   }
 }
+
+/* Article tables with four or more columns: on phones every row becomes a small card (labels come from data-label) */
+@media (max-width: 640px){
+  .prose table.t-stack{ display:block; overflow:visible; border-top:1px solid var(--line); }
+  .prose table.t-stack thead{ display:none; }
+  .prose table.t-stack tbody, .prose table.t-stack tr, .prose table.t-stack td{ display:block; width:auto; }
+  .prose table.t-stack tr{ padding:14px 0 12px; border-bottom:1px solid var(--line); }
+  .prose table.t-stack td{ padding:4px 0; border:0; }
+  .prose table.t-stack td::before{ content:attr(data-label); display:block; color:var(--ink-3); font-size:.75rem; font-weight:650; letter-spacing:.02em; margin-bottom:1px; }
+  .prose table.t-stack td:first-child{ font-weight:650; font-size:1rem; color:var(--ink); padding-bottom:6px; }
+  .prose table.t-stack td:first-child::before{ display:none; }
+}

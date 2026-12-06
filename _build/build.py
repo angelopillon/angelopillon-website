@@ -181,6 +181,20 @@ def add_ids(soup):
     return toc
 
 
+def stack_tables(soup):
+    """Tables with four or more columns get class t-stack and a data-label on every cell:
+    on phones the CSS shows each row as a card instead of a table that scrolls sideways."""
+    for tb in soup.find_all("table"):
+        heads = [th.get_text(" ", strip=True) for th in tb.select("thead th")] or [th.get_text(" ", strip=True) for th in tb.find_all("tr")[0].find_all(["th", "td"])]
+        if len(heads) < 4:
+            continue
+        tb["class"] = list(dict.fromkeys((tb.get("class") or []) + ["t-stack"]))
+        for tr in tb.select("tbody tr") or tb.find_all("tr")[1:]:
+            for i, td in enumerate(tr.find_all("td")):
+                if i < len(heads) and heads[i]:
+                    td["data-label"] = heads[i]
+
+
 FAQ_HEADS = {"domande frequenti", "frequently asked questions", "häufige fragen", "faq"}
 
 
@@ -247,6 +261,7 @@ def load_articles():
                          dek=meta["dek"], date=str(meta["date"]), updated=str(meta["updated"]) if meta.get("updated") else None, cat=meta["category"], minutes=meta.get("minutes") or max(3, round(words / 210)),
                          soup=soup, tutorial=bool(meta.get("tutorial")), howto=meta.get("howto"), order=int(meta.get("order", 0))))
     for a in arts:
+        stack_tables(a["soup"])
         a["toc"] = add_ids(a["soup"])
         a["cat_label"] = S.CATS[a["cat"]][a["lang"]]
         a["date_label"] = S.date_label(a["date"], a["lang"])

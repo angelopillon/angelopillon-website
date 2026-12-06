@@ -30,7 +30,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="alternate" type="application/rss+xml" title="Angelo Pillon, Studio-Journal" href="/de/feed.xml">
 <link rel="preload" href="/assets/fonts/mona-sans-vf.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/site.css?v=202612061301">
+<link rel="stylesheet" href="/assets/css/site.css?v=202612061305">
 <meta name="google-adsense-account" content="ca-pub-1931563231268808">
 
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"LUFS und Streaming 2026: was die Plattformen mit deinem Master machen","description":"Spotify, Apple Music, YouTube, Tidal, Amazon Music und Deezer: die Normalisierungswerte 2026 und was sie wirklich für die Lautheit deines Masters bedeuten.","inLanguage":"de","datePublished":"2026-01-11","dateModified":"2026-01-11","author":{"@type":"Person","@id":"https://angelopillon.com/#angelo","name":"Angelo Pillon","givenName":"Angelo","familyName":"Pillon","jobTitle":"Sound engineer, mix and mastering engineer","url":"https://angelopillon.com/","sameAs":["https://www.fiverr.com/angelopillon","https://pro.fiverr.com/freelancers/angelopillon","https://soundbetter.com/profiles/618271-angelo-pillon"],"image":"https://angelopillon.com/assets/img/angelo-240.jpg","knowsAbout":["Audio mixing","Audio mastering","Stem mastering","Analog mastering","Loudness (LUFS)","Apple Digital Masters"],"alumniOf":{"@type":"CollegeOrUniversity","name":"Conservatorio di Musica Benedetto Marcello di Venezia","url":"https://www.conservatoriovenezia.net","sameAs":"https://en.wikipedia.org/wiki/Conservatorio_di_Musica_Benedetto_Marcello_di_Venezia"},"hasCredential":{"@type":"EducationalOccupationalCredential","name":"Apple Digital Masters","credentialCategory":"certification","recognizedBy":{"@type":"Organization","name":"Apple"}},"hasOccupation":[{"@type":"Occupation","name":"Sound engineer"},{"@type":"Occupation","name":"Mixing engineer"},{"@type":"Occupation","name":"Mastering engineer"}],"workLocation":[{"@type":"Place","name":"Milano","address":{"@type":"PostalAddress","addressLocality":"Milano","addressCountry":"IT"}},{"@type":"Place","name":"Friuli","address":{"@type":"PostalAddress","addressRegion":"Friuli-Venezia Giulia","addressCountry":"IT"}}],"knowsLanguage":["it","en","de","es"],"address":{"@type":"PostalAddress","addressLocality":"Milano","addressCountry":"IT"}},"publisher":{"@type":"Person","@id":"https://angelopillon.com/#angelo","name":"Angelo Pillon","givenName":"Angelo","familyName":"Pillon","jobTitle":"Sound engineer, mix and mastering engineer","url":"https://angelopillon.com/","sameAs":["https://www.fiverr.com/angelopillon","https://pro.fiverr.com/freelancers/angelopillon","https://soundbetter.com/profiles/618271-angelo-pillon"],"image":"https://angelopillon.com/assets/img/angelo-240.jpg","knowsAbout":["Audio mixing","Audio mastering","Stem mastering","Analog mastering","Loudness (LUFS)","Apple Digital Masters"],"alumniOf":{"@type":"CollegeOrUniversity","name":"Conservatorio di Musica Benedetto Marcello di Venezia","url":"https://www.conservatoriovenezia.net","sameAs":"https://en.wikipedia.org/wiki/Conservatorio_di_Musica_Benedetto_Marcello_di_Venezia"},"hasCredential":{"@type":"EducationalOccupationalCredential","name":"Apple Digital Masters","credentialCategory":"certification","recognizedBy":{"@type":"Organization","name":"Apple"}},"hasOccupation":[{"@type":"Occupation","name":"Sound engineer"},{"@type":"Occupation","name":"Mixing engineer"},{"@type":"Occupation","name":"Mastering engineer"}],"workLocation":[{"@type":"Place","name":"Milano","address":{"@type":"PostalAddress","addressLocality":"Milano","addressCountry":"IT"}},{"@type":"Place","name":"Friuli","address":{"@type":"PostalAddress","addressRegion":"Friuli-Venezia Giulia","addressCountry":"IT"}}],"knowsLanguage":["it","en","de","es"],"address":{"@type":"PostalAddress","addressLocality":"Milano","addressCountry":"IT"}},"mainEntityOfPage":"https://angelopillon.com/de/artikel/lufs-streaming-2026","image":"https://angelopillon.com/assets/og/de-lufs-streaming-2026.png","articleSection":"Lautheit","wordCount":1112}</script>
@@ -111,7 +111,7 @@
 <p>LUFS (Loudness Units relative to Full Scale) misst die wahrgenommene Lautheit nach der Empfehlung ITU-R BS.1770. Die Messung gewichtet die Frequenzen ungefähr so wie das Ohr, ignoriert Stille und liefert einen Mittelwert über den ganzen Track: den Integrated-Wert. Eine LU entspricht einem dB. Misst dein Master −9 LUFS und die Plattform arbeitet mit −14, senkt der Player ihn um 5 dB ab. Das ist alles.</p>
 <p>Der Rest der Messung (Short-Term, Momentary, Loudness Range) zeigt dir, wie sich die Lautheit über die Zeit bewegt, und ist im Mastering sehr nützlich. Die Plattformen schauen aber nur auf zwei Zahlen: Integrated und True Peak.</p>
 <h2 id="die-werte-der-plattformen-2026">Die Werte der Plattformen 2026</h2>
-<table tabindex="0">
+<table class="t-stack" tabindex="0">
 <thead>
 <tr>
 <th>Plattform</th>
@@ -122,52 +122,52 @@
 </thead>
 <tbody>
 <tr>
-<td>Spotify, Normal (Standard)</td>
-<td>−14 LUFS</td>
-<td>Abgesenkt</td>
-<td>Angehoben, mit 1 dB Reserve zum True Peak</td>
+<td data-label="Plattform">Spotify, Normal (Standard)</td>
+<td data-label="Referenz">−14 LUFS</td>
+<td data-label="Lauterer Master">Abgesenkt</td>
+<td data-label="Leiserer Master">Angehoben, mit 1 dB Reserve zum True Peak</td>
 </tr>
 <tr>
-<td>Spotify, Laut</td>
-<td>−11 LUFS</td>
-<td>Abgesenkt</td>
-<td>Angehoben, mit einem Limiter, der bei −1 dB greift</td>
+<td data-label="Plattform">Spotify, Laut</td>
+<td data-label="Referenz">−11 LUFS</td>
+<td data-label="Lauterer Master">Abgesenkt</td>
+<td data-label="Leiserer Master">Angehoben, mit einem Limiter, der bei −1 dB greift</td>
 </tr>
 <tr>
-<td>Spotify, Leise</td>
-<td>−19 LUFS</td>
-<td>Abgesenkt</td>
-<td>Angehoben, mit 1 dB Reserve</td>
+<td data-label="Plattform">Spotify, Leise</td>
+<td data-label="Referenz">−19 LUFS</td>
+<td data-label="Lauterer Master">Abgesenkt</td>
+<td data-label="Leiserer Master">Angehoben, mit 1 dB Reserve</td>
 </tr>
 <tr>
-<td>Apple Music (Sound Check)</td>
-<td>−16 LUFS</td>
-<td>Abgesenkt</td>
-<td>Nur so weit angehoben, wie die Peaks es zulassen</td>
+<td data-label="Plattform">Apple Music (Sound Check)</td>
+<td data-label="Referenz">−16 LUFS</td>
+<td data-label="Lauterer Master">Abgesenkt</td>
+<td data-label="Leiserer Master">Nur so weit angehoben, wie die Peaks es zulassen</td>
 </tr>
 <tr>
-<td>YouTube</td>
-<td>etwa −14 LUFS</td>
-<td>Abgesenkt</td>
-<td>Nicht angehoben</td>
+<td data-label="Plattform">YouTube</td>
+<td data-label="Referenz">etwa −14 LUFS</td>
+<td data-label="Lauterer Master">Abgesenkt</td>
+<td data-label="Leiserer Master">Nicht angehoben</td>
 </tr>
 <tr>
-<td>Tidal</td>
-<td>etwa −14 LUFS</td>
-<td>Abgesenkt</td>
-<td>Nicht angehoben</td>
+<td data-label="Plattform">Tidal</td>
+<td data-label="Referenz">etwa −14 LUFS</td>
+<td data-label="Lauterer Master">Abgesenkt</td>
+<td data-label="Leiserer Master">Nicht angehoben</td>
 </tr>
 <tr>
-<td>Amazon Music</td>
-<td>etwa −14 LUFS</td>
-<td>Abgesenkt</td>
-<td>Nicht angehoben</td>
+<td data-label="Plattform">Amazon Music</td>
+<td data-label="Referenz">etwa −14 LUFS</td>
+<td data-label="Lauterer Master">Abgesenkt</td>
+<td data-label="Leiserer Master">Nicht angehoben</td>
 </tr>
 <tr>
-<td>Deezer</td>
-<td>etwa −15 LUFS</td>
-<td>Abgesenkt</td>
-<td>Nicht angehoben</td>
+<td data-label="Plattform">Deezer</td>
+<td data-label="Referenz">etwa −15 LUFS</td>
+<td data-label="Lauterer Master">Abgesenkt</td>
+<td data-label="Leiserer Master">Nicht angehoben</td>
 </tr>
 </tbody>
 </table>
@@ -260,8 +260,8 @@
   <div class="btn-row"><button class="btn btn--small" type="button" data-consent="yes">Akzeptieren</button><button class="btn btn--ghost btn--small" type="button" data-consent="no">Ablehnen</button></div>
 </aside>
 
-<script src="/assets/js/site.js?v=202612061301" defer></script>
-<script src="/assets/js/motion.js?v=202612061301" defer></script>
+<script src="/assets/js/site.js?v=202612061305" defer></script>
+<script src="/assets/js/motion.js?v=202612061305" defer></script>
 
 </body>
 </html>
