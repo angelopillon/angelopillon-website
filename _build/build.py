@@ -86,7 +86,7 @@ def ads_live():
 
 
 def ad_unit(slot_key, label):
-    """One labelled ad space for the articles. Empty unless AdSense is configured (or AP_ADS_DEMO=1 for screenshots)."""
+    """One labelled ad space for the tool pages and the articles. Empty unless AdSense is configured (or AP_ADS_DEMO=1 for screenshots)."""
     if ads_on() and ADS.get(slot_key):
         ins = (f'<ins class="adsbygoogle" style="display:block" data-ad-client="{H.escape(ADS["client"])}" data-ad-slot="{H.escape(ADS[slot_key])}" '
                f'data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({{}});</script>')
@@ -421,7 +421,7 @@ def tool_pages():
             explain = tool_section(lang, t["id"])
             others = [o for o in tool_list(lang) if o["id"] != t["id"]][:3]
             main = env.get_template("tool.html").render(ui=ui, t=dict(name=t["name"][lang], h1=t["h1"][lang], lead=t["lead"][lang]), ui_html=Markup(frag), explain=Markup(explain),
-                                                       seo=seo, ad_after=Markup(""), ad_end=Markup(""),
+                                                       seo=seo, ad_after=ad_unit("slot_after_tool", ui["ad_label"]), ad_end=ad_unit("slot_end", ui["ad_label"]),
                                                        others=others, i18n_json=Markup(json.dumps(L, ensure_ascii=False).replace("</", "<\\/")))
             jl = [{"@context": "https://schema.org", "@type": "WebApplication", "name": t["h1"][lang], "description": t["description"][lang], "url": SITE + t["path"][lang], "inLanguage": lang,
                    "applicationCategory": "MultimediaApplication", "operatingSystem": "Any (web browser)", "isAccessibleForFree": True,
@@ -438,7 +438,7 @@ def tool_pages():
             scripts = ["/assets/js/tools/common.js", f"/assets/js/tools/{t['js']}"]
             if t["id"] in ("meter", "stereo", "ab", "streaming"):
                 scripts.insert(1, "/assets/js/dsp.js")
-            add_page(path=t["path"][lang], lang=lang, title=t["title"][lang], description=t["description"][lang], main=main, alt_key="tool-" + t["id"], nav_current="tools", ads=False,
+            add_page(path=t["path"][lang], lang=lang, title=t["title"][lang], description=t["description"][lang], main=main, alt_key="tool-" + t["id"], nav_current="tools", ads=True,
                      scripts=scripts, jsonld=jl, og_image=f"/assets/og/{lang}-tool-{t['id']}.png", og_title=t["h1"][lang],
                      og_args=dict(title=t["h1"][lang], kicker=ui["tools_label"], readout=t["mini"][lang]))
         h = TL.HUB[lang]
@@ -784,8 +784,8 @@ def legal_pages():
             src = src.replace("\n## 8. ", "\n" + ads_md + "\n## 8. ", 1)
             src = src.replace("Le funzioni pubblicitarie non sono attive e i dati non vengono usati per mostrarti annunci.", "Le funzioni pubblicitarie di Analytics non sono attive: questi dati statistici non vengono usati per mostrarti annunci.")
             src = src.replace("Advertising features are not enabled, and the data is not used to show you ads.", "Analytics advertising features are not enabled: these statistics are not used to show you ads.")
-            src = src.replace("Google for analytics if you accept them,", "Google for analytics if you accept them and for the ads on the articles,")
-            src = src.replace("Netlify, Inc. per l’hosting e il modulo di contatto, Google per le statistiche se le accetti,", "Netlify, Inc. per l’hosting e il modulo di contatto, Google per le statistiche se le accetti e per gli annunci negli articoli,")
+            src = src.replace("Google for analytics if you accept them,", "Google for analytics if you accept them and for the ads on the tools and articles,")
+            src = src.replace("Netlify, Inc. per l’hosting e il modulo di contatto, Google per le statistiche se le accetti,", "Netlify, Inc. per l’hosting e il modulo di contatto, Google per le statistiche se le accetti e per gli annunci sugli strumenti e negli articoli,")
         tmp = B / f".privacy.{lang}.tmp.md"
         tmp.write_text(src)
         body = md_file(tmp)
