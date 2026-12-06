@@ -8,6 +8,7 @@ dek: "Almost every crowded mix has the same problem: too many tracks living in t
 date: 2025-02-22
 category: mixing
 order: 26
+updated: 2026-12-06
 ---
 
 <div class="tldr"><span class="box__title">In short</span>
@@ -51,5 +52,7 @@ Additive EQ is not forbidden. It works when a track is recorded well but needs t
 - Comparing at different levels: a cut seems to make things worse just because it is quieter. Match the gain and compare at equal loudness.
 
 If the whole mix feels unbalanced, check your [gain staging](/gain-staging-in-your-daw) before reaching for EQ: a lot of mud comes from tracks hitting plugins too hot.
+
+To know where to look for each instrument’s resonances, keep the [instrument frequency chart](/instrument-frequency-chart-eq) close at hand.
 
 <div class="callout"><p><strong>Does your mix sound boxy or cluttered?</strong> I listen on a calibrated system and send you a report with fixes in order of priority. Mix feedback from $45.</p><a class="cta" href="/#contact">Get feedback</a></div>

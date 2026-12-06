@@ -7,6 +7,7 @@ dek: "Uso Ozone anch’io. Proprio per questo so dove funziona e dove un orecchi
 date: 2026-03-25
 category: mastering
 order: 8
+updated: 2026-12-06
 ---
 
 <div class="tldr"><span class="box__title">In breve</span>
@@ -88,6 +89,8 @@ Il Master Assistant non risolve questo problema: analizza il file, non il tuo as
 5. **Ascolta su più sistemi.** Cuffie, macchina, telefono, cassa bluetooth.
 
 Per capire quanto deve essere forte il tuo master, leggi [quanto forte deve essere il master](/it/articoli/quanto-forte-deve-essere-il-master).
+
+Se vuoi confrontare il costo di un fonico con quello di un algoritmo, ho raccolto le fasce di prezzo del 2026 in [quanto costa mix e mastering](/it/articoli/quanto-costa-mix-e-mastering).
 
 ## Domande frequenti
 

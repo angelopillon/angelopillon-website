@@ -7,6 +7,7 @@ dek: "Il mix decide come stanno insieme gli strumenti. Il mastering decide come 
 date: 2025-03-26
 category: mastering
 order: 3
+updated: 2026-12-06
 ---
 
 <div class="tldr"><span class="box__title">In breve</span>
@@ -73,5 +74,7 @@ Con lo stem mastering mi mandi gruppi di tracce, di solito da quattro a otto (ne
 - **La voce va intonata, sincronizzata o ripulita:** mix e master, perché l’intonazione fa già parte del mix.
 
 Se non sei sicuro, mandami il brano con due righe su cosa non ti convince: te lo dico io, senza impegno. E prima di inviare qualsiasi cosa, dai un’occhiata alla [guida all’esportazione delle tracce](/it/articoli/esportare-tracce-mix-mastering).
+
+Se ti incuriosisce il lavoro di chi mixa, l’ho raccontato in [cosa fa un fonico di mix](/it/articoli/cosa-fa-un-fonico-di-mix). E se il tuo mix è quasi pronto ma non del tutto, esiste una via di mezzo: lo [stem mastering](/it/articoli/stem-mastering-cos-e).
 
 <div class="callout"><p><strong>Mastering da $60, stem mastering $100, mix e master da $110.</strong> Gli stessi prezzi del mio profilo Fiverr, e il feedback sul mix costa $45.</p><a class="cta" href="/it/#contact">Inizia un progetto</a></div>

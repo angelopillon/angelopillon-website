@@ -8,6 +8,7 @@ dek: "Mixing decides how the instruments sit together. Mastering decides how the
 date: 2025-03-26
 category: mastering
 order: 3
+updated: 2026-12-06
 ---
 
 <div class="tldr"><span class="box__title">In short</span>
@@ -74,5 +75,7 @@ With stem mastering you send me groups of tracks, usually four to eight (I accep
 - **The vocal needs tuning, timing or cleaning:** mix and master, because tuning is already part of the mix.
 
 If you are not sure, send me the track with a couple of lines on what bothers you: I will tell you, with no obligation. And before sending anything, have a look at the [guide to exporting your tracks](/export-tracks-for-mixing-and-mastering).
+
+If you are curious about the work of whoever mixes your song, I described it in [what a mix engineer does](/what-does-a-mix-engineer-do). And if your mix is nearly there but not quite, there is a middle way: [stem mastering](/what-is-stem-mastering).
 
 <div class="callout"><p><strong>Mastering from $60, stem mastering $100, mix and master from $110.</strong> The same prices as my Fiverr profile, and mix feedback costs $45.</p><a class="cta" href="/#contact">Start a project</a></div>

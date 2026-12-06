@@ -13,6 +13,7 @@ howto:
   time: PT20M
   tools: ["DAW", "Buskompressor im VCA-Stil", "Lautheitsmeter"]
 order: 29
+updated: 2026-12-06
 ---
 
 <div class="howto-meta"><span><b>Zeit</b>20 Minuten</span><span><b>Niveau</b>Mittel</span><span><b>Du brauchst</b>Einen Buskompressor und ein Lautheitsmeter</span></div>
@@ -46,5 +47,7 @@ Mixbus-Kompression ist nicht für Lautheit da: Das ist Aufgabe des Masterings. S
 ## Mischen fürs Mastering
 
 Geht der Track zu einem Mastering-Engineer, lass den Buskompressor nur drin, wenn er Teil des gewünschten Sounds ist. Was nicht bleiben sollte, ist ein Limiter, der den Mix auf 0 dBFS drückt: Er nimmt dem Mastering den Spielraum. Die vollständige Liste findest du unter [Fehler im Premaster](/de/artikel/fehler-im-premaster).
+
+Braucht der Mix mehr Dichte, als ein sanfter Bus-Kompressor liefern kann, führt der Weg über die [Parallelkompression](/de/artikel/parallelkompression), angefangen beim Drumbus: Das erkläre ich in [Schlagzeug mischen](/de/artikel/schlagzeug-mischen).
 
 <div class="callout"><p><strong>Klingt dein Mix wie einzelne Spuren?</strong> Mix und Master ab $110, mit dem Bus durch die analoge Kette.</p><a class="cta" href="/de/#contact">Projekt starten</a></div>

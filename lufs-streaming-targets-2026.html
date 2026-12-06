@@ -30,7 +30,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="alternate" type="application/rss+xml" title="Angelo Pillon, studio journal" href="/feed.xml">
 <link rel="preload" href="/assets/fonts/mona-sans-vf.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/site.css?v=202612031135">
+<link rel="stylesheet" href="/assets/css/site.css?v=202612061305">
 <meta name="google-adsense-account" content="ca-pub-1931563231268808">
 
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"LUFS and streaming in 2026: what platforms do to your master","description":"Spotify, Apple Music, YouTube, Tidal, Amazon Music and Deezer: the 2026 normalization levels and what they really mean for the loudness of your master.","inLanguage":"en","datePublished":"2026-01-11","dateModified":"2026-01-11","author":{"@type":"Person","@id":"https://angelopillon.com/#angelo","name":"Angelo Pillon","givenName":"Angelo","familyName":"Pillon","jobTitle":"Sound engineer, mix and mastering engineer","url":"https://angelopillon.com/","sameAs":["https://www.fiverr.com/angelopillon","https://pro.fiverr.com/freelancers/angelopillon","https://soundbetter.com/profiles/618271-angelo-pillon"],"image":"https://angelopillon.com/assets/img/angelo-240.jpg","knowsAbout":["Audio mixing","Audio mastering","Stem mastering","Analog mastering","Loudness (LUFS)","Apple Digital Masters"],"alumniOf":{"@type":"CollegeOrUniversity","name":"Conservatorio di Musica Benedetto Marcello di Venezia","url":"https://www.conservatoriovenezia.net","sameAs":"https://en.wikipedia.org/wiki/Conservatorio_di_Musica_Benedetto_Marcello_di_Venezia"},"hasCredential":{"@type":"EducationalOccupationalCredential","name":"Apple Digital Masters","credentialCategory":"certification","recognizedBy":{"@type":"Organization","name":"Apple"}},"hasOccupation":[{"@type":"Occupation","name":"Sound engineer"},{"@type":"Occupation","name":"Mixing engineer"},{"@type":"Occupation","name":"Mastering engineer"}],"workLocation":[{"@type":"Place","name":"Milano","address":{"@type":"PostalAddress","addressLocality":"Milano","addressCountry":"IT"}},{"@type":"Place","name":"Friuli","address":{"@type":"PostalAddress","addressRegion":"Friuli-Venezia Giulia","addressCountry":"IT"}}],"knowsLanguage":["it","en","de","es"],"address":{"@type":"PostalAddress","addressLocality":"Milano","addressCountry":"IT"}},"publisher":{"@type":"Person","@id":"https://angelopillon.com/#angelo","name":"Angelo Pillon","givenName":"Angelo","familyName":"Pillon","jobTitle":"Sound engineer, mix and mastering engineer","url":"https://angelopillon.com/","sameAs":["https://www.fiverr.com/angelopillon","https://pro.fiverr.com/freelancers/angelopillon","https://soundbetter.com/profiles/618271-angelo-pillon"],"image":"https://angelopillon.com/assets/img/angelo-240.jpg","knowsAbout":["Audio mixing","Audio mastering","Stem mastering","Analog mastering","Loudness (LUFS)","Apple Digital Masters"],"alumniOf":{"@type":"CollegeOrUniversity","name":"Conservatorio di Musica Benedetto Marcello di Venezia","url":"https://www.conservatoriovenezia.net","sameAs":"https://en.wikipedia.org/wiki/Conservatorio_di_Musica_Benedetto_Marcello_di_Venezia"},"hasCredential":{"@type":"EducationalOccupationalCredential","name":"Apple Digital Masters","credentialCategory":"certification","recognizedBy":{"@type":"Organization","name":"Apple"}},"hasOccupation":[{"@type":"Occupation","name":"Sound engineer"},{"@type":"Occupation","name":"Mixing engineer"},{"@type":"Occupation","name":"Mastering engineer"}],"workLocation":[{"@type":"Place","name":"Milano","address":{"@type":"PostalAddress","addressLocality":"Milano","addressCountry":"IT"}},{"@type":"Place","name":"Friuli","address":{"@type":"PostalAddress","addressRegion":"Friuli-Venezia Giulia","addressCountry":"IT"}}],"knowsLanguage":["it","en","de","es"],"address":{"@type":"PostalAddress","addressLocality":"Milano","addressCountry":"IT"}},"mainEntityOfPage":"https://angelopillon.com/lufs-streaming-targets-2026","image":"https://angelopillon.com/assets/og/en-lufs-streaming-targets-2026.png","articleSection":"Loudness","wordCount":1147}</script>
@@ -111,7 +111,7 @@
 <p>LUFS (Loudness Units relative to Full Scale) measures perceived loudness according to ITU-R BS.1770. It weights frequencies roughly the way the ear does, ignores silence and returns an average over the whole track: the integrated value. One LU equals one dB. If your master measures −9 LUFS and the platform works at −14, the player turns it down by 5 dB. That is all.</p>
 <p>The rest of the measurement (short-term, momentary, loudness range) tells you how loudness moves over time, and it is very useful in mastering. Platforms, however, look at two numbers only: integrated loudness and true peak.</p>
 <h2 id="platform-values-in-2026">Platform values in 2026</h2>
-<table tabindex="0">
+<table class="t-stack" tabindex="0">
 <thead>
 <tr>
 <th>Platform</th>
@@ -122,52 +122,52 @@
 </thead>
 <tbody>
 <tr>
-<td>Spotify, Normal (default)</td>
-<td>−14 LUFS</td>
-<td>Turned down</td>
-<td>Turned up, leaving 1 dB of true peak headroom</td>
+<td data-label="Platform">Spotify, Normal (default)</td>
+<td data-label="Reference">−14 LUFS</td>
+<td data-label="Louder master">Turned down</td>
+<td data-label="Quieter master">Turned up, leaving 1 dB of true peak headroom</td>
 </tr>
 <tr>
-<td>Spotify, Loud</td>
-<td>−11 LUFS</td>
-<td>Turned down</td>
-<td>Turned up, with a limiter acting at −1 dB</td>
+<td data-label="Platform">Spotify, Loud</td>
+<td data-label="Reference">−11 LUFS</td>
+<td data-label="Louder master">Turned down</td>
+<td data-label="Quieter master">Turned up, with a limiter acting at −1 dB</td>
 </tr>
 <tr>
-<td>Spotify, Quiet</td>
-<td>−19 LUFS</td>
-<td>Turned down</td>
-<td>Turned up, leaving 1 dB of headroom</td>
+<td data-label="Platform">Spotify, Quiet</td>
+<td data-label="Reference">−19 LUFS</td>
+<td data-label="Louder master">Turned down</td>
+<td data-label="Quieter master">Turned up, leaving 1 dB of headroom</td>
 </tr>
 <tr>
-<td>Apple Music (Sound Check)</td>
-<td>−16 LUFS</td>
-<td>Turned down</td>
-<td>Turned up only as far as the peaks allow</td>
+<td data-label="Platform">Apple Music (Sound Check)</td>
+<td data-label="Reference">−16 LUFS</td>
+<td data-label="Louder master">Turned down</td>
+<td data-label="Quieter master">Turned up only as far as the peaks allow</td>
 </tr>
 <tr>
-<td>YouTube</td>
-<td>about −14 LUFS</td>
-<td>Turned down</td>
-<td>Not turned up</td>
+<td data-label="Platform">YouTube</td>
+<td data-label="Reference">about −14 LUFS</td>
+<td data-label="Louder master">Turned down</td>
+<td data-label="Quieter master">Not turned up</td>
 </tr>
 <tr>
-<td>Tidal</td>
-<td>about −14 LUFS</td>
-<td>Turned down</td>
-<td>Not turned up</td>
+<td data-label="Platform">Tidal</td>
+<td data-label="Reference">about −14 LUFS</td>
+<td data-label="Louder master">Turned down</td>
+<td data-label="Quieter master">Not turned up</td>
 </tr>
 <tr>
-<td>Amazon Music</td>
-<td>about −14 LUFS</td>
-<td>Turned down</td>
-<td>Not turned up</td>
+<td data-label="Platform">Amazon Music</td>
+<td data-label="Reference">about −14 LUFS</td>
+<td data-label="Louder master">Turned down</td>
+<td data-label="Quieter master">Not turned up</td>
 </tr>
 <tr>
-<td>Deezer</td>
-<td>about −15 LUFS</td>
-<td>Turned down</td>
-<td>Not turned up</td>
+<td data-label="Platform">Deezer</td>
+<td data-label="Reference">about −15 LUFS</td>
+<td data-label="Louder master">Turned down</td>
+<td data-label="Quieter master">Not turned up</td>
 </tr>
 </tbody>
 </table>
@@ -212,9 +212,9 @@
         <section class="related" aria-labelledby="h-rel">
           <h2 id="h-rel">Keep reading</h2>
           <div class="rule-list">
+            <a class="post-row" href="/how-to-make-your-mix-louder"><span class="cap" data-cat="loudness">Loudness</span><h3>How to make your mix louder without squashing it</h3><span class="post-row__meta">6 min</span></a>
             <a class="post-row" href="/nugen-vislm-3-loudness-meter"><span class="cap" data-cat="loudness">Loudness</span><h3>NUGEN VisLM 3: does the broadcast loudness meter make sense for music?</h3><span class="post-row__meta">4 min</span></a>
             <a class="post-row" href="/lufs-explained"><span class="cap" data-cat="loudness">Loudness</span><h3>LUFS Explained: The Only Loudness Guide Producers Need</h3><span class="post-row__meta">8 min</span></a>
-            <a class="post-row" href="/how-loud-should-your-master-be"><span class="cap" data-cat="loudness">Loudness</span><h3>How Loud Should Your Master Be in 2026? Streaming vs Club</h3><span class="post-row__meta">6 min</span></a>
             
           </div>
         </section>
@@ -260,8 +260,8 @@
   <div class="btn-row"><button class="btn btn--small" type="button" data-consent="yes">Accept</button><button class="btn btn--ghost btn--small" type="button" data-consent="no">Decline</button></div>
 </aside>
 
-<script src="/assets/js/site.js?v=202612031135" defer></script>
-<script src="/assets/js/motion.js?v=202612031135" defer></script>
+<script src="/assets/js/site.js?v=202612061305" defer></script>
+<script src="/assets/js/motion.js?v=202612061305" defer></script>
 
 </body>
 </html>

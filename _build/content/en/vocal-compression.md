@@ -13,6 +13,7 @@ howto:
   time: PT40M
   tools: ["DAW", "Equalizer", "Fast FET or VCA-style compressor", "Optical compressor", "De-esser"]
 order: 4
+updated: 2026-12-06
 ---
 
 <div class="howto-meta"><span><b>Time</b>40 minutes on one vocal</span><span><b>Level</b>Intermediate</span><span><b>You need</b>An EQ, a fast compressor, an optical one and a de-esser</span></div>
@@ -62,5 +63,7 @@ In rap the vocal is the rhythm of the track: it has to sit at the same level ove
 - The vocal feels glued to a fixed level and loses intention: the intimate verses sound as loud as the chorus.
 
 If it happens, go back one stage and lower the threshold, or let clip gain do more of the work.
+
+To give the vocal even more density without squashing it, add a [parallel compression](/parallel-compression) bus. And before compression comes tuning: here is how to [tune vocals with Melodyne](/natural-vocal-tuning-with-melodyne) without making them sound robotic.
 
 <div class="callout"><p><strong>The vocal is the centre of the track.</strong> Mix and master from $110, tuning included: timing, dynamics and effects shaped around your voice.</p><a class="cta" href="/#contact">Start a project</a></div>

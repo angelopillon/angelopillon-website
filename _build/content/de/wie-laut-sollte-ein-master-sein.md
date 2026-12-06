@@ -8,6 +8,7 @@ dek: "−14 LUFS ist ein Abhörpegel, kein Ziel. Hier ist die Überlegung, die E
 date: 2026-04-10
 category: loudness
 order: 0
+updated: 2026-12-06
 ---
 
 <div class="tldr"><span class="box__title">Kurz gesagt</span>
@@ -36,5 +37,7 @@ Jeder Track hat einen Punkt, an dem ein weiteres dB Limiting keine Dichte mehr b
 ## So findest du heraus, wo du stehst
 
 Zieh deinen aktuellen Master und eine kommerzielle Referenz in meinen [kostenlosen LUFS-Meter](/loudness-meter) und nutz den Vergleich: Integrated, Short-Term des lautesten Abschnitts, LRA und True Peak nebeneinander. Liegt das Short-Term deines Drops 3 LU oder mehr unter dem der Referenz, ist dieser Abstand genau das, was Hörer in der Playlist spüren, und er lässt sich beheben, ohne deine Dynamik zu zerstören.
+
+Wird dein Mix nicht lauter, ohne Punch zu verlieren, liegt das Problem meist vor dem Mastering: Lies [Einen Mix lauter machen, ohne ihn plattzudrücken](/de/artikel/mix-lauter-machen).
 
 <div class="callout"><p><strong>Laut, aber mit Luft zum Atmen?</strong> Diese Balance ist meine Spezialität. Mastering ab $60, mit Versionen für Club und Streaming.</p><a class="cta" href="/de/#contact">Track mastern lassen</a></div>

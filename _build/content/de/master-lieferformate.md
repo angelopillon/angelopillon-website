@@ -8,6 +8,7 @@ dek: "Ein perfekter Master kann durch ein falsches Format oder fehlende Metadate
 date: 2026-03-09
 category: mastering
 order: 35
+updated: 2026-12-06
 ---
 
 <div class="tldr"><span class="box__title">Kurz gesagt</span>
@@ -56,5 +57,7 @@ Jeder Master hat sein Ceiling bei −0,3/−0,2 dBTP, auch nach einer Testcodier
 ## Vor dem Upload
 
 Hör den Master von Anfang bis Ende, prüfe Lautheit und True Peak mit dem [LUFS-Meter](/loudness-meter) und vergleiche die hochgeladene Datei mit der Vorschau deines Vertriebs. Klingt etwas anders, halt an, bevor du den Release bestätigst.
+
+Stellst du gerade eine Platte fertig, gibt es auch den Leitfaden zum [Album- und EP-Mastering](/de/artikel/album-und-ep-mastering), mit Reihenfolge, Pausen und Formaten für CD und Vinyl.
 
 <div class="callout"><p><strong>Willst du einen Master, der für jede Plattform bereit ist?</strong> Analoges Mastering ab $60: Du bekommst die Dateien in den Formaten, die dein Vertrieb verlangt.</p><a class="cta" href="/de/#contact">Mastering anfragen</a></div>

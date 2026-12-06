@@ -8,6 +8,7 @@ dek: "Einen Song lädt man nicht direkt bei Spotify hoch: Er geht über einen Ve
 date: 2026-09-14
 category: tutorial
 order: 19
+updated: 2026-12-06
 ---
 
 <div class="tldr"><span class="box__title">Kurz gesagt</span>
@@ -98,6 +99,8 @@ Machst du das mindestens 7 Tage vor dem Release, landet der Song im Release Rada
 **Veröffentlichen und verschwinden.** Der Algorithmus beobachtet, wie das Publikum in den ersten Wochen reagiert. Halte den Song im Gespräch.
 
 Wie die Einnahmen funktionieren, steht in [Wie viel zahlt Spotify pro Stream](/de/artikel/wie-viel-zahlt-spotify-pro-stream).
+
+Willst du lieber mit einem Label veröffentlichen, liest du hier, wie du [ein Demo an ein Label schickst](/de/artikel/demo-an-ein-label-schicken) und gehört wirst.
 
 ## Häufige Fragen
 

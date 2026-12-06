@@ -8,6 +8,7 @@ dek: "Die beste Investition in ein Studio ist selten die, die man auf Fotos sieh
 date: 2025-08-15
 category: mixing
 order: 14
+updated: 2026-12-06
 ---
 
 <div class="tldr"><span class="box__title">Kurz gesagt</span>
@@ -62,5 +63,7 @@ Das ist ein anderer Beruf, mit anderen Kunden und anderen Kosten. Wenn deine Arb
 - Vorgefertigte Mastering-Ketten.
 
 Die Werkzeuge, um deine Arbeit zu messen, sind inzwischen kostenlos: Der [LUFS-Meter](/loudness-meter), der [A/B-Referenzplayer](/tools/ab-reference-player) und der [Stereo-Phasenanalysator](/tools/stereo-phase-analyzer) laufen im Browser. Und wenn du vor allem auf Kopfhörern mischst, lies, [wie das gut gelingt](/de/artikel/mischen-mit-kopfhoerern).
+
+Fließt ein Teil des Budgets in den Raum, findest du hier den Startpunkt: [Raumakustik im Homestudio](/de/artikel/akustik-im-homestudio).
 
 <div class="callout"><p><strong>Investiere ins Studio, wo es zählt, und überlass den Master jemandem, der das jeden Tag macht.</strong> Mastering ab $60, Mix und Master ab $110.</p><a class="cta" href="/de/#contact">Projekt starten</a></div>

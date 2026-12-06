@@ -13,6 +13,7 @@ howto:
   time: PT20M
   tools: ["DAW", "VCA-style bus compressor", "Loudness meter"]
 order: 29
+updated: 2026-12-06
 ---
 
 <div class="howto-meta"><span><b>Time</b>20 minutes</span><span><b>Level</b>Intermediate</span><span><b>You need</b>A bus compressor and a loudness meter</span></div>
@@ -46,5 +47,7 @@ Mix bus compression is not about loudness: that is mastering's job. It is about 
 ## Mixing for mastering
 
 If the track is going to a mastering engineer, keep the bus compressor only if it is part of the sound you want. What should not stay is a limiter pushing the mix to 0 dBFS: it takes away the room mastering needs. You will find the full list in [premaster mistakes](/premaster-mistakes).
+
+If the mix needs more density than a gentle bus compressor can give, the route is [parallel compression](/parallel-compression), starting from the drum bus: I explain it in [how to mix drums](/how-to-mix-drums).
 
 <div class="callout"><p><strong>Does your mix sound like separate tracks?</strong> Mix and master from $110, with the bus running through the analog chain.</p><a class="cta" href="/#contact">Start a project</a></div>

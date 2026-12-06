@@ -8,6 +8,7 @@ dek: "Der Mix entscheidet, wie die Instrumente zusammenstehen. Das Mastering ent
 date: 2025-03-26
 category: mastering
 order: 3
+updated: 2026-12-06
 ---
 
 <div class="tldr"><span class="box__title">Kurz gesagt</span>
@@ -74,5 +75,7 @@ Beim Stem-Mastering schickst du mir Spurgruppen, meistens vier bis acht (ich neh
 - **Die Stimme muss gestimmt, getimt oder gesäubert werden:** Mix und Master, denn das Tuning gehört schon zum Mix.
 
 Wenn du unsicher bist, schick mir den Track mit zwei Zeilen dazu, was dich stört: Ich sage es dir, unverbindlich. Und bevor du etwas schickst, wirf einen Blick in den [Leitfaden zum Export deiner Spuren](/de/artikel/spuren-exportieren-fuer-mixing-und-mastering).
+
+Wenn dich die Arbeit dessen interessiert, der deinen Song mischt, lies [Was macht ein Mixing Engineer](/de/artikel/was-macht-ein-mixing-engineer). Und ist dein Mix fast fertig, aber eben nur fast, gibt es einen Mittelweg: [Stem-Mastering](/de/artikel/was-ist-stem-mastering).
 
 <div class="callout"><p><strong>Mastering ab $60, Stem-Mastering $100, Mix und Master ab $110.</strong> Dieselben Preise wie auf meinem Fiverr-Profil, und das Mix-Feedback kostet $45.</p><a class="cta" href="/de/#contact">Projekt starten</a></div>

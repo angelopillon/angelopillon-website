@@ -8,6 +8,7 @@ dek: "The right engineer for your track is not necessarily the most famous or th
 date: 2026-08-31
 category: mastering
 order: 15
+updated: 2026-12-06
 ---
 
 <div class="tldr"><span class="box__title">In short</span>
@@ -67,5 +68,7 @@ Be wary of prices that do not say what they include, and of offers so low they c
 </ul></div>
 
 Before sending any file, prepare the tracks properly following the [export tutorial](/export-tracks-for-mixing-and-mastering) and check you have not made one of the [most common premaster mistakes](/premaster-mistakes).
+
+For an idea of the figures involved, read [how much mixing and mastering cost in 2026](/how-much-does-mixing-and-mastering-cost); to see how a remote project runs, there is [online mixing and mastering: how it works](/online-mixing-and-mastering-how-it-works).
 
 <div class="callout"><p><strong>Want to ask me these questions?</strong> I usually reply within a few hours. Clear prices, revisions agreed before we start, over 700 reviews on Fiverr and SoundBetter.</p><a class="cta" href="/#contact">Start a project</a></div>

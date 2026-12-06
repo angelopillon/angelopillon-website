@@ -8,6 +8,7 @@ dek: "Auf Kopfhörern hört jedes Ohr nur seinen Kanal, der Bass täuscht, und n
 date: 2025-07-31
 category: mixing
 order: 12
+updated: 2026-12-06
 ---
 
 <div class="tldr"><span class="box__title">Kurz gesagt</span>
@@ -66,5 +67,7 @@ Diese Werkzeuge sind nützlich, vor allem am Anfang. Nutz sie als Hilfe, nicht a
 - Zu stark betonte Höhen, weil sie bei geringer Lautstärke zu fehlen scheinen.
 
 Kennst du die Tendenz deines Kopfhörers, kannst du sie im Voraus ausgleichen. Das ist der Vorteil, wenn du immer denselben benutzt.
+
+Willst du dagegen deinen Lautsprechern vertrauen können, ist der erste Schritt der Raum: [Raumakustik im Homestudio](/de/artikel/akustik-im-homestudio).
 
 <div class="callout"><p><strong>Du mischst auf Kopfhörern und willst eine zweite Meinung?</strong> Mit dem Mix-Feedback für $45 schicke ich dir einen Bericht, was ich vor dem Mastering ändern würde, Punkt für Punkt.</p><a class="cta" href="/de/#contact">Projekt starten</a></div>

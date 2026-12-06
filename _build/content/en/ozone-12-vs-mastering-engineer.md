@@ -8,6 +8,7 @@ dek: "I use Ozone too. That is exactly why I know where it works and where an ou
 date: 2026-03-25
 category: mastering
 order: 8
+updated: 2026-12-06
 ---
 
 <div class="tldr"><span class="box__title">In short</span>
@@ -89,6 +90,8 @@ The Master Assistant does not solve this: it analyses the file, not your listeni
 5. **Listen on several systems.** Headphones, car, phone, Bluetooth speaker.
 
 To work out how loud your master should be, read [how loud should your master be](/how-loud-should-your-master-be).
+
+If you want to compare the cost of an engineer with that of an algorithm, I gathered the 2026 price tiers in [how much mixing and mastering cost](/how-much-does-mixing-and-mastering-cost).
 
 ## Frequently asked questions
 

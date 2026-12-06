@@ -7,6 +7,7 @@ dek: "In rap the vocal is the rhythm; in trap, Auto-Tune is an instrument. The m
 date: 2025-03-10
 category: mixing
 order: 7
+updated: 2026-12-06
 ---
 
 <div class="tldr"><span class="box__title">In short</span>
@@ -59,5 +60,7 @@ Vocal and 808 share fewer frequencies than you might think: the 808’s fundamen
 - Too much reverb, which kills the flow.
 - Too much air and presence: the vocal sounds clear in the studio and cuts on earbuds.
 - Ad-libs at the same level as the lead vocal.
+
+When the job calls for invisible correction rather than the effect, I work note by note: that is the method in [tuning vocals with Melodyne](/natural-vocal-tuning-with-melodyne). And it all starts with a good take: [how to record vocals at home](/how-to-record-vocals-at-home).
 
 <div class="callout"><p><strong>Got a vocal that needs work before the mix?</strong> Vocal tuning, timing and de-essing are included in mix and master, from $110.</p><a class="cta" href="/#contact">Start a project</a></div>

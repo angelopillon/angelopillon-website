@@ -8,6 +8,7 @@ dek: "Saubere Stems sparen nicht nur Zeit: Sie führen zu einem besseren Mix. Hi
 date: 2025-01-21
 category: mixing
 order: 0
+updated: 2026-12-06
 ---
 
 <div class="tldr"><span class="box__title">Kurz gesagt</span>
@@ -36,5 +37,7 @@ Peil **Peaks um −6 dBFS auf jedem Stem** an: nirgends Clipping, und keine Norm
 ## Die zwei Dinge, die dein Ergebnis am meisten heben
 
 Erstens: **ein Referenztrack** mit einem Satz dazu, was du daran liebst („die Stimme sitzt so“, „diese Art von Bass“). Zweitens: **deine Vision in einfachen Worten**: dunkel oder hell, intim oder riesig, roh oder poliert. Ich mische deine Platte, nicht meine; je genauer ich verstehe, wohin du zielst, desto schneller kommen wir an, meist schon bei der ersten Vorschau statt bei der dritten Revision.
+
+Sind die Stems fürs Mastering statt für den Mix gedacht, ändern sich Gruppen und Regeln etwas: Du findest sie in [Was ist Stem-Mastering](/de/artikel/was-ist-stem-mastering).
 
 <div class="callout"><p><strong>Stems fertig?</strong> Mix und Master ab $110, bis zu 60 Stems im kompletten Paket.</p><a class="cta" href="/de/#contact">Projekt starten</a></div>

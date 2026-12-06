@@ -8,6 +8,7 @@ dek: "La melodic techno vive o muore sotto i 120 Hz. Ecco lo schema che applico 
 date: 2024-12-05
 category: electronic
 order: 0
+updated: 2026-12-06
 ---
 
 <div class="tldr"><span class="box__title">In breve</span>
@@ -36,5 +37,7 @@ Un sub a sinusoide pura sparisce sugli altoparlanti piccoli. La soluzione non è
 ## Controlla il lavoro con i numeri
 
 Prima le orecchie, sempre, ma i numeri colgono quello che le orecchie stanche perdono. Dopo il bounce, passa il brano nel mio [analizzatore di fase stereo](/it/strumenti/analizzatore-fase-stereo) gratuito: la tabella per bande mostra quanta parte dell’energia vive nei sub e nelle basse, e se sono davvero mono. Fai lo stesso con un riferimento commerciale del tuo genere. Se le tue basse portano una quota chiaramente più grande del riferimento, stai mangiando margine: il drop colpirà più piano, non più forte.
+
+Come proteggo cassa e rumble nella fase finale lo spiego nella guida al [mastering techno](/it/articoli/mastering-techno).
 
 <div class="callout"><p><strong>Le basse ti fanno la guerra?</strong> Lo stem mastering mi dà il controllo separato di cassa e basso: spesso è tutto quello che serve a un brano techno. Fino a 40 stem, $100.</p><a class="cta" href="/it/#contact">Mandami il brano</a></div>

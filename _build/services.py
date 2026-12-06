@@ -26,13 +26,16 @@ UI = {
 
 # articles to link from each service page: matched on group or slug, in the language of the page
 RELATED = {
-    "mix": ["differenza-mix-mastering", "mixing-vs-mastering", "esportare-tracce-mix-mastering", "export-tracks-for-mixing-and-mastering",
+    "mix": ["mix-e-mastering-online-come-funziona", "quanto-costa-mix-e-mastering", "cosa-fa-un-fonico-di-mix",
+            "differenza-mix-mastering", "mixing-vs-mastering", "esportare-tracce-mix-mastering", "export-tracks-for-mixing-and-mastering",
             "scegliere-fonico-mix-mastering", "choosing-a-mixing-and-mastering-engineer", "profondita-mix", "depth-in-the-mix"],
-    "master": ["mastering-analogico", "analog-mastering", "quanto-forte-deve-essere-il-master", "how-loud-should-your-master-be",
+    "master": ["quanto-costa-mix-e-mastering", "mastering-album-ep", "mastering-techno",
+               "mastering-analogico", "analog-mastering", "quanto-forte-deve-essere-il-master", "how-loud-should-your-master-be",
                "errori-premaster", "premaster-mistakes", "apple-digital-masters-spiegato", "apple-digital-masters-explained"],
-    "stem": ["preparare-gli-stem", "stem-preparation-guide", "differenza-mix-mastering", "mixing-vs-mastering",
+    "stem": ["stem-mastering-cos-e", "preparare-gli-stem", "stem-preparation-guide", "mastering-album-ep", "differenza-mix-mastering", "mixing-vs-mastering",
              "esportare-tracce-mix-mastering", "export-tracks-for-mixing-and-mastering"],
-    "feedback": ["tracce-di-riferimento", "fase-compatibilita-mono", "phase-and-mono-compatibility", "mixare-in-cuffia", "mixing-on-headphones",
+    "feedback": ["come-rendere-un-mix-piu-forte", "frequenze-degli-strumenti-eq", "trattamento-acustico-home-studio",
+                 "tracce-di-riferimento", "fase-compatibilita-mono", "phase-and-mono-compatibility", "mixare-in-cuffia", "mixing-on-headphones",
                  "gain-staging-daw", "gain-staging-in-your-daw"],
 }
 

@@ -12,6 +12,7 @@ howto:
   time: PT15M
   tools: ["DAW", "De-esser", "Equalizzatore"]
 order: 30
+updated: 2026-12-06
 ---
 
 <div class="howto-meta"><span><b>Tempo</b>15 minuti su una voce</span><span><b>Livello</b>Base</span><span><b>Serve</b>Un de-esser e un equalizzatore</span></div>
@@ -43,5 +44,7 @@ Le sibilanti sono le esse, le zeta e le ci dolci: suoni pieni di energia tra 4 e
 ## Quando il problema è a monte
 
 Se servono più di 8 dB di riduzione, il problema nasce prima: microfono troppo brillante, cantante troppo vicino, EQ di presenza esagerato. Nella catena di [compressione della voce](/it/articoli/compressione-voce) trovi dove inserire il de-esser rispetto agli altri stadi.
+
+Prima del de-esser, una parte delle sibilanti si può già bilanciare nota per nota: ne parlo in [intonare la voce con Melodyne](/it/articoli/intonare-la-voce-con-melodyne).
 
 <div class="callout"><p><strong>Voce aspra o sibilante?</strong> Mix e master da $110, intonazione compresa: la voce diventa chiara su ogni sistema.</p><a class="cta" href="/it/#contact">Inizia un progetto</a></div>

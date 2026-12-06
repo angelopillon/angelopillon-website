@@ -13,6 +13,7 @@ howto:
   time: PT30M
   tools: ["DAW", "Utility plugin with a mono button", "Phase correlation meter", "Stereo phase analyzer"]
 order: 10
+updated: 2026-12-06
 ---
 
 <div class="howto-meta"><span><b>Time</b>30 minutes</span><span><b>Level</b>Intermediate</span><span><b>You need</b>A utility plugin with a mono button, a correlation meter and the <a href="/tools/stereo-phase-analyzer">stereo phase analyzer</a></span></div>
@@ -56,6 +57,8 @@ A healthy mix sits mostly between about +0.3 and +0.9. Short dips towards zero i
 These are the same references the analyzer uses to flag problems.
 
 <blockquote class="pull">Mono is not a format of the past. It is how your track sounds from someone’s phone, and on the subs of almost every club.</blockquote>
+
+Phase is the first check when you [mix drums](/how-to-mix-drums) recorded with several microphones, and when you pan [distorted guitars](/how-to-mix-distorted-guitars) left and right.
 
 ## Frequently asked questions
 

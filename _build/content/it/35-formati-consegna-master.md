@@ -7,6 +7,7 @@ dek: "Un master perfetto può arrivare sulle piattaforme rovinato da un formato 
 date: 2026-03-09
 category: mastering
 order: 35
+updated: 2026-12-06
 ---
 
 <div class="tldr"><span class="box__title">In breve</span>
@@ -55,5 +56,7 @@ Su ogni master il tetto è a −0,3/−0,2 dBTP, verificato anche dopo una codif
 ## Prima di caricare
 
 Ascolta il master dall'inizio alla fine, controlla loudness e true peak con il [misuratore LUFS](/it/strumenti/misuratore-lufs) e confronta il file caricato con l'anteprima del distributore. Se qualcosa suona diverso, fermati prima di confermare la pubblicazione.
+
+Se stai finendo un disco, c’è anche la guida al [mastering di un album o di un EP](/it/articoli/mastering-album-ep), con sequenza, pause e formati per CD e vinile.
 
 <div class="callout"><p><strong>Vuoi il master pronto per ogni piattaforma?</strong> Mastering analogico da $60: ricevi i file nei formati richiesti dal tuo distributore.</p><a class="cta" href="/it/#contact">Richiedi il mastering</a></div>

@@ -8,6 +8,7 @@ dek: "Ich nutze Ozone selbst. Gerade deshalb weiß ich, wo es funktioniert und w
 date: 2026-03-25
 category: mastering
 order: 8
+updated: 2026-12-06
 ---
 
 <div class="tldr"><span class="box__title">Kurz gesagt</span>
@@ -89,6 +90,8 @@ Der Master Assistant löst das nicht: Er analysiert die Datei, nicht dein Hören
 5. **Hör auf mehreren Systemen.** Kopfhörer, Auto, Handy, Bluetooth-Box.
 
 Wie laut dein Master sein sollte, steht in [Wie laut sollte ein Master sein](/de/artikel/wie-laut-sollte-ein-master-sein).
+
+Willst du die Kosten eines Engineers mit denen eines Algorithmus vergleichen, findest du die Preisklassen 2026 in [Was kostet Mixing und Mastering](/de/artikel/was-kostet-mixing-und-mastering).
 
 ## Häufige Fragen
 

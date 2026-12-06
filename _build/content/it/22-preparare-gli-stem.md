@@ -8,6 +8,7 @@ dek: "Stem puliti non fanno solo risparmiare tempo: portano a un mix migliore. E
 date: 2025-01-21
 category: mixing
 order: 0
+updated: 2026-12-06
 ---
 
 <div class="tldr"><span class="box__title">In breve</span>
@@ -36,5 +37,7 @@ Punta a **picchi intorno a −6 dBFS su ogni stem**: nessun clipping da nessuna 
 ## Le due cose che alzano di più il risultato
 
 La prima: **un brano di riferimento**, con una frase su cosa ti piace («la voce sta così», «questo tipo di basse»). La seconda: **la tua visione in parole semplici**: scuro o brillante, intimo o enorme, grezzo o rifinito. Sto mixando il tuo disco, non il mio; più capisco con precisione dove punti, più in fretta ci arriviamo, di solito già alla prima anteprima invece che alla terza revisione.
+
+Se gli stem servono per il mastering e non per il mix, i gruppi e le regole cambiano un po’: le trovi in [stem mastering: cos’è e quando conviene](/it/articoli/stem-mastering-cos-e).
 
 <div class="callout"><p><strong>Stem pronti?</strong> Mix e master da $110, fino a 60 stem nel pacchetto completo.</p><a class="cta" href="/it/#contact">Inizia il tuo progetto</a></div>

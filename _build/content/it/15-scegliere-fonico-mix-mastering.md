@@ -7,6 +7,7 @@ dek: "Il fonico giusto per il tuo brano non è per forza il più famoso né il p
 date: 2026-08-31
 category: mastering
 order: 15
+updated: 2026-12-06
 ---
 
 <div class="tldr"><span class="box__title">In breve</span>
@@ -66,5 +67,7 @@ Diffida dei prezzi che non dicono cosa includono, e delle offerte così basse da
 </ul></div>
 
 Prima di inviare qualsiasi file, prepara bene le tracce seguendo il [tutorial sull’esportazione](/it/articoli/esportare-tracce-mix-mastering) e controlla di non aver commesso uno degli [errori più comuni nel premaster](/it/articoli/errori-premaster).
+
+Se vuoi farti un’idea delle cifre, leggi [quanto costa mix e mastering nel 2026](/it/articoli/quanto-costa-mix-e-mastering); per sapere come si svolge un progetto a distanza, c’è [mix e mastering online: come funziona](/it/articoli/mix-e-mastering-online-come-funziona).
 
 <div class="callout"><p><strong>Vuoi farle a me, queste domande?</strong> Rispondo di solito entro poche ore. Prezzi chiari, revisioni definite prima di cominciare, oltre 700 recensioni su Fiverr e SoundBetter.</p><a class="cta" href="/it/#contact">Inizia un progetto</a></div>

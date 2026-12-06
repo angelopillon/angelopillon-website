@@ -7,6 +7,7 @@ dek: "Im Rap ist die Stimme der Rhythmus, im Trap ist Auto-Tune ein Instrument. 
 date: 2025-03-10
 category: mixing
 order: 7
+updated: 2026-12-06
 ---
 
 <div class="tldr"><span class="box__title">Kurz gesagt</span>
@@ -59,5 +60,7 @@ Stimme und 808 teilen weniger Frequenzen, als man denkt: Der Grundton der 808 li
 - Zu viel Hall, durch den der Flow verloren geht.
 - Zu viel Luft und Präsenz: Die Stimme wirkt im Studio klar und schneidet auf Ohrhörern.
 - Ad-libs auf demselben Pegel wie die Hauptstimme.
+
+Braucht es eine unsichtbare Korrektur statt des Effekts, arbeite ich Note für Note: die Methode aus [Gesang stimmen mit Melodyne](/de/artikel/gesang-stimmen-mit-melodyne). Und alles beginnt mit einer guten Aufnahme: [Gesang zu Hause aufnehmen](/de/artikel/gesang-zuhause-aufnehmen).
 
 <div class="callout"><p><strong>Muss deine Stimme vor dem Mix in Form gebracht werden?</strong> Tuning, Timing und De-Essing der Stimme sind in Mix und Master enthalten, ab $110.</p><a class="cta" href="/de/#contact">Projekt starten</a></div>

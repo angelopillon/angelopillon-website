@@ -12,6 +12,7 @@ howto:
   time: PT30M
   tools: ["DAW", "Plugin utility con tasto mono", "Correlatore di fase", "Analizzatore di fase stereo"]
 order: 10
+updated: 2026-12-06
 ---
 
 <div class="howto-meta"><span><b>Tempo</b>30 minuti</span><span><b>Livello</b>Intermedio</span><span><b>Serve</b>Un plugin utility con il tasto mono, un correlatore e l’<a href="/it/strumenti/analizzatore-fase-stereo">analizzatore di fase stereo</a></span></div>
@@ -55,6 +56,8 @@ Un mix sano sta per gran parte del tempo tra circa +0,3 e +0,9. Brevi discese ve
 Sono gli stessi riferimenti che usa l’analizzatore per segnalare i problemi.
 
 <blockquote class="pull">Il mono non è un formato del passato. È il modo in cui il tuo brano suona dal telefono di qualcuno, e nei sub di quasi ogni club.</blockquote>
+
+La fase è il primo controllo anche quando [mixi la batteria](/it/articoli/come-mixare-la-batteria) ripresa con più microfoni, e quando apri le [chitarre distorte](/it/articoli/mixare-chitarre-elettriche-distorte) a destra e a sinistra.
 
 ## Domande frequenti
 

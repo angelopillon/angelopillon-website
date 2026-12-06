@@ -12,6 +12,7 @@ howto:
   time: PT45M
   tools: ["DAW", "Servizio di trasferimento file"]
 order: 6
+updated: 2026-12-06
 ---
 
 <div class="howto-meta"><span><b>Tempo</b>Da 20 a 45 minuti</span><span><b>Livello</b>Base</span><span><b>Serve</b>Il progetto aperto nel tuo DAW e un servizio come WeTransfer, Google Drive o Dropbox</span></div>
@@ -73,5 +74,7 @@ Per lo **stem mastering** servono di solito da quattro a otto gruppi (ne accetto
 </ul></div>
 
 Se non conosci BPM e tonalità del brano, il [misuratore LUFS](/it/strumenti/misuratore-lufs) li stima dal file, insieme a loudness e true peak. E se vuoi capire come impostare i livelli prima dell’esportazione, parti dal [tutorial sul gain staging](/it/articoli/gain-staging-daw).
+
+Se mandi il brano per lo stem mastering, trovi come raggruppare gli stem in [stem mastering: cos’è e quando conviene](/it/articoli/stem-mastering-cos-e). Il percorso completo, dall’invio alla consegna, è in [mix e mastering online: come funziona](/it/articoli/mix-e-mastering-online-come-funziona).
 
 <div class="callout"><p><strong>Cartella pronta?</strong> Mandami il link nel modulo di contatto: rispondo di solito entro poche ore.</p><a class="cta" href="/it/#contact">Inizia un progetto</a></div>

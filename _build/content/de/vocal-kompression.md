@@ -13,6 +13,7 @@ howto:
   time: PT40M
   tools: ["DAW", "Equalizer", "Schneller Kompressor im FET- oder VCA-Stil", "Optischer Kompressor", "De-Esser"]
 order: 4
+updated: 2026-12-06
 ---
 
 <div class="howto-meta"><span><b>Zeit</b>40 Minuten pro Stimme</span><span><b>Niveau</b>Fortgeschritten</span><span><b>Du brauchst</b>Einen EQ, einen schnellen Kompressor, einen optischen und einen De-Esser</span></div>
@@ -62,5 +63,7 @@ Im Rap ist die Stimme der Rhythmus des Tracks: Sie muss immer auf demselben Pege
 - Die Stimme wirkt auf einen festen Pegel geklebt und verliert Ausdruck: Die intimen Strophen klingen so laut wie der Refrain.
 
 Wenn das passiert, geh eine Stufe zurück und senk den Threshold, oder lass das Clip Gain mehr Arbeit machen.
+
+Für noch mehr Dichte, ohne die Stimme plattzudrücken, nimm einen Bus mit [Parallelkompression](/de/artikel/parallelkompression) dazu. Und vor der Kompression kommt die Intonation: So kannst du [Gesang mit Melodyne stimmen](/de/artikel/gesang-stimmen-mit-melodyne), ohne dass er roboterhaft klingt.
 
 <div class="callout"><p><strong>Die Stimme ist das Zentrum des Tracks.</strong> Mix und Master ab $110, Tuning inklusive: Timing, Dynamik und Effekte, auf deine Stimme abgestimmt.</p><a class="cta" href="/de/#contact">Projekt starten</a></div>

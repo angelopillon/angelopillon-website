@@ -12,6 +12,7 @@ howto:
   time: PT40M
   tools: ["DAW", "Equalizzatore", "Compressore veloce stile FET o VCA", "Compressore ottico", "De-esser"]
 order: 4
+updated: 2026-12-06
 ---
 
 <div class="howto-meta"><span><b>Tempo</b>40 minuti su una voce</span><span><b>Livello</b>Intermedio</span><span><b>Serve</b>Un EQ, un compressore veloce, uno ottico e un de-esser</span></div>
@@ -61,5 +62,7 @@ Nel rap la voce è il ritmo del brano: deve stare sempre allo stesso livello sop
 - La voce sembra incollata a un volume fisso e perde intenzione: le strofe intime suonano forti quanto il ritornello.
 
 Se succede, torna indietro di uno stadio e riduci la soglia, oppure fai lavorare di più il clip gain.
+
+Per dare ancora più densità alla voce senza schiacciarla, aggiungi un bus in [compressione parallela](/it/articoli/compressione-parallela). E prima della compressione viene l’intonazione: ecco come [intonare la voce con Melodyne](/it/articoli/intonare-la-voce-con-melodyne) senza farla suonare robotica.
 
 <div class="callout"><p><strong>La voce è il centro del brano.</strong> Mix e master da $110, con l’intonazione compresa: timing, dinamica ed effetti curati sulla tua voce.</p><a class="cta" href="/it/#contact">Inizia un progetto</a></div>

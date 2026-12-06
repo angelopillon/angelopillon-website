@@ -13,6 +13,7 @@ howto:
   time: PT20M
   tools: ["DAW", "True peak limiter with oversampling", "LUFS and true peak meter"]
 order: 31
+updated: 2026-12-06
 ---
 
 <div class="howto-meta"><span><b>Time</b>20 minutes</span><span><b>Level</b>Intermediate</span><span><b>You need</b>A true peak limiter and a loudness meter</span></div>
@@ -46,5 +47,7 @@ A limiter does one thing: it stops the signal from crossing a ceiling. The catch
 ## Two limiters in series
 
 On very loud tracks I sometimes use two stages: a clipper or gentle limiter that takes 1 to 2 dB off the fastest peaks, then the final limiter. Each works lightly, and the result is cleaner than one limiter doing 5 dB.
+
+A limiter works best on a dense, controlled mix: here is [how to make your mix louder](/how-to-make-your-mix-louder) before it even reaches mastering.
 
 <div class="callout"><p><strong>Loud but tiring master?</strong> Analog mastering gets the level where it needs to be without squashing the track. From $60.</p><a class="cta" href="/#contact">Get it mastered</a></div>

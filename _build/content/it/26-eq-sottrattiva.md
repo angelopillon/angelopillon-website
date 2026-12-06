@@ -7,6 +7,7 @@ dek: "Quasi ogni mix affollato ha lo stesso problema: troppe tracce che occupano
 date: 2025-02-22
 category: mixing
 order: 26
+updated: 2026-12-06
 ---
 
 <div class="tldr"><span class="box__title">In breve</span>
@@ -50,5 +51,7 @@ L'EQ additiva non è vietata. Serve quando una traccia è registrata bene ma dev
 - Confrontare a volumi diversi: un taglio sembra peggiorare il suono solo perché è più basso. Compensa il guadagno e confronta a pari volume.
 
 Se il mix è sbilanciato su tutta la gamma, prima di equalizzare controlla il [gain staging](/it/articoli/gain-staging-daw): molti problemi di "fango" nascono da tracce troppo forti all'ingresso dei plugin.
+
+Per sapere dove cercare le risonanze di ogni strumento, tieni a portata di mano la mappa delle [frequenze degli strumenti](/it/articoli/frequenze-degli-strumenti-eq).
 
 <div class="callout"><p><strong>Il mix suona chiuso o impastato?</strong> Ascolto il tuo mix su un sistema calibrato e ti mando un report con le correzioni in ordine di priorità. Feedback sul mix da $45.</p><a class="cta" href="/it/#contact">Chiedi un feedback</a></div>

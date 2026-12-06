@@ -13,6 +13,7 @@ howto:
   time: PT15M
   tools: ["DAW", "De-Esser", "Equalizer"]
 order: 30
+updated: 2026-12-06
 ---
 
 <div class="howto-meta"><span><b>Zeit</b>15 Minuten pro Stimme</span><span><b>Niveau</b>Einsteiger</span><span><b>Du brauchst</b>Einen De-Esser und einen Equalizer</span></div>
@@ -44,5 +45,7 @@ Zischlaute sind S, Z und Sch: Energiespitzen zwischen 4 und 10 kHz. Kompression,
 ## Wenn das Problem früher liegt
 
 Brauchst du mehr als 8 dB Absenkung, beginnt das Problem früher: ein zu helles Mikrofon, ein zu nah singender Sänger, zu viel Präsenz-EQ. In der Kette für [Vocal-Kompression](/de/artikel/vocal-kompression) siehst du, wo der De-Esser im Verhältnis zu den anderen Stufen sitzt.
+
+Vor dem De-Esser lässt sich ein Teil der Zischlaute schon Note für Note ausbalancieren: Mehr dazu in [Gesang stimmen mit Melodyne](/de/artikel/gesang-stimmen-mit-melodyne).
 
 <div class="callout"><p><strong>Scharfe oder zischende Stimme?</strong> Mix und Master ab $110, Tuning inklusive: Die Stimme klingt auf jedem System klar.</p><a class="cta" href="/de/#contact">Projekt starten</a></div>

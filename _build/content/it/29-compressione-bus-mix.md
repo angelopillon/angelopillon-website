@@ -12,6 +12,7 @@ howto:
   time: PT20M
   tools: ["DAW", "Compressore da bus stile VCA", "Meter di loudness"]
 order: 29
+updated: 2026-12-06
 ---
 
 <div class="howto-meta"><span><b>Tempo</b>20 minuti</span><span><b>Livello</b>Intermedio</span><span><b>Serve</b>Un compressore da bus e un meter di loudness</span></div>
@@ -45,5 +46,7 @@ La compressione sul bus del mix non serve a fare volume: quello è compito del m
 ## Mix per il mastering
 
 Se il brano va a un fonico di mastering, lascia il compressore sul bus solo se fa parte del suono del mix e ti piace così. Quello che non va lasciato è un limiter che porta il mix a 0 dBFS: toglie al mastering lo spazio per lavorare. Nell'articolo sugli [errori nel premaster](/it/articoli/errori-premaster) trovi la lista completa.
+
+Se al mix serve più densità di quanta ne dia un compressore delicato sul bus, la strada è la [compressione parallela](/it/articoli/compressione-parallela), a partire dal bus di batteria: lo spiego in [come mixare la batteria](/it/articoli/come-mixare-la-batteria).
 
 <div class="callout"><p><strong>Il mix suona come tante tracce separate?</strong> Mix e master da $110, con il bus che passa nella catena analogica.</p><a class="cta" href="/it/#contact">Inizia un progetto</a></div>

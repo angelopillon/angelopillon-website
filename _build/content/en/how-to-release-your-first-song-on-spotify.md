@@ -8,6 +8,7 @@ dek: "You do not upload a song straight to Spotify: it goes through a distributo
 date: 2026-09-14
 category: tutorial
 order: 19
+updated: 2026-12-06
 ---
 
 <div class="tldr"><span class="box__title">In short</span>
@@ -98,6 +99,8 @@ If you do it at least 7 days before release, the track enters your followers’ 
 **Releasing and disappearing.** The algorithm watches how the audience reacts in the first weeks. Keep the song in the conversation.
 
 To understand how earnings work, read [how much Spotify pays per stream](/how-much-does-spotify-pay-per-stream).
+
+If you would rather release with a label, here is [how to send a demo to a record label](/how-to-send-a-demo-to-a-record-label) and get it heard.
 
 ## Frequently asked questions
 

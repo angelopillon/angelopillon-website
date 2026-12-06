@@ -8,6 +8,7 @@ dek: "The best investment in a studio is rarely the one you see in the photos. H
 date: 2025-08-15
 category: mixing
 order: 14
+updated: 2026-12-06
 ---
 
 <div class="tldr"><span class="box__title">In short</span>
@@ -62,5 +63,7 @@ It is a different job, with different clients and different costs. If your work 
 - Pre-packaged mastering chains.
 
 Meanwhile, the tools for measuring your work are free: the [LUFS meter](/loudness-meter), the [A/B reference player](/tools/ab-reference-player) and the [stereo phase analyzer](/tools/stereo-phase-analyzer) run in your browser. And if you mostly mix on headphones, read [how to do it well](/mixing-on-headphones).
+
+If part of the budget goes into the room, here is where to start: [home studio acoustic treatment](/home-studio-acoustic-treatment).
 
 <div class="callout"><p><strong>Invest in the studio where it counts, and leave the master to someone who does it every day.</strong> Mastering from $60, mix and master from $110.</p><a class="cta" href="/#contact">Start a project</a></div>

@@ -8,6 +8,7 @@ dek: "I produttori di elettronica vivono in due economie insieme. Ecco come deci
 date: 2026-06-28
 category: mastering
 order: 0
+updated: 2026-12-06
 ---
 
 <div class="tldr"><span class="box__title">In breve</span>
@@ -36,5 +37,7 @@ Tre casi in cui consiglio una versione separata: un **arrangiamento molto dinami
 ## Verifica prima di caricare
 
 Qualsiasi cosa consegni, controllala: il mio [misuratore LUFS](/it/strumenti/misuratore-lufs) gratuito mostra il loudness integrated rispetto al riferimento di ogni piattaforma, l’andamento short-term del tuo drop e il true peak con un oversampling corretto. Se il master club segna −0,1 dBTP, sistemalo prima che lo faccia il codificatore AAC al posto tuo, e male. E se i numeri dicono che il tuo brano è a metà strada tra le destinazioni, è esattamente la conversazione da fare con il tuo fonico di mastering prima del giorno dell’uscita, non dopo.
+
+Per i dettagli su cassa, sub e loudness da club, leggi la guida al [mastering techno](/it/articoli/mastering-techno).
 
 <div class="callout"><p><strong>Uscita per club e streaming?</strong> Su richiesta consegno entrambe le versioni dalla stessa sessione. Mastering da $60.</p><a class="cta" href="/it/#contact">Pianifica l’uscita</a></div>
