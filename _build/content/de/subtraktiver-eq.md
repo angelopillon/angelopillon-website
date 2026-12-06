@@ -8,6 +8,7 @@ dek: "Fast jeder überladene Mix hat dasselbe Problem: zu viele Spuren in densel
 date: 2025-02-22
 category: mixing
 order: 26
+updated: 2026-12-06
 ---
 
 <div class="tldr"><span class="box__title">Kurz gesagt</span>
@@ -51,5 +52,7 @@ Anheben ist nicht verboten. Es funktioniert, wenn eine Spur gut aufgenommen ist,
 - Bei unterschiedlichem Pegel vergleichen: Eine Absenkung wirkt schlechter, nur weil es leiser ist. Gleiche den Pegel aus und vergleiche bei gleicher Lautheit.
 
 Wenn der ganze Mix unausgewogen wirkt, prüfe vor dem EQ dein [Gain Staging](/de/artikel/gain-staging-im-daw): Viel Matsch entsteht durch Spuren, die zu heiß in die Plugins gehen.
+
+Wo du die Resonanzen jedes Instruments suchen musst, zeigt dir die [Frequenztabelle der Instrumente](/de/artikel/frequenzen-der-instrumente-eq).
 
 <div class="callout"><p><strong>Klingt dein Mix pappig oder überladen?</strong> Ich höre auf einem kalibrierten System und schicke dir einen Bericht mit Korrekturen nach Priorität. Mix-Feedback ab $45.</p><a class="cta" href="/de/#contact">Feedback anfragen</a></div>

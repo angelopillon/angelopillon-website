@@ -8,6 +8,7 @@ dek: "Der richtige Engineer für deinen Track ist nicht unbedingt der berühmtes
 date: 2026-08-31
 category: mastering
 order: 15
+updated: 2026-12-06
 ---
 
 <div class="tldr"><span class="box__title">Kurz gesagt</span>
@@ -67,5 +68,7 @@ Sei vorsichtig bei Preisen, die nicht sagen, was sie enthalten, und bei Angebote
 </ul></div>
 
 Bevor du eine Datei schickst, bereite die Spuren gut vor, nach dem [Tutorial zum Export](/de/artikel/spuren-exportieren-fuer-mixing-und-mastering), und prüf, dass dir keiner der [häufigsten Fehler im Premaster](/de/artikel/fehler-im-premaster) passiert ist.
+
+Eine Vorstellung von den Preisen bekommst du in [Was kostet Mixing und Mastering 2026](/de/artikel/was-kostet-mixing-und-mastering); wie ein Projekt aus der Ferne abläuft, steht in [Online-Mixing und -Mastering: so läuft es ab](/de/artikel/online-mixing-und-mastering-ablauf).
 
 <div class="callout"><p><strong>Willst du mir diese Fragen stellen?</strong> Ich antworte meist innerhalb weniger Stunden. Klare Preise, Revisionen vor dem Start festgelegt, über 700 Bewertungen auf Fiverr und SoundBetter.</p><a class="cta" href="/de/#contact">Projekt starten</a></div>

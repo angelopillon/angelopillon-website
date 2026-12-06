@@ -7,6 +7,7 @@ dek: "In cuffia ogni orecchio sente solo il suo canale, le basse ingannano e dop
 date: 2025-07-31
 category: mixing
 order: 12
+updated: 2026-12-06
 ---
 
 <div class="tldr"><span class="box__title">In breve</span>
@@ -65,5 +66,7 @@ Sono strumenti utili, soprattutto all’inizio. Usali come aiuto, non come verit
 - Alti troppo spinti, perché a volume basso sembrano mancare.
 
 Se conosci la tendenza della tua cuffia, puoi correggerla in anticipo. È il vantaggio di usare sempre la stessa.
+
+Se invece vuoi rendere affidabile l’ascolto sulle casse, il primo passo è la stanza: [trattamento acustico dell’home studio](/it/articoli/trattamento-acustico-home-studio).
 
 <div class="callout"><p><strong>Mixi in cuffia e vuoi un secondo ascolto?</strong> Con il feedback sul mix, a $45, ti mando un report con cosa cambierei prima del mastering, punto per punto.</p><a class="cta" href="/it/#contact">Inizia un progetto</a></div>

@@ -8,6 +8,7 @@ dek: "A perfect master can reach the platforms damaged by the wrong format or mi
 date: 2026-03-09
 category: mastering
 order: 35
+updated: 2026-12-06
 ---
 
 <div class="tldr"><span class="box__title">In short</span>
@@ -56,5 +57,7 @@ Every master has its ceiling at −0.3/−0.2 dBTP, checked after a test encode 
 ## Before you upload
 
 Listen to the master from start to finish, check loudness and true peak with the [LUFS meter](/loudness-meter), and compare the uploaded file with the distributor's preview. If anything sounds different, stop before confirming the release.
+
+If you are finishing a record, there is also the guide to [album and EP mastering](/album-and-ep-mastering), with sequencing, gaps and formats for CD and vinyl.
 
 <div class="callout"><p><strong>Want a master ready for every platform?</strong> Analog mastering from $60: you get the files in the formats your distributor requires.</p><a class="cta" href="/#contact">Get it mastered</a></div>

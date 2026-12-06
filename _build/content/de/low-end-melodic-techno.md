@@ -8,6 +8,7 @@ dek: "Melodic Techno lebt oder stirbt unter 120 Hz. Hier ist das Schema, das ich
 date: 2024-12-05
 category: electronic
 order: 0
+updated: 2026-12-06
 ---
 
 <div class="tldr"><span class="box__title">Kurz gesagt</span>
@@ -36,5 +37,7 @@ Ein reiner Sinus-Sub verschwindet auf kleinen Lautsprechern. Die Lösung ist nic
 ## Prüf deine Arbeit in Zahlen
 
 Zuerst die Ohren, immer, aber Zahlen fangen auf, was müde Ohren übersehen. Schick den Track nach dem Bounce durch meinen kostenlosen [Stereo-Phasenanalysator](/tools/stereo-phase-analyzer): Die Tabelle pro Band zeigt, welcher Anteil deiner Energie im Sub- und Bassbereich liegt und ob er wirklich mono ist. Mach dasselbe mit einer kommerziellen Referenz aus deinem Genre. Trägt dein Bass einen deutlich größeren Anteil als die Referenz, frisst du Headroom: Der Drop schlägt dann weicher, nicht härter.
+
+Wie ich Kick und Rumble in der letzten Phase schütze, erkläre ich im Leitfaden zum [Techno-Mastering](/de/artikel/techno-mastering).
 
 <div class="callout"><p><strong>Kämpft der Bass gegen dich?</strong> Stem-Mastering gibt mir getrennte Kontrolle über Kick und Bass: Oft ist das alles, was ein Techno-Track braucht. Bis zu 40 Stems, $100.</p><a class="cta" href="/de/#contact">Track schicken</a></div>

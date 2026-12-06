@@ -7,6 +7,7 @@ dek: "Non si carica un brano direttamente su Spotify: passa da un distributore. 
 date: 2026-09-14
 category: tutorial
 order: 19
+updated: 2026-12-06
 ---
 
 <div class="tldr"><span class="box__title">In breve</span>
@@ -97,6 +98,8 @@ Se lo fai almeno 7 giorni prima dell’uscita, il brano entra nel Release Radar 
 **Pubblicare e sparire.** L’algoritmo osserva come reagisce il pubblico nelle prime settimane. Continua a far parlare del brano.
 
 Per capire come funzionano gli incassi, leggi [quanto paga Spotify per ogni stream](/it/articoli/quanto-paga-spotify-per-stream).
+
+Se invece vuoi uscire con un’etichetta, ecco [come mandare una demo a un’etichetta](/it/articoli/come-mandare-una-demo-a-un-etichetta) e farti ascoltare.
 
 ## Domande frequenti
 

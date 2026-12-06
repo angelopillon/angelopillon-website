@@ -7,6 +7,7 @@ dek: "Il miglior investimento in uno studio raramente è quello che si vede nell
 date: 2025-08-15
 category: mixing
 order: 14
+updated: 2026-12-06
 ---
 
 <div class="tldr"><span class="box__title">In breve</span>
@@ -61,5 +62,7 @@ Qui non si parla più di «migliorare» l’home studio, ma di trasformarlo in u
 - Catene di mastering preconfezionate.
 
 Nel frattempo, gli strumenti per misurare il tuo lavoro sono gratuiti: il [misuratore LUFS](/it/strumenti/misuratore-lufs), il [confronto A/B con i riferimenti](/it/strumenti/confronto-ab-reference) e l’[analizzatore di fase stereo](/it/strumenti/analizzatore-fase-stereo) funzionano nel browser. E se mixi soprattutto in cuffia, leggi [come farlo bene](/it/articoli/mixare-in-cuffia).
+
+Se una parte del budget va nella stanza, qui trovi da dove partire: [trattamento acustico dell’home studio](/it/articoli/trattamento-acustico-home-studio).
 
 <div class="callout"><p><strong>Investi nello studio dove conta, e lascia il master a chi lo fa ogni giorno.</strong> Mastering da $60, mix e master da $110.</p><a class="cta" href="/it/#contact">Inizia un progetto</a></div>

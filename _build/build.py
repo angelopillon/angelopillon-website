@@ -181,6 +181,39 @@ def add_ids(soup):
     return toc
 
 
+FAQ_HEADS = {"domande frequenti", "frequently asked questions", "häufige fragen", "faq"}
+
+
+def faq_pairs(soup):
+    """Question and answer pairs from an article's FAQ section, for FAQPage structured data.
+    The section is the h2 named like FAQ_HEADS; each question is a paragraph that opens with a bold question, or an h3."""
+    pairs = []
+    for h in soup.find_all("h2"):
+        if h.get_text(" ", strip=True).lower() not in FAQ_HEADS:
+            continue
+        for sib in h.find_next_siblings():
+            if sib.name == "h2":
+                break
+            if sib.name == "h3":
+                q = sib.get_text(" ", strip=True)
+                ans = []
+                for nxt in sib.find_next_siblings():
+                    if nxt.name in ("h2", "h3"):
+                        break
+                    ans.append(nxt.get_text(" ", strip=True))
+                if q and ans:
+                    pairs.append((q, " ".join(ans)))
+            elif sib.name == "p":
+                first = next((c for c in sib.contents if not (isinstance(c, str) and not c.strip())), None)
+                if getattr(first, "name", None) == "strong":
+                    q = first.get_text(" ", strip=True)
+                    full = sib.get_text(" ", strip=True)
+                    ans = full[len(q):].strip() if full.startswith(q) else full
+                    if q.endswith("?") and ans:
+                        pairs.append((q, ans))
+    return pairs
+
+
 ART_LANGS = ("it", "en", "de")
 ART_BASE = {"en": "/", "it": "/it/articoli/", "de": "/de/artikel/"}
 HUBS = {"en": ("/articles", "Articles"), "it": ("/it/articoli/", "Articoli"), "de": ("/de/artikel/", "Artikel")}
@@ -211,7 +244,7 @@ def load_articles():
         soup = BeautifulSoup(html, "html.parser")
         words = len(soup.get_text(" ").split())
         arts.append(dict(lang=lang, slug=meta["slug"], group=meta.get("group") or meta["slug"], path=ART_BASE[lang] + meta["slug"], title=meta["title"], seo_title=meta.get("seo_title"), h1=meta.get("h1", meta["title"]), description=meta["description"],
-                         dek=meta["dek"], date=str(meta["date"]), updated=meta.get("updated"), cat=meta["category"], minutes=meta.get("minutes") or max(3, round(words / 210)),
+                         dek=meta["dek"], date=str(meta["date"]), updated=str(meta["updated"]) if meta.get("updated") else None, cat=meta["category"], minutes=meta.get("minutes") or max(3, round(words / 210)),
                          soup=soup, tutorial=bool(meta.get("tutorial")), howto=meta.get("howto"), order=int(meta.get("order", 0))))
     for a in arts:
         a["toc"] = add_ids(a["soup"])
@@ -265,6 +298,10 @@ def article_pages(arts):
                     if a.get("howto") and a["howto"].get("tools"):
                         h["tool"] = [{"@type": "HowToTool", "name": t} for t in a["howto"]["tools"]]
                     jl.append(h)
+            qa = faq_pairs(a["soup"])
+            if len(qa) >= 2:
+                jl.append({"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": lang,
+                           "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": ans}} for q, ans in qa]})
             st = a.get("seo_title") or a["title"]
             page_title = st + " | Angelo Pillon" if len(st) <= 54 else st
             add_page(path=a["path"], lang=lang, title=page_title, description=a["description"], main=main, og_type="article", alt_key="art:" + a["group"],
@@ -876,6 +913,11 @@ def write_llms():
     lines += ["", "## Free audio tools (run in the browser, nothing is uploaded)", ""]
     for l in ("en", "it"):
         lines += [f"- [{t['h1'][l]}]({SITE}{t['path'][l]}): {t['short'][l]}" for t in TL.TOOLS]
+    for lang, head in (("en", "## Articles and guides (English)"), ("it", "## Articoli e guide (italiano)"), ("de", "## Artikel und Leitfäden (Deutsch)")):
+        items = sorted([p for p in PAGES if p.get("feed") and p["feed"]["lang"] == lang], key=lambda p: p["feed"]["date"], reverse=True)
+        if items:
+            lines += ["", head, ""]
+            lines += [f"- [{p['feed']['title']}]({SITE}{p['path']}): {p['feed']['description']}" for p in items]
     lines += ["", "## Contact", "", f"- Website: {SITE}/ (contact form on every home page)", f"- SoundBetter: {CFG['soundbetter']}", ""]
     (OUT / "llms.txt").write_text("\n".join(lines), encoding="utf-8")
 
@@ -953,7 +995,7 @@ def write_netlify():
   publish = "."
 
 [images]
-  remote_images = ["https://upload\\\\.wikimedia\\\\.org/.*", "https://nugenaudio\\\\.com/.*", "https://www\\\\.pspaudioware\\\\.com/.*", "https://cms\\\\.acondigital\\\\.com/.*", "https://media\\\\.wavescdn\\\\.com/.*", "https://static\\\\.musikhack\\\\.com/.*", "https://www\\\\.mixonline\\\\.com/.*", "https://cms\\\\.manley\\\\.com/.*", "https://codwaves\\\\.com/.*", "https://oeksound\\\\.com/.*", "https://www\\\\.uaudio\\\\.com/.*", "https://ikmultimedia\\\\.com/.*", "https://s1\\\\.files\\\\.sonarworks\\\\.com/.*", "https://cdn\\\\.gearnews\\\\.com/.*", "https://raw\\\\.githubusercontent\\\\.com/.*", "https://izotope\\\\.com/.*", "https://www\\\\.apple\\\\.com/.*", "https://edge\\\\.sitecorecloud\\\\.io/.*", "https://cdn\\\\.builder\\\\.io/.*", "https://audient\\\\.com/.*", "https://www\\\\.fabfilter\\\\.com/.*"]
+  remote_images = ["https://upload\\\\.wikimedia\\\\.org/.*", "https://nugenaudio\\\\.com/.*", "https://www\\\\.pspaudioware\\\\.com/.*", "https://cms\\\\.acondigital\\\\.com/.*", "https://media\\\\.wavescdn\\\\.com/.*", "https://static\\\\.musikhack\\\\.com/.*", "https://www\\\\.mixonline\\\\.com/.*", "https://cms\\\\.manley\\\\.com/.*", "https://codwaves\\\\.com/.*", "https://oeksound\\\\.com/.*", "https://www\\\\.uaudio\\\\.com/.*", "https://ikmultimedia\\\\.com/.*", "https://s1\\\\.files\\\\.sonarworks\\\\.com/.*", "https://cdn\\\\.gearnews\\\\.com/.*", "https://raw\\\\.githubusercontent\\\\.com/.*", "https://izotope\\\\.com/.*", "https://www\\\\.apple\\\\.com/.*", "https://edge\\\\.sitecorecloud\\\\.io/.*", "https://cdn\\\\.builder\\\\.io/.*", "https://audient\\\\.com/.*", "https://www\\\\.fabfilter\\\\.com/.*", "https://assets\\\\.celemony\\\\.com/.*"]
 
 [[headers]]
   for = "/*"

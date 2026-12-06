@@ -6,6 +6,7 @@ dek: "Nel rap la voce è il ritmo, nella trap l’Auto-Tune è uno strumento. Il
 date: 2025-03-10
 category: mixing
 order: 7
+updated: 2026-12-06
 ---
 
 <div class="tldr"><span class="box__title">In breve</span>
@@ -58,5 +59,7 @@ Voce e 808 condividono meno frequenze di quanto si pensi: la fondamentale dell�
 - Troppo riverbero, che fa perdere il flow.
 - Troppa aria e presenza: la voce sembra chiara in studio e taglia sugli auricolari.
 - Ad-lib allo stesso livello della voce principale.
+
+Quando serve una correzione invisibile invece dell’effetto, lavoro nota per nota: è il metodo di [intonare la voce con Melodyne](/it/articoli/intonare-la-voce-con-melodyne). E tutto parte da una buona ripresa: [come registrare la voce a casa](/it/articoli/come-registrare-la-voce-a-casa).
 
 <div class="callout"><p><strong>Hai una voce da sistemare prima del mix?</strong> Intonazione, timing e de-essing della voce sono compresi nel mix e master, da $110.</p><a class="cta" href="/it/#contact">Inizia un progetto</a></div>

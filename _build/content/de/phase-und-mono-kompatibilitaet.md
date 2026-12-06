@@ -13,6 +13,7 @@ howto:
   time: PT30M
   tools: ["DAW", "Utility-Plugin mit Mono-Taste", "Korrelationsmesser", "Stereo-Phasenanalysator"]
 order: 10
+updated: 2026-12-06
 ---
 
 <div class="howto-meta"><span><b>Zeit</b>30 Minuten</span><span><b>Niveau</b>Fortgeschritten</span><span><b>Du brauchst</b>Ein Utility-Plugin mit Mono-Taste, einen Korrelationsmesser und den <a href="/tools/stereo-phase-analyzer">Stereo-Phasenanalysator</a></span></div>
@@ -56,6 +57,8 @@ Ein gesunder Mix liegt die meiste Zeit zwischen etwa +0,3 und +0,9. Kurze Aussch
 Das sind dieselben Richtwerte, mit denen der Analysator Probleme markiert.
 
 <blockquote class="pull">Mono ist kein Format der Vergangenheit. So klingt dein Track aus dem Handy von jemandem und auf den Subs fast jedes Clubs.</blockquote>
+
+Die Phase ist die erste Kontrolle, wenn du ein mit mehreren Mikrofonen aufgenommenes [Schlagzeug mischst](/de/artikel/schlagzeug-mischen), und wenn du [verzerrte Gitarren](/de/artikel/verzerrte-gitarren-mischen) links und rechts verteilst.
 
 ## Häufige Fragen
 

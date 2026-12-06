@@ -13,6 +13,7 @@ howto:
   time: PT45M
   tools: ["DAW", "File transfer service"]
 order: 6
+updated: 2026-12-06
 ---
 
 <div class="howto-meta"><span><b>Time</b>20 to 45 minutes</span><span><b>Level</b>Beginner</span><span><b>You need</b>The project open in your DAW and a service such as WeTransfer, Google Drive or Dropbox</span></div>
@@ -74,5 +75,7 @@ For **stem mastering** you usually need four to eight groups (I accept up to 40)
 </ul></div>
 
 If you do not know the BPM and key of the track, the [LUFS meter](/loudness-meter) estimates them from the file, together with loudness and true peak. And if you want to understand how to set levels before exporting, start from the [gain staging tutorial](/gain-staging-in-your-daw).
+
+If you are sending the track for stem mastering, you will find how to group the stems in [what stem mastering is and when it is worth it](/what-is-stem-mastering). The full path, from sending to delivery, is in [online mixing and mastering: how it works](/online-mixing-and-mastering-how-it-works).
 
 <div class="callout"><p><strong>Folder ready?</strong> Send me the link through the contact form: I usually reply within a few hours.</p><a class="cta" href="/#contact">Start a project</a></div>

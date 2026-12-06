@@ -8,6 +8,7 @@ dek: "On headphones each ear hears only its own channel, the low end deceives yo
 date: 2025-07-31
 category: mixing
 order: 12
+updated: 2026-12-06
 ---
 
 <div class="tldr"><span class="box__title">In short</span>
@@ -66,5 +67,7 @@ These tools are useful, especially at the start. Use them as an aid, not as the 
 - Highs pushed too far, because at low volume they seem to be missing.
 
 If you know your headphones’ tendency, you can correct for it in advance. That is the advantage of always using the same pair.
+
+If instead you want your speakers to be reliable, the first step is the room: [home studio acoustic treatment](/home-studio-acoustic-treatment).
 
 <div class="callout"><p><strong>Mixing on headphones and want a second opinion?</strong> With mix feedback, at $45, I send you a report with what I would change before mastering, point by point.</p><a class="cta" href="/#contact">Start a project</a></div>

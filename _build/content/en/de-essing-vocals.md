@@ -13,6 +13,7 @@ howto:
   time: PT15M
   tools: ["DAW", "De-esser", "Equalizer"]
 order: 30
+updated: 2026-12-06
 ---
 
 <div class="howto-meta"><span><b>Time</b>15 minutes per vocal</span><span><b>Level</b>Beginner</span><span><b>You need</b>A de-esser and an equalizer</span></div>
@@ -44,5 +45,7 @@ Sibilants are the s, z and sh sounds: bursts of energy between 4 and 10 kHz. Com
 ## When the problem is upstream
 
 If you need more than 8 dB of reduction, the problem starts earlier: a microphone that is too bright, a singer too close, too much presence EQ. In the [vocal compression](/vocal-compression) chain you will see where the de-esser sits relative to the other stages.
+
+Before the de-esser, some of the sibilance can already be balanced note by note: I cover it in [tuning vocals with Melodyne](/natural-vocal-tuning-with-melodyne).
 
 <div class="callout"><p><strong>Harsh or hissy vocal?</strong> Mix and master from $110, tuning included: the vocal comes out clear on every system.</p><a class="cta" href="/#contact">Start a project</a></div>

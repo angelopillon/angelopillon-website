@@ -8,6 +8,7 @@ dek: "Elektronik-Produzenten leben in zwei Ökonomien gleichzeitig. So entscheid
 date: 2026-06-28
 category: mastering
 order: 0
+updated: 2026-12-06
 ---
 
 <div class="tldr"><span class="box__title">Kurz gesagt</span>
@@ -36,5 +37,7 @@ Drei Fälle, in denen ich eine eigene Version empfehle: ein **sehr dynamisches A
 ## Prüfen vor dem Upload
 
 Was auch immer du lieferst, prüf es: Mein kostenloser [LUFS-Meter](/loudness-meter) zeigt die integrierte Lautheit im Vergleich zum Referenzwert jeder Plattform, den Short-Term-Verlauf deines Drops und den True Peak mit korrektem Oversampling. Zeigt der Club-Master −0,1 dBTP, korrigier das, bevor der AAC-Encoder es für dich erledigt, und zwar schlecht. Und wenn die Zahlen sagen, dass dein Track zwischen den Zielen hängt, ist genau das das Gespräch, das du vor dem Release-Tag mit deinem Mastering-Engineer führen solltest, nicht danach.
+
+Die Details zu Kick, Sub und Club-Lautheit findest du im Leitfaden zum [Techno-Mastering](/de/artikel/techno-mastering).
 
 <div class="callout"><p><strong>Release für Club und Streaming?</strong> Auf Wunsch liefere ich beide Versionen aus derselben Session. Mastering ab $60.</p><a class="cta" href="/de/#contact">Release planen</a></div>

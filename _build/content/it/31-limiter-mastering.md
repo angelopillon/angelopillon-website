@@ -12,6 +12,7 @@ howto:
   time: PT20M
   tools: ["DAW", "Limiter true peak con oversampling", "Meter LUFS e true peak"]
 order: 31
+updated: 2026-12-06
 ---
 
 <div class="howto-meta"><span><b>Tempo</b>20 minuti</span><span><b>Livello</b>Intermedio</span><span><b>Serve</b>Un limiter true peak e un meter di loudness</span></div>
@@ -45,5 +46,7 @@ Un limiter fa una cosa sola: impedisce al segnale di superare un tetto. Il probl
 ## Due limiter in serie
 
 Su brani molto forti a volte uso due stadi: un clipper o un limiter leggero che toglie 1-2 dB dei picchi più rapidi, poi il limiter finale. Ognuno lavora poco, e il risultato è più pulito di un solo limiter che lavora 5 dB.
+
+Il limiter lavora meglio su un mix denso e controllato: ecco [come rendere un mix più forte](/it/articoli/come-rendere-un-mix-piu-forte) prima ancora del mastering.
 
 <div class="callout"><p><strong>Master forte ma stanco?</strong> Il mastering analogico porta il volume dove serve senza schiacciare il brano. Da $60.</p><a class="cta" href="/it/#contact">Richiedi il mastering</a></div>

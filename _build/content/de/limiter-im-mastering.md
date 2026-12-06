@@ -13,6 +13,7 @@ howto:
   time: PT20M
   tools: ["DAW", "True-Peak-Limiter mit Oversampling", "LUFS- und True-Peak-Meter"]
 order: 31
+updated: 2026-12-06
 ---
 
 <div class="howto-meta"><span><b>Zeit</b>20 Minuten</span><span><b>Niveau</b>Mittel</span><span><b>Du brauchst</b>Einen True-Peak-Limiter und ein Lautheitsmeter</span></div>
@@ -46,5 +47,7 @@ Ein Limiter macht nur eins: Er verhindert, dass das Signal eine Obergrenze über
 ## Zwei Limiter in Serie
 
 Bei sehr lauten Tracks nutze ich manchmal zwei Stufen: einen Clipper oder sanften Limiter, der 1 bis 2 dB von den schnellsten Spitzen nimmt, dann den finalen Limiter. Jede Stufe arbeitet wenig, und das Ergebnis ist sauberer als ein Limiter mit 5 dB.
+
+Ein Limiter arbeitet am besten mit einem dichten, kontrollierten Mix: So kannst du [einen Mix lauter machen](/de/artikel/mix-lauter-machen), noch bevor er ins Mastering geht.
 
 <div class="callout"><p><strong>Lauter, aber anstrengender Master?</strong> Analoges Mastering bringt den Pegel dahin, wo er hingehört, ohne den Track zu quetschen. Ab $60.</p><a class="cta" href="/de/#contact">Mastering anfragen</a></div>
