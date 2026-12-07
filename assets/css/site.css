@@ -1813,3 +1813,23 @@ figure.fig-plugin--strip img{ aspect-ratio:3/1; object-fit:cover; }
   .prose table.t-stack td:first-child{ font-weight:650; font-size:1rem; color:var(--ink); padding-bottom:6px; }
   .prose table.t-stack td:first-child::before{ display:none; }
 }
+
+/* Reading lists ("Keep reading" in articles, related reads on service pages):
+   one grouped tile with padded rows and hairlines between them. Inside an article
+   the prose link style (gold, underlined) and the prose heading margins must not
+   reach these rows. */
+.rule-list:has(> .post-row){ border-top:0; border-radius:var(--r-l); background:var(--tile-fill); box-shadow:var(--tile-edge); overflow:hidden; }
+.rule-list > .post-row{ border-bottom:1px solid var(--line); }
+.rule-list > .post-row:last-child{ border-bottom:0; }
+.post-row, .prose .post-row{ display:grid; grid-template-columns:minmax(0,1fr) auto; grid-template-areas:"cap meta" "title title"; gap:8px 24px; align-items:center; padding:20px 24px 22px; background:transparent; color:var(--ink); text-decoration:none; transition:background-color .2s ease; }
+.prose .post-row > *{ margin:0; }
+.post-row:hover, .prose .post-row:hover{ background:rgba(255,255,255,.035); text-decoration:none; }
+.post-row:focus-visible{ outline:2px solid var(--accent); outline-offset:-2px; }
+.post-row .cap{ grid-area:cap; }
+.post-row .post-row__meta, .post-row time{ grid-area:meta; justify-self:end; }
+.post-row h2, .post-row h3, .prose .post-row h3{ grid-area:title; font-size:1.125rem; font-weight:600; line-height:1.32; letter-spacing:-.016em; color:var(--ink); text-wrap:pretty; }
+.post-row:hover h2, .post-row:hover h3{ text-decoration:none; color:var(--link); }
+.post-row p{ grid-column:1 / -1; }
+.related h2{ margin-bottom:16px; }
+.prose .prevnext a{ text-decoration:none; color:var(--ink); }
+@media (max-width:720px){ .post-row, .prose .post-row{ padding:18px 18px 20px; } }
