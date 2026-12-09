@@ -6,6 +6,7 @@ seo_title: "Was kostet Mixing und Mastering 2026?"
 description: "Mastering von wenigen Dollar bis über 500, Mixing von 100 bis über 2.000: die Preisklassen 2026, was die Kosten verändert und wie du Angebote einschätzt."
 dek: "Die Preise für Mixing und Mastering reichen von ein paar Dollar bis zu Tausenden. Vergleichbar sind sie nicht, denn du kaufst nicht dasselbe. So liest du sie, mit meinen Preisen ganz offen."
 date: 2026-12-05
+updated: 2026-12-09
 category: mastering
 order: 0
 ---
@@ -55,10 +56,10 @@ Bei einer EP oder einem Album sinkt der Preis pro Track meist, aber die Masterin
 | Service | Preis | Was enthalten ist | Lieferzeit |
 |---|---|---|---|
 | [Mastering](/de/mastering-engineer) | 60 $ pro Track, 180 $ für eine EP mit 4 Tracks | Mastering in der analogen Kette, bis zu 5 Revisionen | 48 Stunden |
-| [Mix und Master](/de/mixing-engineer) | 110 $ bis 10 Stems, 160 $ bis 30 Stems (digital) | Mix und Master, Tuning der Stimme inklusive | 3 bis 5 Tage |
-| [Analoger Mix und Master](/de/mixing-engineer) | 210 $ bis 60 Stems | analoge Kette, unbegrenzte Revisionen | 3 bis 5 Tage |
+| [Mix und Master](/de/mixing-engineer) | 125 $ bis 10 Stems, 185 $ bis 30 Stems | hybrid-analoger Mix und Master, Tuning der Stimme inklusive | 3 bis 5 Tage |
+| [Analoger Mix und Master](/de/mixing-engineer) | 240 $ bis 60 Stems | komplett analoge Kette, unbegrenzte Revisionen | 3 bis 5 Tage |
 | [Stem-Mastering](/de/stem-mastering) | 100 $ bis 40 Stems | Mastering aus Stems in der analogen Kette | 48 bis 72 Stunden |
-| [Mix-Feedback](/de/mix-feedback) | 45 $ | PDF-Bericht mit Problemen und Lösungen nach Priorität | 48 Stunden |
+| [Mix-Feedback](/de/mix-feedback) | 45 $, 75 $ mit zweitem Durchgang, 140 $ für eine EP mit 4 Tracks | PDF-Bericht mit Problemen und Lösungen nach Priorität | 48 Stunden |
 
 Für längere Alben und EPs erstelle ich ein individuelles Angebot. Deine Musik bleibt deine: Der Preis bezahlt eine Dienstleistung, er gibt mir keinerlei Rechte am Song.
 

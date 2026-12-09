@@ -50,4 +50,4 @@ If the track is going to a mastering engineer, keep the bus compressor only if i
 
 If the mix needs more density than a gentle bus compressor can give, the route is [parallel compression](/parallel-compression), starting from the drum bus: I explain it in [how to mix drums](/how-to-mix-drums).
 
-<div class="callout"><p><strong>Does your mix sound like separate tracks?</strong> Mix and master from $110, with the bus running through the analog chain.</p><a class="cta" href="/#contact">Start a project</a></div>
+<div class="callout"><p><strong>Does your mix sound like separate tracks?</strong> Mix and master from $125, with the bus running through the analog chain.</p><a class="cta" href="/#contact">Start a project</a></div>

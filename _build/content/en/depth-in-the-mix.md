@@ -63,4 +63,4 @@ Watch out for what happens in mono, though: many stereo reverbs are low in corre
 - **R&B and soul:** an intimate vocal, very close, often with short reverbs and soft delays, in a mix that leaves a lot of space between the elements.
 - **Rap and trap:** the vocal in front and dry, with depth built more from tempo-synced delays than from reverbs. I cover it in the article on [rap and trap vocals](/rap-trap-vocals-autotune).
 
-<div class="callout"><p><strong>Does your mix sound flat?</strong> Depth and space are among the things I work on most. Mix and master from $110.</p><a class="cta" href="/#contact">Start a project</a></div>
+<div class="callout"><p><strong>Does your mix sound flat?</strong> Depth and space are among the things I work on most. Mix and master from $125.</p><a class="cta" href="/#contact">Start a project</a></div>

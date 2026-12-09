@@ -63,4 +63,4 @@ Achte aber darauf, was in Mono passiert: Viele Stereohallräume sind wenig korre
 - **R&B und Soul:** eine intime, sehr nahe Stimme, oft mit kurzen Hallräumen und weichen Delays, in einem Mix, der viel Platz zwischen den Elementen lässt.
 - **Rap und Trap:** die Stimme vorne und trocken, Tiefe eher mit Delays im Tempo als mit Hall aufgebaut. Mehr dazu im Artikel über [Rap- und Trap-Vocals](/de/artikel/rap-trap-vocals-autotune).
 
-<div class="callout"><p><strong>Klingt dein Mix flach?</strong> Tiefe und Raum gehören zu den Dingen, an denen ich am meisten arbeite. Mix und Master ab $110.</p><a class="cta" href="/de/#contact">Projekt starten</a></div>
+<div class="callout"><p><strong>Klingt dein Mix flach?</strong> Tiefe und Raum gehören zu den Dingen, an denen ich am meisten arbeite. Mix und Master ab $125.</p><a class="cta" href="/de/#contact">Projekt starten</a></div>

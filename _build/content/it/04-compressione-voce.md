@@ -65,4 +65,4 @@ Se succede, torna indietro di uno stadio e riduci la soglia, oppure fai lavorare
 
 Per dare ancora più densità alla voce senza schiacciarla, aggiungi un bus in [compressione parallela](/it/articoli/compressione-parallela). E prima della compressione viene l’intonazione: ecco come [intonare la voce con Melodyne](/it/articoli/intonare-la-voce-con-melodyne) senza farla suonare robotica.
 
-<div class="callout"><p><strong>La voce è il centro del brano.</strong> Mix e master da $110, con l’intonazione compresa: timing, dinamica ed effetti curati sulla tua voce.</p><a class="cta" href="/it/#contact">Inizia un progetto</a></div>
+<div class="callout"><p><strong>La voce è il centro del brano.</strong> Mix e master da $125, con l’intonazione compresa: timing, dinamica ed effetti curati sulla tua voce.</p><a class="cta" href="/it/#contact">Inizia un progetto</a></div>

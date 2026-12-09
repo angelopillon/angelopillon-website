@@ -50,4 +50,4 @@ Geht der Track zu einem Mastering-Engineer, lass den Buskompressor nur drin, wen
 
 Braucht der Mix mehr Dichte, als ein sanfter Bus-Kompressor liefern kann, führt der Weg über die [Parallelkompression](/de/artikel/parallelkompression), angefangen beim Drumbus: Das erkläre ich in [Schlagzeug mischen](/de/artikel/schlagzeug-mischen).
 
-<div class="callout"><p><strong>Klingt dein Mix wie einzelne Spuren?</strong> Mix und Master ab $110, mit dem Bus durch die analoge Kette.</p><a class="cta" href="/de/#contact">Projekt starten</a></div>
+<div class="callout"><p><strong>Klingt dein Mix wie einzelne Spuren?</strong> Mix und Master ab $125, mit dem Bus durch die analoge Kette.</p><a class="cta" href="/de/#contact">Projekt starten</a></div>

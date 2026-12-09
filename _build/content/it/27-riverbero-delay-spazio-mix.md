@@ -44,4 +44,4 @@ Più riverbero e meno alti allontanano una traccia, meno riverbero e più attacc
 
 Nella musica da club le basse devono restare mono e asciutte: niente riverbero sotto i 150-200 Hz. Sui lead e sui pad funzionano i riverberi lunghi con il sidechain sulla cassa, così la coda respira con il groove invece di coprirlo.
 
-<div class="callout"><p><strong>Il mix è piatto o troppo lontano?</strong> Mix e master da $110: profondità, spazio e definizione costruiti attorno al tuo brano.</p><a class="cta" href="/it/#contact">Inizia un progetto</a></div>
+<div class="callout"><p><strong>Il mix è piatto o troppo lontano?</strong> Mix e master da $125: profondità, spazio e definizione costruiti attorno al tuo brano.</p><a class="cta" href="/it/#contact">Inizia un progetto</a></div>

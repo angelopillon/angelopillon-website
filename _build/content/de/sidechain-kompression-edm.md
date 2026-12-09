@@ -37,4 +37,4 @@ Vollband-Ducking auf einem Pad killt seine Höhen, nur um eine Kollision bei 80 
 
 Du willst Ducking, wo keine Kick ist, einen Breakdown, der trotzdem atmet? Speis den Sidechain aus einer **stummgeschalteten Trigger-Spur**: ein Kick-Pattern, das nur als Steuersignal existiert. So bekommst du rhythmische Bewegung, die vollständig von dem gelöst ist, was man hört, und du kannst den Trigger formen (kürzen, versetzen), um die genaue Form des Duckings zu modellieren. Es ist der älteste Trick im Profi-Handbuch, und er hat nie aufgehört zu funktionieren.
 
-<div class="callout"><p><strong>Wirkt dein Mix überfüllt?</strong> Schick mir die Stems: Freiraum schaffen ist der Kern dessen, was dir ein Mix und Master bringt. Ab $110.</p><a class="cta" href="/de/#contact">Mix aufräumen</a></div>
+<div class="callout"><p><strong>Wirkt dein Mix überfüllt?</strong> Schick mir die Stems: Freiraum schaffen ist der Kern dessen, was dir ein Mix und Master bringt. Ab $125.</p><a class="cta" href="/de/#contact">Mix aufräumen</a></div>

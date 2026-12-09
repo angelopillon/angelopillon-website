@@ -40,4 +40,4 @@ Erstens: **ein Referenztrack** mit einem Satz dazu, was du daran liebst („die 
 
 Sind die Stems fürs Mastering statt für den Mix gedacht, ändern sich Gruppen und Regeln etwas: Du findest sie in [Was ist Stem-Mastering](/de/artikel/was-ist-stem-mastering).
 
-<div class="callout"><p><strong>Stems fertig?</strong> Mix und Master ab $110, bis zu 60 Stems im kompletten Paket.</p><a class="cta" href="/de/#contact">Projekt starten</a></div>
+<div class="callout"><p><strong>Stems fertig?</strong> Mix und Master ab $125, bis zu 60 Stems im kompletten Paket.</p><a class="cta" href="/de/#contact">Projekt starten</a></div>

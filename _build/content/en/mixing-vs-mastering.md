@@ -78,4 +78,4 @@ If you are not sure, send me the track with a couple of lines on what bothers yo
 
 If you are curious about the work of whoever mixes your song, I described it in [what a mix engineer does](/what-does-a-mix-engineer-do). And if your mix is nearly there but not quite, there is a middle way: [stem mastering](/what-is-stem-mastering).
 
-<div class="callout"><p><strong>Mastering from $60, stem mastering $100, mix and master from $110.</strong> The same prices as my Fiverr profile, and mix feedback costs $45.</p><a class="cta" href="/#contact">Start a project</a></div>
+<div class="callout"><p><strong>Mastering from $60, stem mastering $100, mix and master from $125.</strong> The same prices as my Fiverr profile, and mix feedback starts at $45.</p><a class="cta" href="/#contact">Start a project</a></div>

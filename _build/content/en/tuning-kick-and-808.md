@@ -63,4 +63,4 @@ The root is the safest choice: it reinforces the key. The fifth works well when 
 
 If the 808 follows the progression, the kick stays tuned to the main key. If the change is long and the kick clashes with the new harmony, you can use two versions of the kick, one per section. It happens more often than you would think in carefully made productions.
 
-<div class="callout"><p><strong>Low end not adding up?</strong> In the mix I sort out tuning, phase and how the kick and 808 coexist. Mix and master from $110.</p><a class="cta" href="/#contact">Start a project</a></div>
+<div class="callout"><p><strong>Low end not adding up?</strong> In the mix I sort out tuning, phase and how the kick and 808 coexist. Mix and master from $125.</p><a class="cta" href="/#contact">Start a project</a></div>

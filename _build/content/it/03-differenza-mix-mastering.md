@@ -77,4 +77,4 @@ Se non sei sicuro, mandami il brano con due righe su cosa non ti convince: te lo
 
 Se ti incuriosisce il lavoro di chi mixa, l’ho raccontato in [cosa fa un fonico di mix](/it/articoli/cosa-fa-un-fonico-di-mix). E se il tuo mix è quasi pronto ma non del tutto, esiste una via di mezzo: lo [stem mastering](/it/articoli/stem-mastering-cos-e).
 
-<div class="callout"><p><strong>Mastering da $60, stem mastering $100, mix e master da $110.</strong> Gli stessi prezzi del mio profilo Fiverr, e il feedback sul mix costa $45.</p><a class="cta" href="/it/#contact">Inizia un progetto</a></div>
+<div class="callout"><p><strong>Mastering da $60, stem mastering $100, mix e master da $125.</strong> Gli stessi prezzi del mio profilo Fiverr, e il feedback sul mix parte da $45.</p><a class="cta" href="/it/#contact">Inizia un progetto</a></div>

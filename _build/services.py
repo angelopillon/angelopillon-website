@@ -46,7 +46,7 @@ PAGES["en"] = {
     "mix": dict(
         path="/mixing-engineer", name="Mix and master",
         title="Online Mix Engineer: Mixing & Mastering | Angelo Pillon",
-        description="Hire a mix engineer online. Your stems mixed and mastered in a hybrid analog chain in Milan, vocal tuning included. From $110, 3 to 5 days, 4.9/5 from 700+ reviews.",
+        description="Hire a mix engineer online. Your stems mixed and mastered in a hybrid analog chain in Milan, vocal tuning included. From $125, 3 to 5 days, 4.9/5 from 700+ reviews.",
         h1="Mix engineer for your song, online from Milan",
         lead="Send the stems. I mix and master the track in a hybrid analog and digital chain and send back a record that is balanced, deep and ready to release.",
         sections=[
@@ -64,7 +64,7 @@ PAGES["en"] = {
                   "Revisions until it is right, unlimited on the 60 stem analog package", "Final WAV master for streaming, club and download"],
         need=["Stems in WAV at the sample rate and bit depth of the session", "Nothing on the master bus", "BPM, a short note about the track and one or two reference songs",
               "Effects you want to keep printed on the stem"],
-        faqs=[("How much does it cost to hire a mix engineer?", "Mix and master starts at $110 for up to 10 stems. Up to 30 stems is $160, and up to 60 stems in the analog chain with unlimited revisions is $210. Albums and EPs get a custom quote."),
+        faqs=[("How much does it cost to hire a mix engineer?", "Mix and master starts at $125 for up to 10 stems. Up to 30 stems is $185, and up to 60 stems in the full analog chain with unlimited revisions is $240. Albums and EPs get a custom quote."),
               ("How long does a mix take?", "Usually 3 to 5 days from the moment I have all the files. For EPs and albums we agree a calendar at the start."),
               ("Do you offer a free test mix?", "No. You can hear finished work in the playlist on the home page and read more than 700 reviews. If you want an opinion on your own mix first, the mix feedback service is made for that."),
               ("Can you work from a stereo file instead of stems?", "Then it is a mastering job, or stem mastering if you can export groups. A real mix needs the separate tracks.")],
@@ -121,7 +121,7 @@ PAGES["en"] = {
     "feedback": dict(
         path="/mix-feedback", name="Mix feedback",
         title="Mix Feedback: Professional Mix Review | Angelo Pillon",
-        description="Send your mix and get a PDF report from a working mix engineer: strengths, problems and fixes in order of priority, with spectrum and LUFS analysis. $45, 48 hours.",
+        description="Send your mix and get a PDF report from a working mix engineer: strengths, problems and fixes in order of priority, with spectrum and LUFS analysis. From $45, 48 hours.",
         h1="Mix feedback from a working mix engineer",
         lead="You mix your own music and want to know what is holding it back. I listen on a calibrated analog system and send a written report you can act on the same day.",
         sections=[
@@ -134,7 +134,7 @@ PAGES["en"] = {
         ],
         includes=["PDF report with fixes in order of priority", "Notes with timestamps", "Spectrum and LUFS analysis", "A clear verdict: ready for mastering or not"],
         need=["Your stereo mix in WAV", "One or two reference tracks", "The points you are unsure about"],
-        faqs=[("How much does mix feedback cost?", "$45 per track."),
+        faqs=[("How much does mix feedback cost?", "$45 for one track. The release check, with an A/B against your reference and a second listen after you apply the fixes, is $75. An EP of up to four tracks is $140."),
               ("How long does it take?", "Within 48 hours."),
               ("Do you fix the mix for me?", "No, this service is a report. If you want me to do the work, that is mix and master or stem mastering.")],
     ),
@@ -145,7 +145,7 @@ PAGES["it"] = {
     "mix": dict(
         path="/it/mix-e-mastering-online", name="Mix e master",
         title="Fonico di mix a Milano: mix e mastering online | Angelo Pillon",
-        description="Fonico di mix a Milano, anche online. Le tue tracce mixate e masterizzate in catena ibrida analogica, intonazione della voce compresa. Da $110, 3-5 giorni.",
+        description="Fonico di mix a Milano, anche online. Le tue tracce mixate e masterizzate in catena ibrida analogica, intonazione della voce compresa. Da $125, 3-5 giorni.",
         h1="Mix engineer a Milano: mix e mastering online",
         lead="Mandami le tracce. Mixo e masterizzo il brano in una catena ibrida analogica e digitale e ti torna indietro un disco bilanciato, profondo e pronto per uscire.",
         sections=[
@@ -163,7 +163,7 @@ PAGES["it"] = {
                   "Revisioni finché è giusto, illimitate nel pacchetto analogico da 60 stem", "Master finale in WAV per streaming, club e download"],
         need=["Tracce in WAV alla frequenza e alla risoluzione della sessione", "Niente sul bus master", "BPM, una breve nota sul brano e uno o due brani di riferimento",
               "Gli effetti che vuoi tenere, stampati sulla traccia"],
-        faqs=[("Quanto costa un mix engineer?", "Mix e master partono da $110 fino a 10 stem. Fino a 30 stem sono $160, fino a 60 stem in catena analogica con revisioni illimitate sono $210. Per album ed EP preparo un’offerta su misura."),
+        faqs=[("Quanto costa un mix engineer?", "Mix e master partono da $125 fino a 10 stem. Fino a 30 stem sono $185, fino a 60 stem in catena analogica completa con revisioni illimitate sono $240. Per album ed EP preparo un’offerta su misura."),
               ("Quanto tempo ci vuole per un mix?", "Di solito da 3 a 5 giorni da quando ho tutti i file. Per EP e album concordiamo un calendario all’inizio."),
               ("Fai un test mix gratuito?", "No. Puoi ascoltare lavori finiti nella playlist in home e leggere più di 700 recensioni. Se prima vuoi un parere sul tuo mix, c’è il servizio di feedback."),
               ("Lavori anche in studio a Milano?", "Lo studio è a Milano e lavoro online con clienti dall’Italia e dall’estero. I file viaggiano con un link e il metodo di lavoro è lo stesso.")],
@@ -220,7 +220,7 @@ PAGES["it"] = {
     "feedback": dict(
         path="/it/feedback-mix", name="Feedback sul mix",
         title="Feedback sul mix: analisi professionale | Angelo Pillon",
-        description="Mandami il tuo mix e ricevi un report PDF da un mix engineer: punti di forza, problemi e correzioni in ordine di priorità, con analisi di spettro e LUFS. $45, 48 ore.",
+        description="Mandami il tuo mix e ricevi un report PDF da un mix engineer: punti di forza, problemi e correzioni in ordine di priorità, con analisi di spettro e LUFS. Da $45, 48 ore.",
         h1="Feedback sul tuo mix da un mix engineer",
         lead="Mixi da solo e vuoi capire cosa trattiene il brano. Ascolto su un sistema analogico calibrato e ti mando un report scritto su cui puoi lavorare il giorno stesso.",
         sections=[
@@ -233,7 +233,7 @@ PAGES["it"] = {
         ],
         includes=["Report PDF con le correzioni in ordine di priorità", "Note con i minutaggi", "Analisi di spettro e LUFS", "Un verdetto chiaro: pronto per il mastering oppure no"],
         need=["Il tuo mix stereo in WAV", "Uno o due brani di riferimento", "I punti su cui hai dubbi"],
-        faqs=[("Quanto costa il feedback sul mix?", "$45 a brano."),
+        faqs=[("Quanto costa il feedback sul mix?", "$45 per un brano. Il release check, con l’A/B sulla tua reference e un secondo ascolto dopo che hai applicato le correzioni, costa $75. Un EP fino a quattro brani costa $140."),
               ("Quanto tempo ci vuole?", "Entro 48 ore."),
               ("Sistemi tu il mix?", "No, questo servizio è un report. Se vuoi che il lavoro lo faccia io, i servizi sono mix e master oppure stem mastering.")],
     ),
@@ -244,7 +244,7 @@ PAGES["de"] = {
     "mix": dict(
         path="/de/mixing-engineer", name="Mix und Master",
         title="Mixing Engineer online: Mixing & Mastering | Angelo Pillon",
-        description="Song mischen lassen vom Mixing Engineer: deine Spuren gemischt und gemastert in einer hybriden Analogkette, Vocal-Tuning inklusive. Ab $110, 3 bis 5 Tage.",
+        description="Song mischen lassen vom Mixing Engineer: deine Spuren gemischt und gemastert in einer hybriden Analogkette, Vocal-Tuning inklusive. Ab $125, 3 bis 5 Tage.",
         h1="Mixing Engineer für deinen Song, online aus Mailand",
         lead="Schick mir die Spuren. Ich mische und mastere den Track in einer hybriden analogen und digitalen Kette, und du bekommst eine ausgewogene, tiefe und veröffentlichungsreife Aufnahme zurück.",
         sections=[
@@ -262,7 +262,7 @@ PAGES["de"] = {
                   "Revisionen, bis es passt, unbegrenzt im analogen Paket mit 60 Stems", "Finales WAV-Master für Streaming, Club und Download"],
         need=["Spuren als WAV in Samplerate und Bittiefe der Session", "Nichts auf dem Masterbus", "BPM, eine kurze Notiz zum Track und ein oder zwei Referenzsongs",
               "Effekte, die bleiben sollen, in die Spur gerendert"],
-        faqs=[("Was kostet ein Mixing Engineer?", "Mix und Master beginnen bei $110 für bis zu 10 Stems. Bis zu 30 Stems kosten $160, bis zu 60 Stems in der Analogkette mit unbegrenzten Revisionen $210. Für Alben und EPs gibt es ein individuelles Angebot."),
+        faqs=[("Was kostet ein Mixing Engineer?", "Mix und Master beginnen bei $125 für bis zu 10 Stems. Bis zu 30 Stems kosten $185, bis zu 60 Stems in der kompletten Analogkette mit unbegrenzten Revisionen $240. Für Alben und EPs gibt es ein individuelles Angebot."),
               ("Wie lange dauert ein Mix?", "In der Regel 3 bis 5 Tage, sobald ich alle Dateien habe. Bei EPs und Alben legen wir am Anfang einen Zeitplan fest."),
               ("Gibt es einen kostenlosen Testmix?", "Nein. Fertige Arbeiten hörst du in der Playlist auf der Startseite, dazu gibt es mehr als 700 Bewertungen. Wenn du zuerst eine Meinung zu deinem eigenen Mix möchtest, ist das Mix-Feedback dafür gedacht."),
               ("Arbeitest du auf Deutsch?", "Ja. Deutsch, Englisch, Italienisch und Spanisch.")],
@@ -319,7 +319,7 @@ PAGES["de"] = {
     "feedback": dict(
         path="/de/mix-feedback", name="Mix-Feedback",
         title="Mix-Feedback vom Mixing Engineer | Angelo Pillon",
-        description="Schick deinen Mix und erhalte einen PDF-Report vom Mixing Engineer: Stärken, Probleme und Korrekturen nach Priorität, mit Spektrum- und LUFS-Analyse. $45, 48 Stunden.",
+        description="Schick deinen Mix und erhalte einen PDF-Report vom Mixing Engineer: Stärken, Probleme und Korrekturen nach Priorität, mit Spektrum- und LUFS-Analyse. Ab $45, 48 Stunden.",
         h1="Mix-Feedback von einem Mixing Engineer",
         lead="Du mischst deine Musik selbst und willst wissen, was sie zurückhält. Ich höre auf einem kalibrierten analogen System und schicke dir einen Report, mit dem du am selben Tag arbeiten kannst.",
         sections=[
@@ -332,7 +332,7 @@ PAGES["de"] = {
         ],
         includes=["PDF-Report mit Korrekturen nach Priorität", "Notizen mit Zeitstempeln", "Spektrum- und LUFS-Analyse", "Ein klares Urteil: bereit fürs Mastering oder nicht"],
         need=["Dein Stereomix als WAV", "Ein oder zwei Referenztracks", "Die Punkte, bei denen du unsicher bist"],
-        faqs=[("Was kostet das Mix-Feedback?", "$45 pro Track."),
+        faqs=[("Was kostet das Mix-Feedback?", "$45 für einen Track. Der Release-Check mit A/B-Vergleich zu deiner Referenz und einem zweiten Durchgang, nachdem du die Korrekturen umgesetzt hast, kostet $75. Eine EP mit bis zu vier Tracks kostet $140."),
               ("Wie lange dauert es?", "Innerhalb von 48 Stunden."),
               ("Korrigierst du den Mix für mich?", "Nein, diese Leistung ist ein Report. Wenn ich die Arbeit machen soll, ist das Mix und Master oder Stem-Mastering.")],
     ),
@@ -343,7 +343,7 @@ PAGES["es"] = {
     "mix": dict(
         path="/es/ingeniero-de-mezcla", name="Mezcla y master",
         title="Ingeniero de mezcla online: mezcla y mastering | Angelo Pillon",
-        description="Contrata a un ingeniero de mezcla online. Tus pistas mezcladas y masterizadas en una cadena híbrida analógica, afinación de voz incluida. Desde $110, de 3 a 5 días.",
+        description="Contrata a un ingeniero de mezcla online. Tus pistas mezcladas y masterizadas en una cadena híbrida analógica, afinación de voz incluida. Desde $125, de 3 a 5 días.",
         h1="Ingeniero de mezcla para tu canción, online desde Milán",
         lead="Envíame las pistas. Mezclo y masterizo el tema en una cadena híbrida analógica y digital, y te devuelvo un disco equilibrado, profundo y listo para publicar.",
         sections=[
@@ -361,7 +361,7 @@ PAGES["es"] = {
                   "Revisiones hasta que esté bien, ilimitadas en el paquete analógico de 60 stems", "Master final en WAV para streaming, club y descarga"],
         need=["Pistas en WAV a la frecuencia y resolución de la sesión", "Nada en el bus master", "BPM, una nota breve sobre el tema y una o dos canciones de referencia",
               "Los efectos que quieras conservar, impresos en la pista"],
-        faqs=[("¿Cuánto cuesta un ingeniero de mezcla?", "Mezcla y master empiezan en $110 hasta 10 stems. Hasta 30 stems son $160, y hasta 60 stems en la cadena analógica con revisiones ilimitadas son $210. Para álbumes y EP preparo una oferta a medida."),
+        faqs=[("¿Cuánto cuesta un ingeniero de mezcla?", "Mezcla y master empiezan en $125 hasta 10 stems. Hasta 30 stems son $185, y hasta 60 stems en la cadena analógica completa con revisiones ilimitadas son $240. Para álbumes y EP preparo una oferta a medida."),
               ("¿Cuánto tarda una mezcla?", "Normalmente de 3 a 5 días desde que tengo todos los archivos. Para EP y álbumes acordamos un calendario al principio."),
               ("¿Haces una mezcla de prueba gratis?", "No. Puedes escuchar trabajos terminados en la playlist de la página principal y leer más de 700 reseñas. Si antes quieres una opinión sobre tu propia mezcla, para eso está el feedback de mezcla."),
               ("¿Trabajas en español?", "Sí. Español, inglés, italiano y alemán.")],
@@ -418,7 +418,7 @@ PAGES["es"] = {
     "feedback": dict(
         path="/es/feedback-de-mezcla", name="Feedback de mezcla",
         title="Feedback de mezcla: análisis profesional | Angelo Pillon",
-        description="Envía tu mezcla y recibe un informe PDF de un ingeniero de mezcla: puntos fuertes, problemas y correcciones por prioridad, con análisis de espectro y LUFS. $45, 48 horas.",
+        description="Envía tu mezcla y recibe un informe PDF de un ingeniero de mezcla: puntos fuertes, problemas y correcciones por prioridad, con análisis de espectro y LUFS. Desde $45, 48 horas.",
         h1="Feedback de tu mezcla por un ingeniero de mezcla",
         lead="Mezclas tu propia música y quieres saber qué la frena. Escucho en un sistema analógico calibrado y te envío un informe escrito con el que puedes trabajar el mismo día.",
         sections=[
@@ -431,7 +431,7 @@ PAGES["es"] = {
         ],
         includes=["Informe PDF con las correcciones por prioridad", "Notas con minuto y segundo", "Análisis de espectro y LUFS", "Un veredicto claro: lista para mastering o no"],
         need=["Tu mezcla estéreo en WAV", "Una o dos canciones de referencia", "Los puntos en los que tienes dudas"],
-        faqs=[("¿Cuánto cuesta el feedback de mezcla?", "$45 por tema."),
+        faqs=[("¿Cuánto cuesta el feedback de mezcla?", "$45 por un tema. El release check, con un A/B frente a tu referencia y una segunda escucha después de aplicar las correcciones, cuesta $75. Un EP de hasta cuatro temas cuesta $140."),
               ("¿Cuánto tarda?", "En 48 horas."),
               ("¿Arreglas tú la mezcla?", "No, este servicio es un informe. Si quieres que haga yo el trabajo, los servicios son mezcla y master o stem mastering.")],
     ),

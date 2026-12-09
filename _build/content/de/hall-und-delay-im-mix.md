@@ -45,4 +45,4 @@ Mehr Hall und weniger Höhen schieben eine Spur nach hinten, weniger Hall und me
 
 In Clubmusik muss der Bassbereich mono und trocken bleiben: kein Hall unter 150 bis 200 Hz. Auf Leads und Pads funktionieren lange Hallfahnen mit Sidechain von der Kick, damit die Fahne mit dem Groove atmet, statt ihn zuzudecken.
 
-<div class="callout"><p><strong>Ist dein Mix flach oder zu weit weg?</strong> Mix und Master ab $110: Tiefe, Raum und Definition rund um deinen Track.</p><a class="cta" href="/de/#contact">Projekt starten</a></div>
+<div class="callout"><p><strong>Ist dein Mix flach oder zu weit weg?</strong> Mix und Master ab $125: Tiefe, Raum und Definition rund um deinen Track.</p><a class="cta" href="/de/#contact">Projekt starten</a></div>

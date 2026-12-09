@@ -5,6 +5,7 @@ seo_title: "Quanto costa mix e mastering nel 2026"
 description: "Mastering da pochi dollari a oltre 500, mix da 100 a oltre 2.000: le fasce di prezzo del 2026, cosa fa cambiare il costo e come valutare un preventivo."
 dek: "I prezzi di mix e mastering vanno da pochi euro a migliaia. Non sono confrontabili tra loro, perché non stai comprando la stessa cosa. Ecco come leggerli, con i miei prezzi in chiaro."
 date: 2026-12-05
+updated: 2026-12-09
 category: mastering
 order: 0
 ---
@@ -54,10 +55,10 @@ Per un EP o un album il prezzo per brano di solito scende, ma il lavoro di maste
 | Servizio | Prezzo | Cosa include | Tempi |
 |---|---|---|---|
 | [Mastering](/it/mastering-online) | 60 $ a brano, 180 $ per un EP di 4 brani | mastering nella catena analogica, fino a 5 revisioni | 48 ore |
-| [Mix e master](/it/mix-e-mastering-online) | 110 $ fino a 10 stem, 160 $ fino a 30 stem (digitale) | mix e master, intonazione della voce compresa | da 3 a 5 giorni |
-| [Mix e master analogico](/it/mix-e-mastering-online) | 210 $ fino a 60 stem | catena analogica, revisioni illimitate | da 3 a 5 giorni |
+| [Mix e master](/it/mix-e-mastering-online) | 125 $ fino a 10 stem, 185 $ fino a 30 stem | mix e master ibrido analogico, intonazione della voce compresa | da 3 a 5 giorni |
+| [Mix e master analogico](/it/mix-e-mastering-online) | 240 $ fino a 60 stem | catena analogica completa, revisioni illimitate | da 3 a 5 giorni |
 | [Stem mastering](/it/stem-mastering) | 100 $ fino a 40 stem | mastering dagli stem nella catena analogica | da 48 a 72 ore |
-| [Feedback sul mix](/it/feedback-mix) | 45 $ | report PDF con problemi e soluzioni in ordine di priorità | 48 ore |
+| [Feedback sul mix](/it/feedback-mix) | 45 $, 75 $ con un secondo ascolto, 140 $ per un EP di 4 brani | report PDF con problemi e soluzioni in ordine di priorità | 48 ore |
 
 Per album ed EP più lunghi preparo un’offerta su misura. La musica resta tua: il prezzo paga un servizio, non mi dà alcun diritto sul brano.
 

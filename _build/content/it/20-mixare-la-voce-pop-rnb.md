@@ -37,4 +37,4 @@ La **presenza** vive tra 3 e 6 kHz: intelligibilità, mordente, quello che passa
 
 L’R&B in particolare vive di micro-timing: come la voce si appoggia sul beat. Una frase trascinata 15 ms dietro il groove sembra rilassata e sicura; anticipata, sembra ansiosa. Quando la voce grezza di un cliente sembra «storta» e nessun EQ aiuta, quasi sempre la colpa è del timing. Nei miei [pacchetti di mix e master](/it/#services) c’è proprio questo livello: intonazione e timing si sistemano prima ancora che cominci il mix, così è giusta l’esecuzione stessa.
 
-<div class="callout"><p><strong>La voce non si siede nel mix?</strong> L’intonazione fa parte del mix: mix e master completo della voce da $110.</p><a class="cta" href="/it/#contact">Mandami la voce</a></div>
+<div class="callout"><p><strong>La voce non si siede nel mix?</strong> L’intonazione fa parte del mix: mix e master completo della voce da $125.</p><a class="cta" href="/it/#contact">Mandami la voce</a></div>

@@ -48,4 +48,4 @@ Brauchst du mehr als 8 dB Absenkung, beginnt das Problem früher: ein zu helles 
 
 Vor dem De-Esser lässt sich ein Teil der Zischlaute schon Note für Note ausbalancieren: Mehr dazu in [Gesang stimmen mit Melodyne](/de/artikel/gesang-stimmen-mit-melodyne).
 
-<div class="callout"><p><strong>Scharfe oder zischende Stimme?</strong> Mix und Master ab $110, Tuning inklusive: Die Stimme klingt auf jedem System klar.</p><a class="cta" href="/de/#contact">Projekt starten</a></div>
+<div class="callout"><p><strong>Scharfe oder zischende Stimme?</strong> Mix und Master ab $125, Tuning inklusive: Die Stimme klingt auf jedem System klar.</p><a class="cta" href="/de/#contact">Projekt starten</a></div>

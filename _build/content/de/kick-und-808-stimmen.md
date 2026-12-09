@@ -63,4 +63,4 @@ Der Grundton ist die sicherste Wahl: Er stärkt die Tonart. Die Quinte funktioni
 
 Folgt die 808 der Akkordfolge, bleibt die Kick auf die Haupttonart gestimmt. Ist der Wechsel lang und kollidiert die Kick mit der neuen Harmonie, kannst du zwei Versionen der Kick verwenden, eine pro Abschnitt. Das kommt in sorgfältigen Produktionen öfter vor, als man denkt.
 
-<div class="callout"><p><strong>Der Bass geht nicht auf?</strong> Im Mix kümmere ich mich um Stimmung, Phase und das Zusammenspiel von Kick und 808. Mix und Master ab $110.</p><a class="cta" href="/de/#contact">Projekt starten</a></div>
+<div class="callout"><p><strong>Der Bass geht nicht auf?</strong> Im Mix kümmere ich mich um Stimmung, Phase und das Zusammenspiel von Kick und 808. Mix und Master ab $125.</p><a class="cta" href="/de/#contact">Projekt starten</a></div>

@@ -65,4 +65,4 @@ Nel frattempo, gli strumenti per misurare il tuo lavoro sono gratuiti: il [misur
 
 Se una parte del budget va nella stanza, qui trovi da dove partire: [trattamento acustico dell’home studio](/it/articoli/trattamento-acustico-home-studio).
 
-<div class="callout"><p><strong>Investi nello studio dove conta, e lascia il master a chi lo fa ogni giorno.</strong> Mastering da $60, mix e master da $110.</p><a class="cta" href="/it/#contact">Inizia un progetto</a></div>
+<div class="callout"><p><strong>Investi nello studio dove conta, e lascia il master a chi lo fa ogni giorno.</strong> Mastering da $60, mix e master da $125.</p><a class="cta" href="/it/#contact">Inizia un progetto</a></div>

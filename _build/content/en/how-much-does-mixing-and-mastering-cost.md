@@ -6,6 +6,7 @@ seo_title: "How much does mixing and mastering cost in 2026?"
 description: "Mastering from a few dollars to over 500, mixing from 100 to over 2,000: the real price tiers in 2026, what changes the cost and how to judge a quote."
 dek: "Mixing and mastering prices range from a few dollars to thousands. They are not comparable, because you are not buying the same thing. Here is how to read them, with my own prices in the open."
 date: 2026-12-05
+updated: 2026-12-09
 category: mastering
 order: 0
 ---
@@ -55,10 +56,10 @@ For an EP or an album the price per track usually goes down, but the mastering w
 | Service | Price | What it includes | Turnaround |
 |---|---|---|---|
 | [Mastering](/mastering-engineer) | $60 per track, $180 for a 4-track EP | mastering through the analogue chain, up to 5 revisions | 48 hours |
-| [Mix and master](/mixing-engineer) | $110 up to 10 stems, $160 up to 30 stems (digital) | mix and master, vocal tuning included | 3 to 5 days |
-| [Analogue mix and master](/mixing-engineer) | $210 up to 60 stems | analogue chain, unlimited revisions | 3 to 5 days |
+| [Mix and master](/mixing-engineer) | $125 up to 10 stems, $185 up to 30 stems | hybrid analogue mix and master, vocal tuning included | 3 to 5 days |
+| [Analogue mix and master](/mixing-engineer) | $240 up to 60 stems | full analogue chain, unlimited revisions | 3 to 5 days |
 | [Stem mastering](/stem-mastering) | $100 up to 40 stems | mastering from stems through the analogue chain | 48 to 72 hours |
-| [Mix feedback](/mix-feedback) | $45 | PDF report with problems and fixes in order of priority | 48 hours |
+| [Mix feedback](/mix-feedback) | $45, $75 with a second listen, $140 for a 4-track EP | PDF report with problems and fixes in order of priority | 48 hours |
 
 For longer albums and EPs I prepare a custom quote. Your music stays yours: the price pays for a service, it gives me no rights to the song.
 
