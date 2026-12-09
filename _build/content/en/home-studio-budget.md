@@ -66,4 +66,4 @@ Meanwhile, the tools for measuring your work are free: the [LUFS meter](/loudnes
 
 If part of the budget goes into the room, here is where to start: [home studio acoustic treatment](/home-studio-acoustic-treatment).
 
-<div class="callout"><p><strong>Invest in the studio where it counts, and leave the master to someone who does it every day.</strong> Mastering from $60, mix and master from $110.</p><a class="cta" href="/#contact">Start a project</a></div>
+<div class="callout"><p><strong>Invest in the studio where it counts, and leave the master to someone who does it every day.</strong> Mastering from $60, mix and master from $125.</p><a class="cta" href="/#contact">Start a project</a></div>

@@ -53,4 +53,4 @@ Cambia una cosa alla volta e torna alla reference dopo ogni modifica, per pochi 
 
 Quando mandi un brano a mixare o masterizzare, allega una o due reference e scrivi cosa ti piace di ognuna: "la cassa di questo brano", "la voce di quest'altro". È l'informazione più utile che puoi dare.
 
-<div class="callout"><p><strong>Hai una reference precisa in mente?</strong> Mandamela insieme agli stem: il mix e master parte da lì. Da $110.</p><a class="cta" href="/it/#contact">Inizia un progetto</a></div>
+<div class="callout"><p><strong>Hai una reference precisa in mente?</strong> Mandamela insieme agli stem: il mix e master parte da lì. Da $125.</p><a class="cta" href="/it/#contact">Inizia un progetto</a></div>

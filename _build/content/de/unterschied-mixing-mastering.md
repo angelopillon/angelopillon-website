@@ -78,4 +78,4 @@ Wenn du unsicher bist, schick mir den Track mit zwei Zeilen dazu, was dich stör
 
 Wenn dich die Arbeit dessen interessiert, der deinen Song mischt, lies [Was macht ein Mixing Engineer](/de/artikel/was-macht-ein-mixing-engineer). Und ist dein Mix fast fertig, aber eben nur fast, gibt es einen Mittelweg: [Stem-Mastering](/de/artikel/was-ist-stem-mastering).
 
-<div class="callout"><p><strong>Mastering ab $60, Stem-Mastering $100, Mix und Master ab $110.</strong> Dieselben Preise wie auf meinem Fiverr-Profil, und das Mix-Feedback kostet $45.</p><a class="cta" href="/de/#contact">Projekt starten</a></div>
+<div class="callout"><p><strong>Mastering ab $60, Stem-Mastering $100, Mix und Master ab $125.</strong> Dieselben Preise wie auf meinem Fiverr-Profil, und Mix-Feedback gibt es ab $45.</p><a class="cta" href="/de/#contact">Projekt starten</a></div>

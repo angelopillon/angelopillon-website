@@ -40,4 +40,4 @@ La prima: **un brano di riferimento**, con una frase su cosa ti piace («la voce
 
 Se gli stem servono per il mastering e non per il mix, i gruppi e le regole cambiano un po’: le trovi in [stem mastering: cos’è e quando conviene](/it/articoli/stem-mastering-cos-e).
 
-<div class="callout"><p><strong>Stem pronti?</strong> Mix e master da $110, fino a 60 stem nel pacchetto completo.</p><a class="cta" href="/it/#contact">Inizia il tuo progetto</a></div>
+<div class="callout"><p><strong>Stem pronti?</strong> Mix e master da $125, fino a 60 stem nel pacchetto completo.</p><a class="cta" href="/it/#contact">Inizia il tuo progetto</a></div>

@@ -74,4 +74,4 @@ Nein. Manche Effekte erzeugen sie für einen Augenblick, und bestimmte Hallräum
 
 Nur teilweise. Im Mastering kann ich die Bässe auf Mono bringen oder die Breite eines Bandes reduzieren, aber ich kann keine zwei Mikrofone oder zwei Samples neu ausrichten, die im Mix summiert wurden. Solche Probleme löst man an der Quelle oder mit [Stem-Mastering](/de/artikel/unterschied-mixing-mastering).
 
-<div class="callout"><p><strong>Fällt dein Mix in Mono auseinander?</strong> Ich repariere es im Mix oder, wenn die Spuren nicht mehr da sind, mit Stem-Mastering. Mix und Master ab $110.</p><a class="cta" href="/de/#contact">Projekt starten</a></div>
+<div class="callout"><p><strong>Fällt dein Mix in Mono auseinander?</strong> Ich repariere es im Mix oder, wenn die Spuren nicht mehr da sind, mit Stem-Mastering. Mix und Master ab $125.</p><a class="cta" href="/de/#contact">Projekt starten</a></div>

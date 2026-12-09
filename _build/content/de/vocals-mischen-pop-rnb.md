@@ -37,4 +37,4 @@ Mein Standard hat zwei Stufen: einen weichen Kompressor im optischen Stil, der l
 
 Gerade R&B lebt vom Mikro-Timing: wie die Stimme auf dem Beat sitzt. Eine Phrase, die 15 ms hinter dem Groove liegt, wirkt entspannt und selbstsicher; zu früh wirkt sie nervös. Wenn sich die Rohstimme eines Kunden „schief“ anfühlt und kein EQ hilft, ist fast immer das Timing schuld. Meine [Mix- und Master-Pakete](/de/#services) enthalten genau diese Ebene: Tuning und Timing werden erledigt, bevor der Mix überhaupt beginnt, damit die Performance selbst stimmt.
 
-<div class="callout"><p><strong>Die Stimme sitzt nicht?</strong> Das Tuning gehört zum Mix: kompletter Mix und Master der Stimme ab $110.</p><a class="cta" href="/de/#contact">Stimme schicken</a></div>
+<div class="callout"><p><strong>Die Stimme sitzt nicht?</strong> Das Tuning gehört zum Mix: kompletter Mix und Master der Stimme ab $125.</p><a class="cta" href="/de/#contact">Stimme schicken</a></div>

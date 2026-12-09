@@ -66,4 +66,4 @@ Die Werkzeuge, um deine Arbeit zu messen, sind inzwischen kostenlos: Der [LUFS-M
 
 Fließt ein Teil des Budgets in den Raum, findest du hier den Startpunkt: [Raumakustik im Homestudio](/de/artikel/akustik-im-homestudio).
 
-<div class="callout"><p><strong>Investiere ins Studio, wo es zählt, und überlass den Master jemandem, der das jeden Tag macht.</strong> Mastering ab $60, Mix und Master ab $110.</p><a class="cta" href="/de/#contact">Projekt starten</a></div>
+<div class="callout"><p><strong>Investiere ins Studio, wo es zählt, und überlass den Master jemandem, der das jeden Tag macht.</strong> Mastering ab $60, Mix und Master ab $125.</p><a class="cta" href="/de/#contact">Projekt starten</a></div>

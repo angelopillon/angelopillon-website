@@ -74,4 +74,4 @@ No. Some effects produce it for an instant, and certain reverbs touch it in thei
 
 Only partly. In mastering I can make the lows mono or narrow one band, but I cannot realign two microphones or two samples summed in the mix. Those problems are solved at the source, or with [stem mastering](/mixing-vs-mastering).
 
-<div class="callout"><p><strong>Does your mix fall apart in mono?</strong> I fix it in the mix or, if the tracks are no longer available, with stem mastering. Mix and master from $110.</p><a class="cta" href="/#contact">Start a project</a></div>
+<div class="callout"><p><strong>Does your mix fall apart in mono?</strong> I fix it in the mix or, if the tracks are no longer available, with stem mastering. Mix and master from $125.</p><a class="cta" href="/#contact">Start a project</a></div>

@@ -49,4 +49,4 @@ Se il brano va a un fonico di mastering, lascia il compressore sul bus solo se f
 
 Se al mix serve più densità di quanta ne dia un compressore delicato sul bus, la strada è la [compressione parallela](/it/articoli/compressione-parallela), a partire dal bus di batteria: lo spiego in [come mixare la batteria](/it/articoli/come-mixare-la-batteria).
 
-<div class="callout"><p><strong>Il mix suona come tante tracce separate?</strong> Mix e master da $110, con il bus che passa nella catena analogica.</p><a class="cta" href="/it/#contact">Inizia un progetto</a></div>
+<div class="callout"><p><strong>Il mix suona come tante tracce separate?</strong> Mix e master da $125, con il bus che passa nella catena analogica.</p><a class="cta" href="/it/#contact">Inizia un progetto</a></div>

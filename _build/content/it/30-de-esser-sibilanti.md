@@ -47,4 +47,4 @@ Se servono più di 8 dB di riduzione, il problema nasce prima: microfono troppo 
 
 Prima del de-esser, una parte delle sibilanti si può già bilanciare nota per nota: ne parlo in [intonare la voce con Melodyne](/it/articoli/intonare-la-voce-con-melodyne).
 
-<div class="callout"><p><strong>Voce aspra o sibilante?</strong> Mix e master da $110, intonazione compresa: la voce diventa chiara su ogni sistema.</p><a class="cta" href="/it/#contact">Inizia un progetto</a></div>
+<div class="callout"><p><strong>Voce aspra o sibilante?</strong> Mix e master da $125, intonazione compresa: la voce diventa chiara su ogni sistema.</p><a class="cta" href="/it/#contact">Inizia un progetto</a></div>

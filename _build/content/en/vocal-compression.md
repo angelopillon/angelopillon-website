@@ -66,4 +66,4 @@ If it happens, go back one stage and lower the threshold, or let clip gain do mo
 
 To give the vocal even more density without squashing it, add a [parallel compression](/parallel-compression) bus. And before compression comes tuning: here is how to [tune vocals with Melodyne](/natural-vocal-tuning-with-melodyne) without making them sound robotic.
 
-<div class="callout"><p><strong>The vocal is the centre of the track.</strong> Mix and master from $110, tuning included: timing, dynamics and effects shaped around your voice.</p><a class="cta" href="/#contact">Start a project</a></div>
+<div class="callout"><p><strong>The vocal is the centre of the track.</strong> Mix and master from $125, tuning included: timing, dynamics and effects shaped around your voice.</p><a class="cta" href="/#contact">Start a project</a></div>

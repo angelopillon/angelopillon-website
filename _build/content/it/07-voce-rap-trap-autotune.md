@@ -62,4 +62,4 @@ Voce e 808 condividono meno frequenze di quanto si pensi: la fondamentale dell�
 
 Quando serve una correzione invisibile invece dell’effetto, lavoro nota per nota: è il metodo di [intonare la voce con Melodyne](/it/articoli/intonare-la-voce-con-melodyne). E tutto parte da una buona ripresa: [come registrare la voce a casa](/it/articoli/come-registrare-la-voce-a-casa).
 
-<div class="callout"><p><strong>Hai una voce da sistemare prima del mix?</strong> Intonazione, timing e de-essing della voce sono compresi nel mix e master, da $110.</p><a class="cta" href="/it/#contact">Inizia un progetto</a></div>
+<div class="callout"><p><strong>Hai una voce da sistemare prima del mix?</strong> Intonazione, timing e de-essing della voce sono compresi nel mix e master, da $125.</p><a class="cta" href="/it/#contact">Inizia un progetto</a></div>

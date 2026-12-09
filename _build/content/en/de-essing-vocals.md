@@ -48,4 +48,4 @@ If you need more than 8 dB of reduction, the problem starts earlier: a microphon
 
 Before the de-esser, some of the sibilance can already be balanced note by note: I cover it in [tuning vocals with Melodyne](/natural-vocal-tuning-with-melodyne).
 
-<div class="callout"><p><strong>Harsh or hissy vocal?</strong> Mix and master from $110, tuning included: the vocal comes out clear on every system.</p><a class="cta" href="/#contact">Start a project</a></div>
+<div class="callout"><p><strong>Harsh or hissy vocal?</strong> Mix and master from $125, tuning included: the vocal comes out clear on every system.</p><a class="cta" href="/#contact">Start a project</a></div>

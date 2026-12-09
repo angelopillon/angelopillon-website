@@ -37,4 +37,4 @@ Un ducking a banda piena su un pad gli uccide gli alti solo per risolvere uno sc
 
 Vuoi il ducking dove non c’è la cassa, un break che respira lo stesso? Alimenta il sidechain da una **traccia trigger silenziata**: un pattern di cassa che esiste solo come ingresso di comando. Ottieni un movimento ritmico del tutto slegato da quello che si sente, e puoi anche modellare il trigger (accorciarlo, spostarlo) per scolpire la forma esatta del ducking. È il trucco più vecchio del mestiere e non ha mai smesso di funzionare.
 
-<div class="callout"><p><strong>Il mix sembra affollato?</strong> Mandami gli stem: scavare lo spazio è il cuore di quello che ti dà un mix e master. Da $110.</p><a class="cta" href="/it/#contact">Fai respirare il mix</a></div>
+<div class="callout"><p><strong>Il mix sembra affollato?</strong> Mandami gli stem: scavare lo spazio è il cuore di quello che ti dà un mix e master. Da $125.</p><a class="cta" href="/it/#contact">Fai respirare il mix</a></div>
