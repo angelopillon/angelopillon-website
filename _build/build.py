@@ -114,6 +114,11 @@ TOOL_LINKS = {
     "esportare-tracce-mix-mastering": ["filesize", "keybpm"], "stem-preparation-guide": ["filesize", "keybpm"], "cuffie-bluetooth-qualita-audio-codec": ["filesize"],
     "vinile-suona-meglio-dello-streaming": ["streaming"], "mix-e-mastering-online-come-funziona": ["filesize"], "voce-rap-trap-autotune": ["keybpm"],
     "autotune-advanced": ["keybpm"], "intonare-la-voce-con-melodyne": ["keybpm"],
+    "loudness-tiktok-instagram-youtube": ["meter", "streaming"], "frequenza-campionamento-44-48-96": ["filesize"], "dither-quando-usarlo": ["filesize", "meter"],
+    "clipper-vs-limiter": ["meter", "ab"], "attack-release-compressore": ["delay"], "traccia-dj-friendly": ["keybpm", "camelot"],
+    "allargare-stereo-senza-problemi-fase": ["stereo"], "transient-shaper": ["ab"], "automazione-nel-mix": ["delay"], "multibanda-vs-eq-dinamico": ["meter"],
+    "compressione-verso-l-alto": ["meter"], "psp-stereoenhancer2": ["stereo"], "rawl-mixsphere": ["stereo"], "spotify-wrapped-2026-artisti": ["royalties"],
+    "izotope-photon-separazione-stem": ["filesize"], "ableton-live-13-novita": ["keybpm"],
 }
 TOOL_BOX = {
     "en": dict(one="Free tool", many="Free tools", open="Open the tool"),
@@ -1121,7 +1126,7 @@ def write_netlify():
   publish = "."
 
 [images]
-  remote_images = ["https://upload\\\\.wikimedia\\\\.org/.*", "https://nugenaudio\\\\.com/.*", "https://www\\\\.pspaudioware\\\\.com/.*", "https://cms\\\\.acondigital\\\\.com/.*", "https://media\\\\.wavescdn\\\\.com/.*", "https://static\\\\.musikhack\\\\.com/.*", "https://www\\\\.mixonline\\\\.com/.*", "https://cms\\\\.manley\\\\.com/.*", "https://codwaves\\\\.com/.*", "https://oeksound\\\\.com/.*", "https://www\\\\.uaudio\\\\.com/.*", "https://ikmultimedia\\\\.com/.*", "https://s1\\\\.files\\\\.sonarworks\\\\.com/.*", "https://cdn\\\\.gearnews\\\\.com/.*", "https://raw\\\\.githubusercontent\\\\.com/.*", "https://izotope\\\\.com/.*", "https://www\\\\.apple\\\\.com/.*", "https://edge\\\\.sitecorecloud\\\\.io/.*", "https://cdn\\\\.builder\\\\.io/.*", "https://audient\\\\.com/.*", "https://www\\\\.fabfilter\\\\.com/.*", "https://assets\\\\.celemony\\\\.com/.*", "https://cdn\\\\.shopify\\\\.com/s/files/1/0659/3966/9171/.*"]
+  remote_images = ["https://upload\\\\.wikimedia\\\\.org/.*", "https://nugenaudio\\\\.com/.*", "https://www\\\\.pspaudioware\\\\.com/.*", "https://cms\\\\.acondigital\\\\.com/.*", "https://media\\\\.wavescdn\\\\.com/.*", "https://static\\\\.musikhack\\\\.com/.*", "https://www\\\\.mixonline\\\\.com/.*", "https://cms\\\\.manley\\\\.com/.*", "https://codwaves\\\\.com/.*", "https://oeksound\\\\.com/.*", "https://www\\\\.uaudio\\\\.com/.*", "https://ikmultimedia\\\\.com/.*", "https://s1\\\\.files\\\\.sonarworks\\\\.com/.*", "https://cdn\\\\.gearnews\\\\.com/.*", "https://raw\\\\.githubusercontent\\\\.com/.*", "https://izotope\\\\.com/.*", "https://www\\\\.apple\\\\.com/.*", "https://edge\\\\.sitecorecloud\\\\.io/.*", "https://cdn\\\\.builder\\\\.io/.*", "https://audient\\\\.com/.*", "https://www\\\\.fabfilter\\\\.com/.*", "https://assets\\\\.celemony\\\\.com/.*", "https://cdn\\\\.shopify\\\\.com/s/files/1/0659/3966/9171/.*", "https://beta-ableton\\\\.imgix\\\\.net/.*", "https://www\\\\.meldaproduction\\\\.com/.*", "https://dstylesounds\\\\.com/.*", "https://swivel-audio\\\\.com/.*", "https://valhalladsp\\\\.com/.*", "https://newgoataudio\\\\.com/.*", "https://nolvra\\\\.com/.*", "https://13x\\\\.audio/.*", "https://images\\\\.ctfassets\\\\.net/lnhrh9gqejzl/.*"]
 
 [[headers]]
   for = "/*"
