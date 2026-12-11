@@ -1,0 +1,24 @@
+<div class="glass panel" id="royalties">
+  <p class="bridge__verdict" data-summary aria-live="polite" style="margin-top:0"></p>
+  <dl class="grid-readouts" style="margin-top:22px">
+    <div class="readout"><dt>{{ L.total }}</dt><dd><b data-total>—</b></dd></div>
+    <div class="readout"><dt>{{ L.gross }}</dt><dd><b data-gross>—</b></dd></div>
+    <div class="readout"><dt>{{ L.yours }}</dt><dd><b data-yours>—</b></dd></div>
+    <div class="readout"><dt>{{ L.avg }}</dt><dd><b data-avg>—</b></dd></div>
+    <div class="readout"><dt>{{ L.perStream }}</dt><dd><b data-per>—</b></dd></div>
+  </dl>
+  <h2 style="margin-top:28px">{{ L.h_table }}</h2>
+  <div class="table-scroll" style="margin-top:12px"><table class="vtable"><thead><tr><th>{{ L.th_platform }}</th><th class="r">{{ L.th_streams }}</th><th class="r">{{ L.th_rate }}</th><th class="r">{{ L.th_earn }}</th></tr></thead><tbody data-rows></tbody></table></div>
+  <div class="controls" style="margin-top:18px;align-items:flex-end">
+    <label class="gfield"><span>{{ L.share }}</span><input type="number" min="0" max="100" step="1" value="0" data-share style="width:120px"></label>
+    <button class="btn btn--glass btn--small" type="button" data-reset>{{ L.reset }}</button>
+    <button class="btn btn--glass btn--small" type="button" data-clear>{{ L.clearBtn }}</button>
+  </div>
+  <label class="chk" style="display:flex;gap:10px;align-items:flex-start;margin-top:16px"><input type="checkbox" data-single checked> <span class="note" style="margin:0">{{ L.single }}</span></label>
+  <p class="note" data-threshold hidden>{{ L.threshold }}</p>
+  <h2 style="margin-top:28px">{{ L.h_target }}</h2>
+  <div class="controls" style="margin-top:12px;align-items:flex-end">
+    <label class="gfield"><span>{{ L.target }}</span><input type="number" min="1" step="1" value="1000" data-target style="width:140px"></label>
+  </div>
+  <div class="table-scroll" style="margin-top:12px"><table class="vtable"><tbody data-need></tbody></table></div>
+</div>

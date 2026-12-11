@@ -1,0 +1,24 @@
+<div class="glass panel" id="filesize">
+  <div class="controls" style="align-items:flex-end;flex-wrap:wrap">
+    <label class="gfield"><span>{{ L.fmt }}</span><select data-fmt><option value="pcm">{{ L.pcm }}</option><option value="flac">{{ L.flac }}</option><option value="mp3">{{ L.mp3 }}</option><option value="aac">{{ L.aac }}</option></select></label>
+    <label class="gfield" data-pcm-only><span>{{ L.sr }}</span><select data-sr><option value="44100">44{{ L.dec }}1 kHz</option><option value="48000" selected>48 kHz</option><option value="88200">88{{ L.dec }}2 kHz</option><option value="96000">96 kHz</option><option value="176400">176{{ L.dec }}4 kHz</option><option value="192000">192 kHz</option></select></label>
+    <label class="gfield" data-pcm-only><span>{{ L.bits }}</span><select data-bits><option value="16">16 bit</option><option value="24" selected>24 bit</option><option value="32">{{ L.f32 }}</option></select></label>
+    <label class="gfield" data-lossy-only hidden><span>{{ L.br }}</span><select data-br><option value="128">128 kbps</option><option value="192">192 kbps</option><option value="256">256 kbps</option><option value="320" selected>320 kbps</option></select></label>
+    <label class="gfield"><span>{{ L.ch }}</span><select data-ch><option value="1">{{ L.mono }}</option><option value="2" selected>{{ L.stereo }}</option><option value="6">{{ L.s51 }}</option><option value="8">{{ L.s71 }}</option></select></label>
+    <label class="gfield"><span>{{ L.dur }} ({{ L.min }})</span><input type="number" min="0" max="999" step="1" value="3" data-min style="width:90px"></label>
+    <label class="gfield"><span>{{ L.dur }} ({{ L.sec }})</span><input type="number" min="0" max="59" step="1" value="0" data-sec style="width:90px"></label>
+  </div>
+  <dl class="grid-readouts" style="margin-top:24px">
+    <div class="readout"><dt>{{ L.size }}</dt><dd><b data-size>—</b><small data-size-u></small></dd></div>
+    <div class="readout"><dt>{{ L.bitrate }}</dt><dd><b data-rate>—</b><small>kbps</small></dd></div>
+    <div class="readout"><dt>{{ L.perMin }}</dt><dd><b data-permin>—</b><small data-permin-u></small></dd></div>
+  </dl>
+  <p class="note" data-win style="margin-top:14px"></p>
+  <p class="note" data-note></p>
+  <h2 style="margin-top:26px">{{ L.h_cmp }}</h2>
+  <div class="table-scroll" style="margin-top:12px"><table class="vtable"><thead><tr><th>{{ L.th_fmt }}</th><th class="r">{{ L.th_size }}</th><th class="r">{{ L.th_br }}</th></tr></thead><tbody data-cmp></tbody></table></div>
+  <h2 style="margin-top:26px">{{ L.h_fit }}</h2>
+  <div class="controls" style="margin-top:12px;align-items:flex-end"><label class="gfield"><span>{{ L.space }}</span><input type="number" min="0.01" step="0.1" value="1" data-space style="width:120px"></label></div>
+  <p class="bridge__verdict" data-fits style="margin-top:14px"></p>
+  <p class="note">{{ L.cd }}</p>
+</div>

@@ -72,3 +72,36 @@ camelot:
     - ["Quali tonalità sono compatibili con 8A?", "8A è La minore: si mixa con 7A, 9A e con la relativa 8B. Il passaggio a 10A è un energy boost."]
     - ["Cos’è un energy boost nel mixaggio armonico?", "È un salto di due posizioni sulla ruota, in su: la tonalità resta vicina ma il brano successivo suona più luminoso e carico."]
     - ["La ruota di Camelot è gratuita?", "Sì, gratuita e senza registrazione, funziona anche da telefono."]
+keybpm:
+  steps:
+    - [Trascina il brano, "WAV, AIFF, FLAC o MP3: viene decodificato e analizzato nel browser, non viene caricato nulla."]
+    - [Leggi tonalità e tempo, "La tonalità con codice Camelot e relativa, i BPM con i valori dimezzato e doppio, e il livello di affidabilità."]
+    - [Usa il risultato, "Vedi con quali tonalità si mixa, aprile sulla ruota di Camelot o calcola i tempi di delay a questo BPM."]
+  faq:
+    - ["Come trovo la tonalità di una canzone?", "Trascina il file in questa pagina: confronta l’equilibrio delle dodici note del brano con le 24 tonalità maggiori e minori e mostra quella più vicina, con il codice Camelot. Verificala suonando la fondamentale sopra la linea di basso."]
+    - ["Come trovo i BPM di una canzone?", "La stessa analisi ricava il tempo dal ritmo degli attacchi. Se il risultato è la metà o il doppio di quello che ti aspetti, sotto trovi i valori dimezzato e doppio."]
+    - ["Cos’è il codice Camelot?", "Un numero da 1 a 12 più A per le tonalità minori o B per le maggiori. I brani con lo stesso codice o uno vicino si mixano armonicamente: 8A va con 7A, 9A e 8B."]
+    - ["Lo strumento è gratuito?", "Sì, gratuito e senza registrazione. Il file resta sul tuo computer, quindi puoi usarlo anche con musica inedita."]
+    - ["Perché un beat trap risulta 70 BPM invece di 140?", "I groove in half time mettono il rullante sul terzo movimento, quindi sono giuste entrambe le letture. Usa quella che corrisponde al tempo della tua sessione."]
+royalties:
+  steps:
+    - [Inserisci gli stream, "Scrivi gli stream di un brano o di un’uscita per ogni piattaforma, o parti da una ripartizione tipica di 100.000 stream."]
+    - [Imposta la quota, "Aggiungi quello che trattiene distributore o etichetta, da 0% con un distributore ad abbonamento a quanto prevede il contratto."]
+    - [Leggi la stima, "Diritti lordi e netti, la media ogni 1.000 stream e quanti stream servono per arrivare a una cifra."]
+  faq:
+    - ["Quanto paga Spotify ogni 1.000 stream?", "Agli artisti indipendenti in media circa 3 dollari ogni 1.000 stream nel 2024. La cifra reale cambia con il paese degli ascoltatori e con quanti di loro pagano Premium."]
+    - ["Quale piattaforma paga di più per stream?", "Tra le grandi, Amazon Music, Tidal e Apple Music pagano di più per stream di Spotify e YouTube. Spotify però resta quella che paga di più in totale alla maggior parte degli artisti, perché ha più ascoltatori."]
+    - ["Quanti stream servono per guadagnare 1.000 dollari?", "Alla tariffa media di Spotify circa 333.000 stream, prima della quota del distributore. Con un mix di piattaforme il numero scende: il calcolatore lo ricava dalla tua ripartizione."]
+    - ["Spotify paga i brani sotto i 1.000 stream?", "Non i diritti sulla registrazione: dal 2024 un brano deve avere almeno 1.000 stream negli ultimi 12 mesi. I diritti editoriali per gli autori vengono pagati comunque."]
+    - ["Queste cifre sono esatte?", "No, sono stime da tariffe medie. Gli importi esatti sono nei rendiconti del tuo distributore, divisi per paese e piattaforma."]
+filesize:
+  steps:
+    - [Scegli il formato, "WAV o AIFF, FLAC, MP3 o AAC, con frequenza di campionamento e risoluzione oppure il bitrate."]
+    - [Inserisci la durata, "Minuti e secondi del brano, dell’album o della sessione."]
+    - [Leggi dimensione e bitrate, "Dimensione in MB, come la mostrano macOS e Windows, bitrate e la stessa durata nei formati che consegni più spesso."]
+  faq:
+    - ["Quanto pesa un file WAV di 3 minuti?", "A 16 bit e 44,1 kHz stereo circa 31,8 MB, a 24 bit e 48 kHz circa 51,8 MB, a 32 bit float e 48 kHz circa 69,1 MB."]
+    - ["Come si calcola la dimensione di un file audio?", "Moltiplica frequenza di campionamento, risoluzione e numero di canali per avere i bit al secondo, dividi per 8 per i byte e moltiplica per la durata in secondi."]
+    - ["Qual è il bitrate di un file WAV?", "Frequenza × risoluzione × canali: 1.411 kbps per la qualità CD, 2.304 kbps per 24 bit e 48 kHz stereo."]
+    - ["Quanto è più piccolo un FLAC di un WAV?", "Di solito tra il 50 e il 70% del WAV, senza perdita di qualità. I master densi e forti si comprimono meno delle registrazioni tranquille."]
+    - ["Perché un file WAV è limitato a 4 GB?", "L’intestazione del WAV standard registra la dimensione in 32 bit. I file più lunghi richiedono RF64 o BWF64, che la maggior parte delle DAW esporta."]

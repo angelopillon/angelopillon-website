@@ -11,5 +11,16 @@
     "client": "ca-pub-1931563231268808",
     "slot_after_tool": "8662380533",
     "slot_end": "5167269919"
+  },
+  "search_console": "wnxrK4aFqeS4J8hFOd8uIUWCX_LBy9Z-C9fXz6y48zY",
+  "affiliates": {
+    "pluginboutique.com": {
+      "query": "a_aid={id}",
+      "id": ""
+    },
+    "thomann.de": {
+      "query": "offid=1&affid={id}",
+      "id": ""
+    }
   }
 }

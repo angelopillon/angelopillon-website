@@ -20,6 +20,8 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="{{ og_image }}">
 {% if noindex %}<meta name="robots" content="noindex">
+{% else %}<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+{% endif %}{% if gsc %}<meta name="google-site-verification" content="{{ gsc }}">
 {% endif %}<meta name="theme-color" content="#000000">
 <meta name="color-scheme" content="dark">
 <link rel="icon" href="/favicon.ico" sizes="32x32">
@@ -31,6 +33,7 @@
 <link rel="stylesheet" href="/assets/css/site.css?v={{ v }}">
 {% if adsense %}<meta name="google-adsense-account" content="{{ adsense }}">
 {% endif %}{% if page_ads %}<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={{ adsense }}" crossorigin="anonymous"></script>
+{% elif adsense %}<script async src="https://fundingchoicesmessages.google.com/i/{{ adsense|replace('ca-pub-', 'pub-') }}?ers=1"></script><script>(function(){function s(){if(!window.frames.googlefcPresent){if(document.body){var i=document.createElement("iframe");i.style.cssText="width:0;height:0;border:none;z-index:-1000;left:-1000px;top:-1000px;display:none";i.name="googlefcPresent";document.body.appendChild(i);}else{setTimeout(s,0);}}}s();})();</script>
 {% endif %}
 {% for ld in jsonld %}<script type="application/ld+json">{{ ld }}</script>
 {% endfor %}</head>
@@ -75,14 +78,10 @@
     </div>
     <div class="ft-bottom">
       <span>© <span data-year>{{ year }}</span> Angelo Pillon, {{ ui.city }}{% if piva %} · P.IVA {{ piva }}{% endif %}</span>
-      <nav aria-label="{{ ui.legal_label }}"><a href="{{ ui.privacy_href }}">{{ ui.privacy }}</a><button type="button" data-consent-open>{{ ui.cookie_settings }}</button></nav>
+      <nav aria-label="{{ ui.legal_label }}"><a href="{{ ui.privacy_href }}">{{ ui.privacy }}</a><button type="button" data-consent-open data-consent-none="{{ ui.consent_none }}">{{ ui.cookie_settings }}</button></nav>
     </div>
   </div>
 </footer>
-<aside class="consent" id="consent" hidden aria-label="{{ ui.cookies_label }}">
-  <p>{{ ui.consent_text }} <a href="{{ ui.privacy_href }}">{{ ui.privacy }}</a>.</p>
-  <div class="btn-row"><button class="btn btn--small" type="button" data-consent="yes">{{ ui.accept }}</button><button class="btn btn--ghost btn--small" type="button" data-consent="no">{{ ui.decline }}</button></div>
-</aside>
 {% if contact_float %}<div class="float-contact">{{ contact_float }}</div>{% endif %}
 <script src="/assets/js/site.js?v={{ v }}" defer></script>
 <script src="/assets/js/motion.js?v={{ v }}" defer></script>

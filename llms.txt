@@ -49,19 +49,25 @@ Angelo Pillon is an Italian sound engineer (in Italian: ingegnere del suono e fo
 ## Free audio tools (run in the browser, nothing is uploaded)
 
 - [Online LUFS meter](https://angelopillon.com/loudness-meter): Integrated, short-term and momentary loudness, true peak, range, key and tempo.
+- [Key and BPM finder](https://angelopillon.com/tools/key-bpm-finder): The key, Camelot code and tempo of any track, from the file.
 - [Stereo and phase analyzer](https://angelopillon.com/tools/stereo-phase-analyzer): Correlation, mid and side balance, and mono compatibility, overall and per band.
 - [A/B reference player](https://angelopillon.com/tools/ab-reference-player): Your track against a reference, loudness-matched, switched without a gap.
 - [Delay and reverb time calculator](https://angelopillon.com/tools/delay-reverb-calculator): Tap the tempo and get delay times, pre-delay and decay in milliseconds.
-- [Kick and 808 tuning chart](https://angelopillon.com/tools/kick-808-tuning): Notes to frequencies, and the low fundamentals that fit your key.
 - [Streaming loudness calculator](https://angelopillon.com/tools/streaming-loudness-calculator): How much each platform turns your master down, and what happens to the peaks.
 - [Interactive Camelot wheel](https://angelopillon.com/tools/camelot-wheel): Compatible keys for harmonic mixing, from any key or Camelot code.
+- [Streaming royalties calculator](https://angelopillon.com/tools/streaming-royalties-calculator): What your streams earn on each platform, and how many you need for a target.
+- [Kick and 808 tuning chart](https://angelopillon.com/tools/kick-808-tuning): Notes to frequencies, and the low fundamentals that fit your key.
+- [Audio file size and bitrate calculator](https://angelopillon.com/tools/audio-file-size-calculator): Size and bitrate of WAV, FLAC, MP3 and AAC files, from format and length.
 - [Misuratore LUFS online](https://angelopillon.com/it/strumenti/misuratore-lufs): Loudness integrata, short-term e momentary, true peak, range, tonalità e BPM.
+- [Trova tonalità e BPM di un brano](https://angelopillon.com/it/strumenti/trova-tonalita-bpm): Tonalità, codice Camelot e BPM di qualsiasi brano, dal file.
 - [Analizzatore di fase e stereo](https://angelopillon.com/it/strumenti/analizzatore-fase-stereo): Correlazione, bilanciamento mid e side e compatibilità mono, in totale e per banda.
 - [Confronto A/B con una reference](https://angelopillon.com/it/strumenti/confronto-ab-reference): Il tuo brano contro una reference, a pari loudness, senza pause nel cambio.
 - [Calcolatore dei tempi di delay e riverbero](https://angelopillon.com/it/strumenti/calcolatore-delay-riverbero): Batti il tempo e ottieni delay, pre-delay e decadimento in millisecondi.
-- [Tabella per accordare kick e 808](https://angelopillon.com/it/strumenti/accordatura-kick-808): Note in frequenze, e le fondamentali basse adatte alla tua tonalità.
 - [Calcolatore della loudness in streaming](https://angelopillon.com/it/strumenti/calcolatore-loudness-streaming): Di quanto ogni piattaforma abbassa il tuo master, e cosa succede ai picchi.
 - [Ruota di Camelot interattiva](https://angelopillon.com/it/strumenti/ruota-camelot): Tonalità compatibili per il mixaggio armonico, da qualsiasi tonalità o codice Camelot.
+- [Calcolatore dei guadagni dello streaming](https://angelopillon.com/it/strumenti/calcolatore-guadagni-streaming): Quanto rendono i tuoi stream su ogni piattaforma, e quanti ne servono per una cifra.
+- [Tabella per accordare kick e 808](https://angelopillon.com/it/strumenti/accordatura-kick-808): Note in frequenze, e le fondamentali basse adatte alla tua tonalità.
+- [Calcolatore di dimensione e bitrate dei file audio](https://angelopillon.com/it/strumenti/calcolatore-dimensione-file-audio): Dimensione e bitrate di file WAV, FLAC, MP3 e AAC, da formato e durata.
 
 ## Articles and guides (English)
 

@@ -139,8 +139,54 @@ The Camelot system gives every key a code from 1 to 12, with A for minor and B f
 
 ## Finding the key of a track
 
-If you don’t know the key, the [LUFS meter](/loudness-meter) estimates it from the file, with a confidence level. Key detection on dense electronic music is good, not perfect: confirm it by ear against the bass line.
+If you don’t know the key, the [key and BPM finder](/tools/key-bpm-finder) estimates it from the file, with a confidence level. Key detection on dense electronic music is good, not perfect: confirm it by ear against the bass line.
 
 ## For producers too
 
 The wheel isn’t only for DJs. Writing in a key that sits next to the keys your favourite DJs play makes your track easier to mix, and the wheel helps you choose the key of a remix or an edit. More in [The Camelot wheel and harmonic mixing](/camelot-wheel-harmonic-mixing).
+
+=== keybpm ===
+## How the detection works
+
+The page decodes your file in the browser and analyses it twice. For the **key**, it builds a chroma profile, how much energy falls on each of the twelve notes across the whole track, and compares it with the profiles of the 24 major and minor keys. The closest match wins, and the gap to the second best becomes the confidence level. For the **tempo**, it follows the onsets of the track, the moments where energy jumps, and finds the period at which they repeat most regularly.
+
+## How far to trust it
+
+- **High confidence:** on most pop, house, techno and hip-hop the key is right first time. Check it against the bass line anyway.
+- **Medium or low:** the track changes key, sits on a modal scale, or is built on drums and noise more than on notes. Play the root on a keyboard over the drop and trust your ears.
+- **Tempo:** a half-time trap beat can read as 70 or 140 BPM, and both are right. The half and double values are shown for exactly that reason.
+
+## What to do with the result
+
+The Camelot code tells you which tracks mix harmonically with this one: the compatible keys are listed under the result and open on the [Camelot wheel](/tools/camelot-wheel). The tempo opens in the [delay and reverb calculator](/tools/delay-reverb-calculator), so delay throws and reverb tails sit on the grid. If you also need loudness and true peak, the [LUFS meter](/loudness-meter) measures them together with key and tempo.
+
+=== royalties ===
+## Where the rates come from
+
+The default values are the average payouts per 1,000 streams to independent artists in 2024, from Duetti’s music economics report: about $8.80 on Amazon Music, $6.80 on Tidal, $6.20 on Apple Music, $4.80 on YouTube Music and Deezer, and $3.00 on Spotify. They are averages: your real rate depends on where your listeners live, how many of them pay for a subscription and the month of the year. Every rate in the table can be edited, so you can paste in the figures from your own distributor statements.
+
+## What the estimate includes, and what it doesn’t
+
+- **Included:** recording royalties, the share paid for the master, which reaches you through your distributor or label.
+- **Distributor or label share:** a flat-fee distributor keeps nothing per stream, a commission distributor usually keeps 10 to 20%, and a label keeps what your contract says.
+- **Not included:** publishing royalties for the songwriters and publishers, paid separately through collecting societies, and the fees for buying or using samples.
+- **Spotify’s minimum:** since 2024 a track needs at least 1,000 streams in 12 months to earn recording royalties on Spotify. With the box ticked, the calculator applies it.
+
+## Why the sound still matters
+
+The number of streams depends on how often people play the track again and how many playlists keep it. A master that holds up next to the other tracks in a playlist, once normalization has brought everything to the same level, is the part of that equation you control in the studio. More on how the money is split in [How much does Spotify pay per stream?](/how-much-does-spotify-pay-per-stream)
+
+=== filesize ===
+## How the size is calculated
+
+An uncompressed WAV or AIFF file is simple arithmetic: sample rate × bit depth × channels gives the bits per second, and the duration does the rest. Three minutes of stereo audio at 24-bit and 48 kHz is 288,000 bytes per second, about 51.8 MB. MP3 and AAC files have a fixed bitrate, so their size depends only on that bitrate and the length. FLAC is lossless but compressed, and how much depends on the music: dense, loud masters compress less than quiet acoustic recordings.
+
+## MB or MiB
+
+The calculator shows sizes in decimal megabytes, as macOS and storage manufacturers count them. Windows divides by 1,024 instead of 1,000 and shows a smaller number for the same file: both values are on the page.
+
+## Which format to deliver
+
+- **To a mix or mastering engineer:** WAV or AIFF at the sample rate of the session, 24-bit or 32-bit float, never MP3. How to export stems properly is in [Export tracks for mixing and mastering](/export-tracks-for-mixing-and-mastering).
+- **To a distributor:** usually WAV at 16 or 24-bit and 44.1 kHz or higher, following their specifications. The full list is in [Master delivery formats](/master-delivery-formats).
+- **Over 4 GB:** a standard WAV file can’t go beyond 4 GB. Long multitrack recordings at high sample rates need RF64 or BWF64.

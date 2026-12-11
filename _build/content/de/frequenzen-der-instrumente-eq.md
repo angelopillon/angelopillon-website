@@ -1,6 +1,6 @@
 ---
 slug: frequenzen-der-instrumente-eq
-group: frequenzen-degli-strumenti-eq
+group: frequenze-degli-strumenti-eq
 title: "Frequenzen der Instrumente: die Landkarte für den EQ im Mix"
 seo_title: "Frequenztabelle der Instrumente für EQ und Mix"
 description: "Kick, 808, Bass, Gesang, Gitarren, Synths und Becken: wo Gewicht, Körper, Präsenz und Luft jedes Instruments liegen, mit der Frequenztabelle für deinen Mix."

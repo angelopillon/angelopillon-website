@@ -141,8 +141,54 @@ Il sistema Camelot assegna a ogni tonalità un codice da 1 a 12, con A per le mi
 
 ## Trovare la tonalità di un brano
 
-Se non conosci la tonalità, il [misuratore LUFS](/it/strumenti/misuratore-lufs) la stima dal file, con un livello di affidabilità. Sull’elettronica molto densa il riconoscimento è buono ma non perfetto: confermalo a orecchio sulla linea di basso.
+Se non conosci la tonalità, lo strumento [trova tonalità e BPM](/it/strumenti/trova-tonalita-bpm) la stima dal file, con un livello di affidabilità. Sull’elettronica molto densa il riconoscimento è buono ma non perfetto: confermalo a orecchio sulla linea di basso.
 
 ## Anche per chi produce
 
 La ruota non serve solo ai DJ. Scrivere in una tonalità vicina a quelle che suonano i DJ del tuo genere rende il brano più facile da mixare, e la ruota aiuta a scegliere la tonalità di un remix o di un edit. Se lavori sulle basse, abbinala allo [strumento di accordatura kick e 808](/it/strumenti/accordatura-kick-808).
+
+=== keybpm ===
+## Come funziona il rilevamento
+
+La pagina decodifica il file nel browser e lo analizza due volte. Per la **tonalità** costruisce un profilo cromatico, cioè quanta energia cade su ciascuna delle dodici note lungo tutto il brano, e lo confronta con i profili delle 24 tonalità maggiori e minori. Vince quella più vicina, e lo scarto dalla seconda diventa il livello di affidabilità. Per il **tempo** segue gli attacchi del brano, i punti in cui l’energia sale di colpo, e trova il periodo con cui si ripetono in modo più regolare.
+
+## Quanto fidarsi
+
+- **Affidabilità alta:** sulla maggior parte di pop, house, techno e hip hop la tonalità è giusta al primo colpo. Verificala comunque sulla linea di basso.
+- **Media o bassa:** il brano cambia tonalità, usa una scala modale o è costruito più su batteria e rumore che su note. Suona la fondamentale su una tastiera sopra il drop e fidati dell’orecchio.
+- **Tempo:** un beat trap in half time può risultare 70 o 140 BPM, e sono giusti tutti e due. Per questo vedi anche i valori dimezzato e doppio.
+
+## Cosa farci
+
+Il codice Camelot ti dice quali brani si mixano armonicamente con questo: le tonalità compatibili sono elencate sotto il risultato e si aprono sulla [ruota di Camelot](/it/strumenti/ruota-camelot). Il tempo si apre nel [calcolatore di delay e riverbero](/it/strumenti/calcolatore-delay-riverbero), così i delay e le code di riverbero cadono a tempo. Se ti servono anche loudness e true peak, il [misuratore LUFS](/it/strumenti/misuratore-lufs) li misura insieme a tonalità e BPM.
+
+=== royalties ===
+## Da dove vengono le tariffe
+
+I valori di partenza sono i pagamenti medi ogni 1.000 stream agli artisti indipendenti nel 2024, dal rapporto di Duetti sull’economia della musica: circa 8,80 $ su Amazon Music, 6,80 $ su Tidal, 6,20 $ su Apple Music, 4,80 $ su YouTube Music e Deezer, 3,00 $ su Spotify. Sono medie: la tua tariffa reale dipende da dove vivono i tuoi ascoltatori, da quanti pagano un abbonamento e dal mese dell’anno. Ogni tariffa della tabella si può modificare, così puoi inserire i numeri dei rendiconti del tuo distributore.
+
+## Cosa comprende la stima, e cosa no
+
+- **Compreso:** i diritti sulla registrazione, la quota pagata per il master, che ti arriva tramite distributore o etichetta.
+- **Quota di distributore o etichetta:** un distributore ad abbonamento non trattiene nulla sugli stream, uno a commissione di solito tiene dal 10 al 20%, un’etichetta tiene quello che dice il contratto.
+- **Non compreso:** i diritti editoriali per autori ed editori, pagati a parte dalle società di gestione collettiva come la SIAE, e i costi di eventuali campioni.
+- **Il minimo di Spotify:** dal 2024 un brano deve superare i 1.000 stream in 12 mesi per ricevere i diritti sulla registrazione da Spotify. Con la casella spuntata il calcolatore lo applica.
+
+## Perché il suono conta comunque
+
+Il numero di stream dipende da quante volte la gente riascolta il brano e da quante playlist lo tengono. Un master che regge accanto agli altri brani di una playlist, una volta che la normalizzazione ha portato tutto allo stesso livello, è la parte di questa equazione che controlli in studio. Come si dividono i soldi lo trovi in [Quanto paga Spotify per stream?](/it/articoli/quanto-paga-spotify-per-stream)
+
+=== filesize ===
+## Come si calcola la dimensione
+
+Un file WAV o AIFF non compresso è aritmetica semplice: frequenza di campionamento × risoluzione × canali dà i bit al secondo, e la durata fa il resto. Tre minuti di audio stereo a 24 bit e 48 kHz sono 288.000 byte al secondo, circa 51,8 MB. MP3 e AAC hanno un bitrate fisso, quindi la dimensione dipende solo da bitrate e durata. Il FLAC è lossless ma compresso, e quanto dipende dalla musica: un master denso e forte si comprime meno di una registrazione acustica tranquilla.
+
+## MB o MiB
+
+Il calcolatore mostra le dimensioni in megabyte decimali, come li contano macOS e i produttori di dischi. Windows divide per 1.024 invece che per 1.000 e mostra un numero più piccolo per lo stesso file: trovi entrambi i valori.
+
+## Quale formato consegnare
+
+- **A un fonico di mix o mastering:** WAV o AIFF alla frequenza della sessione, a 24 bit o 32 bit float, mai MP3. Come esportare bene le tracce lo spiego in [Esportare le tracce per mix e mastering](/it/articoli/esportare-tracce-mix-mastering).
+- **A un distributore:** di solito WAV a 16 o 24 bit e 44,1 kHz o più, secondo le sue specifiche. L’elenco completo è in [Formati di consegna del master](/it/articoli/formati-consegna-master).
+- **Oltre i 4 GB:** un WAV standard non può superare i 4 GB. Registrazioni multitraccia lunghe ad alta frequenza di campionamento richiedono RF64 o BWF64.

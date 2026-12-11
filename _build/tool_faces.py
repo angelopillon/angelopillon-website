@@ -216,7 +216,60 @@ def camelot(lang):
     return _svg("".join(out), "Camelot wheel")
 
 
-FACES = dict(meter=meter, stereo=stereo, ab=ab, delay=delay, tuning=tuning, streaming=streaming, camelot=camelot)
+def keybpm(lang):
+    cx, cy, ro, ri = 104, 100, 78, 52
+    out = []
+    for i in range(12):
+        a0 = math.radians(-90 - 15 + i * 30 + 2); a1 = math.radians(-90 + 15 + i * 30 - 2)
+        lit = i == 7  # 8A at the eight o'clock... position of code 8
+        p = lambda r, a: (cx + r * math.cos(a), cy + r * math.sin(a))
+        (x0, y0), (x1, y1), (x2, y2), (x3, y3) = p(ro, a0), p(ro, a1), p(ri, a1), p(ri, a0)
+        out.append(f'<path class="{"" if lit else "tf-glow"}" d="M{x0:.1f} {y0:.1f} A{ro} {ro} 0 0 1 {x1:.1f} {y1:.1f} L{x2:.1f} {y2:.1f} A{ri} {ri} 0 0 0 {x3:.1f} {y3:.1f}Z" '
+                   f'fill="{GOLD if lit else "#1D1D1F"}" fill-opacity="{1 if lit else 1}" stroke="{L1}"/>')
+        a = math.radians(-90 + i * 30); rr = (ro + ri) / 2
+        out.append(f'<text x="{cx + rr * math.cos(a):.1f}" y="{cy + rr * math.sin(a) + 3.2:.1f}" text-anchor="middle" font-size="8.5" font-weight="{600 if lit else 400}" fill="{"#0B0B0C" if lit else T3}">{i + 1}A</text>')
+    out.append(f'<circle cx="{cx}" cy="{cy}" r="{ri - 6}" fill="#000" stroke="{L2}"/>')
+    out.append(f'<text x="{cx}" y="{cy + 3}" text-anchor="middle" font-size="17" font-weight="500" fill="{GOLD}">8A</text>')
+    out.append(f'<text x="{cx}" y="{cy + 17}" text-anchor="middle" font-size="7.5" letter-spacing="1" fill="{T2}">{"LA MIN" if lang == "it" else "A MIN"}</text>')
+    x0 = 214
+    out.append(f'<text x="{x0}" y="92" font-size="44" font-weight="300" letter-spacing="-1" fill="{INK}">{_n(124.0, lang)}</text>')
+    out.append(f'<text x="{x0 + 2}" y="112" font-size="9.5" letter-spacing="1.6" fill="{T2}">BPM</text>')
+    for k in range(4):
+        out.append(f'<circle class="{"" if k == 0 else "tf-glow"}" cx="{x0 + 8 + k * 28}" cy="140" r="{5 if k == 0 else 4}" fill="{GOLD if k == 0 else INK}" fill-opacity="{1 if k == 0 else .45}"/>')
+    out.append(f'<line x1="{x0}" y1="158" x2="{x0 + 100}" y2="158" stroke="{L2}"/>')
+    return _svg("".join(out), "Key and BPM finder")
+
+
+def royalties(lang):
+    rows = [("Amazon Music", 8.8), ("Tidal", 6.8), ("Apple Music", 6.2), ("YouTube Music", 4.8), ("Deezer", 4.8), ("Spotify", 3.0)]
+    x0, bar0, y0, step, scale = 30, 132, 34, 22, 15.5
+    out = []
+    for i, (n, v) in enumerate(rows):
+        y = y0 + i * step
+        top = i == 0
+        out.append(f'<text x="{x0}" y="{y + 4}" font-size="10.5" fill="{INK if n == "Spotify" else T2}">{n}</text>')
+        out.append(f'<rect class="{"" if n == "Spotify" else "tf-glow"}" x="{bar0}" y="{y - 4.5}" width="{v * scale:.1f}" height="9" rx="4.5" fill="{GOLD if n == "Spotify" else INK}" fill-opacity="{1 if n == "Spotify" else .5}"/>')
+        out.append(f'<text x="{bar0 + v * scale + 8:.1f}" y="{y + 3.5}" font-size="9.5" fill="{GOLD if n == "Spotify" else T3}">${_n(v, lang, 2)}</text>')
+    out.append(f'<text x="{x0}" y="184" font-size="9" letter-spacing="1.4" fill="{T3}">{"PER 1.000 STREAM" if lang == "it" else "PER 1,000 STREAMS"}</text>')
+    return _svg("".join(out), "Streaming royalties calculator")
+
+
+def filesize(lang):
+    rows = [("WAV 32f/48", 69.1), ("WAV 24/48", 51.8), ("WAV 16/44.1", 31.8), ("FLAC 24/48", 31.0), ("MP3 320", 7.2), ("AAC 256", 5.8)]
+    x0, bar0, y0, step, scale = 30, 126, 32, 23, 2.3
+    out = []
+    for i, (n, mb) in enumerate(rows):
+        y = y0 + i * step
+        hi = n == "WAV 24/48"
+        label = n.replace("44.1", "44,1") if lang == "it" else n
+        out.append(f'<text x="{x0}" y="{y + 4}" font-size="10.5" fill="{INK if hi else T2}">{label}</text>')
+        out.append(f'<rect class="{"" if hi else "tf-glow"}" x="{bar0}" y="{y - 4.5}" width="{mb * scale:.1f}" height="9" rx="4.5" fill="{GOLD if hi else INK}" fill-opacity="{1 if hi else .45}"/>')
+        out.append(f'<text x="{bar0 + mb * scale + 8:.1f}" y="{y + 3.5}" font-size="9.5" fill="{GOLD if hi else T3}">{_n(mb, lang)} MB</text>')
+    out.append(f'<text x="{x0}" y="184" font-size="9" letter-spacing="1.4" fill="{T3}">{"STEREO · 3:00" }</text>')
+    return _svg("".join(out), "Audio file size calculator")
+
+
+FACES = dict(meter=meter, stereo=stereo, ab=ab, delay=delay, tuning=tuning, streaming=streaming, camelot=camelot, keybpm=keybpm, royalties=royalties, filesize=filesize)
 
 
 def face(tool_id, lang):
