@@ -203,12 +203,9 @@ var DSP = (function(){
         var start = Math.max(0, ((L - span)/2)|0);
         var F = Math.max(1, Math.floor(span/N));
         SPEC = new Float64Array(N/2);
-        var re = new Float64Array(N), im = new Float64Array(N);
-        var pc = new Int8Array(N/2);
-        for(var b2 = 0; b2 < N/2; b2++){
-          var fr = b2*SR/N;
-          pc[b2] = (fr >= 70 && fr <= 2200) ? ((Math.round(12*Math.log2(fr/440)) + 69) % 12 + 12) % 12 : -1;
-        }
+        var re = new Float64Array(N), im = new Float64Array(N), MG = new Float64Array(N/2);
+        var lo = Math.ceil(55*N/SR), hi = Math.floor(3500*N/SR);
+        var fc = new Float64Array(12), fb = new Float64Array(12);
         var fi = 0;
         function frame(){
           var lim = Math.min(fi + 6, F);
@@ -219,10 +216,34 @@ var DSP = (function(){
               im[s] = 0;
             }
             fft.run(re, im);
+            var mx = 0;
             for(var b3 = 1; b3 < N/2; b3++){
               var mg = Math.sqrt(re[b3]*re[b3] + im[b3]*im[b3]);
-              SPEC[b3] += mg;
-              if(pc[b3] >= 0) CHROMA[pc[b3]] += Math.log(1 + mg);
+              MG[b3] = mg; SPEC[b3] += mg;
+              if(b3 >= lo && b3 <= hi && mg > mx) mx = mg;
+            }
+            if(mx <= 0) continue;
+            var thr = mx*0.01;
+            for(var k = 0; k < 12; k++){ fc[k] = 0; fb[k] = 0; }
+            for(var b4 = lo + 1; b4 < hi; b4++){
+              var m0 = MG[b4];
+              if(m0 < thr || m0 < MG[b4 - 1] || m0 <= MG[b4 + 1]) continue;
+              var la = Math.log(MG[b4 - 1] + 1e-12), lb = Math.log(m0), lc = Math.log(MG[b4 + 1] + 1e-12);
+              var dn = la - 2*lb + lc, p = dn !== 0 ? 0.5*(la - lc)/dn : 0;
+              if(p > 0.5) p = 0.5; if(p < -0.5) p = -0.5;
+              var fr = (b4 + p)*SR/N;
+              var midi = 69 + 12*Math.log2(fr/440), r = Math.round(midi), dev = Math.abs(midi - r);
+              if(dev > 0.4) continue;
+              var wt = Math.sqrt(m0);
+              var pc2 = ((r % 12) + 12) % 12;
+              fc[pc2] += wt;
+              if(fr < 200) fb[pc2] += wt;
+            }
+            var sm = 0, sb = 0;
+            for(var k2 = 0; k2 < 12; k2++){ if(fc[k2] > sm) sm = fc[k2]; if(fb[k2] > sb) sb = fb[k2]; }
+            for(var k3 = 0; k3 < 12; k3++){
+              if(sm > 0) CHROMA[k3] += fc[k3]/sm;
+              if(sb > 0) BASS[k3] += fb[k3]/sb;
             }
           }
           onProg('Detecting key\u2026', 0.7 + 0.24*fi/F);
@@ -230,10 +251,13 @@ var DSP = (function(){
         }
         frame();
       }
+      var BASS = new Float64Array(12);
 
       var NOTES = ['C','C\u266f','D','D\u266f','E','F','F\u266f','G','G\u266f','A','A\u266f','B'];
       var MAJ = [6.35,2.23,3.48,2.33,4.38,4.09,2.52,5.19,2.39,3.66,2.29,2.88];
       var MIN = [6.33,2.68,3.52,5.38,2.60,3.53,2.54,4.75,3.98,2.69,3.34,3.17];
+      var TMAJ = [0.748,0.060,0.488,0.082,0.670,0.460,0.096,0.715,0.104,0.366,0.057,0.400];
+      var TMIN = [0.712,0.084,0.474,0.618,0.049,0.460,0.105,0.747,0.404,0.067,0.133,0.330];
       var CAM_MAJ = {0:'8B',7:'9B',2:'10B',9:'11B',4:'12B',11:'1B',6:'2B',1:'3B',8:'4B',3:'5B',10:'6B',5:'7B'};
       var CAM_MIN = {9:'8A',4:'9A',11:'10A',6:'11A',1:'12A',8:'1A',3:'2A',10:'3A',5:'4A',0:'5A',7:'6A',2:'7A'};
       function pearson(a, b, rot){
@@ -248,10 +272,14 @@ var DSP = (function(){
         return num/Math.sqrt(da*db || 1);
       }
       function keyDone(){
+        /* treble and bass chroma, Temperley's key profiles */
+        var PM = TMAJ, PN = TMIN, bw = 0.25, CH = new Float64Array(12), cs = 0, bs = 0;
+        for(var q = 0; q < 12; q++){ cs += CHROMA[q]; bs += BASS[q]; }
+        for(var q2 = 0; q2 < 12; q2++){ CH[q2] = (cs ? CHROMA[q2]/cs : 0) + bw*(bs ? BASS[q2]/bs : 0); }
         var scores = [];
         for(var r2 = 0; r2 < 12; r2++){
-          scores.push({ root:r2, mode:'major', c:pearson(CHROMA, MAJ, r2) });
-          scores.push({ root:r2, mode:'minor', c:pearson(CHROMA, MIN, r2) });
+          scores.push({ root:r2, mode:'major', c:pearson(CH, PM, r2) });
+          scores.push({ root:r2, mode:'minor', c:pearson(CH, PN, r2) });
         }
         scores.sort(function(a,b4){ return b4.c - a.c; });
         var best = scores[0], margin = best.c - scores[1].c;

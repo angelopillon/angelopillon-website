@@ -1,4 +1,4 @@
-*Ultimo aggiornamento: novembre 2026*
+*Ultimo aggiornamento: dicembre 2026*
 
 Questo sito è gestito da **Angelo Pillon**, fonico di mix e mastering che lavora come libero professionista a Milano. Questa pagina spiega quali dati personali tratta il sito, perché, e quali sono i tuoi diritti secondo il GDPR (Regolamento UE 2016/679).
 
@@ -25,23 +25,23 @@ Il misuratore LUFS, l’analizzatore stereo, il confronto A/B e gli altri strume
 
 ## 4. Statistiche, solo con il tuo consenso
 
-Se fai clic su **Accetta** nell’avviso sui cookie, il sito carica Google Analytics 4 per raccogliere statistiche sull’uso del sito: pagine visitate, tempo di permanenza, tipo di dispositivo e paese o città approssimativi. Mi servono per capire quali pagine e quali strumenti sono utili. Le funzioni pubblicitarie non sono attive e i dati non vengono usati per mostrarti annunci.
+Se lo permetti nel messaggio di consenso (la piattaforma di consenso certificata di Google, la stessa usata per gli annunci, mostrata nello Spazio economico europeo, nel Regno Unito e in Svizzera), il sito carica Google Analytics 4 per raccogliere statistiche sull’uso del sito: pagine visitate, tempo di permanenza, tipo di dispositivo e paese o città approssimativi. Mi servono per capire quali pagine e quali strumenti sono utili. Le funzioni pubblicitarie non sono attive e i dati non vengono usati per mostrarti annunci.
 
-- **Base giuridica:** il tuo consenso (art. 6, par. 1, lett. a GDPR). Puoi revocarlo in qualsiasi momento con il pulsante **Impostazioni cookie** in fondo a ogni pagina.
+- **Base giuridica:** il tuo consenso (art. 6, par. 1, lett. a GDPR). Puoi revocarlo in qualsiasi momento con il pulsante **Impostazioni cookie** in fondo a ogni pagina. Fuori da SEE, Regno Unito e Svizzera non serve una scelta e le statistiche si caricano direttamente, senza identificatori pubblicitari.
 - **Fornitore:** Google Ireland Limited, con possibile trasferimento dei dati a Google LLC negli Stati Uniti sulla base delle garanzie previste dal GDPR, come le clausole contrattuali standard o il Data Privacy Framework UE-USA.
 - **Cookie:** `_ga` e `_ga_<ID>`, con una durata massima di 2 anni.
 
-Se fai clic su **Rifiuta**, o non scegli, Google Analytics non viene caricato e non viene impostato alcun cookie statistico.
+Se non acconsenti, o non scegli, Google Analytics non viene caricato e non viene impostato alcun cookie statistico.
 
 ## 5. Cosa salva il sito sul tuo dispositivo
 
 | Nome | Cos’è | A cosa serve | Durata |
 |---|---|---|---|
-| `ap_consent` | Archiviazione locale | Ricorda se hai accettato o rifiutato le statistiche | Finché non la cambi o cancelli i dati del browser |
+| `FCCDCF`, `FCNEC` | Cookie | Ricordano la tua scelta nel messaggio di consenso di Google (stringa IAB TCF) | Fino a 13 mesi |
 | Cache del service worker | Cache del browser | Conserva una copia dei file del sito perché gli strumenti funzionino offline | Fino al successivo aggiornamento del sito o finché non la cancelli |
 | `_ga`, `_ga_<ID>` | Cookie, solo con consenso | Statistiche di Google Analytics | Fino a 2 anni |
 
-I primi due sono tecnicamente necessari per funzioni che usi e non contengono dati personali. Non vengono mai inviati a terzi.
+I primi due sono tecnicamente necessari: conservano la tua scelta sul consenso e i file che servono agli strumenti offline.
 
 ## 6. Hosting e log del server
 

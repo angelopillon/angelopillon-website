@@ -1,4 +1,4 @@
-*Last updated: November 2026*
+*Last updated: December 2026*
 
 This website is run by **Angelo Pillon**, a mixing and mastering engineer working as a sole trader in Milan, Italy. This page explains what personal data the site processes, why, and what your rights are under the GDPR (EU Regulation 2016/679).
 
@@ -25,23 +25,23 @@ The LUFS meter, the stereo analyzer, the A/B player and the other tools process 
 
 ## 4. Analytics, only with your consent
 
-If you click **Accept** on the cookie notice, the site loads Google Analytics 4 to collect statistics on how it is used: pages visited, time spent, device type and approximate country or city. I use them to understand which pages and tools are useful. Advertising features are not enabled, and the data is not used to show you ads.
+If you allow it in the consent message (Google’s certified consent platform, the same one used for the ads, shown in the European Economic Area, the UK and Switzerland), the site loads Google Analytics 4 to collect statistics on how it is used: pages visited, time spent, device type and approximate country or city. I use them to understand which pages and tools are useful. Advertising features are not enabled, and the data is not used to show you ads.
 
-- **Legal basis:** your consent (Art. 6(1)(a) GDPR). You can withdraw it at any time with the **Cookie settings** button at the bottom of every page.
+- **Legal basis:** your consent (Art. 6(1)(a) GDPR). You can withdraw it at any time with the **Cookie settings** button at the bottom of every page. Outside the EEA, the UK and Switzerland no choice is required and the statistics load directly, without advertising identifiers.
 - **Provider:** Google Ireland Limited, with possible transfer of data to Google LLC in the United States under the safeguards provided by the GDPR, such as standard contractual clauses or the EU-US Data Privacy Framework.
 - **Cookies:** `_ga` and `_ga_<ID>`, which last up to 2 years.
 
-If you click **Decline**, or don’t choose, Google Analytics is not loaded and no analytics cookie is set.
+If you do not consent, or don’t choose, Google Analytics is not loaded and no analytics cookie is set.
 
 ## 5. What the site stores on your device
 
 | Name | What it is | Why | Duration |
 |---|---|---|---|
-| `ap_consent` | Local storage | Remembers whether you accepted or declined statistics | Until you change it or clear your browser data |
+| `FCCDCF`, `FCNEC` | Cookies | Remember your choice in Google’s consent message (IAB TCF string) | Up to 13 months |
 | Service worker cache | Browser cache | Keeps a copy of the site’s files so the tools work offline | Until the next update of the site or until you clear it |
 | `_ga`, `_ga_<ID>` | Cookies, only with consent | Google Analytics statistics | Up to 2 years |
 
-The first two are technically necessary for features you use and contain no personal data. They are never sent to third parties.
+The first two are technically necessary: they store your consent choice and the files the tools need offline.
 
 ## 6. Hosting and server logs
 

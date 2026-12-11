@@ -32,38 +32,52 @@
     $$("details.lang[open]").forEach(function (det) { if (!det.contains(e.target)) det.removeAttribute("open"); });
   });
 
-  /* ---------- consent + analytics (GA4, Consent Mode v2) ---------- */
+  /* ---------- consent + analytics (GA4, Consent Mode v2) ----------
+     One banner only: Google's certified consent message (IAB TCF) asks on every page.
+     GA4 loads only after that choice allows it (TCF purpose 1), or where no choice is required. */
   var GA = root.getAttribute("data-ga");
-  var consentEl = $("#consent");
+  window.dataLayer = window.dataLayer || [];
+  window.gtag = window.gtag || function () { window.dataLayer.push(arguments); };
+  window.gtag("consent", "default", { ad_storage: "denied", ad_user_data: "denied", ad_personalization: "denied", analytics_storage: "denied", wait_for_update: 500 });
   function loadAnalytics() {
     if (!GA || window.__ga4) return;
     window.__ga4 = true;
-    window.dataLayer = window.dataLayer || [];
-    window.gtag = window.gtag || function () { window.dataLayer.push(arguments); };
-    window.gtag("consent", "default", { ad_storage: "denied", ad_user_data: "denied", ad_personalization: "denied", analytics_storage: "denied" });
-    window.gtag("consent", "update", { analytics_storage: "granted" });
     window.gtag("js", new Date());
-    window.gtag("config", GA, { anonymize_ip: true });
+    window.gtag("config", GA, { anonymize_ip: true, allow_google_signals: false, allow_ad_personalization_signals: false });
     var s = d.createElement("script");
     s.src = "https://www.googletagmanager.com/gtag/js?id=" + encodeURIComponent(GA);
     s.async = true;
     d.head.appendChild(s);
   }
-  function showConsent(v) { if (consentEl) consentEl.hidden = !v; }
-  var consent = recall("ap_consent");
-  if (consent === "yes") loadAnalytics();
-  /* on the tool pages with ads, Google's certified consent message asks first: no second banner on top of it */
-  else if (consent === null && consentEl && !root.hasAttribute("data-ads")) setTimeout(function () { showConsent(true); }, 700);
-  $$("[data-consent]").forEach(function (b) {
+  function onTcf(tc, ok) {
+    if (!ok || !tc) return;
+    if (tc.gdprApplies === false) {
+      window.__apGdpr = false;
+      window.gtag("consent", "update", { analytics_storage: "granted" });
+      loadAnalytics();
+      return;
+    }
+    window.__apGdpr = true;
+    if (tc.eventStatus !== "tcloaded" && tc.eventStatus !== "useractioncomplete") return;
+    var p = (tc.purpose && tc.purpose.consents) || {};
+    if (p[1]) { window.gtag("consent", "update", { analytics_storage: "granted" }); loadAnalytics(); }
+    else window.gtag("consent", "update", { analytics_storage: "denied" });
+  }
+  if (GA) {
+    var tries = 0;
+    (function waitTcf() {
+      if (typeof window.__tcfapi === "function") { window.__tcfapi("addEventListener", 2, onTcf); return; }
+      if (++tries < 40) setTimeout(waitTcf, 250);
+    })();
+  }
+  $$("[data-consent-open]").forEach(function (b) {
     b.addEventListener("click", function () {
-      var yes = b.getAttribute("data-consent") === "yes";
-      store("ap_consent", yes ? "yes" : "no");
-      showConsent(false);
-      if (yes) loadAnalytics();
-      else if (window.__ga4) { window.gtag("consent", "update", { ad_storage: "denied", ad_user_data: "denied", ad_personalization: "denied", analytics_storage: "denied" }); }
+      if (window.__apGdpr === false) { toast(b.getAttribute("data-consent-none") || ""); return; }
+      window.googlefc = window.googlefc || {};
+      window.googlefc.callbackQueue = window.googlefc.callbackQueue || [];
+      window.googlefc.callbackQueue.push({ CONSENT_DATA_READY: function () { window.googlefc.showRevocationMessage(); } });
     });
   });
-  $$("[data-consent-open]").forEach(function (b) { b.addEventListener("click", function () { showConsent(true); }); });
 
   /* ---------- table of contents starts folded on small screens ---------- */
   var tocD = $(".toc details");

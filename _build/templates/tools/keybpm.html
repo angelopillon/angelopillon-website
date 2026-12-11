@@ -1,0 +1,22 @@
+<div class="glass panel" id="keybpm">
+  <div class="panel__head" style="margin:0"><span class="state" data-state-text><i></i> {{ L.privacy }}</span></div>
+  <div class="drop" data-drop style="margin-top:10px">
+    <p>{{ L.drop }}</p>
+    <input type="file" accept="audio/*,.wav,.aif,.aiff,.flac,.mp3,.m4a,.ogg" aria-label="{{ L.choose }}">
+    <button class="btn btn--glass" type="button" data-pick>{{ L.choose }}</button>
+  </div>
+  <div class="kb-out" data-out hidden>
+    <dl class="grid-readouts" style="margin-top:28px">
+      <div class="readout"><dt>{{ L.key }}</dt><dd><b data-key style="font-size:1.6rem">—</b></dd></div>
+      <div class="readout"><dt>{{ L.cam }}</dt><dd><b data-cam>—</b></dd></div>
+      <div class="readout"><dt>{{ L.tempo }}</dt><dd><b data-bpm>—</b><small>BPM</small></dd></div>
+      <div class="readout"><dt>{{ L.rel }}</dt><dd><b data-rel style="font-size:1.6rem">—</b></dd></div>
+    </dl>
+    <p class="note" data-conf style="margin-top:14px"></p>
+    <p class="note" data-hd></p>
+    <p class="note" data-note></p>
+    <h2 style="margin-top:24px">{{ L.compat }}</h2>
+    <div class="table-scroll" style="margin-top:12px"><table class="vtable"><tbody data-compat></tbody></table></div>
+    <div class="btn-row" style="margin-top:18px"><a class="btn btn--glass btn--small" data-wheel href="#">{{ L.open_wheel }}</a><a class="btn btn--glass btn--small" data-delay href="#">{{ L.open_delay }}</a><button class="btn btn--glass btn--small" type="button" data-copy>{{ L.copyAll }}</button></div>
+  </div>
+</div>

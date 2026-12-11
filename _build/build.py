@@ -100,18 +100,111 @@ def ad_unit(slot_key, label):
 SKIP_AD_HEADS = {"domande frequenti", "frequently asked questions", "häufige fragen", "faq", "fonti", "sources", "quellen"}
 
 
-def article_body_with_ad(soup, label):
-    """Article HTML with one ad space before the content h2 closest to the middle of the text (never before FAQ or sources)."""
+TOOL_LINKS = {
+    "lufs-explained": ["meter", "streaming"], "lufs-streaming-2026": ["streaming", "meter"], "how-loud-should-your-master-be": ["meter", "streaming"],
+    "true-peak-1-dbtp": ["meter"], "limiter-mastering": ["meter"], "come-rendere-un-mix-piu-forte": ["meter", "ab"], "perche-il-volume-cambia-tra-le-canzoni": ["streaming"],
+    "nugen-vislm-3": ["meter"], "beatport-vs-spotify-mastering": ["streaming"], "errori-premaster": ["meter", "filesize"], "gain-staging-daw": ["meter"],
+    "fase-compatibilita-mono": ["stereo"], "profondita-mix": ["stereo"], "eq-mid-side-mastering": ["stereo"], "low-end-melodic-techno-mixing": ["tuning", "stereo"],
+    "mixare-in-cuffia": ["ab"], "tracce-di-riferimento": ["ab"], "ozone-12-vs-fonico-mastering": ["ab", "meter"], "perche-una-canzone-suona-diversa-in-macchina": ["ab"],
+    "riverbero-delay-spazio-mix": ["delay"], "sidechain-compression-edm": ["delay"], "compressione-voce": ["delay"], "compressione-bus-mix": ["delay"], "mixing-vocals-pop-rnb": ["delay"],
+    "accordare-kick-808": ["tuning", "keybpm"], "frequenze-degli-strumenti-eq": ["tuning"], "camelot-wheel-harmonic-mixing": ["keybpm", "camelot"],
+    "mastering-techno": ["meter", "keybpm"], "mastering-afro-house": ["meter"], "mastering-album-ep": ["meter"], "mastering-analogico": ["meter"], "hybrid-vs-itb-mastering": ["meter"],
+    "apple-digital-masters-explained": ["meter"], "quanto-paga-spotify-per-stream": ["royalties"], "come-pubblicare-la-prima-canzone-su-spotify": ["royalties", "filesize"],
+    "come-mandare-una-demo-a-un-etichetta": ["keybpm"], "formati-consegna-master": ["filesize"], "musica-lossless-spotify-apple-music-tidal": ["filesize"],
+    "esportare-tracce-mix-mastering": ["filesize", "keybpm"], "stem-preparation-guide": ["filesize", "keybpm"], "cuffie-bluetooth-qualita-audio-codec": ["filesize"],
+    "vinile-suona-meglio-dello-streaming": ["streaming"], "mix-e-mastering-online-come-funziona": ["filesize"], "voce-rap-trap-autotune": ["keybpm"],
+    "autotune-advanced": ["keybpm"], "intonare-la-voce-con-melodyne": ["keybpm"],
+}
+TOOL_BOX = {
+    "en": dict(one="Free tool", many="Free tools", open="Open the tool"),
+    "it": dict(one="Strumento gratuito", many="Strumenti gratuiti", open="Apri lo strumento"),
+    "de": dict(one="Kostenloses Tool (auf Englisch)", many="Kostenlose Tools (auf Englisch)", open="Tool öffnen"),
+}
+
+
+AFF = {k: v for k, v in (CFG.get("affiliates") or {}).items() if v.get("id")}
+AFF_NOTE = {
+    "en": "Some links in this article are affiliate links: if you buy through them I may earn a small commission, at no extra cost to you. It never decides what I recommend.",
+    "it": "Alcuni link di questo articolo sono link di affiliazione: se acquisti tramite questi potrei ricevere una piccola commissione, senza costi in più per te. Non decide mai cosa consiglio.",
+    "de": "Einige Links in diesem Artikel sind Affiliate-Links: Wenn du darüber kaufst, erhalte ich eventuell eine kleine Provision, ohne Mehrkosten für dich. Sie entscheidet nie, was ich empfehle.",
+}
+
+
+def affiliate_links(soup, lang):
+    """Adds the affiliate id to links to the configured shops, marks them sponsored and appends the disclosure. Inactive until an id is set in config.json."""
+    if not AFF:
+        return
+    found = False
+    for a in soup.find_all("a", href=True):
+        href = a["href"]
+        m = re.match(r"https?://(?:www\.)?([^/]+)", href)
+        if not m:
+            continue
+        host = m.group(1).lower()
+        dom = next((d for d in AFF if host == d or host.endswith("." + d)), None)
+        if not dom:
+            continue
+        q = AFF[dom]["query"].replace("{id}", quote(AFF[dom]["id"], safe=""))
+        a["href"] = href + ("&" if "?" in href else "?") + q
+        a["rel"] = "sponsored noopener"
+        found = True
+    if found:
+        note = soup.new_tag("p")
+        note["class"] = "disclaimer"
+        note.string = AFF_NOTE.get(lang, AFF_NOTE["en"])
+        soup.append(note)
+
+
+def tool_box(group, lang):
+    """A short box in the article that sends the reader to the free tools that go with it."""
+    ids = TOOL_LINKS.get(group) or []
+    if not ids:
+        return ""
+    tl = "it" if lang == "it" else "en"
+    by_id = {t["id"]: t for t in TL.TOOLS}
+    box = TOOL_BOX.get(lang, TOOL_BOX["en"])
+    arrow = '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>'
+    cards = []
+    for i in ids[:2]:
+        t = by_id.get(i)
+        if not t:
+            continue
+        cards.append(f'<a class="art-tool__card" href="{t["path"][tl]}"><span class="art-tool__face" aria-hidden="true">{TF.face(i, tl)}</span>'
+                     f'<span class="art-tool__body"><span class="art-tool__name">{H.escape(t["name"][tl])}</span><span class="art-tool__text">{H.escape(t["short"][tl])}</span>'
+                     f'<span class="art-tool__go">{H.escape(box["open"])}{arrow}</span></span></a>')
+    if not cards:
+        return ""
+    kicker = box["one"] if len(cards) == 1 else box["many"]
+    return f'<aside class="art-tool" aria-label="{H.escape(kicker)}"><span class="art-tool__kicker">{H.escape(kicker)}</span>{"".join(cards)}</aside>'
+
+
+def article_body_with_ad(soup, label, box=""):
+    """Article HTML with one ad space before the content h2 closest to the middle of the text (never before FAQ or sources),
+    and the tool box before the second content h2 (or the third, when the second already has the ad)."""
     html = str(soup)
     ad = str(ad_unit("slot_after_tool", label))
-    if not ad:
-        return html
     heads = [h for h in soup.find_all("h2") if h.get("id") and h.get_text(" ", strip=True).lower() not in SKIP_AD_HEADS]
-    if len(heads) < 3:
-        return html
-    mark = f'<h2 id="{heads[len(heads) // 2]["id"]}"'
-    i = html.find(mark)
-    return html[:i] + ad + html[i:] if i > 0 else html
+    marks = {}
+    if ad and len(heads) >= 3:
+        marks[len(heads) // 2] = ad
+    if box:
+        idx = 1 if 1 not in marks else 2
+        if len(heads) > idx and idx not in marks:
+            marks[idx] = box
+        else:
+            all_heads = [h for h in soup.find_all("h2") if h.get("id")]
+            tail = [h for h in all_heads if h.get_text(" ", strip=True).lower() in SKIP_AD_HEADS]
+            if tail:
+                marks[("tail", tail[0]["id"])] = box
+            else:
+                html = html + box
+    for k, piece in sorted(marks.items(), key=lambda kv: -1 if isinstance(kv[0], tuple) else kv[0], reverse=True):
+        hid = k[1] if isinstance(k, tuple) else heads[k]["id"]
+        mark = f'<h2 id="{hid}"'
+        i = html.find(mark)
+        if i > 0:
+            html = html[:i] + piece + html[i:]
+    return html
 
 
 def ui_for(lang):
@@ -278,6 +371,7 @@ def load_articles():
                          dek=meta["dek"], date=str(meta["date"]), updated=str(meta["updated"]) if meta.get("updated") else None, cat=meta["category"], minutes=meta.get("minutes") or max(3, round(words / 210)),
                          soup=soup, tutorial=bool(meta.get("tutorial")), howto=meta.get("howto"), order=int(meta.get("order", 0))))
     for a in arts:
+        affiliate_links(a["soup"], a["lang"])
         stack_tables(a["soup"])
         a["toc"] = add_ids(a["soup"])
         a["cat_label"] = S.CATS[a["cat"]][a["lang"]]
@@ -307,7 +401,7 @@ def article_pages(arts):
             lang_note = None
             vers = by_group[a["group"]]
             translations = [dict(code=l, name=S.LANG_NAMES[l], href=vers[l]["path"], current=(l == lang)) for l in ART_LANGS if l in vers]
-            main = tpl.render(translations=translations, tr_label=S.ART_TR_LABEL[lang], a=dict(a, updated_label=S.date_label(a["updated"], lang) if a.get("updated") else None), ui=ui, crumbs=crumbs, toc=a["toc"], body=Markup(article_body_with_ad(a["soup"], ui["ad_label"])), ad_end=ad_unit("slot_end", ui["ad_label"]),
+            main = tpl.render(translations=translations, tr_label=S.ART_TR_LABEL[lang], a=dict(a, updated_label=S.date_label(a["updated"], lang) if a.get("updated") else None), ui=ui, crumbs=crumbs, toc=a["toc"], body=Markup(article_body_with_ad(a["soup"], ui["ad_label"], tool_box(a["group"], lang))), ad_end=ad_unit("slot_end", ui["ad_label"]),
                               related=[dict(href=r["path"], title=r["title"], cat=r["cat"], cat_label=r["cat_label"], minutes=r["minutes"]) for r in related],
                               prev=dict(href=prev["path"], title=prev["title"]) if prev else None, next=dict(href=nxt["path"], title=nxt["title"]) if nxt else None,
                               share_text=quote(a["title"] + " " + SITE + a["path"], safe=""), share_url=quote(SITE + a["path"], safe=""), share_title=quote(a["title"], safe=""),
@@ -436,7 +530,7 @@ def tool_pages():
                 jl.append({"@context": "https://schema.org", "@type": "HowTo", "name": seo["steps_h"] + ": " + t["name"][lang], "inLanguage": lang, "tool": {"@type": "HowToTool", "name": t["h1"][lang]},
                            "step": [{"@type": "HowToStep", "position": i + 1, "name": a, "text": b} for i, (a, b) in enumerate(seo["steps"])]})
             scripts = ["/assets/js/tools/common.js", f"/assets/js/tools/{t['js']}"]
-            if t["id"] in ("meter", "stereo", "ab", "streaming"):
+            if t["id"] in ("meter", "stereo", "ab", "streaming", "keybpm"):
                 scripts.insert(1, "/assets/js/dsp.js")
             add_page(path=t["path"][lang], lang=lang, title=t["title"][lang], description=t["description"][lang], main=main, alt_key="tool-" + t["id"], nav_current="tools", ads=True,
                      scripts=scripts, jsonld=jl, og_image=f"/assets/og/{lang}-tool-{t['id']}.png", og_title=t["h1"][lang],
@@ -904,7 +998,7 @@ def render_all():
         html = base.render(lang=p["lang"], ui=ui, title=p["title"], description=p["description"], canonical=canonical, alternates=alts, og_type=p["og_type"],
                            og_title=p["og_title"], og_image=SITE + p["og_image"], main=Markup(p["main"]), jsonld=[ld(j) for j in p["jsonld"]], body_class=p["body_class"],
                            nav_current=p["nav_current"], lang_links=lang_links(p, groups), progress=p["progress"], v=V, year=TODAY[:4], piva=CFG.get("piva"),
-                           ga=None if PREVIEW else CFG.get("ga4"), sw=not PREVIEW, adsense=ADS.get("client") if ads_on() else None, page_ads=p["ads"] and ads_live(), scripts=scripts, contact_float=float_html(), noindex=p["noindex"])
+                           ga=None if PREVIEW else CFG.get("ga4"), sw=not PREVIEW, gsc=None if PREVIEW else CFG.get("search_console"), adsense=ADS.get("client") if ads_on() else None, page_ads=p["ads"] and ads_live(), scripts=scripts, contact_float=float_html(), noindex=p["noindex"])
         f = file_for(p["path"])
         dest = OUT / f
         dest.parent.mkdir(parents=True, exist_ok=True)

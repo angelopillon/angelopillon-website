@@ -72,3 +72,36 @@ camelot:
     - ["Which keys are compatible with 8A?", "8A is A minor: it mixes with 7A, 9A and its relative 8B. Moving to 10A is an energy boost."]
     - ["What is an energy boost in harmonic mixing?", "A jump of two positions up the wheel: the key stays close but the next track sounds brighter and more driven."]
     - ["Is the Camelot wheel free?", "Yes, free with no sign-up, and it works on a phone too."]
+keybpm:
+  steps:
+    - [Drop your track, "WAV, AIFF, FLAC or MP3: it is decoded and analysed in your browser, nothing is uploaded."]
+    - [Read key and tempo, "The key with its Camelot code and relative key, the BPM with half and double time, and a confidence level."]
+    - [Use the result, "See the keys it mixes with, open them on the Camelot wheel, or get delay times at this tempo."]
+  faq:
+    - ["How do I find the key of a song?", "Drop the file on this page: it compares the balance of the twelve notes in the track with the 24 major and minor keys and shows the closest one, with its Camelot code. Confirm it by playing the root note over the bass line."]
+    - ["How do I find the BPM of a song?", "The same analysis finds the tempo from the rhythm of the onsets. If the result is half or double what you expect, the half and double values are shown under it."]
+    - ["What is the Camelot code?", "A number from 1 to 12 plus A for minor or B for major. Tracks with the same or a neighbouring code mix harmonically: 8A goes with 7A, 9A and 8B."]
+    - ["Is the key and BPM finder free?", "Yes, free and with no sign-up. Your file stays on your computer, so you can use it on unreleased music."]
+    - ["Why does a trap beat show 70 BPM instead of 140?", "Half-time grooves put the snare on beat three, so both readings are correct. Use the one that matches how your DAW session is set."]
+royalties:
+  steps:
+    - [Enter your streams, "Type the streams of a track or a release for each platform, or start from a typical split of 100,000 streams."]
+    - [Set the share, "Add what your distributor or label keeps, from 0% with a flat-fee distributor to what your contract says."]
+    - [Read the estimate, "Gross and net royalties, the average per 1,000 streams and how many streams you need to reach a target."]
+  faq:
+    - ["How much does Spotify pay per 1,000 streams?", "Independent artists received about $3 per 1,000 Spotify streams on average in 2024. The real figure changes with the country of the listeners and how many of them pay for Premium."]
+    - ["Which streaming service pays the most per stream?", "Among the big ones, Amazon Music, Tidal and Apple Music pay more per stream than Spotify and YouTube. Spotify still pays most artists the most in total, because it has the most listeners."]
+    - ["How many streams do I need to make $1,000?", "At Spotify’s average rate, about 333,000 streams before your distributor’s share. With a mix of platforms the number drops: the calculator works it out from your own split."]
+    - ["Does Spotify pay for tracks under 1,000 streams?", "Not recording royalties: since 2024 a track needs at least 1,000 streams in the last 12 months. Publishing royalties for songwriters are still paid."]
+    - ["Are these figures exact?", "No, they are estimates from average rates. The exact amounts are in your distributor’s statements, broken down by country and platform."]
+filesize:
+  steps:
+    - [Choose the format, "WAV or AIFF, FLAC, MP3 or AAC, with sample rate and bit depth or the bitrate."]
+    - [Enter the duration, "Minutes and seconds of the track, the album or the session."]
+    - [Read size and bitrate, "Size in MB, as macOS and Windows show it, bitrate, and the same length in the formats you deliver most."]
+  faq:
+    - ["How big is a 3-minute WAV file?", "At 16-bit and 44.1 kHz stereo about 31.8 MB, at 24-bit and 48 kHz about 51.8 MB, at 32-bit float and 48 kHz about 69.1 MB."]
+    - ["How do I calculate the size of an audio file?", "Multiply sample rate, bit depth and number of channels to get bits per second, divide by 8 for bytes and multiply by the duration in seconds."]
+    - ["What is the bitrate of a WAV file?", "Sample rate × bit depth × channels: 1,411 kbps for CD quality, 2,304 kbps for 24-bit and 48 kHz stereo."]
+    - ["How much smaller is FLAC than WAV?", "Usually 50 to 70% of the WAV size, with no loss of quality. Dense, loud masters compress less than quiet recordings."]
+    - ["Why is my WAV file limited to 4 GB?", "The standard WAV header stores the size in 32 bits. Longer files need RF64 or BWF64, which most DAWs can export."]
