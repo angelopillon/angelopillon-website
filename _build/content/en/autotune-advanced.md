@@ -2,8 +2,8 @@
 slug: autotune-advanced
 group: autotune-advanced
 title: "Antares launches AutoTune Advanced: hard tuning, vibrato intact"
-seo_title: "AutoTune Advanced: what’s new, price and Pro 11 differences"
-description: "AutoTune Advanced is Antares’ new flagship, released in late September 2026: a DVA engine that preserves vibrato, Live mode under 1 ms, $450 perpetual. How it differs from AutoTune Pro 11 and AutoTune 2026."
+seo_title: "Antares AutoTune Advanced: features, price, vs Pro 11"
+description: "Antares’ new flagship, out late September 2026: DVA engine that keeps vibrato, Live mode under 1 ms, $450 perpetual. How AutoTune Advanced compares with Pro 11."
 dek: "The promise is as old as AutoTune: fix the pitch without removing the singer’s personality. This time there is an engine dedicated to vibrato."
 date: 2026-10-01
 category: news

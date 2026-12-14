@@ -2,8 +2,8 @@
 slug: what-does-a-mix-engineer-do
 group: cosa-fa-un-fonico-di-mix
 title: "What does a mix engineer do? The job, explained by one"
-seo_title: "What does a mix engineer do? The job explained"
-description: "What a mix engineer does step by step, how the role differs from recording and mastering engineers, the skills it takes and how to become a mixing engineer."
+seo_title: "What does a mixing engineer do? A mix engineer explains"
+description: "What a mixing engineer does on a song, step by step, how the job differs from recording and mastering and the skills it takes. Explained by a working mix engineer."
 dek: "Mix engineer, mixing engineer, sound engineer: different names for the same craft. I have done it for more than fifteen years. Here is what really happens to your tracks."
 date: 2026-12-06
 category: mixing

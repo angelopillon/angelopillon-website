@@ -2,8 +2,8 @@
 slug: warum-die-lautstaerke-zwischen-songs-schwankt
 group: perche-il-volume-cambia-tra-le-canzoni
 title: "Warum manche Songs auf Spotify lauter klingen als andere"
-seo_title: "Lautstärkeunterschiede auf Spotify: die Normalisierung"
-description: "Spotify, Apple Music und YouTube passen die Lautstärke von Tracks an, damit du nicht vom Stuhl fällst. So funktioniert die Lautheitsnormalisierung und so änderst du sie in den Einstellungen."
+seo_title: "Warum sind manche Songs auf Spotify lauter? Normalisierung"
+description: "Warum klingen manche Songs auf Spotify, Apple Music und YouTube lauter als andere? So funktioniert die Lautheitsnormalisierung und so stellst du sie in der App ein."
 dek: "Es gibt einen Schalter, der entscheidet, wie laut jeder Track spielt. Er heißt Normalisierung und ist fast immer an."
 date: 2026-04-26
 category: music
