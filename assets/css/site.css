@@ -1970,3 +1970,13 @@ figure.fig-plugin--strip img{ aspect-ratio:3/1; object-fit:cover; }
   .ah-platforms__list--logos, .ah-dsp__list.ah-dsp__list--logos{ display:flex; flex-wrap:wrap; justify-content:center; gap:16px 30px; }
   .ah-ig{ padding:30px 22px 28px; }
 }
+
+/* Marks of the services: one-colour, before the name, in the colour of the page */
+.dsp-ic{ flex:none; width:20px; height:20px; margin-right:11px; fill:currentColor; color:#F2F2F4; }
+@media (min-width:701px){ .ah-platforms__list--marks{ display:grid; grid-template-columns:repeat(4, auto); justify-content:center; gap:18px 52px; } }
+.ah-platforms__list--marks li + li::before{ display:none; }
+@media (max-width:760px){
+  .dsp-ic{ width:17px; height:17px; margin-right:9px; }
+  .ah-platforms__list--marks, .ah-dsp__list--marks{ gap:15px 22px; }
+  .ah-platforms__list--marks li, .ah-dsp__list--marks li{ letter-spacing:.15em; }
+}
