@@ -249,24 +249,27 @@ def article_body_with_ad(soup, label, box=""):
 
 
 def ui_for(lang):
+    # a language that exists only for the tools borrows the home, service and production pages of another one
+    site = S.SITE_LANG.get(lang, lang)
     u = dict(S.UI[lang])
     u["home"] = S.HOMES[lang]
     u["nav"] = [dict(key=k, label=l, href=h) for k, l, h in S.NAV[lang]]
-    pd = PD.PRODUCTION[lang]
-    u["nav"].insert(1, dict(key="production", label=pd["nav"], href=pd["path"]))
+    pd = PD.PRODUCTION[site]
+    pd_nav, pd_footer = S.PROD_LABEL.get(lang, (pd["nav"], pd["footer"]))
+    u["nav"].insert(1, dict(key="production", label=pd_nav, href=pd["path"]))
     u["contact_href"] = S.HOMES[lang] + "#contact"
     u["privacy_href"] = S.PRIVACY_HREF[lang]
     u["feed_href"] = S.FEEDS[lang]
-    cl = S.CONTENT_LANG[lang]
-    u["tools_href"] = TL.HUB_PATH[cl]
-    u["meter_href"] = TL.TOOLS[0]["path"][cl]
+    tl = lang if lang in TL.LANGS else S.CONTENT_LANG[lang]
+    u["tools_href"] = TL.HUB_PATH[tl]
+    u["meter_href"] = TL.TOOLS[0]["path"][tl]
     u["ft_cols"] = [dict(title=t, links=[dict(label=l, href=h, ext=h.startswith("http")) for l, h in items]) for t, items in S.FOOTER[lang]]
     # the service column of the footer points at the service pages, in the order of the price list
-    by_index = {SV.SVC_INDEX[k]: SV.PAGES[lang][k]["path"] for k in SV.ORDER}
+    by_index = {SV.SVC_INDEX[k]: SV.PAGES[site][k]["path"] for k in SV.ORDER}
     for i, link in enumerate(u["ft_cols"][0]["links"]):
         link["href"] = by_index.get(i, link["href"])
-    u["ft_cols"][0]["links"].append(dict(label=pd["footer"], href=pd["path"], ext=False))
-    u["svc_links"] = service_links(lang)
+    u["ft_cols"][0]["links"].append(dict(label=pd_footer, href=pd["path"], ext=False))
+    u["svc_links"] = service_links(site)
     return u
 
 
@@ -550,7 +553,8 @@ def tool_guides(tool_id, lang, arts_by_group):
     groups = list(TOOL_GUIDES.get(tool_id, [])) + [g for g, ids in TOOL_LINKS.items() if ids and ids[0] == tool_id] + [g for g, ids in TOOL_LINKS.items() if tool_id in ids]
     out, seen = [], set()
     for g in groups:
-        a = arts_by_group.get(g, {}).get(lang)
+        # languages without articles of their own show the English guides (the heading of the section says so)
+        a = arts_by_group.get(g, {}).get(lang if lang in ART_LANGS else "en")
         if a and g not in seen:
             seen.add(g)
             out.append(dict(href=a["path"], title=a["title"], cat=a["cat"], cat_label=a["cat_label"], minutes=a["minutes"]))
@@ -595,7 +599,7 @@ def tool_pages(arts):
                 scripts.insert(1, "/assets/js/dsp.js")
             add_page(path=t["path"][lang], lang=lang, title=t["title"][lang], description=t["description"][lang], main=main, alt_key="tool-" + t["id"], nav_current="tools", ads=True,
                      scripts=scripts, jsonld=jl, og_image=f"/assets/og/{lang}-tool-{t['id']}.png", og_title=t["h1"][lang],
-                     og_args=dict(title=t["h1"][lang], kicker=ui["tools_label"], readout=t["mini"][lang]))
+                     og_args=dict(title=t["h1"][lang], kicker=ui["tools_label"], readout=t["mini"][lang], lang=lang, fallback=(t["h1"]["en"], "Tools")))
         h = TL.HUB[lang]
         hub_path = TL.HUB_PATH[lang]
         body = tool_section(lang, "hub")
@@ -605,7 +609,7 @@ def tool_pages(arts):
                "mainEntity": {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": SITE + t["path"][lang], "name": t["name"][lang]} for i, t in enumerate(TL.TOOLS)]}},
               crumbs_ld([(ui["home_label"], S.HOMES[lang]), (ui["tools_label"], hub_path)])]
         add_page(path=hub_path, lang=lang, title=h["title"], description=h["description"], main=main, alt_key="hub-tools", nav_current="tools", jsonld=jl,
-                 og_image=f"/assets/og/{lang}-tools.png", og_args=dict(title=h["h1"], kicker=ui["tools_label"], readout="−14.0 LUFS  −0.3 dBTP"))
+                 og_image=f"/assets/og/{lang}-tools.png", og_args=dict(title=h["h1"], kicker=ui["tools_label"], readout="−14.0 LUFS  −0.3 dBTP", lang=lang, fallback=(TL.HUB["en"]["h1"], "Tools")))
 
 
 # ---------------------------------------------------------------- home
@@ -840,8 +844,8 @@ def home_pages(arts):
         s["sv_more"] = SV.UI[lang]["details"]
         adm = next((a for a in pool if "apple-digital-masters" in a["path"]), None)
         main = env.get_template("home.html").render(platforms=PLATFORMS, adm_href=adm["path"] if adm else None, asset_v=V,
-                                                     s=s, c=S.COSMOS[lang], lang=lang, reviews=S.REVIEWS, tools=tool_list(cl), posts=posts, channels=channels_html(lang),
-                                                     meter_href=TL.TOOLS[0]["path"][cl], tools_href=ui["tools_href"], privacy_href=ui["privacy_href"], form_action=(S.HOMES[lang] if S.HOMES[lang] != "/" else "/about.html"),
+                                                     s=s, c=S.COSMOS[lang], lang=lang, reviews=S.REVIEWS, tools=tool_list(lang if lang in TL.LANGS else cl), posts=posts, channels=channels_html(lang),
+                                                     meter_href=ui["meter_href"], tools_href=ui["tools_href"], privacy_href=ui["privacy_href"], form_action=(S.HOMES[lang] if S.HOMES[lang] != "/" else "/about.html"),
                                                      codes=S.CLIENT_CODES, reviews_live=reviews_live(), playlist=S.SPOTIFY_PLAYLIST, proof=proof, ab=ab, abt=AB_TEXT[lang], v=HOME_V3[lang], country_rows=country_rows(lang), about=AB.ABOUT[lang],
                                                      prod=pd)
         org = {"@context": "https://schema.org", "@type": "ProfessionalService", "@id": SITE + "/#service", "name": "Angelo Pillon, mixing and mastering",
@@ -1001,7 +1005,9 @@ def reviews_pages():
 def lang_links(page, groups):
     out = []
     g = groups.get(page["alt_key"]) if page["alt_key"] else None
-    for code in S.LANGS:
+    # the languages that exist only for some pages are listed only where the page exists in them
+    codes = list(S.LANGS) + [c for c in S.SITE_LANG if c == page["lang"] or any(p["lang"] == c for p in g or [])]
+    for code in codes:
         href = None
         if g:
             for p in g:
@@ -1276,6 +1282,12 @@ def write_netlify():
   to = "/de/tools/"
   status = 301
 """
+    for l in TL.EXTRA_LANGS:
+        hub = TL.HUB_PATH[l]
+        toml += f'\n[[redirects]]\n  from = "{hub.rstrip("/")}"\n  to = "{hub}"\n  status = 301\n'
+    # Portuguese, Chinese and Japanese exist only for the tools: the bare language address opens their tools page
+    for l in S.SITE_LANG:
+        toml += f'\n[[redirects]]\n  from = "/{l}"\n  to = "{TL.HUB_PATH[l]}"\n  status = 302\n'
     (OUT / "netlify.toml").write_text(toml)
 
 

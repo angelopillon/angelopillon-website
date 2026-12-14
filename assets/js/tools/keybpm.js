@@ -5,7 +5,7 @@
   if (!root || !A) return;
   var $ = function (s) { return root.querySelector(s); };
   var state = $("[data-state-text]"), out = $("[data-out]");
-  var LANG = (d.documentElement.lang || "en").slice(0, 2), COMMA = LANG === "it" || LANG === "de";
+  var LANG = (d.documentElement.lang || "en").slice(0, 2), COMMA = /^(it|de|es|pt)$/.test(LANG);
   var R = null, NAME = "";
   function say(s, err) { if (state) { state.lastChild.textContent = " " + s; state.classList.toggle("is-err", !!err); } }
   function num(v, dg) { var s = v.toFixed(dg == null ? 1 : dg); return COMMA ? s.replace(".", ",") : s; }

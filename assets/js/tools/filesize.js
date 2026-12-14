@@ -5,7 +5,7 @@
   if (!root || !A) return;
   var $ = function (s) { return root.querySelector(s); };
   var LANG = (d.documentElement.lang || "en").slice(0, 2);
-  var LOC = LANG === "it" ? "it-IT" : LANG === "de" ? "de-DE" : "en-US";
+  var LOC = ({ it: "it-IT", de: "de-DE", es: "es-ES", pt: "pt-BR", zh: "zh-CN", ja: "ja-JP" })[LANG] || "en-US";
   function nf(v, dg) { return new Intl.NumberFormat(LOC, { maximumFractionDigits: dg, minimumFractionDigits: dg }).format(v); }
   function size(bytes) {
     if (bytes >= 1e9) return nf(bytes / 1e9, 2) + " GB";

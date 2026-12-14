@@ -6,7 +6,7 @@
   if (!root || !A) return;
   var $ = function (s) { return root.querySelector(s); };
   var $$ = function (s) { return Array.prototype.slice.call(root.querySelectorAll(s)); };
-  var LANG = (d.documentElement.lang || "en").slice(0, 2), LOC = LANG === "it" ? "it-IT" : LANG === "de" ? "de-DE" : "en-US";
+  var LANG = (d.documentElement.lang || "en").slice(0, 2), LOC = ({ it: "it-IT", de: "de-DE", es: "es-ES", pt: "pt-BR", zh: "zh-CN", ja: "ja-JP" })[LANG] || "en-US";
   function nf(v, dg) { return new Intl.NumberFormat(LOC, { maximumFractionDigits: dg, useGrouping: false }).format(v); }
   function hz(f) { return f >= 1000 ? nf(f / 1000, f >= 10000 ? 1 : 2) + " kHz" : nf(f, f >= 100 ? 0 : 1) + " Hz"; }
   var ctx = null, master = null, cur = null, raf = 0;
