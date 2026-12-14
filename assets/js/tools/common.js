@@ -119,9 +119,9 @@
     noiseCache.push({ ctx: ctx, kind: kind, out: out });
     return out;
   }
-  /* "A minor", "La minore", "A-Moll": German joins the note and the mode with a hyphen */
+  /* "A minor", "La minore", "A-Moll", "A小调", "Aマイナー": German joins the note and the mode with a hyphen, Chinese and Japanese with nothing */
   var PAGE_LANG = (d.documentElement.lang || "en").slice(0, 2);
-  function keyLabel(note, word) { return note + (PAGE_LANG === "de" ? "-" : " ") + word; }
+  function keyLabel(note, word) { return note + (PAGE_LANG === "de" ? "-" : PAGE_LANG === "zh" || PAGE_LANG === "ja" ? "" : " ") + word; }
   var KEYS = ["C", "C#", "D", "D#", "E", "F", "F#", "G", "G#", "A", "A#", "B"];
   var FLAT = { "C#": "D♭", "D#": "E♭", "F#": "G♭", "G#": "A♭", "A#": "B♭" };
   var CAM_MAJ = { 0: "8B", 7: "9B", 2: "10B", 9: "11B", 4: "12B", 11: "1B", 6: "2B", 1: "3B", 8: "4B", 3: "5B", 10: "6B", 5: "7B" };

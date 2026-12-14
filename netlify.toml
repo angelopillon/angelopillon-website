@@ -94,3 +94,38 @@
   from = "/de/tools"
   to = "/de/tools/"
   status = 301
+
+[[redirects]]
+  from = "/es/herramientas"
+  to = "/es/herramientas/"
+  status = 301
+
+[[redirects]]
+  from = "/pt/ferramentas"
+  to = "/pt/ferramentas/"
+  status = 301
+
+[[redirects]]
+  from = "/zh/tools"
+  to = "/zh/tools/"
+  status = 301
+
+[[redirects]]
+  from = "/ja/tools"
+  to = "/ja/tools/"
+  status = 301
+
+[[redirects]]
+  from = "/pt"
+  to = "/pt/ferramentas/"
+  status = 302
+
+[[redirects]]
+  from = "/zh"
+  to = "/zh/tools/"
+  status = 302
+
+[[redirects]]
+  from = "/ja"
+  to = "/ja/tools/"
+  status = 302

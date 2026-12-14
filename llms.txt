@@ -93,6 +93,66 @@ Angelo Pillon is an Italian sound engineer (in Italian: ingegnere del suono e fo
 - [Online-Metronom mit Tap Tempo](https://angelopillon.com/de/tools/metronom-online): Ein stabiler Klick von 30 bis 300 BPM, mit Tap Tempo, Akzenten und Unterteilungen.
 - [Dezibel-Rechner für Audio](https://angelopillon.com/de/tools/dezibel-rechner): Dezibel und Faktoren, Pegel addieren, dBu, dBV und Volt sowie Pegel über Entfernung.
 - [Frequenztabelle der Noten, Hz in Note umrechnen](https://angelopillon.com/de/tools/noten-frequenz-tabelle): Die Frequenz jeder Note von C0 bis B8, mit einem Umrechner von Hz in Note.
+- [Medidor LUFS online](https://angelopillon.com/es/herramientas/medidor-lufs): Sonoridad integrada, short-term y momentary, true peak, rango, tonalidad y tempo.
+- [Detector de tonalidad y BPM](https://angelopillon.com/es/herramientas/tonalidad-bpm): La tonalidad, el código Camelot y el tempo de cualquier tema, a partir del archivo.
+- [Analizador estéreo y de fase](https://angelopillon.com/es/herramientas/analizador-fase-estereo): Correlación, equilibrio entre mid y side y compatibilidad mono, en conjunto y por bandas.
+- [Reproductor A/B de referencia](https://angelopillon.com/es/herramientas/reproductor-ab-referencia): Tu tema frente a una referencia, a igual sonoridad y sin cortes al cambiar.
+- [Calculadora de tiempos de delay y reverb](https://angelopillon.com/es/herramientas/calculadora-delay-reverb): Marca el tempo y obtén tiempos de delay, pre-delay y decay en milisegundos.
+- [Calculadora de sonoridad en streaming](https://angelopillon.com/es/herramientas/calculadora-sonoridad-streaming): Cuánto baja tu máster cada plataforma y qué pasa con los picos.
+- [Rueda de Camelot interactiva](https://angelopillon.com/es/herramientas/rueda-camelot): Tonalidades compatibles para la mezcla armónica, desde cualquier tonalidad o código Camelot.
+- [Calculadora de royalties de streaming](https://angelopillon.com/es/herramientas/calculadora-royalties-streaming): Lo que generan tus streams en cada plataforma y cuántos necesitas para una cifra.
+- [Tabla para afinar kick y 808](https://angelopillon.com/es/herramientas/afinar-kick-808): De notas a frecuencias, y las fundamentales graves que encajan con tu tonalidad.
+- [Calculadora de tamaño y bitrate de archivos de audio](https://angelopillon.com/es/herramientas/calculadora-tamano-audio): Tamaño y bitrate de archivos WAV, FLAC, MP3 y AAC, según formato y duración.
+- [Generador de tonos online](https://angelopillon.com/es/herramientas/generador-de-tonos): Senoidal, barridos y ruido rosa de 20 Hz a 20 kHz, a un nivel fijo y por canal.
+- [Prueba de altavoces y auriculares](https://angelopillon.com/es/herramientas/prueba-altavoces-auriculares): Izquierda y derecha, polaridad, límites de graves y agudos y un barrido completo, para altavoces y auriculares.
+- [Metrónomo online con tap tempo](https://angelopillon.com/es/herramientas/metronomo-online): Un clic estable de 30 a 300 BPM, con tap tempo, acentos y subdivisiones.
+- [Calculadora de decibelios para audio](https://angelopillon.com/es/herramientas/calculadora-decibelios): De decibelios a relaciones, suma de niveles, dBu, dBV y voltios, y nivel con la distancia.
+- [Tabla de frecuencias de las notas y conversor de Hz a nota](https://angelopillon.com/es/herramientas/tabla-frecuencias-notas): La frecuencia de cada nota de Do0 a Si8, con un conversor de Hz a nota.
+- [Medidor de LUFS online](https://angelopillon.com/pt/ferramentas/medidor-lufs): Loudness integrado, short-term e momentary, true peak, range, tom e andamento.
+- [Detector de tom e BPM](https://angelopillon.com/pt/ferramentas/descobrir-tom-bpm): O tom, o código Camelot e o andamento de qualquer faixa, a partir do arquivo.
+- [Analisador de estéreo e fase](https://angelopillon.com/pt/ferramentas/analisador-fase-estereo): Correlação, equilíbrio entre mid e side e compatibilidade mono, no total e por banda.
+- [Player A/B de referência](https://angelopillon.com/pt/ferramentas/player-ab-referencia): Sua faixa contra uma referência, no mesmo loudness, com troca sem intervalo.
+- [Calculadora de tempos de delay e reverb](https://angelopillon.com/pt/ferramentas/calculadora-delay-reverb): Marque o andamento e veja tempos de delay, pre-delay e decay em milissegundos.
+- [Calculadora de loudness no streaming](https://angelopillon.com/pt/ferramentas/calculadora-loudness-streaming): Quanto cada plataforma abaixa a sua master e o que acontece com os picos.
+- [Roda de Camelot interativa](https://angelopillon.com/pt/ferramentas/roda-camelot): Tons compatíveis para a mixagem harmônica, a partir de qualquer tom ou código Camelot.
+- [Calculadora de royalties de streaming](https://angelopillon.com/pt/ferramentas/calculadora-royalties-streaming): Quanto os seus streams rendem em cada plataforma e quantos você precisa para uma meta.
+- [Tabela para afinar kick e 808](https://angelopillon.com/pt/ferramentas/afinar-kick-808): De notas para frequências, e as fundamentais graves que combinam com o seu tom.
+- [Calculadora de tamanho e bitrate de arquivos de áudio](https://angelopillon.com/pt/ferramentas/calculadora-tamanho-audio): Tamanho e bitrate de arquivos WAV, FLAC, MP3 e AAC, a partir do formato e da duração.
+- [Gerador de tons online](https://angelopillon.com/pt/ferramentas/gerador-de-tons): Senoidal, sweeps e ruído rosa de 20 Hz a 20 kHz, em um nível fixo e por canal.
+- [Teste de caixas de som e fones de ouvido](https://angelopillon.com/pt/ferramentas/teste-caixas-fones): Esquerda e direita, polaridade, limites de graves e agudos e um sweep completo, para caixas de som e fones.
+- [Metrônomo online com tap tempo](https://angelopillon.com/pt/ferramentas/metronomo-online): Um clique firme de 30 a 300 BPM, com tap tempo, acentos e subdivisões.
+- [Calculadora de decibéis para áudio](https://angelopillon.com/pt/ferramentas/calculadora-decibeis): De decibéis para razões, soma de níveis, dBu, dBV e volts, e nível com a distância.
+- [Tabela de frequências das notas e conversor de Hz para nota](https://angelopillon.com/pt/ferramentas/tabela-frequencias-notas): A frequência de cada nota de Dó0 a Si8, com um conversor de Hz para nota.
+- [在线 LUFS 响度表](https://angelopillon.com/zh/tools/lufs-meter): 综合、短期和瞬时响度，真峰值、响度范围、调性和速度。
+- [歌曲调性与 BPM 检测](https://angelopillon.com/zh/tools/key-bpm-finder): 直接从文件得到任何曲目的调性、Camelot 编号和速度。
+- [立体声与相位分析器](https://angelopillon.com/zh/tools/stereo-phase-analyzer): 相关性、Mid 与 Side 的比例和单声道兼容性，整体和分频段都有。
+- [A/B 参考对比播放器](https://angelopillon.com/zh/tools/ab-reference-player): 你的作品对比参考曲目，响度匹配，切换不中断。
+- [延迟与混响时间计算器](https://angelopillon.com/zh/tools/delay-reverb-calculator): 敲出速度，得到毫秒为单位的延迟时间、预延迟和衰减时间。
+- [流媒体响度计算器](https://angelopillon.com/zh/tools/streaming-loudness-calculator): 每个平台会把你的母带调低多少，峰值又会怎样。
+- [交互式 Camelot 调性轮盘](https://angelopillon.com/zh/tools/camelot-wheel): 从任意调性或 Camelot 编号出发，找出适合和声混音的兼容调性。
+- [流媒体版税计算器](https://angelopillon.com/zh/tools/streaming-royalties-calculator): 你的播放量在各平台能赚多少，达到目标需要多少次播放。
+- [底鼓与 808 调音表](https://angelopillon.com/zh/tools/kick-808-tuning): 音名对应的频率，以及适合你调性的低频基音。
+- [音频文件大小与比特率计算器](https://angelopillon.com/zh/tools/audio-file-size-calculator): 根据格式和时长计算 WAV、FLAC、MP3 和 AAC 文件的大小与比特率。
+- [在线音频信号发生器](https://angelopillon.com/zh/tools/tone-generator): 20 Hz 到 20 kHz 的正弦波、扫频和粉红噪声，电平可设，声道可选。
+- [音箱与耳机测试](https://angelopillon.com/zh/tools/speaker-headphone-test): 左右声道、极性、低频和高频极限以及完整扫频，音箱和耳机都适用。
+- [带 Tap Tempo 的在线节拍器](https://angelopillon.com/zh/tools/online-metronome): 30 到 300 BPM 的稳定节拍，带 Tap Tempo、重音和细分。
+- [音频分贝计算器](https://angelopillon.com/zh/tools/db-calculator): 分贝与比值换算、电平相加、dBu、dBV 与伏特，以及电平随距离的变化。
+- [音符频率表与 Hz 转音名换算器](https://angelopillon.com/zh/tools/note-frequency-chart): 从 C0 到 B8 每个音的频率，附 Hz 转音名换算器。
+- [オンライン LUFS メーター](https://angelopillon.com/ja/tools/lufs-meter): インテグレーテッド、ショートターム、モーメンタリーのラウドネス、トゥルーピーク、レンジ、キー、テンポ。
+- [曲のキーと BPM を調べる](https://angelopillon.com/ja/tools/key-bpm-finder): どんな曲でも、ファイルからキー、キャメロットコード、テンポを検出。
+- [ステレオ・位相アナライザー](https://angelopillon.com/ja/tools/stereo-phase-analyzer): 相関、Mid と Side のバランス、モノラル互換性を、全体と帯域ごとに。
+- [A/B リファレンスプレーヤー](https://angelopillon.com/ja/tools/ab-reference-player): 自分の曲とリファレンスを、ラウドネスを揃えて途切れずに切り替え。
+- [ディレイ・リバーブタイム計算機](https://angelopillon.com/ja/tools/delay-reverb-calculator): テンポをタップして、ディレイタイム、プリディレイ、ディケイをミリ秒で。
+- [配信ラウドネス計算機](https://angelopillon.com/ja/tools/streaming-loudness-calculator): 各サービスがマスターをどれだけ下げるか、ピークがどうなるか。
+- [インタラクティブなキャメロットホイール](https://angelopillon.com/ja/tools/camelot-wheel): どのキーやキャメロットコードからでも、ハーモニックミキシングで相性の良いキーを表示。
+- [ストリーミング収益計算機](https://angelopillon.com/ja/tools/streaming-royalties-calculator): 再生回数が各サービスでいくらになるか、目標に必要な回数はどれくらいか。
+- [キックと 808 のチューニング表](https://angelopillon.com/ja/tools/kick-808-tuning): 音名から周波数へ。キーに合う低域の基音が分かります。
+- [オーディオファイルのサイズとビットレートの計算機](https://angelopillon.com/ja/tools/audio-file-size-calculator): フォーマットと長さから、WAV、FLAC、MP3、AAC ファイルのサイズとビットレートを計算。
+- [オンライン トーンジェネレーター](https://angelopillon.com/ja/tools/tone-generator): 20 Hz〜20 kHz のサイン波、スイープ、ピンクノイズを、レベルとチャンネルを指定して。
+- [スピーカー・ヘッドホンテスト](https://angelopillon.com/ja/tools/speaker-headphone-test): 左右、極性、低音と高音の限界、フルスイープ。スピーカーにもヘッドホンにも。
+- [タップテンポ付きオンラインメトロノーム](https://angelopillon.com/ja/tools/online-metronome): 30〜300 BPM の安定したクリック。タップテンポ、アクセント、分割付き。
+- [オーディオのための dB 計算機](https://angelopillon.com/ja/tools/db-calculator): デシベルと比率、レベルの加算、dBu・dBV・ボルト、距離とレベル。
+- [音名と周波数の対応表、Hz から音名への変換](https://angelopillon.com/ja/tools/note-frequency-chart): C0 から B8 までのすべての音の周波数と、Hz から音名への変換。
 
 ## Articles and guides (English)
 

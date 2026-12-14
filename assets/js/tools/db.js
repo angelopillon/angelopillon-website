@@ -5,7 +5,7 @@
   if (!root || !A) return;
   var $ = function (s) { return root.querySelector(s); };
   var $$ = function (s) { return Array.prototype.slice.call(root.querySelectorAll(s)); };
-  var LANG = (d.documentElement.lang || "en").slice(0, 2), LOC = LANG === "it" ? "it-IT" : LANG === "de" ? "de-DE" : "en-US";
+  var LANG = (d.documentElement.lang || "en").slice(0, 2), LOC = ({ it: "it-IT", de: "de-DE", es: "es-ES", pt: "pt-BR", zh: "zh-CN", ja: "ja-JP" })[LANG] || "en-US";
   function nf(v, dg) { return new Intl.NumberFormat(LOC, { maximumFractionDigits: dg, minimumFractionDigits: dg, useGrouping: false }).format(v); }
   function nfx(v, dg) { return new Intl.NumberFormat(LOC, { maximumFractionDigits: dg, useGrouping: false }).format(v); }
   function signed(v, dg) { var s = nf(Math.abs(v), dg), z = parseFloat(Math.abs(v).toFixed(dg)) === 0; return (z ? "" : v < 0 ? "−" : "+") + s; }

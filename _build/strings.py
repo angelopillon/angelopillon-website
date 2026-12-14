@@ -2,9 +2,14 @@
 """All interface copy for angelopillon.com, per language."""
 
 LANGS = ["en", "it", "de", "es"]
-LANG_NAMES = {"en": "English", "it": "Italiano", "de": "Deutsch", "es": "Español"}
-LOCALES = {"en": "en_GB", "it": "it_IT", "de": "de_DE", "es": "es_ES"}
-HOMES = {"en": "/", "it": "/it/", "de": "/de/", "es": "/es/"}
+LANG_NAMES = {"en": "English", "it": "Italiano", "de": "Deutsch", "es": "Español", "pt": "Português", "zh": "中文", "ja": "日本語"}
+# Languages that exist only for the free tools. Their menu and footer are translated, and the links to home, services,
+# about and articles lead to the pages of the language named here. They are not in LANGS, which lists the full sites.
+SITE_LANG = {"pt": "en", "zh": "en", "ja": "en"}
+# Menu and footer label of the production page in those languages
+PROD_LABEL = {"pt": ("Produção", "Produção e arranjo"), "zh": ("音乐制作", "音乐制作与编曲"), "ja": ("楽曲制作", "楽曲制作とアレンジ")}
+LOCALES = {"en": "en_GB", "it": "it_IT", "de": "de_DE", "es": "es_ES", "pt": "pt_BR", "zh": "zh_CN", "ja": "ja_JP"}
+HOMES = {"en": "/", "it": "/it/", "de": "/de/", "es": "/es/", "pt": "/", "zh": "/", "ja": "/"}
 MONTHS = {
     "en": ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"],
     "it": ["gennaio", "febbraio", "marzo", "aprile", "maggio", "giugno", "luglio", "agosto", "settembre", "ottobre", "novembre", "dicembre"],
@@ -34,8 +39,8 @@ CATS = {
 }
 
 # Language that each home links to for tools and articles
-CONTENT_LANG = {"en": "en", "it": "it", "de": "de", "es": "en"}
-ARTICLE_LANG = {"en": "en", "it": "it", "de": "de", "es": "en"}
+CONTENT_LANG = {"en": "en", "it": "it", "de": "de", "es": "en", "pt": "en", "zh": "en", "ja": "en"}
+ARTICLE_LANG = {"en": "en", "it": "it", "de": "de", "es": "en", "pt": "en", "zh": "en", "ja": "en"}
 ART_TR_LABEL = {"en": "Read in", "it": "Leggi in", "de": "Lesen auf", "es": "Leer en"}
 
 UI = {
@@ -95,9 +100,54 @@ UI = {
         ft_tag="Ingeniero de mezcla y mastering. Estudio híbrido analógico y digital en Milán, certificado Apple Digital Masters.",
         city="Milán, Italia", legal_label="Legal", privacy="Política de privacidad", cookie_settings="Ajustes de cookies", consent_none="En tu región no hace falta elegir cookies: las estadísticas funcionan sin identificadores publicitarios.", ad_label="Publicidad", cookies_label="Cookies",
         consent_text="Uso cookies para estadísticas anónimas de tráfico, y solo si aceptas. La web y las herramientas funcionan igual. Detalles en la",
-        accept="Aceptar", decline="Rechazar", open="Abrir", all_tools="Todas las herramientas", other_tools="Otras herramientas gratuitas", tool_guides="Guías para esta herramienta",
+        accept="Aceptar", decline="Rechazar", open="Abrir", all_tools="Todas las herramientas", other_tools="Otras herramientas gratuitas", tool_guides="Guías para esta herramienta (en inglés)",
         tool_cta_text="¿Números fuera de objetivo, o no sabes qué significan para tu track? Es el trabajo que hago cada día.",
         tool_cta="Pedir mezcla o mastering", feed_title="Angelo Pillon, diario del estudio",
+    ),
+    "pt": dict(
+        locale="pt_BR", skip="Pular para o conteúdo", nav_label="Principal", lang_label="Idioma", menu="Menu",
+        finish_label="Acabamento do painel", silver="Prata", black="Preto", cta="Iniciar um projeto",
+        crumbs_label="Caminho", home_label="Início", tools_label="Ferramentas", by="Por", min_read="min de leitura", min="min",
+        updated="Atualizado", link_copied="Link copiado", copy_link="Copiar link", share_on="Compartilhar no", share="Compartilhar",
+        toc="Nesta página", about_author="Sobre o autor", keep_reading="Continue lendo", more_articles="Mais artigos",
+        newer="Mais recente", older="Anterior", work_with="Trabalhe com Angelo", try_meter="Experimente o medidor de LUFS gratuito",
+        author_bio="Engenheiro de mixagem e masterização em Milão. Mais de 15 anos de estúdio, uma cadeia híbrida analógica e digital, certificação Apple Digital Masters e nota 4,9/5 em mais de 700 avaliações.",
+        ft_tag="Engenheiro de mixagem e masterização. Estúdio híbrido analógico e digital em Milão, certificado Apple Digital Masters.",
+        city="Milão, Itália", legal_label="Legal", privacy="Política de privacidade", cookie_settings="Configurações de cookies", consent_none="Na sua região não é preciso escolher cookies: as estatísticas funcionam sem identificadores de publicidade.", ad_label="Publicidade", cookies_label="Cookies",
+        consent_text="Uso cookies para estatísticas anônimas de tráfego, e só se você aceitar. O site e as ferramentas funcionam do mesmo jeito. Detalhes na",
+        accept="Aceitar", decline="Recusar", open="Abrir", all_tools="Todas as ferramentas gratuitas", other_tools="Outras ferramentas gratuitas", tool_guides="Guias sobre esta ferramenta (em inglês)",
+        tool_cta_text="Números fora do alvo, ou não sabe o que eles significam para a sua faixa? É o trabalho que eu faço todos os dias.",
+        tool_cta="Pedir mixagem ou masterização", feed_title="Angelo Pillon, diário do estúdio",
+    ),
+    "zh": dict(
+        locale="zh_CN", skip="跳到正文", nav_label="主导航", lang_label="语言", menu="菜单",
+        finish_label="面板外观", silver="银色", black="黑色", cta="开始合作",
+        crumbs_label="当前位置", home_label="首页", tools_label="工具", by="作者", min_read="分钟阅读", min="分钟",
+        updated="更新于", link_copied="链接已复制", copy_link="复制链接", share_on="分享到", share="分享",
+        toc="本页内容", about_author="关于作者", keep_reading="继续阅读", more_articles="更多文章",
+        newer="较新", older="较早", work_with="与 Angelo 合作", try_meter="试试免费的 LUFS 响度表",
+        author_bio="米兰的混音与母带工程师。超过 15 年的录音棚经验，模拟与数字混合的处理链，Apple Digital Masters 认证，700 多条评价平均 4.9/5。",
+        ft_tag="混音与母带工程师。位于米兰的模拟与数字混合录音棚，Apple Digital Masters 认证。",
+        city="意大利米兰", legal_label="法律信息", privacy="隐私政策", cookie_settings="Cookie 设置", consent_none="你所在的地区无需选择 Cookie：统计不使用广告标识符。", ad_label="广告", cookies_label="Cookie",
+        consent_text="我只在你同意后使用 Cookie 做匿名的访问统计。无论是否同意，网站和工具都能正常使用。详情见",
+        accept="接受", decline="拒绝", open="打开", all_tools="全部免费工具", other_tools="其他免费工具", tool_guides="相关指南（英文）",
+        tool_cta_text="数值没有达标，或者不确定它们对你的作品意味着什么？这正是我每天的工作。",
+        tool_cta="预约混音或母带", feed_title="Angelo Pillon 录音棚日志",
+    ),
+    "ja": dict(
+        locale="ja_JP", skip="本文へスキップ", nav_label="メインメニュー", lang_label="言語", menu="メニュー",
+        finish_label="パネルの仕上げ", silver="シルバー", black="ブラック", cta="依頼する",
+        crumbs_label="パンくずリスト", home_label="ホーム", tools_label="ツール", by="著者", min_read="分で読めます", min="分",
+        updated="更新", link_copied="リンクをコピーしました", copy_link="リンクをコピー", share_on="共有：", share="共有",
+        toc="このページの内容", about_author="著者について", keep_reading="続けて読む", more_articles="その他の記事",
+        newer="新しい記事", older="前の記事", work_with="Angelo に依頼する", try_meter="無料の LUFS メーターを試す",
+        author_bio="ミラノ在住のミキシング／マスタリングエンジニア。スタジオ歴 15 年以上、アナログとデジタルのハイブリッドチェーン、Apple Digital Masters 認定、700 件以上のレビューで平均 4.9/5。",
+        ft_tag="ミキシング／マスタリングエンジニア。ミラノのアナログ・デジタル ハイブリッドスタジオ、Apple Digital Masters 認定。",
+        city="イタリア・ミラノ", legal_label="法的情報", privacy="プライバシーポリシー", cookie_settings="Cookie 設定", consent_none="お住まいの地域では Cookie の選択は不要です。アクセス解析は広告 ID を使わずに行われます。", ad_label="広告", cookies_label="Cookie",
+        consent_text="Cookie は匿名のアクセス解析にのみ、同意いただいた場合に限って使用します。サイトとツールは同意がなくても利用できます。詳細：",
+        accept="同意する", decline="拒否する", open="開く", all_tools="無料ツール一覧", other_tools="その他の無料ツール", tool_guides="関連ガイド（英語）",
+        tool_cta_text="数値が目標から外れている、あるいはその数値が自分の曲にとって何を意味するのか分からない。それを解決するのが、私が毎日している仕事です。",
+        tool_cta="ミックス・マスタリングを依頼する", feed_title="Angelo Pillon スタジオジャーナル",
     ),
 }
 
@@ -105,7 +155,10 @@ NAV = {
     "en": [("services", "Services", "/#services"), ("about", "About", "/about"), ("tools", "Tools", "/tools/"), ("articles", "Articles", "/articles"), ("contact", "Contact", "/#contact")],
     "it": [("services", "Servizi", "/it/#services"), ("about", "Chi sono", "/it/chi-sono"), ("tools", "Strumenti", "/it/strumenti/"), ("articles", "Articoli", "/it/articoli/"), ("contact", "Contatti", "/it/#contact")],
     "de": [("services", "Leistungen", "/de/#services"), ("about", "Über mich", "/de/ueber-mich"), ("tools", "Tools", "/de/tools/"), ("articles", "Artikel", "/de/artikel/"), ("contact", "Kontakt", "/de/#contact")],
-    "es": [("services", "Servicios", "/es/#services"), ("about", "Sobre mí", "/es/sobre-mi"), ("tools", "Herramientas", "/tools/"), ("articles", "Artículos", "/articles"), ("contact", "Contacto", "/es/#contact")],
+    "es": [("services", "Servicios", "/es/#services"), ("about", "Sobre mí", "/es/sobre-mi"), ("tools", "Herramientas", "/es/herramientas/"), ("articles", "Artículos", "/articles"), ("contact", "Contacto", "/es/#contact")],
+    "pt": [("services", "Serviços", "/#services"), ("about", "Sobre", "/about"), ("tools", "Ferramentas", "/pt/ferramentas/"), ("articles", "Artigos", "/articles"), ("contact", "Contato", "/#contact")],
+    "zh": [("services", "服务", "/#services"), ("about", "关于", "/about"), ("tools", "工具", "/zh/tools/"), ("articles", "文章", "/articles"), ("contact", "联系", "/#contact")],
+    "ja": [("services", "サービス", "/#services"), ("about", "プロフィール", "/about"), ("tools", "ツール", "/ja/tools/"), ("articles", "記事", "/articles"), ("contact", "お問い合わせ", "/#contact")],
 }
 
 FOOTER = {
@@ -119,12 +172,21 @@ FOOTER = {
            ("Seite", [("Über mich", "/de/ueber-mich"), ("Kostenlose Tools", "/de/tools/"), ("Artikel", "/de/artikel/"), ("Articles in English", "/articles"), ("Articoli in italiano", "/it/articoli/"), ("RSS-Feed", "/de/feed.xml")]),
            ("Anderswo", [("Fiverr", "https://www.fiverr.com/angelopillon"), ("SoundBetter", "https://soundbetter.com/profiles/618271-angelo-pillon")])],
     "es": [("Servicios", [("Mastering", "/es/#services"), ("Mezcla y master", "/es/#services"), ("Stem mastering", "/es/#services"), ("Feedback de mezcla", "/es/#services")]),
-           ("Sitio", [("Sobre mí", "/es/sobre-mi"), ("Herramientas gratuitas", "/tools/"), ("Artículos (inglés)", "/articles"), ("Articoli in italiano", "/it/articoli/")]),
+           ("Sitio", [("Sobre mí", "/es/sobre-mi"), ("Herramientas gratuitas", "/es/herramientas/"), ("Artículos (inglés)", "/articles"), ("Articoli in italiano", "/it/articoli/")]),
            ("En otros sitios", [("Fiverr", "https://www.fiverr.com/angelopillon"), ("SoundBetter", "https://soundbetter.com/profiles/618271-angelo-pillon")])],
+    "pt": [("Serviços", [("Masterização", "/#services"), ("Mixagem e masterização", "/#services"), ("Stem mastering", "/#services"), ("Feedback de mix", "/#services")]),
+           ("Site", [("Sobre", "/about"), ("Ferramentas gratuitas", "/pt/ferramentas/"), ("Artigos (em inglês)", "/articles")]),
+           ("Em outros lugares", [("Fiverr", "https://www.fiverr.com/angelopillon"), ("SoundBetter", "https://soundbetter.com/profiles/618271-angelo-pillon")])],
+    "zh": [("服务", [("母带处理", "/#services"), ("混音与母带", "/#services"), ("分轨母带", "/#services"), ("混音反馈", "/#services")]),
+           ("网站", [("关于", "/about"), ("免费工具", "/zh/tools/"), ("文章（英文）", "/articles")]),
+           ("其他平台", [("Fiverr", "https://www.fiverr.com/angelopillon"), ("SoundBetter", "https://soundbetter.com/profiles/618271-angelo-pillon")])],
+    "ja": [("サービス", [("マスタリング", "/#services"), ("ミックス＆マスタリング", "/#services"), ("ステムマスタリング", "/#services"), ("ミックスフィードバック", "/#services")]),
+           ("サイト", [("プロフィール", "/about"), ("無料ツール", "/ja/tools/"), ("記事（英語）", "/articles")]),
+           ("その他", [("Fiverr", "https://www.fiverr.com/angelopillon"), ("SoundBetter", "https://soundbetter.com/profiles/618271-angelo-pillon")])],
 }
 
-PRIVACY_HREF = {"en": "/privacy-policy", "it": "/it/privacy", "de": "/privacy-policy", "es": "/privacy-policy"}
-FEEDS = {"en": "/feed.xml", "it": "/it/feed.xml", "de": "/de/feed.xml", "es": "/feed.xml"}
+PRIVACY_HREF = {"en": "/privacy-policy", "it": "/it/privacy", "de": "/privacy-policy", "es": "/privacy-policy", "pt": "/privacy-policy", "zh": "/privacy-policy", "ja": "/privacy-policy"}
+FEEDS = {"en": "/feed.xml", "it": "/it/feed.xml", "de": "/de/feed.xml", "es": "/feed.xml", "pt": "/feed.xml", "zh": "/feed.xml", "ja": "/feed.xml"}
 
 REP = {"en": "Repeat client", "it": "Cliente abituale", "de": "Stammkunde", "es": "Cliente habitual"}
 C = lambda en, it, de, es: {"en": en, "it": it, "de": de, "es": es}

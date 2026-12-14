@@ -1,0 +1,162 @@
+# Para cada herramienta: tres pasos de uso y las preguntas que la gente escribe de verdad en Google.
+steps_h: Cómo se usa
+faq_h: Preguntas frecuentes
+meter:
+  steps:
+    - ["Suelta tu archivo", "WAV, AIFF, FLAC o MP3: el medidor lo decodifica en tu navegador y no sube nada."]
+    - ["Lee los números", "LUFS integrados, short-term y momentary, true peak, LRA, tonalidad y tempo, con la curva de sonoridad en el tiempo."]
+    - ["Comprueba las plataformas", "Mira cuánto suben o bajan tu máster Spotify, Apple Music y YouTube, y compáralo con una referencia."]
+  faq:
+    - ["¿Cuántos LUFS debe tener una canción para Spotify?", "Spotify normaliza a −14 LUFS integrados: un máster más fuerte se baja, y uno más bajo se sube solo hasta donde permiten sus picos. La música electrónica y de club suele masterizarse entre −9 y −7 LUFS, sabiendo que el streaming la bajará."]
+    - ["¿Este medidor LUFS es gratis?", "Sí, es gratis, sin registro y sin límite de archivos."]
+    - ["¿Mis archivos se suben a un servidor?", "No. La decodificación y el análisis se hacen en tu ordenador con la Web Audio API, así que la música inédita nunca sale de tu dispositivo."]
+    - ["¿Qué techo de true peak debe usar un máster?", "Con un buen limitador true peak, un techo entre −0,3 y −0,2 dBTP sigue siendo seguro tras la codificación AAC u Ogg. Bajar hasta −1 dBTP regala sonoridad sin un beneficio real."]
+    - ["¿Qué precisión tiene el medidor?", "Sigue la ITU-R BS.1770-4 con ponderación K, puerta y true peak con sobremuestreo ×4: una senoidal estéreo de 997 Hz a −20 dBFS marca −20,0 LUFS, como un medidor de referencia."]
+stereo:
+  steps:
+    - ["Carga tu mezcla o tu máster", "El análisis se hace en tu navegador y no sube nada."]
+    - ["Lee la correlación y las bandas", "Correlación media y mínima, anchura mid/side y compatibilidad mono, en conjunto y en seis bandas del sub al aire."]
+    - ["Escucha en mono", "Cambia entre estéreo, mono y side mientras el vectorscopio muestra dónde se abre o se cancela la imagen."]
+  faq:
+    - ["¿Qué significa una correlación de fase negativa?", "Que los dos canales están en gran parte fuera de fase: sumadas a mono, esas partes pierden nivel o desaparecen. Una correlación que se queda por debajo de cero es un problema que hay que resolver en la mezcla."]
+    - ["¿Cómo compruebo si mi mezcla es compatible con mono?", "Mira cuánta sonoridad pierde el tema al sumarlo a mono y la correlación por bandas: por debajo de 200 Hz los graves deberían ser casi mono, sobre todo para vinilo y sistemas de club."]
+    - ["¿Qué valor de correlación es bueno?", "Entre +0,3 y +0,9 en la mayoría de la música. Cerca de +1 el tema es casi mono; cerca de cero es muy ancho y conviene comprobarlo en mono."]
+    - ["¿El analizador estéreo es gratis?", "Sí, gratis y sin registro. Tu archivo se queda en tu ordenador."]
+ab:
+  steps:
+    - ["Carga tu tema y una referencia", "Dos archivos cualesquiera: tu mezcla o tu máster y un tema comercial del mismo género."]
+    - ["Iguala la sonoridad", "La herramienta mide los dos en LUFS y los lleva al mismo nivel percibido."]
+    - ["Cambia sin cortes", "Pasa de A a B con las teclas A, B o X, a ciegas si quieres, sin que la reproducción se detenga."]
+  faq:
+    - ["¿Por qué comparar a igual sonoridad?", "Porque el tema más fuerte siempre parece mejor: más graves, más detalle, más pegada. Solo a la misma sonoridad se oyen las diferencias reales de balance tonal, dinámica y espacio."]
+    - ["¿Cómo elijo un tema de referencia?", "Un tema de tu género, con un sonido que te guste y un arreglo parecido, de una fuente de buena calidad. Que encaje con el género importa más que lo famoso que sea."]
+    - ["¿Puedo hacer una prueba a ciegas?", "Sí: el modo a ciegas oculta qué tema está sonando y lo revela solo al final."]
+    - ["¿Mis archivos se suben?", "No, todo funciona en el navegador, así que puedes usarlo con música inédita."]
+delay:
+  steps:
+    - ["Escribe los BPM o márcalos", "Introduce el tempo del tema o márcalo con toques; la barra espaciadora también sirve."]
+    - ["Lee los tiempos en milisegundos", "Figuras normales, con puntillo y tresillos, de la redonda a la semifusa."]
+    - ["Copia un valor", "Un clic lo copia: pégalo en tu delay, en el pre-delay de la reverb o en el release del compresor."]
+  faq:
+    - ["¿Cómo se convierten los BPM en milisegundos?", "Una negra dura 60.000 dividido entre los BPM: a 120 BPM son 500 ms. Una corchea es la mitad, una figura con puntillo una vez y media, y un tresillo dos tercios."]
+    - ["¿Qué pre-delay uso en la reverb de una voz?", "Un pre-delay sincronizado con el tempo, a menudo una semifusa (1/64) o una fusa (1/32), separa la voz de la reverb y la mantiene delante sin dejarla seca."]
+    - ["¿Cómo ajusto el release de un compresor al tempo?", "La calculadora da un release ligado a los BPM, para que el compresor respire con el groove en lugar de bombear fuera de tiempo."]
+    - ["¿Sirve para LFO y sidechain?", "Sí: muestra frecuencias de LFO sincronizadas con el tempo, tiempos de ducking por sidechain y de hold de puerta."]
+tuning:
+  steps:
+    - ["Elige la tonalidad del tema", "Tonalidad y modo, mayor o menor, con la referencia La4 si no es 440 Hz."]
+    - ["Encuentra las notas graves", "La tabla muestra tónica, tercera y quinta entre 25 y 130 Hz con su frecuencia exacta."]
+    - ["Afina de oído", "Reproduce el tono de referencia y afina el bombo y el 808 en tu sampler."]
+  faq:
+    - ["¿Cómo se afina un kick o un 808?", "Lleva la fundamental del bombo o del 808 a una nota de la tonalidad, normalmente la tónica o la quinta. Así los graves dejan de batir contra el bajo y el tema queda lleno y afinado."]
+    - ["¿Qué frecuencia tiene Fa1 (F1)?", "Con La4 a 440 Hz, Fa1 son unos 43,7 Hz. La tabla muestra todas las notas entre 25 y 130 Hz."]
+    - ["¿Cómo convierto Hz en una nota?", "Escribe la frecuencia en el conversor: obtienes la nota más cercana y la desviación en cents."]
+    - ["¿Un 808 hay que afinarlo siempre?", "Cuando hace de línea de bajo, sí. Un bombo muy corto y percusivo puede pasar sin ello, pero afinarlo deja los graves más limpios."]
+streaming:
+  steps:
+    - ["Introduce LUFS y true peak", "O mide un archivo directamente en tu navegador."]
+    - ["Lee la ganancia de cada plataforma", "Spotify, Apple Music, YouTube, Tidal, Amazon Music y Deezer, con el nivel al que sonará tu máster."]
+    - ["Comprueba los picos", "Mira dónde quedan los picos tras la normalización y si entra el limitador de Spotify."]
+  faq:
+    - ["¿Cuánto baja Spotify un máster fuerte?", "Spotify lo lleva todo a −14 LUFS: un máster a −8 LUFS suena 6 dB más bajo de como se hizo. En modo Loud la referencia es −11 LUFS con un limitador."]
+    - ["¿Qué sonoridad usa Apple Music?", "Apple Music normaliza a −16 LUFS con Sound Check activado, así que es la que más baja los másteres fuertes."]
+    - ["¿YouTube sube las canciones que suenan bajo?", "No: YouTube, Tidal, Amazon Music y Deezer bajan los temas más fuertes que su referencia, pero no suben los más bajos."]
+    - ["¿Debo masterizar a −14 LUFS?", "No necesariamente. El nivel adecuado depende del género: un máster denso y fuerte solo se baja, y su energía se mantiene. Lo que cuenta es cómo suena, no el número."]
+camelot:
+  steps:
+    - ["Elige una tonalidad o un código", "Haz clic en la rueda o elige tonalidad y modo."]
+    - ["Mira las tonalidades compatibles", "Se iluminan las adyacentes, la relativa, la subida de energía y el cambio de semitono."]
+    - ["Planifica tu sesión", "Usa el tipo de movimiento para construir una secuencia armónica que nunca choque."]
+  faq:
+    - ["¿Qué es la rueda de Camelot?", "Un sistema que da a cada tonalidad un código de 1A a 12B: los números vecinos son compatibles, la A marca las tonalidades menores y la B las mayores. Los DJ la usan para mezclar en tonalidad."]
+    - ["¿Qué tonalidades son compatibles con 8A?", "8A es La menor: mezcla con 7A, 9A y su relativa 8B. Pasar a 10A es una subida de energía."]
+    - ["¿Qué es una subida de energía en la mezcla armónica?", "Un salto de dos posiciones hacia arriba en la rueda: la tonalidad sigue cerca, pero el siguiente tema suena más brillante y con más empuje."]
+    - ["¿La rueda de Camelot es gratis?", "Sí, gratis y sin registro, y también funciona en el móvil."]
+keybpm:
+  steps:
+    - ["Suelta tu tema", "WAV, AIFF, FLAC o MP3: se decodifica y se analiza en tu navegador, no se sube nada."]
+    - ["Lee la tonalidad y el tempo", "La tonalidad con su código Camelot y su relativa, los BPM con la mitad y el doble, y un nivel de confianza."]
+    - ["Usa el resultado", "Mira con qué tonalidades mezcla, ábrelas en la rueda de Camelot o consulta los tiempos de delay a ese tempo."]
+  faq:
+    - ["¿Cómo saber la tonalidad de una canción?", "Suelta el archivo en esta página: compara el equilibrio de las doce notas del tema con las 24 tonalidades mayores y menores y muestra la más parecida, con su código Camelot. Confírmala tocando la tónica sobre la línea de bajo."]
+    - ["¿Cómo saber los BPM de una canción?", "El mismo análisis encuentra el tempo a partir del ritmo de los ataques. Si el resultado es la mitad o el doble de lo que esperas, los valores mitad y doble aparecen debajo."]
+    - ["¿Qué es el código Camelot?", "Un número del 1 al 12 más A para menor o B para mayor. Los temas con el mismo código o con uno vecino mezclan armónicamente: 8A va con 7A, 9A y 8B."]
+    - ["¿El detector de tonalidad y BPM es gratis?", "Sí, gratis y sin registro. Tu archivo se queda en tu ordenador, así que puedes usarlo con música inédita."]
+    - ["¿Por qué un beat de trap marca 70 BPM en vez de 140?", "Los grooves en half-time ponen la caja en el tercer tiempo, así que las dos lecturas son correctas. Usa la que coincida con el ajuste de tu sesión en el DAW."]
+royalties:
+  steps:
+    - ["Introduce tus streams", "Escribe los streams de un tema o de un lanzamiento en cada plataforma, o parte de un reparto típico de 100.000 streams."]
+    - ["Fija la parte", "Añade lo que se queda tu distribuidora o tu sello, del 0% con una distribuidora de tarifa fija a lo que diga tu contrato."]
+    - ["Lee la estimación", "Royalties brutos y netos, la media por 1.000 streams y cuántos streams necesitas para llegar a una cifra."]
+  faq:
+    - ["¿Cuánto paga Spotify por 1.000 reproducciones?", "Los artistas independientes recibieron de media unos 3 $ por 1.000 streams de Spotify en 2024. La cifra real cambia según el país de los oyentes y cuántos pagan Premium."]
+    - ["¿Qué plataforma de streaming paga más por reproducción?", "Entre las grandes, Amazon Music, Tidal y Apple Music pagan más por stream que Spotify y YouTube. Aun así, Spotify es la que más paga en total a la mayoría de los artistas, porque tiene más oyentes."]
+    - ["¿Cuántos streams necesito para ganar 1.000 dólares?", "Con la tarifa media de Spotify, unos 333.000 streams antes de la parte de tu distribuidora. Con una mezcla de plataformas el número baja: la calculadora lo saca de tu propio reparto."]
+    - ["¿Spotify paga por los temas con menos de 1.000 streams?", "Royalties de grabación, no: desde 2024 un tema necesita al menos 1.000 streams en los últimos 12 meses. Los derechos editoriales de los autores se siguen pagando."]
+    - ["¿Estas cifras son exactas?", "No, son estimaciones a partir de tarifas medias. Los importes exactos están en las liquidaciones de tu distribuidora, desglosados por país y plataforma."]
+filesize:
+  steps:
+    - ["Elige el formato", "WAV o AIFF, FLAC, MP3 o AAC, con frecuencia de muestreo y profundidad de bits o con el bitrate."]
+    - ["Introduce la duración", "Minutos y segundos del tema, del álbum o de la sesión."]
+    - ["Lee el tamaño y el bitrate", "El tamaño en MB, como lo muestran macOS y Windows, el bitrate y la misma duración en los formatos que más entregas."]
+  faq:
+    - ["¿Cuánto ocupa un archivo WAV de 3 minutos?", "A 16 bits y 44,1 kHz estéreo unos 31,8 MB, a 24 bits y 48 kHz unos 51,8 MB, y a 32 bits flotante y 48 kHz unos 69,1 MB."]
+    - ["¿Cómo se calcula el tamaño de un archivo de audio?", "Multiplica la frecuencia de muestreo, la profundidad de bits y el número de canales para obtener los bits por segundo, divide entre 8 para pasar a bytes y multiplica por la duración en segundos."]
+    - ["¿Cuál es el bitrate de un archivo WAV?", "Frecuencia de muestreo × profundidad de bits × canales: 1.411 kbps en calidad CD, 2.304 kbps a 24 bits y 48 kHz estéreo."]
+    - ["¿Cuánto más pequeño es un FLAC que un WAV?", "Normalmente entre el 50 y el 70% del tamaño del WAV, sin pérdida de calidad. Los másteres densos y fuertes comprimen menos que las grabaciones suaves."]
+    - ["¿Por qué mi archivo WAV está limitado a 4 GB?", "La cabecera WAV estándar guarda el tamaño en 32 bits. Los archivos más largos necesitan RF64 o BWF64, que la mayoría de los DAW pueden exportar."]
+tone:
+  steps:
+    - ["Elige una forma de onda", "Senoidal, triangular, cuadrada o diente de sierra, o ruido rosa y blanco."]
+    - ["Ajusta la frecuencia y el nivel", "De 20 Hz a 20 kHz, escribiendo, con el deslizador o con los botones de octava, a un nivel en dBFS y por el canal izquierdo, el derecho o ambos."]
+    - ["Reproduce, o inicia un barrido", "Un tono fijo para medir y afinar, o un barrido logarítmico para escuchar tu sala y tus altavoces."]
+  faq:
+    - ["¿Cómo reproduzco un tono de 440 Hz?", "Elige senoidal, toca 440 Hz y pulsa play. 440 Hz es el La4, la afinación de referencia de la mayoría de los instrumentos."]
+    - ["¿Para qué sirve el ruido rosa?", "El ruido rosa tiene la misma energía en cada octava y suena equilibrado. En un estudio se usa para ajustar el nivel de los monitores, normalmente a −20 dBFS, y para comparar altavoces."]
+    - ["¿Qué diferencia hay entre el ruido rosa y el ruido blanco?", "El ruido blanco tiene la misma energía en cada frecuencia y suena brillante y siseante. El ruido rosa cae 3 dB por octava, más cerca de cómo percibimos la sonoridad a lo largo del espectro."]
+    - ["¿Un tono de prueba puede dañar mis altavoces?", "A nivel alto, sí: los tonos muy graves sobrecargan los woofers pequeños y los muy agudos pueden recalentar los tweeters. Empieza bajo y no mantengas mucho rato los tonos fijos."]
+    - ["¿El generador de tonos es gratis?", "Sí, gratis y sin registro. El sonido se genera en tu navegador."]
+speakers:
+  steps:
+    - ["Empieza bajo", "Pon el volumen de la prueba bajo y súbelo solo cuando oigas el primer sonido."]
+    - ["Comprueba canales y polaridad", "Izquierda, derecha y ambos, luego en fase y fuera de fase: así aparecen los cables cruzados y los altavoces conectados al revés."]
+    - ["Escucha graves, agudos y barrido", "Los tonos muestran dónde se acaba tu sistema; el barrido muestra resonancias y todo lo que vibra en la sala."]
+  faq:
+    - ["¿Cómo compruebo que izquierda y derecha están bien conectadas?", "Pulsa Izquierda: el ruido debe salir solo del altavoz izquierdo o del auricular izquierdo. Si sale por la derecha, los cables están cruzados o llevas los auriculares al revés."]
+    - ["¿Cómo sé si un altavoz está fuera de fase?", "Con la señal en fase, el ruido se queda firme en el centro. Si ahí suena difuso y delgado y solo se vuelve sólido con la señal fuera de fase, el positivo y el negativo están cambiados en un altavoz."]
+    - ["¿Hasta dónde deben bajar unos monitores de estudio?", "Los monitores pequeños de campo cercano suelen llegar a 50 o 60 Hz, y los más grandes a unos 40 Hz. Por debajo necesitas un subwoofer, unos buenos auriculares o un analizador para juzgar los graves con seguridad."]
+    - ["¿Por qué no oigo los tonos más agudos?", "Pueden ser los altavoces o tu oído: el límite superior de la audición baja con la edad, y muchos adultos no oyen nada por encima de 15 o 16 kHz. Esta prueba comprueba el sistema; no sustituye a una prueba de audición."]
+    - ["¿La prueba funciona con auriculares y altavoces Bluetooth?", "Sí. Un altavoz Bluetooth con un solo transductor mezcla los dos canales, así que ahí la prueba de izquierda y derecha no mostrará diferencias."]
+metronome:
+  steps:
+    - ["Ajusta el tempo", "De 30 a 300 BPM, escribiendo, con el deslizador o con tap tempo."]
+    - ["Elige compás y subdivisión", "De 1 a 12 tiempos por compás, con acento en el primero, más corcheas, tresillos o semicorcheas."]
+    - ["Pulsa iniciar", "El clic va exacto a la muestra y los puntos muestran el tiempo actual. La barra espaciadora inicia y para."]
+  faq:
+    - ["¿Este metrónomo online es preciso?", "Sí. Cada clic se programa por adelantado sobre el reloj de audio del navegador en lugar de lanzarse con un temporizador, así que la distancia entre clics es exacta a la muestra."]
+    - ["¿Cómo averiguo el tempo de una canción?", "Marca el ritmo de la música en el botón de tap o con la tecla T. Tras unos pocos toques aparece el tempo en BPM."]
+    - ["¿Cómo pongo un compás de 6/8?", "Pon 6 tiempos por compás y cuenta las corcheas. Para sentirlo a dos, usa 2 tiempos con la subdivisión de tresillos."]
+    - ["¿Qué significan Andante, Allegro y Presto?", "Son las indicaciones de tempo en italiano que se usan en las partituras: Andante va más o menos de 76 a 108 BPM, Allegro de 120 a 156 BPM y Presto de 176 a 200 BPM."]
+    - ["¿Por qué no suena en mi iPhone?", "Casi siempre está activado el modo silencio, que también silencia el sonido de las páginas web. Desactívalo y sube el volumen multimedia."]
+db:
+  steps:
+    - ["Escribe decibelios o una relación", "Los tres campos están enlazados: dB, relación de amplitud y relación de potencia se convierten entre sí."]
+    - ["Suma niveles", "Introduce hasta ocho fuentes y lee la suma para señales distintas y para señales idénticas."]
+    - ["Convierte tensión y distancia", "dBu, dBV y voltios para niveles analógicos, y cuánto cae el nivel con la distancia."]
+  faq:
+    - ["¿Cuánto son 6 dB?", "En tensión y amplitud, un factor de 2: +6 dB duplica y −6 dB reduce a la mitad. En potencia, 6 dB son un factor de 4."]
+    - ["¿Cómo se suman los decibelios?", "No sumando los números. Dos señales distintas de 80 dB cada una dan 83 dB, y dos señales idénticas en fase dan 86 dB. La calculadora hace la conversión pasando por potencia y amplitud."]
+    - ["¿Qué diferencia hay entre dBu y dBV?", "La referencia: 0 dBu son 0,775 voltios y 0 dBV es 1 voltio. Por eso un nivel en dBu marca 2,2 dB más que el mismo nivel en dBV."]
+    - ["¿Cuántos voltios son +4 dBu?", "Unos 1,23 voltios RMS, el nivel de línea profesional habitual. El nivel doméstico de −10 dBV son 0,316 voltios, algo menos de 12 dB por debajo."]
+    - ["¿Cuántos dB cae el sonido con la distancia?", "En campo libre, 6 dB cada vez que se dobla la distancia a una fuente puntual. En las salas es menos, por las reflexiones."]
+notes:
+  steps:
+    - ["Elige la afinación de referencia", "440 Hz es el estándar; 432, 442 y 444 Hz están a un toque, y puedes escribir cualquier otro valor."]
+    - ["Convierte", "De Hz a la nota más cercana con la desviación en cents, o de nota y octava a frecuencia, longitud de onda y número MIDI."]
+    - ["Usa la tabla", "Todas las notas de Do0 a Si8 de un vistazo. Haz clic en una para oírla."]
+  faq:
+    - ["¿Qué frecuencia tiene el La4?", "440 Hz. Es la afinación de referencia estándar internacional; algunas orquestas afinan un poco más alto, a 442 o 443 Hz."]
+    - ["¿Qué frecuencia tiene el Do central?", "Con La4 a 440 Hz, el Do central, que es Do4 (C4) y la nota MIDI 60, tiene 261,63 Hz."]
+    - ["¿Cómo convierto Hz en una nota musical?", "Escribe la frecuencia: el conversor muestra la nota más cercana y cuántos cents está por encima o por debajo. La fórmula que hay detrás es 12 × log2 de la frecuencia dividida entre la afinación de referencia."]
+    - ["¿Qué es el número MIDI de una nota?", "MIDI numera las notas por semitonos: Do4 (C4) es 60, La4 (A4) es 69, y cada octava suma 12. El panel de nota a Hz muestra el número de cualquier nota."]
+    - ["¿Qué cambia a 432 Hz?", "Todas las notas quedan unos 32 cents más bajas que a 440 Hz. Pon la referencia en 432 y la tabla muestra las nuevas frecuencias."]

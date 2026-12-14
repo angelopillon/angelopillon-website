@@ -1,6 +1,8 @@
 # -*- coding: utf-8 -*-
 """Open Graph images (1200x630) and app icons, drawn with Pillow in the Rack style."""
 import math
+import os
+import re
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
 from fontTools.ttLib import TTFont
@@ -67,8 +69,55 @@ def _wrap(draw, text, font, width):
     return lines
 
 
-def og_image(path, title, kicker="", cat=None, readout="angelopillon.com"):
+# Chinese and Japanese titles need a font with those characters. The site ships none (pages use the system fonts),
+# so the build looks for a bold Noto Sans CJK or a system equivalent, or the file named in OG_CJK_FONT.
+CJK_FONTS = ["/usr/share/fonts/opentype/noto/NotoSansCJK-Bold.ttc", "/usr/share/fonts/noto-cjk/NotoSansCJK-Bold.ttc",
+             "/System/Library/Fonts/PingFang.ttc", "/System/Library/Fonts/ヒラギノ角ゴシック W6.ttc", "C:/Windows/Fonts/msyhbd.ttc", "C:/Windows/Fonts/YuGothB.ttc"]
+CJK_FACE = {"zh": (" SC", "PingFang SC", "YaHei"), "ja": (" JP", "Hiragino", "Yu Gothic")}
+NO_LINE_START = "、。，．・：；！？）］｝」』】〉》ー々ぁぃぅぇぉっゃゅょァィゥェォッャュョ％"
+
+
+def cjk_font(lang):
+    """Path and face index of a bold font for Chinese or Japanese text, or None when this machine has none."""
+    if lang not in CJK_FACE:
+        return None
+    for f in [os.environ.get("OG_CJK_FONT")] + CJK_FONTS:
+        if not f or not Path(f).exists():
+            continue
+        if not f.lower().endswith(".ttc"):
+            return f, 0
+        from fontTools.ttLib import TTCollection
+        names = [(x["name"].getDebugName(1) or "") for x in TTCollection(f, lazy=True).fonts]
+        for i, n in enumerate(names):
+            if any(tag.strip() and (n.endswith(tag) or tag.strip() in n) for tag in CJK_FACE[lang]):
+                return f, i
+        return f, 0
+    return None
+
+
+def _wrap_cjk(draw, text, font, width):
+    """Chinese and Japanese break between any two characters; Latin words and numbers stay whole."""
+    lines, cur = [], ""
+    for tok in re.findall(r"[!-\u024f]+|\s+|.", text):
+        if tok.isspace():
+            cur += " " if cur else ""
+            continue
+        if not cur.strip() or draw.textlength((cur + tok).rstrip(), font=font) <= width or tok in NO_LINE_START:
+            cur += tok
+        else:
+            lines.append(cur.rstrip())
+            cur = tok
+    if cur.strip():
+        lines.append(cur.rstrip())
+    return lines
+
+
+def og_image(path, title, kicker="", cat=None, readout="angelopillon.com", lang=None, fallback=None):
     F = fonts()
+    cjk = cjk_font(lang)
+    if lang in CJK_FACE and not cjk and fallback:
+        # no font for these characters here: the image carries the English title instead of empty boxes
+        title, kicker, readout = fallback
     W, H = 1200, 630
     tint = CAPS.get(cat, SPEC[1])
     im = _glow(W, H, [(980, 80, 260, tuple(int(c * 0.30) for c in tint)), (1150, 520, 220, (40, 40, 46)), (200, 700, 260, (18, 30, 70))])
@@ -78,7 +127,7 @@ def og_image(path, title, kicker="", cat=None, readout="angelopillon.com"):
     d.text((80 + mw + 16, 64), "Angelo Pillon", font=ImageFont.truetype(F["display"], 30), fill=INK)
     y = 132
     if kicker:
-        lab = ImageFont.truetype(F["label"], 26)
+        lab = ImageFont.truetype(cjk[0], 26, index=cjk[1]) if cjk else ImageFont.truetype(F["label"], 26)
         x = 80
         if cat in CAPS:
             d.ellipse((80, y + 9, 96, y + 25), fill=CAPS[cat])
@@ -87,16 +136,18 @@ def og_image(path, title, kicker="", cat=None, readout="angelopillon.com"):
         y += 58
     size = 76
     while size > 40:
-        f = ImageFont.truetype(F["title"], size)
-        lines = _wrap(d, title, f, 1040)
+        f = ImageFont.truetype(cjk[0], size, index=cjk[1]) if cjk else ImageFont.truetype(F["title"], size)
+        lines = _wrap_cjk(d, title, f, 1040) if cjk else _wrap(d, title, f, 1040)
         if len(lines) <= 3:
             break
         size -= 4
-    lh = int(size * 1.02)
+    lh = int(size * (1.2 if cjk else 1.02))
     for i, ln in enumerate(lines[:3]):
         d.text((80, y + i * lh), ln, font=f, fill=INK)
     # spectrum trace and readout
-    d.text((80, 520), readout, font=ImageFont.truetype(F["read"], 28), fill=INK2)
+    # a readout with Chinese or Japanese words in it needs the same font as the title
+    wide = cjk and re.search(r"[\u3000-\u9fff\uff00-\uffef]", readout)
+    d.text((80, 518 if wide else 520), readout, font=ImageFont.truetype(cjk[0], 27, index=cjk[1]) if wide else ImageFont.truetype(F["read"], 28), fill=INK2)
     pts = []
     for i in range(161):
         x = i / 160

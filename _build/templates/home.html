@@ -35,7 +35,7 @@
     {% if adm_href %}</a>{% else %}</div>{% endif %}
     <div class="ah-platforms__strip">
       <p class="ah-platforms__label">{{ v.pf_label }}</p>
-      <ul class="ah-platforms__list">{% for p in platforms %}<li>{{ p }}</li>{% endfor %}</ul>
+      <ul class="ah-platforms__list{% if platforms|selectattr("logo")|list %} ah-platforms__list--logos{% endif %}">{% for p in platforms %}<li>{% if p.logo %}<img src="{{ p.logo }}?v={{ asset_v }}" alt="{{ p.name }}"{% if p.w %} width="{{ p.w }}" height="{{ p.h }}"{% endif %} style="--lh:{{ p.lh }}" loading="lazy" decoding="async">{% else %}{{ p.name }}{% endif %}</li>{% endfor %}</ul>
     </div>
   </div>
 </section>
@@ -297,5 +297,21 @@
       <div class="ah-form__foot"><button class="ah-btn" type="submit">{{ s.f_send }}</button><span class="form-note">{{ s.f_note }} <a class="ah-more" href="{{ privacy_href }}">{{ s.f_privacy }}</a>.</span></div>
       <p class="form-status" role="status" aria-live="polite"></p>
     </form>
+  </div>
+</section>
+
+{# The band that closes the home: every service a master goes to, then Instagram. A service shows its logo once the official file is in assets/img/platforms/. #}
+<section class="ah-end" aria-label="{{ v.end_label }}">
+  <div class="ah-wrap ah-wrap--wide ah-center">
+    <div class="ah-dsp">
+      <p class="ah-platforms__label">{{ v.dsp_label }}</p>
+      <ul class="ah-dsp__list{% if dsps|selectattr("logo")|list %} ah-dsp__list--logos{% endif %}">{% for p in dsps %}<li>{% if p.logo %}<img src="{{ p.logo }}?v={{ asset_v }}" alt="{{ p.name }}"{% if p.w %} width="{{ p.w }}" height="{{ p.h }}"{% endif %} style="--lh:{{ p.lh }}" loading="lazy" decoding="async">{% else %}{{ p.name }}{% endif %}</li>{% endfor %}</ul>
+    </div>
+    {% if instagram %}<a class="ah-ig" href="{{ instagram }}" rel="me noopener" target="_blank">
+      <span class="ah-ig__kicker">Instagram</span>
+      <span class="ah-ig__handle">@{{ ig_handle }}</span>
+      <span class="ah-ig__text">{{ v.ig_text }}</span>
+      <span class="ah-ig__go">{{ v.ig_cta }}</span>
+    </a>{% endif %}
   </div>
 </section>

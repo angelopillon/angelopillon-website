@@ -1,8 +1,14 @@
 # -*- coding: utf-8 -*-
-"""Tool pages: metadata and interface strings (English, Italian and German)."""
+"""Tool pages: metadata and interface strings.
 
-LANGS = ("en", "it", "de")
-HUB_PATH = {"en": "/tools/", "it": "/it/strumenti/", "de": "/de/tools/"}
+English, Italian and German live in this file. Spanish, Portuguese, Chinese and Japanese each have a module of their own,
+tools_<lang>.py, with the same data: META (per tool), L (interface strings per tool), COMMON, PLAT_NOTES, HUB, HUB_OTHER, CTA_TEXT."""
+
+import os
+# TOOL_LANGS is a development switch: it limits the build to some of the languages kept in their own modules
+EXTRA_LANGS = tuple(os.environ.get("TOOL_LANGS", "es pt zh ja").split())
+LANGS = ("en", "it", "de") + EXTRA_LANGS
+HUB_PATH = {"en": "/tools/", "it": "/it/strumenti/", "de": "/de/tools/", "es": "/es/herramientas/", "pt": "/pt/ferramentas/", "zh": "/zh/tools/", "ja": "/ja/tools/"}
 
 COMMON = {
     "en": dict(decoding="Decoding…", busy="Analyzing… {p}%", done="Measured: {name}", error="That file could not be read. Try WAV, AIFF, FLAC or MP3.", notAudio="That is not an audio file.",
@@ -629,6 +635,22 @@ L["de"]["notes"] = dict(
     th_note="Note", sharps=NOTES_EN, flats=FLATS_EN,
 )
 
+# The languages kept in their own modules join the same structures here.
+# In a Japanese heading or tool name, HINT marks the places where the line may break: the page turns it into <wbr> and breaks nowhere else,
+# so a long word in katakana is never cut in half. The mark is removed everywhere else (titles, structured data, share images).
+HINT = "¦"
+import importlib
+_X = {_l: importlib.import_module("tools_" + _l) for _l in EXTRA_LANGS}
+for _l, _m in _X.items():
+    COMMON[_l], PLAT_NOTES[_l], CTA_TEXT[_l] = _m.COMMON, _m.PLAT_NOTES, _m.CTA_TEXT
+    L[_l] = {_k: dict(_v) for _k, _v in _m.L.items()}
+    for _t in TOOLS:
+        for _k, _v in _m.META[_t["id"]].items():
+            if HINT in _v:
+                _t.setdefault(_k + "_hint", {})[_l] = _v
+                _v = _v.replace(HINT, "")
+            _t[_k][_l] = _v
+
 _PATHS = {t["id"]: t["path"] for t in TOOLS}
 for lang in LANGS:
     L[lang]["keybpm"].update(wheel_href=_PATHS["camelot"][lang], delay_href=_PATHS["delay"][lang])
@@ -645,3 +667,8 @@ HUB = {
 }
 # Hubs in the other languages, linked under each hub
 HUB_OTHER = {"en": ("English", "tools in English"), "it": ("Italiano", "strumenti in italiano"), "de": ("Deutsch", "Tools auf Deutsch")}
+for _l, _m in _X.items():
+    HUB[_l], HUB_OTHER[_l] = dict(_m.HUB), _m.HUB_OTHER
+    if HINT in HUB[_l]["h1"]:
+        HUB[_l]["h1_hint"] = HUB[_l]["h1"]
+        HUB[_l]["h1"] = HUB[_l]["h1"].replace(HINT, "")

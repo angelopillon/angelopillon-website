@@ -6,7 +6,7 @@
   if (!root || !A) return;
   var $ = function (s) { return root.querySelector(s); };
   var LANG = (d.documentElement.lang || "en").slice(0, 2);
-  var LOC = LANG === "it" ? "it-IT" : LANG === "de" ? "de-DE" : "en-US";
+  var LOC = ({ it: "it-IT", de: "de-DE", es: "es-ES", pt: "pt-BR", zh: "zh-CN", ja: "ja-JP" })[LANG] || "en-US";
   var money = new Intl.NumberFormat(LOC, { style: "currency", currency: "USD", currencyDisplay: "narrowSymbol", maximumFractionDigits: 2, minimumFractionDigits: 2 });
   var money4 = new Intl.NumberFormat(LOC, { style: "currency", currency: "USD", currencyDisplay: "narrowSymbol", maximumFractionDigits: 4, minimumFractionDigits: 4 });
   var int = new Intl.NumberFormat(LOC, { maximumFractionDigits: 0 });

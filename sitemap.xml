@@ -2850,6 +2850,10 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://angelopillon.com/loudness-meter"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://angelopillon.com/it/strumenti/misuratore-lufs"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://angelopillon.com/de/tools/lufs-meter"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://angelopillon.com/es/herramientas/medidor-lufs"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://angelopillon.com/pt/ferramentas/medidor-lufs"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://angelopillon.com/zh/tools/lufs-meter"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://angelopillon.com/ja/tools/lufs-meter"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://angelopillon.com/loudness-meter"/>
   </url>
   <url>
@@ -2858,6 +2862,10 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://angelopillon.com/tools/key-bpm-finder"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://angelopillon.com/it/strumenti/trova-tonalita-bpm"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://angelopillon.com/de/tools/tonart-bpm-finder"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://angelopillon.com/es/herramientas/tonalidad-bpm"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://angelopillon.com/pt/ferramentas/descobrir-tom-bpm"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://angelopillon.com/zh/tools/key-bpm-finder"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://angelopillon.com/ja/tools/key-bpm-finder"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://angelopillon.com/tools/key-bpm-finder"/>
   </url>
   <url>
@@ -2866,6 +2874,10 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://angelopillon.com/tools/stereo-phase-analyzer"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://angelopillon.com/it/strumenti/analizzatore-fase-stereo"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://angelopillon.com/de/tools/stereo-phasen-analysator"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://angelopillon.com/es/herramientas/analizador-fase-estereo"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://angelopillon.com/pt/ferramentas/analisador-fase-estereo"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://angelopillon.com/zh/tools/stereo-phase-analyzer"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://angelopillon.com/ja/tools/stereo-phase-analyzer"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://angelopillon.com/tools/stereo-phase-analyzer"/>
   </url>
   <url>
@@ -2874,6 +2886,10 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://angelopillon.com/tools/ab-reference-player"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://angelopillon.com/it/strumenti/confronto-ab-reference"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://angelopillon.com/de/tools/ab-referenz-player"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://angelopillon.com/es/herramientas/reproductor-ab-referencia"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://angelopillon.com/pt/ferramentas/player-ab-referencia"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://angelopillon.com/zh/tools/ab-reference-player"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://angelopillon.com/ja/tools/ab-reference-player"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://angelopillon.com/tools/ab-reference-player"/>
   </url>
   <url>
@@ -2882,6 +2898,10 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://angelopillon.com/tools/delay-reverb-calculator"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://angelopillon.com/it/strumenti/calcolatore-delay-riverbero"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://angelopillon.com/de/tools/delay-hall-rechner"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://angelopillon.com/es/herramientas/calculadora-delay-reverb"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://angelopillon.com/pt/ferramentas/calculadora-delay-reverb"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://angelopillon.com/zh/tools/delay-reverb-calculator"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://angelopillon.com/ja/tools/delay-reverb-calculator"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://angelopillon.com/tools/delay-reverb-calculator"/>
   </url>
   <url>
@@ -2890,6 +2910,10 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://angelopillon.com/tools/streaming-loudness-calculator"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://angelopillon.com/it/strumenti/calcolatore-loudness-streaming"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://angelopillon.com/de/tools/streaming-lautheit-rechner"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://angelopillon.com/es/herramientas/calculadora-sonoridad-streaming"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://angelopillon.com/pt/ferramentas/calculadora-loudness-streaming"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://angelopillon.com/zh/tools/streaming-loudness-calculator"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://angelopillon.com/ja/tools/streaming-loudness-calculator"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://angelopillon.com/tools/streaming-loudness-calculator"/>
   </url>
   <url>
@@ -2898,6 +2922,10 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://angelopillon.com/tools/camelot-wheel"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://angelopillon.com/it/strumenti/ruota-camelot"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://angelopillon.com/de/tools/camelot-rad"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://angelopillon.com/es/herramientas/rueda-camelot"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://angelopillon.com/pt/ferramentas/roda-camelot"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://angelopillon.com/zh/tools/camelot-wheel"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://angelopillon.com/ja/tools/camelot-wheel"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://angelopillon.com/tools/camelot-wheel"/>
   </url>
   <url>
@@ -2906,6 +2934,10 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://angelopillon.com/tools/streaming-royalties-calculator"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://angelopillon.com/it/strumenti/calcolatore-guadagni-streaming"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://angelopillon.com/de/tools/streaming-einnahmen-rechner"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://angelopillon.com/es/herramientas/calculadora-royalties-streaming"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://angelopillon.com/pt/ferramentas/calculadora-royalties-streaming"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://angelopillon.com/zh/tools/streaming-royalties-calculator"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://angelopillon.com/ja/tools/streaming-royalties-calculator"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://angelopillon.com/tools/streaming-royalties-calculator"/>
   </url>
   <url>
@@ -2914,6 +2946,10 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://angelopillon.com/tools/kick-808-tuning"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://angelopillon.com/it/strumenti/accordatura-kick-808"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://angelopillon.com/de/tools/kick-808-stimmen"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://angelopillon.com/es/herramientas/afinar-kick-808"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://angelopillon.com/pt/ferramentas/afinar-kick-808"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://angelopillon.com/zh/tools/kick-808-tuning"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://angelopillon.com/ja/tools/kick-808-tuning"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://angelopillon.com/tools/kick-808-tuning"/>
   </url>
   <url>
@@ -2922,6 +2958,10 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://angelopillon.com/tools/audio-file-size-calculator"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://angelopillon.com/it/strumenti/calcolatore-dimensione-file-audio"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://angelopillon.com/de/tools/audio-dateigroesse-rechner"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://angelopillon.com/es/herramientas/calculadora-tamano-audio"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://angelopillon.com/pt/ferramentas/calculadora-tamanho-audio"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://angelopillon.com/zh/tools/audio-file-size-calculator"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://angelopillon.com/ja/tools/audio-file-size-calculator"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://angelopillon.com/tools/audio-file-size-calculator"/>
   </url>
   <url>
@@ -2930,6 +2970,10 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://angelopillon.com/tools/tone-generator"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://angelopillon.com/it/strumenti/generatore-di-toni"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://angelopillon.com/de/tools/tongenerator"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://angelopillon.com/es/herramientas/generador-de-tonos"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://angelopillon.com/pt/ferramentas/gerador-de-tons"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://angelopillon.com/zh/tools/tone-generator"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://angelopillon.com/ja/tools/tone-generator"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://angelopillon.com/tools/tone-generator"/>
   </url>
   <url>
@@ -2938,6 +2982,10 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://angelopillon.com/tools/speaker-headphone-test"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://angelopillon.com/it/strumenti/test-casse-cuffie"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://angelopillon.com/de/tools/lautsprecher-kopfhoerer-test"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://angelopillon.com/es/herramientas/prueba-altavoces-auriculares"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://angelopillon.com/pt/ferramentas/teste-caixas-fones"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://angelopillon.com/zh/tools/speaker-headphone-test"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://angelopillon.com/ja/tools/speaker-headphone-test"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://angelopillon.com/tools/speaker-headphone-test"/>
   </url>
   <url>
@@ -2946,6 +2994,10 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://angelopillon.com/tools/online-metronome"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://angelopillon.com/it/strumenti/metronomo-online"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://angelopillon.com/de/tools/metronom-online"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://angelopillon.com/es/herramientas/metronomo-online"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://angelopillon.com/pt/ferramentas/metronomo-online"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://angelopillon.com/zh/tools/online-metronome"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://angelopillon.com/ja/tools/online-metronome"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://angelopillon.com/tools/online-metronome"/>
   </url>
   <url>
@@ -2954,6 +3006,10 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://angelopillon.com/tools/db-calculator"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://angelopillon.com/it/strumenti/calcolatore-decibel"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://angelopillon.com/de/tools/dezibel-rechner"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://angelopillon.com/es/herramientas/calculadora-decibelios"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://angelopillon.com/pt/ferramentas/calculadora-decibeis"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://angelopillon.com/zh/tools/db-calculator"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://angelopillon.com/ja/tools/db-calculator"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://angelopillon.com/tools/db-calculator"/>
   </url>
   <url>
@@ -2962,6 +3018,10 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://angelopillon.com/tools/note-frequency-chart"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://angelopillon.com/it/strumenti/tabella-frequenze-note"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://angelopillon.com/de/tools/noten-frequenz-tabelle"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://angelopillon.com/es/herramientas/tabla-frecuencias-notas"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://angelopillon.com/pt/ferramentas/tabela-frequencias-notas"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://angelopillon.com/zh/tools/note-frequency-chart"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://angelopillon.com/ja/tools/note-frequency-chart"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://angelopillon.com/tools/note-frequency-chart"/>
   </url>
   <url>
@@ -2970,6 +3030,10 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://angelopillon.com/tools/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://angelopillon.com/it/strumenti/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://angelopillon.com/de/tools/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://angelopillon.com/es/herramientas/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://angelopillon.com/pt/ferramentas/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://angelopillon.com/zh/tools/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://angelopillon.com/ja/tools/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://angelopillon.com/tools/"/>
   </url>
   <url>
@@ -2978,6 +3042,10 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://angelopillon.com/loudness-meter"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://angelopillon.com/it/strumenti/misuratore-lufs"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://angelopillon.com/de/tools/lufs-meter"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://angelopillon.com/es/herramientas/medidor-lufs"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://angelopillon.com/pt/ferramentas/medidor-lufs"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://angelopillon.com/zh/tools/lufs-meter"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://angelopillon.com/ja/tools/lufs-meter"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://angelopillon.com/loudness-meter"/>
   </url>
   <url>
@@ -2986,6 +3054,10 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://angelopillon.com/tools/key-bpm-finder"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://angelopillon.com/it/strumenti/trova-tonalita-bpm"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://angelopillon.com/de/tools/tonart-bpm-finder"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://angelopillon.com/es/herramientas/tonalidad-bpm"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://angelopillon.com/pt/ferramentas/descobrir-tom-bpm"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://angelopillon.com/zh/tools/key-bpm-finder"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://angelopillon.com/ja/tools/key-bpm-finder"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://angelopillon.com/tools/key-bpm-finder"/>
   </url>
   <url>
@@ -2994,6 +3066,10 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://angelopillon.com/tools/stereo-phase-analyzer"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://angelopillon.com/it/strumenti/analizzatore-fase-stereo"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://angelopillon.com/de/tools/stereo-phasen-analysator"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://angelopillon.com/es/herramientas/analizador-fase-estereo"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://angelopillon.com/pt/ferramentas/analisador-fase-estereo"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://angelopillon.com/zh/tools/stereo-phase-analyzer"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://angelopillon.com/ja/tools/stereo-phase-analyzer"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://angelopillon.com/tools/stereo-phase-analyzer"/>
   </url>
   <url>
@@ -3002,6 +3078,10 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://angelopillon.com/tools/ab-reference-player"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://angelopillon.com/it/strumenti/confronto-ab-reference"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://angelopillon.com/de/tools/ab-referenz-player"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://angelopillon.com/es/herramientas/reproductor-ab-referencia"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://angelopillon.com/pt/ferramentas/player-ab-referencia"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://angelopillon.com/zh/tools/ab-reference-player"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://angelopillon.com/ja/tools/ab-reference-player"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://angelopillon.com/tools/ab-reference-player"/>
   </url>
   <url>
@@ -3010,6 +3090,10 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://angelopillon.com/tools/delay-reverb-calculator"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://angelopillon.com/it/strumenti/calcolatore-delay-riverbero"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://angelopillon.com/de/tools/delay-hall-rechner"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://angelopillon.com/es/herramientas/calculadora-delay-reverb"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://angelopillon.com/pt/ferramentas/calculadora-delay-reverb"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://angelopillon.com/zh/tools/delay-reverb-calculator"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://angelopillon.com/ja/tools/delay-reverb-calculator"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://angelopillon.com/tools/delay-reverb-calculator"/>
   </url>
   <url>
@@ -3018,6 +3102,10 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://angelopillon.com/tools/streaming-loudness-calculator"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://angelopillon.com/it/strumenti/calcolatore-loudness-streaming"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://angelopillon.com/de/tools/streaming-lautheit-rechner"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://angelopillon.com/es/herramientas/calculadora-sonoridad-streaming"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://angelopillon.com/pt/ferramentas/calculadora-loudness-streaming"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://angelopillon.com/zh/tools/streaming-loudness-calculator"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://angelopillon.com/ja/tools/streaming-loudness-calculator"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://angelopillon.com/tools/streaming-loudness-calculator"/>
   </url>
   <url>
@@ -3026,6 +3114,10 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://angelopillon.com/tools/camelot-wheel"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://angelopillon.com/it/strumenti/ruota-camelot"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://angelopillon.com/de/tools/camelot-rad"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://angelopillon.com/es/herramientas/rueda-camelot"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://angelopillon.com/pt/ferramentas/roda-camelot"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://angelopillon.com/zh/tools/camelot-wheel"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://angelopillon.com/ja/tools/camelot-wheel"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://angelopillon.com/tools/camelot-wheel"/>
   </url>
   <url>
@@ -3034,6 +3126,10 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://angelopillon.com/tools/streaming-royalties-calculator"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://angelopillon.com/it/strumenti/calcolatore-guadagni-streaming"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://angelopillon.com/de/tools/streaming-einnahmen-rechner"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://angelopillon.com/es/herramientas/calculadora-royalties-streaming"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://angelopillon.com/pt/ferramentas/calculadora-royalties-streaming"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://angelopillon.com/zh/tools/streaming-royalties-calculator"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://angelopillon.com/ja/tools/streaming-royalties-calculator"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://angelopillon.com/tools/streaming-royalties-calculator"/>
   </url>
   <url>
@@ -3042,6 +3138,10 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://angelopillon.com/tools/kick-808-tuning"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://angelopillon.com/it/strumenti/accordatura-kick-808"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://angelopillon.com/de/tools/kick-808-stimmen"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://angelopillon.com/es/herramientas/afinar-kick-808"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://angelopillon.com/pt/ferramentas/afinar-kick-808"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://angelopillon.com/zh/tools/kick-808-tuning"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://angelopillon.com/ja/tools/kick-808-tuning"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://angelopillon.com/tools/kick-808-tuning"/>
   </url>
   <url>
@@ -3050,6 +3150,10 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://angelopillon.com/tools/audio-file-size-calculator"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://angelopillon.com/it/strumenti/calcolatore-dimensione-file-audio"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://angelopillon.com/de/tools/audio-dateigroesse-rechner"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://angelopillon.com/es/herramientas/calculadora-tamano-audio"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://angelopillon.com/pt/ferramentas/calculadora-tamanho-audio"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://angelopillon.com/zh/tools/audio-file-size-calculator"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://angelopillon.com/ja/tools/audio-file-size-calculator"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://angelopillon.com/tools/audio-file-size-calculator"/>
   </url>
   <url>
@@ -3058,6 +3162,10 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://angelopillon.com/tools/tone-generator"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://angelopillon.com/it/strumenti/generatore-di-toni"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://angelopillon.com/de/tools/tongenerator"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://angelopillon.com/es/herramientas/generador-de-tonos"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://angelopillon.com/pt/ferramentas/gerador-de-tons"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://angelopillon.com/zh/tools/tone-generator"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://angelopillon.com/ja/tools/tone-generator"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://angelopillon.com/tools/tone-generator"/>
   </url>
   <url>
@@ -3066,6 +3174,10 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://angelopillon.com/tools/speaker-headphone-test"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://angelopillon.com/it/strumenti/test-casse-cuffie"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://angelopillon.com/de/tools/lautsprecher-kopfhoerer-test"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://angelopillon.com/es/herramientas/prueba-altavoces-auriculares"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://angelopillon.com/pt/ferramentas/teste-caixas-fones"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://angelopillon.com/zh/tools/speaker-headphone-test"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://angelopillon.com/ja/tools/speaker-headphone-test"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://angelopillon.com/tools/speaker-headphone-test"/>
   </url>
   <url>
@@ -3074,6 +3186,10 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://angelopillon.com/tools/online-metronome"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://angelopillon.com/it/strumenti/metronomo-online"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://angelopillon.com/de/tools/metronom-online"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://angelopillon.com/es/herramientas/metronomo-online"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://angelopillon.com/pt/ferramentas/metronomo-online"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://angelopillon.com/zh/tools/online-metronome"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://angelopillon.com/ja/tools/online-metronome"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://angelopillon.com/tools/online-metronome"/>
   </url>
   <url>
@@ -3082,6 +3198,10 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://angelopillon.com/tools/db-calculator"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://angelopillon.com/it/strumenti/calcolatore-decibel"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://angelopillon.com/de/tools/dezibel-rechner"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://angelopillon.com/es/herramientas/calculadora-decibelios"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://angelopillon.com/pt/ferramentas/calculadora-decibeis"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://angelopillon.com/zh/tools/db-calculator"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://angelopillon.com/ja/tools/db-calculator"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://angelopillon.com/tools/db-calculator"/>
   </url>
   <url>
@@ -3090,6 +3210,10 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://angelopillon.com/tools/note-frequency-chart"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://angelopillon.com/it/strumenti/tabella-frequenze-note"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://angelopillon.com/de/tools/noten-frequenz-tabelle"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://angelopillon.com/es/herramientas/tabla-frecuencias-notas"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://angelopillon.com/pt/ferramentas/tabela-frequencias-notas"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://angelopillon.com/zh/tools/note-frequency-chart"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://angelopillon.com/ja/tools/note-frequency-chart"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://angelopillon.com/tools/note-frequency-chart"/>
   </url>
   <url>
@@ -3098,6 +3222,10 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://angelopillon.com/tools/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://angelopillon.com/it/strumenti/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://angelopillon.com/de/tools/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://angelopillon.com/es/herramientas/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://angelopillon.com/pt/ferramentas/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://angelopillon.com/zh/tools/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://angelopillon.com/ja/tools/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://angelopillon.com/tools/"/>
   </url>
   <url>
@@ -3106,6 +3234,10 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://angelopillon.com/loudness-meter"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://angelopillon.com/it/strumenti/misuratore-lufs"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://angelopillon.com/de/tools/lufs-meter"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://angelopillon.com/es/herramientas/medidor-lufs"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://angelopillon.com/pt/ferramentas/medidor-lufs"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://angelopillon.com/zh/tools/lufs-meter"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://angelopillon.com/ja/tools/lufs-meter"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://angelopillon.com/loudness-meter"/>
   </url>
   <url>
@@ -3114,6 +3246,10 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://angelopillon.com/tools/key-bpm-finder"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://angelopillon.com/it/strumenti/trova-tonalita-bpm"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://angelopillon.com/de/tools/tonart-bpm-finder"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://angelopillon.com/es/herramientas/tonalidad-bpm"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://angelopillon.com/pt/ferramentas/descobrir-tom-bpm"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://angelopillon.com/zh/tools/key-bpm-finder"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://angelopillon.com/ja/tools/key-bpm-finder"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://angelopillon.com/tools/key-bpm-finder"/>
   </url>
   <url>
@@ -3122,6 +3258,10 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://angelopillon.com/tools/stereo-phase-analyzer"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://angelopillon.com/it/strumenti/analizzatore-fase-stereo"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://angelopillon.com/de/tools/stereo-phasen-analysator"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://angelopillon.com/es/herramientas/analizador-fase-estereo"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://angelopillon.com/pt/ferramentas/analisador-fase-estereo"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://angelopillon.com/zh/tools/stereo-phase-analyzer"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://angelopillon.com/ja/tools/stereo-phase-analyzer"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://angelopillon.com/tools/stereo-phase-analyzer"/>
   </url>
   <url>
@@ -3130,6 +3270,10 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://angelopillon.com/tools/ab-reference-player"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://angelopillon.com/it/strumenti/confronto-ab-reference"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://angelopillon.com/de/tools/ab-referenz-player"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://angelopillon.com/es/herramientas/reproductor-ab-referencia"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://angelopillon.com/pt/ferramentas/player-ab-referencia"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://angelopillon.com/zh/tools/ab-reference-player"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://angelopillon.com/ja/tools/ab-reference-player"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://angelopillon.com/tools/ab-reference-player"/>
   </url>
   <url>
@@ -3138,6 +3282,10 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://angelopillon.com/tools/delay-reverb-calculator"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://angelopillon.com/it/strumenti/calcolatore-delay-riverbero"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://angelopillon.com/de/tools/delay-hall-rechner"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://angelopillon.com/es/herramientas/calculadora-delay-reverb"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://angelopillon.com/pt/ferramentas/calculadora-delay-reverb"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://angelopillon.com/zh/tools/delay-reverb-calculator"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://angelopillon.com/ja/tools/delay-reverb-calculator"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://angelopillon.com/tools/delay-reverb-calculator"/>
   </url>
   <url>
@@ -3146,6 +3294,10 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://angelopillon.com/tools/streaming-loudness-calculator"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://angelopillon.com/it/strumenti/calcolatore-loudness-streaming"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://angelopillon.com/de/tools/streaming-lautheit-rechner"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://angelopillon.com/es/herramientas/calculadora-sonoridad-streaming"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://angelopillon.com/pt/ferramentas/calculadora-loudness-streaming"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://angelopillon.com/zh/tools/streaming-loudness-calculator"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://angelopillon.com/ja/tools/streaming-loudness-calculator"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://angelopillon.com/tools/streaming-loudness-calculator"/>
   </url>
   <url>
@@ -3154,6 +3306,10 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://angelopillon.com/tools/camelot-wheel"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://angelopillon.com/it/strumenti/ruota-camelot"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://angelopillon.com/de/tools/camelot-rad"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://angelopillon.com/es/herramientas/rueda-camelot"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://angelopillon.com/pt/ferramentas/roda-camelot"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://angelopillon.com/zh/tools/camelot-wheel"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://angelopillon.com/ja/tools/camelot-wheel"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://angelopillon.com/tools/camelot-wheel"/>
   </url>
   <url>
@@ -3162,6 +3318,10 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://angelopillon.com/tools/streaming-royalties-calculator"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://angelopillon.com/it/strumenti/calcolatore-guadagni-streaming"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://angelopillon.com/de/tools/streaming-einnahmen-rechner"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://angelopillon.com/es/herramientas/calculadora-royalties-streaming"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://angelopillon.com/pt/ferramentas/calculadora-royalties-streaming"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://angelopillon.com/zh/tools/streaming-royalties-calculator"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://angelopillon.com/ja/tools/streaming-royalties-calculator"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://angelopillon.com/tools/streaming-royalties-calculator"/>
   </url>
   <url>
@@ -3170,6 +3330,10 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://angelopillon.com/tools/kick-808-tuning"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://angelopillon.com/it/strumenti/accordatura-kick-808"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://angelopillon.com/de/tools/kick-808-stimmen"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://angelopillon.com/es/herramientas/afinar-kick-808"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://angelopillon.com/pt/ferramentas/afinar-kick-808"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://angelopillon.com/zh/tools/kick-808-tuning"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://angelopillon.com/ja/tools/kick-808-tuning"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://angelopillon.com/tools/kick-808-tuning"/>
   </url>
   <url>
@@ -3178,6 +3342,10 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://angelopillon.com/tools/audio-file-size-calculator"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://angelopillon.com/it/strumenti/calcolatore-dimensione-file-audio"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://angelopillon.com/de/tools/audio-dateigroesse-rechner"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://angelopillon.com/es/herramientas/calculadora-tamano-audio"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://angelopillon.com/pt/ferramentas/calculadora-tamanho-audio"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://angelopillon.com/zh/tools/audio-file-size-calculator"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://angelopillon.com/ja/tools/audio-file-size-calculator"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://angelopillon.com/tools/audio-file-size-calculator"/>
   </url>
   <url>
@@ -3186,6 +3354,10 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://angelopillon.com/tools/tone-generator"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://angelopillon.com/it/strumenti/generatore-di-toni"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://angelopillon.com/de/tools/tongenerator"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://angelopillon.com/es/herramientas/generador-de-tonos"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://angelopillon.com/pt/ferramentas/gerador-de-tons"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://angelopillon.com/zh/tools/tone-generator"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://angelopillon.com/ja/tools/tone-generator"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://angelopillon.com/tools/tone-generator"/>
   </url>
   <url>
@@ -3194,6 +3366,10 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://angelopillon.com/tools/speaker-headphone-test"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://angelopillon.com/it/strumenti/test-casse-cuffie"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://angelopillon.com/de/tools/lautsprecher-kopfhoerer-test"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://angelopillon.com/es/herramientas/prueba-altavoces-auriculares"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://angelopillon.com/pt/ferramentas/teste-caixas-fones"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://angelopillon.com/zh/tools/speaker-headphone-test"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://angelopillon.com/ja/tools/speaker-headphone-test"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://angelopillon.com/tools/speaker-headphone-test"/>
   </url>
   <url>
@@ -3202,6 +3378,10 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://angelopillon.com/tools/online-metronome"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://angelopillon.com/it/strumenti/metronomo-online"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://angelopillon.com/de/tools/metronom-online"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://angelopillon.com/es/herramientas/metronomo-online"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://angelopillon.com/pt/ferramentas/metronomo-online"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://angelopillon.com/zh/tools/online-metronome"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://angelopillon.com/ja/tools/online-metronome"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://angelopillon.com/tools/online-metronome"/>
   </url>
   <url>
@@ -3210,6 +3390,10 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://angelopillon.com/tools/db-calculator"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://angelopillon.com/it/strumenti/calcolatore-decibel"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://angelopillon.com/de/tools/dezibel-rechner"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://angelopillon.com/es/herramientas/calculadora-decibelios"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://angelopillon.com/pt/ferramentas/calculadora-decibeis"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://angelopillon.com/zh/tools/db-calculator"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://angelopillon.com/ja/tools/db-calculator"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://angelopillon.com/tools/db-calculator"/>
   </url>
   <url>
@@ -3218,6 +3402,10 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://angelopillon.com/tools/note-frequency-chart"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://angelopillon.com/it/strumenti/tabella-frequenze-note"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://angelopillon.com/de/tools/noten-frequenz-tabelle"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://angelopillon.com/es/herramientas/tabla-frecuencias-notas"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://angelopillon.com/pt/ferramentas/tabela-frequencias-notas"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://angelopillon.com/zh/tools/note-frequency-chart"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://angelopillon.com/ja/tools/note-frequency-chart"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://angelopillon.com/tools/note-frequency-chart"/>
   </url>
   <url>
@@ -3226,6 +3414,778 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://angelopillon.com/tools/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://angelopillon.com/it/strumenti/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://angelopillon.com/de/tools/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://angelopillon.com/es/herramientas/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://angelopillon.com/pt/ferramentas/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://angelopillon.com/zh/tools/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://angelopillon.com/ja/tools/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://angelopillon.com/tools/"/>
+  </url>
+  <url>
+    <loc>https://angelopillon.com/es/herramientas/medidor-lufs</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://angelopillon.com/loudness-meter"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://angelopillon.com/it/strumenti/misuratore-lufs"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://angelopillon.com/de/tools/lufs-meter"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://angelopillon.com/es/herramientas/medidor-lufs"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://angelopillon.com/pt/ferramentas/medidor-lufs"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://angelopillon.com/zh/tools/lufs-meter"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://angelopillon.com/ja/tools/lufs-meter"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://angelopillon.com/loudness-meter"/>
+  </url>
+  <url>
+    <loc>https://angelopillon.com/es/herramientas/tonalidad-bpm</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://angelopillon.com/tools/key-bpm-finder"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://angelopillon.com/it/strumenti/trova-tonalita-bpm"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://angelopillon.com/de/tools/tonart-bpm-finder"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://angelopillon.com/es/herramientas/tonalidad-bpm"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://angelopillon.com/pt/ferramentas/descobrir-tom-bpm"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://angelopillon.com/zh/tools/key-bpm-finder"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://angelopillon.com/ja/tools/key-bpm-finder"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://angelopillon.com/tools/key-bpm-finder"/>
+  </url>
+  <url>
+    <loc>https://angelopillon.com/es/herramientas/analizador-fase-estereo</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://angelopillon.com/tools/stereo-phase-analyzer"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://angelopillon.com/it/strumenti/analizzatore-fase-stereo"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://angelopillon.com/de/tools/stereo-phasen-analysator"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://angelopillon.com/es/herramientas/analizador-fase-estereo"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://angelopillon.com/pt/ferramentas/analisador-fase-estereo"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://angelopillon.com/zh/tools/stereo-phase-analyzer"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://angelopillon.com/ja/tools/stereo-phase-analyzer"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://angelopillon.com/tools/stereo-phase-analyzer"/>
+  </url>
+  <url>
+    <loc>https://angelopillon.com/es/herramientas/reproductor-ab-referencia</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://angelopillon.com/tools/ab-reference-player"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://angelopillon.com/it/strumenti/confronto-ab-reference"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://angelopillon.com/de/tools/ab-referenz-player"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://angelopillon.com/es/herramientas/reproductor-ab-referencia"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://angelopillon.com/pt/ferramentas/player-ab-referencia"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://angelopillon.com/zh/tools/ab-reference-player"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://angelopillon.com/ja/tools/ab-reference-player"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://angelopillon.com/tools/ab-reference-player"/>
+  </url>
+  <url>
+    <loc>https://angelopillon.com/es/herramientas/calculadora-delay-reverb</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://angelopillon.com/tools/delay-reverb-calculator"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://angelopillon.com/it/strumenti/calcolatore-delay-riverbero"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://angelopillon.com/de/tools/delay-hall-rechner"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://angelopillon.com/es/herramientas/calculadora-delay-reverb"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://angelopillon.com/pt/ferramentas/calculadora-delay-reverb"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://angelopillon.com/zh/tools/delay-reverb-calculator"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://angelopillon.com/ja/tools/delay-reverb-calculator"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://angelopillon.com/tools/delay-reverb-calculator"/>
+  </url>
+  <url>
+    <loc>https://angelopillon.com/es/herramientas/calculadora-sonoridad-streaming</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://angelopillon.com/tools/streaming-loudness-calculator"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://angelopillon.com/it/strumenti/calcolatore-loudness-streaming"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://angelopillon.com/de/tools/streaming-lautheit-rechner"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://angelopillon.com/es/herramientas/calculadora-sonoridad-streaming"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://angelopillon.com/pt/ferramentas/calculadora-loudness-streaming"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://angelopillon.com/zh/tools/streaming-loudness-calculator"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://angelopillon.com/ja/tools/streaming-loudness-calculator"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://angelopillon.com/tools/streaming-loudness-calculator"/>
+  </url>
+  <url>
+    <loc>https://angelopillon.com/es/herramientas/rueda-camelot</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://angelopillon.com/tools/camelot-wheel"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://angelopillon.com/it/strumenti/ruota-camelot"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://angelopillon.com/de/tools/camelot-rad"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://angelopillon.com/es/herramientas/rueda-camelot"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://angelopillon.com/pt/ferramentas/roda-camelot"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://angelopillon.com/zh/tools/camelot-wheel"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://angelopillon.com/ja/tools/camelot-wheel"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://angelopillon.com/tools/camelot-wheel"/>
+  </url>
+  <url>
+    <loc>https://angelopillon.com/es/herramientas/calculadora-royalties-streaming</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://angelopillon.com/tools/streaming-royalties-calculator"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://angelopillon.com/it/strumenti/calcolatore-guadagni-streaming"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://angelopillon.com/de/tools/streaming-einnahmen-rechner"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://angelopillon.com/es/herramientas/calculadora-royalties-streaming"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://angelopillon.com/pt/ferramentas/calculadora-royalties-streaming"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://angelopillon.com/zh/tools/streaming-royalties-calculator"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://angelopillon.com/ja/tools/streaming-royalties-calculator"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://angelopillon.com/tools/streaming-royalties-calculator"/>
+  </url>
+  <url>
+    <loc>https://angelopillon.com/es/herramientas/afinar-kick-808</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://angelopillon.com/tools/kick-808-tuning"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://angelopillon.com/it/strumenti/accordatura-kick-808"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://angelopillon.com/de/tools/kick-808-stimmen"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://angelopillon.com/es/herramientas/afinar-kick-808"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://angelopillon.com/pt/ferramentas/afinar-kick-808"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://angelopillon.com/zh/tools/kick-808-tuning"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://angelopillon.com/ja/tools/kick-808-tuning"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://angelopillon.com/tools/kick-808-tuning"/>
+  </url>
+  <url>
+    <loc>https://angelopillon.com/es/herramientas/calculadora-tamano-audio</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://angelopillon.com/tools/audio-file-size-calculator"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://angelopillon.com/it/strumenti/calcolatore-dimensione-file-audio"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://angelopillon.com/de/tools/audio-dateigroesse-rechner"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://angelopillon.com/es/herramientas/calculadora-tamano-audio"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://angelopillon.com/pt/ferramentas/calculadora-tamanho-audio"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://angelopillon.com/zh/tools/audio-file-size-calculator"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://angelopillon.com/ja/tools/audio-file-size-calculator"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://angelopillon.com/tools/audio-file-size-calculator"/>
+  </url>
+  <url>
+    <loc>https://angelopillon.com/es/herramientas/generador-de-tonos</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://angelopillon.com/tools/tone-generator"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://angelopillon.com/it/strumenti/generatore-di-toni"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://angelopillon.com/de/tools/tongenerator"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://angelopillon.com/es/herramientas/generador-de-tonos"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://angelopillon.com/pt/ferramentas/gerador-de-tons"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://angelopillon.com/zh/tools/tone-generator"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://angelopillon.com/ja/tools/tone-generator"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://angelopillon.com/tools/tone-generator"/>
+  </url>
+  <url>
+    <loc>https://angelopillon.com/es/herramientas/prueba-altavoces-auriculares</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://angelopillon.com/tools/speaker-headphone-test"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://angelopillon.com/it/strumenti/test-casse-cuffie"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://angelopillon.com/de/tools/lautsprecher-kopfhoerer-test"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://angelopillon.com/es/herramientas/prueba-altavoces-auriculares"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://angelopillon.com/pt/ferramentas/teste-caixas-fones"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://angelopillon.com/zh/tools/speaker-headphone-test"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://angelopillon.com/ja/tools/speaker-headphone-test"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://angelopillon.com/tools/speaker-headphone-test"/>
+  </url>
+  <url>
+    <loc>https://angelopillon.com/es/herramientas/metronomo-online</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://angelopillon.com/tools/online-metronome"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://angelopillon.com/it/strumenti/metronomo-online"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://angelopillon.com/de/tools/metronom-online"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://angelopillon.com/es/herramientas/metronomo-online"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://angelopillon.com/pt/ferramentas/metronomo-online"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://angelopillon.com/zh/tools/online-metronome"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://angelopillon.com/ja/tools/online-metronome"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://angelopillon.com/tools/online-metronome"/>
+  </url>
+  <url>
+    <loc>https://angelopillon.com/es/herramientas/calculadora-decibelios</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://angelopillon.com/tools/db-calculator"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://angelopillon.com/it/strumenti/calcolatore-decibel"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://angelopillon.com/de/tools/dezibel-rechner"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://angelopillon.com/es/herramientas/calculadora-decibelios"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://angelopillon.com/pt/ferramentas/calculadora-decibeis"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://angelopillon.com/zh/tools/db-calculator"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://angelopillon.com/ja/tools/db-calculator"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://angelopillon.com/tools/db-calculator"/>
+  </url>
+  <url>
+    <loc>https://angelopillon.com/es/herramientas/tabla-frecuencias-notas</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://angelopillon.com/tools/note-frequency-chart"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://angelopillon.com/it/strumenti/tabella-frequenze-note"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://angelopillon.com/de/tools/noten-frequenz-tabelle"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://angelopillon.com/es/herramientas/tabla-frecuencias-notas"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://angelopillon.com/pt/ferramentas/tabela-frequencias-notas"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://angelopillon.com/zh/tools/note-frequency-chart"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://angelopillon.com/ja/tools/note-frequency-chart"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://angelopillon.com/tools/note-frequency-chart"/>
+  </url>
+  <url>
+    <loc>https://angelopillon.com/es/herramientas/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://angelopillon.com/tools/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://angelopillon.com/it/strumenti/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://angelopillon.com/de/tools/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://angelopillon.com/es/herramientas/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://angelopillon.com/pt/ferramentas/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://angelopillon.com/zh/tools/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://angelopillon.com/ja/tools/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://angelopillon.com/tools/"/>
+  </url>
+  <url>
+    <loc>https://angelopillon.com/pt/ferramentas/medidor-lufs</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://angelopillon.com/loudness-meter"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://angelopillon.com/it/strumenti/misuratore-lufs"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://angelopillon.com/de/tools/lufs-meter"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://angelopillon.com/es/herramientas/medidor-lufs"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://angelopillon.com/pt/ferramentas/medidor-lufs"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://angelopillon.com/zh/tools/lufs-meter"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://angelopillon.com/ja/tools/lufs-meter"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://angelopillon.com/loudness-meter"/>
+  </url>
+  <url>
+    <loc>https://angelopillon.com/pt/ferramentas/descobrir-tom-bpm</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://angelopillon.com/tools/key-bpm-finder"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://angelopillon.com/it/strumenti/trova-tonalita-bpm"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://angelopillon.com/de/tools/tonart-bpm-finder"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://angelopillon.com/es/herramientas/tonalidad-bpm"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://angelopillon.com/pt/ferramentas/descobrir-tom-bpm"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://angelopillon.com/zh/tools/key-bpm-finder"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://angelopillon.com/ja/tools/key-bpm-finder"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://angelopillon.com/tools/key-bpm-finder"/>
+  </url>
+  <url>
+    <loc>https://angelopillon.com/pt/ferramentas/analisador-fase-estereo</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://angelopillon.com/tools/stereo-phase-analyzer"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://angelopillon.com/it/strumenti/analizzatore-fase-stereo"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://angelopillon.com/de/tools/stereo-phasen-analysator"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://angelopillon.com/es/herramientas/analizador-fase-estereo"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://angelopillon.com/pt/ferramentas/analisador-fase-estereo"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://angelopillon.com/zh/tools/stereo-phase-analyzer"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://angelopillon.com/ja/tools/stereo-phase-analyzer"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://angelopillon.com/tools/stereo-phase-analyzer"/>
+  </url>
+  <url>
+    <loc>https://angelopillon.com/pt/ferramentas/player-ab-referencia</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://angelopillon.com/tools/ab-reference-player"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://angelopillon.com/it/strumenti/confronto-ab-reference"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://angelopillon.com/de/tools/ab-referenz-player"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://angelopillon.com/es/herramientas/reproductor-ab-referencia"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://angelopillon.com/pt/ferramentas/player-ab-referencia"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://angelopillon.com/zh/tools/ab-reference-player"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://angelopillon.com/ja/tools/ab-reference-player"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://angelopillon.com/tools/ab-reference-player"/>
+  </url>
+  <url>
+    <loc>https://angelopillon.com/pt/ferramentas/calculadora-delay-reverb</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://angelopillon.com/tools/delay-reverb-calculator"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://angelopillon.com/it/strumenti/calcolatore-delay-riverbero"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://angelopillon.com/de/tools/delay-hall-rechner"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://angelopillon.com/es/herramientas/calculadora-delay-reverb"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://angelopillon.com/pt/ferramentas/calculadora-delay-reverb"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://angelopillon.com/zh/tools/delay-reverb-calculator"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://angelopillon.com/ja/tools/delay-reverb-calculator"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://angelopillon.com/tools/delay-reverb-calculator"/>
+  </url>
+  <url>
+    <loc>https://angelopillon.com/pt/ferramentas/calculadora-loudness-streaming</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://angelopillon.com/tools/streaming-loudness-calculator"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://angelopillon.com/it/strumenti/calcolatore-loudness-streaming"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://angelopillon.com/de/tools/streaming-lautheit-rechner"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://angelopillon.com/es/herramientas/calculadora-sonoridad-streaming"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://angelopillon.com/pt/ferramentas/calculadora-loudness-streaming"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://angelopillon.com/zh/tools/streaming-loudness-calculator"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://angelopillon.com/ja/tools/streaming-loudness-calculator"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://angelopillon.com/tools/streaming-loudness-calculator"/>
+  </url>
+  <url>
+    <loc>https://angelopillon.com/pt/ferramentas/roda-camelot</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://angelopillon.com/tools/camelot-wheel"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://angelopillon.com/it/strumenti/ruota-camelot"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://angelopillon.com/de/tools/camelot-rad"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://angelopillon.com/es/herramientas/rueda-camelot"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://angelopillon.com/pt/ferramentas/roda-camelot"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://angelopillon.com/zh/tools/camelot-wheel"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://angelopillon.com/ja/tools/camelot-wheel"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://angelopillon.com/tools/camelot-wheel"/>
+  </url>
+  <url>
+    <loc>https://angelopillon.com/pt/ferramentas/calculadora-royalties-streaming</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://angelopillon.com/tools/streaming-royalties-calculator"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://angelopillon.com/it/strumenti/calcolatore-guadagni-streaming"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://angelopillon.com/de/tools/streaming-einnahmen-rechner"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://angelopillon.com/es/herramientas/calculadora-royalties-streaming"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://angelopillon.com/pt/ferramentas/calculadora-royalties-streaming"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://angelopillon.com/zh/tools/streaming-royalties-calculator"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://angelopillon.com/ja/tools/streaming-royalties-calculator"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://angelopillon.com/tools/streaming-royalties-calculator"/>
+  </url>
+  <url>
+    <loc>https://angelopillon.com/pt/ferramentas/afinar-kick-808</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://angelopillon.com/tools/kick-808-tuning"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://angelopillon.com/it/strumenti/accordatura-kick-808"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://angelopillon.com/de/tools/kick-808-stimmen"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://angelopillon.com/es/herramientas/afinar-kick-808"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://angelopillon.com/pt/ferramentas/afinar-kick-808"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://angelopillon.com/zh/tools/kick-808-tuning"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://angelopillon.com/ja/tools/kick-808-tuning"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://angelopillon.com/tools/kick-808-tuning"/>
+  </url>
+  <url>
+    <loc>https://angelopillon.com/pt/ferramentas/calculadora-tamanho-audio</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://angelopillon.com/tools/audio-file-size-calculator"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://angelopillon.com/it/strumenti/calcolatore-dimensione-file-audio"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://angelopillon.com/de/tools/audio-dateigroesse-rechner"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://angelopillon.com/es/herramientas/calculadora-tamano-audio"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://angelopillon.com/pt/ferramentas/calculadora-tamanho-audio"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://angelopillon.com/zh/tools/audio-file-size-calculator"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://angelopillon.com/ja/tools/audio-file-size-calculator"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://angelopillon.com/tools/audio-file-size-calculator"/>
+  </url>
+  <url>
+    <loc>https://angelopillon.com/pt/ferramentas/gerador-de-tons</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://angelopillon.com/tools/tone-generator"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://angelopillon.com/it/strumenti/generatore-di-toni"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://angelopillon.com/de/tools/tongenerator"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://angelopillon.com/es/herramientas/generador-de-tonos"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://angelopillon.com/pt/ferramentas/gerador-de-tons"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://angelopillon.com/zh/tools/tone-generator"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://angelopillon.com/ja/tools/tone-generator"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://angelopillon.com/tools/tone-generator"/>
+  </url>
+  <url>
+    <loc>https://angelopillon.com/pt/ferramentas/teste-caixas-fones</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://angelopillon.com/tools/speaker-headphone-test"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://angelopillon.com/it/strumenti/test-casse-cuffie"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://angelopillon.com/de/tools/lautsprecher-kopfhoerer-test"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://angelopillon.com/es/herramientas/prueba-altavoces-auriculares"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://angelopillon.com/pt/ferramentas/teste-caixas-fones"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://angelopillon.com/zh/tools/speaker-headphone-test"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://angelopillon.com/ja/tools/speaker-headphone-test"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://angelopillon.com/tools/speaker-headphone-test"/>
+  </url>
+  <url>
+    <loc>https://angelopillon.com/pt/ferramentas/metronomo-online</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://angelopillon.com/tools/online-metronome"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://angelopillon.com/it/strumenti/metronomo-online"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://angelopillon.com/de/tools/metronom-online"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://angelopillon.com/es/herramientas/metronomo-online"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://angelopillon.com/pt/ferramentas/metronomo-online"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://angelopillon.com/zh/tools/online-metronome"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://angelopillon.com/ja/tools/online-metronome"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://angelopillon.com/tools/online-metronome"/>
+  </url>
+  <url>
+    <loc>https://angelopillon.com/pt/ferramentas/calculadora-decibeis</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://angelopillon.com/tools/db-calculator"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://angelopillon.com/it/strumenti/calcolatore-decibel"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://angelopillon.com/de/tools/dezibel-rechner"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://angelopillon.com/es/herramientas/calculadora-decibelios"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://angelopillon.com/pt/ferramentas/calculadora-decibeis"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://angelopillon.com/zh/tools/db-calculator"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://angelopillon.com/ja/tools/db-calculator"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://angelopillon.com/tools/db-calculator"/>
+  </url>
+  <url>
+    <loc>https://angelopillon.com/pt/ferramentas/tabela-frequencias-notas</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://angelopillon.com/tools/note-frequency-chart"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://angelopillon.com/it/strumenti/tabella-frequenze-note"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://angelopillon.com/de/tools/noten-frequenz-tabelle"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://angelopillon.com/es/herramientas/tabla-frecuencias-notas"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://angelopillon.com/pt/ferramentas/tabela-frequencias-notas"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://angelopillon.com/zh/tools/note-frequency-chart"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://angelopillon.com/ja/tools/note-frequency-chart"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://angelopillon.com/tools/note-frequency-chart"/>
+  </url>
+  <url>
+    <loc>https://angelopillon.com/pt/ferramentas/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://angelopillon.com/tools/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://angelopillon.com/it/strumenti/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://angelopillon.com/de/tools/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://angelopillon.com/es/herramientas/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://angelopillon.com/pt/ferramentas/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://angelopillon.com/zh/tools/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://angelopillon.com/ja/tools/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://angelopillon.com/tools/"/>
+  </url>
+  <url>
+    <loc>https://angelopillon.com/zh/tools/lufs-meter</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://angelopillon.com/loudness-meter"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://angelopillon.com/it/strumenti/misuratore-lufs"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://angelopillon.com/de/tools/lufs-meter"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://angelopillon.com/es/herramientas/medidor-lufs"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://angelopillon.com/pt/ferramentas/medidor-lufs"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://angelopillon.com/zh/tools/lufs-meter"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://angelopillon.com/ja/tools/lufs-meter"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://angelopillon.com/loudness-meter"/>
+  </url>
+  <url>
+    <loc>https://angelopillon.com/zh/tools/key-bpm-finder</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://angelopillon.com/tools/key-bpm-finder"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://angelopillon.com/it/strumenti/trova-tonalita-bpm"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://angelopillon.com/de/tools/tonart-bpm-finder"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://angelopillon.com/es/herramientas/tonalidad-bpm"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://angelopillon.com/pt/ferramentas/descobrir-tom-bpm"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://angelopillon.com/zh/tools/key-bpm-finder"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://angelopillon.com/ja/tools/key-bpm-finder"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://angelopillon.com/tools/key-bpm-finder"/>
+  </url>
+  <url>
+    <loc>https://angelopillon.com/zh/tools/stereo-phase-analyzer</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://angelopillon.com/tools/stereo-phase-analyzer"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://angelopillon.com/it/strumenti/analizzatore-fase-stereo"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://angelopillon.com/de/tools/stereo-phasen-analysator"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://angelopillon.com/es/herramientas/analizador-fase-estereo"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://angelopillon.com/pt/ferramentas/analisador-fase-estereo"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://angelopillon.com/zh/tools/stereo-phase-analyzer"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://angelopillon.com/ja/tools/stereo-phase-analyzer"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://angelopillon.com/tools/stereo-phase-analyzer"/>
+  </url>
+  <url>
+    <loc>https://angelopillon.com/zh/tools/ab-reference-player</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://angelopillon.com/tools/ab-reference-player"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://angelopillon.com/it/strumenti/confronto-ab-reference"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://angelopillon.com/de/tools/ab-referenz-player"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://angelopillon.com/es/herramientas/reproductor-ab-referencia"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://angelopillon.com/pt/ferramentas/player-ab-referencia"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://angelopillon.com/zh/tools/ab-reference-player"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://angelopillon.com/ja/tools/ab-reference-player"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://angelopillon.com/tools/ab-reference-player"/>
+  </url>
+  <url>
+    <loc>https://angelopillon.com/zh/tools/delay-reverb-calculator</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://angelopillon.com/tools/delay-reverb-calculator"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://angelopillon.com/it/strumenti/calcolatore-delay-riverbero"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://angelopillon.com/de/tools/delay-hall-rechner"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://angelopillon.com/es/herramientas/calculadora-delay-reverb"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://angelopillon.com/pt/ferramentas/calculadora-delay-reverb"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://angelopillon.com/zh/tools/delay-reverb-calculator"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://angelopillon.com/ja/tools/delay-reverb-calculator"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://angelopillon.com/tools/delay-reverb-calculator"/>
+  </url>
+  <url>
+    <loc>https://angelopillon.com/zh/tools/streaming-loudness-calculator</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://angelopillon.com/tools/streaming-loudness-calculator"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://angelopillon.com/it/strumenti/calcolatore-loudness-streaming"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://angelopillon.com/de/tools/streaming-lautheit-rechner"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://angelopillon.com/es/herramientas/calculadora-sonoridad-streaming"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://angelopillon.com/pt/ferramentas/calculadora-loudness-streaming"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://angelopillon.com/zh/tools/streaming-loudness-calculator"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://angelopillon.com/ja/tools/streaming-loudness-calculator"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://angelopillon.com/tools/streaming-loudness-calculator"/>
+  </url>
+  <url>
+    <loc>https://angelopillon.com/zh/tools/camelot-wheel</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://angelopillon.com/tools/camelot-wheel"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://angelopillon.com/it/strumenti/ruota-camelot"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://angelopillon.com/de/tools/camelot-rad"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://angelopillon.com/es/herramientas/rueda-camelot"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://angelopillon.com/pt/ferramentas/roda-camelot"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://angelopillon.com/zh/tools/camelot-wheel"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://angelopillon.com/ja/tools/camelot-wheel"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://angelopillon.com/tools/camelot-wheel"/>
+  </url>
+  <url>
+    <loc>https://angelopillon.com/zh/tools/streaming-royalties-calculator</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://angelopillon.com/tools/streaming-royalties-calculator"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://angelopillon.com/it/strumenti/calcolatore-guadagni-streaming"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://angelopillon.com/de/tools/streaming-einnahmen-rechner"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://angelopillon.com/es/herramientas/calculadora-royalties-streaming"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://angelopillon.com/pt/ferramentas/calculadora-royalties-streaming"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://angelopillon.com/zh/tools/streaming-royalties-calculator"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://angelopillon.com/ja/tools/streaming-royalties-calculator"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://angelopillon.com/tools/streaming-royalties-calculator"/>
+  </url>
+  <url>
+    <loc>https://angelopillon.com/zh/tools/kick-808-tuning</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://angelopillon.com/tools/kick-808-tuning"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://angelopillon.com/it/strumenti/accordatura-kick-808"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://angelopillon.com/de/tools/kick-808-stimmen"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://angelopillon.com/es/herramientas/afinar-kick-808"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://angelopillon.com/pt/ferramentas/afinar-kick-808"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://angelopillon.com/zh/tools/kick-808-tuning"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://angelopillon.com/ja/tools/kick-808-tuning"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://angelopillon.com/tools/kick-808-tuning"/>
+  </url>
+  <url>
+    <loc>https://angelopillon.com/zh/tools/audio-file-size-calculator</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://angelopillon.com/tools/audio-file-size-calculator"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://angelopillon.com/it/strumenti/calcolatore-dimensione-file-audio"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://angelopillon.com/de/tools/audio-dateigroesse-rechner"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://angelopillon.com/es/herramientas/calculadora-tamano-audio"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://angelopillon.com/pt/ferramentas/calculadora-tamanho-audio"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://angelopillon.com/zh/tools/audio-file-size-calculator"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://angelopillon.com/ja/tools/audio-file-size-calculator"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://angelopillon.com/tools/audio-file-size-calculator"/>
+  </url>
+  <url>
+    <loc>https://angelopillon.com/zh/tools/tone-generator</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://angelopillon.com/tools/tone-generator"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://angelopillon.com/it/strumenti/generatore-di-toni"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://angelopillon.com/de/tools/tongenerator"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://angelopillon.com/es/herramientas/generador-de-tonos"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://angelopillon.com/pt/ferramentas/gerador-de-tons"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://angelopillon.com/zh/tools/tone-generator"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://angelopillon.com/ja/tools/tone-generator"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://angelopillon.com/tools/tone-generator"/>
+  </url>
+  <url>
+    <loc>https://angelopillon.com/zh/tools/speaker-headphone-test</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://angelopillon.com/tools/speaker-headphone-test"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://angelopillon.com/it/strumenti/test-casse-cuffie"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://angelopillon.com/de/tools/lautsprecher-kopfhoerer-test"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://angelopillon.com/es/herramientas/prueba-altavoces-auriculares"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://angelopillon.com/pt/ferramentas/teste-caixas-fones"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://angelopillon.com/zh/tools/speaker-headphone-test"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://angelopillon.com/ja/tools/speaker-headphone-test"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://angelopillon.com/tools/speaker-headphone-test"/>
+  </url>
+  <url>
+    <loc>https://angelopillon.com/zh/tools/online-metronome</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://angelopillon.com/tools/online-metronome"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://angelopillon.com/it/strumenti/metronomo-online"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://angelopillon.com/de/tools/metronom-online"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://angelopillon.com/es/herramientas/metronomo-online"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://angelopillon.com/pt/ferramentas/metronomo-online"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://angelopillon.com/zh/tools/online-metronome"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://angelopillon.com/ja/tools/online-metronome"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://angelopillon.com/tools/online-metronome"/>
+  </url>
+  <url>
+    <loc>https://angelopillon.com/zh/tools/db-calculator</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://angelopillon.com/tools/db-calculator"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://angelopillon.com/it/strumenti/calcolatore-decibel"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://angelopillon.com/de/tools/dezibel-rechner"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://angelopillon.com/es/herramientas/calculadora-decibelios"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://angelopillon.com/pt/ferramentas/calculadora-decibeis"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://angelopillon.com/zh/tools/db-calculator"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://angelopillon.com/ja/tools/db-calculator"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://angelopillon.com/tools/db-calculator"/>
+  </url>
+  <url>
+    <loc>https://angelopillon.com/zh/tools/note-frequency-chart</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://angelopillon.com/tools/note-frequency-chart"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://angelopillon.com/it/strumenti/tabella-frequenze-note"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://angelopillon.com/de/tools/noten-frequenz-tabelle"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://angelopillon.com/es/herramientas/tabla-frecuencias-notas"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://angelopillon.com/pt/ferramentas/tabela-frequencias-notas"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://angelopillon.com/zh/tools/note-frequency-chart"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://angelopillon.com/ja/tools/note-frequency-chart"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://angelopillon.com/tools/note-frequency-chart"/>
+  </url>
+  <url>
+    <loc>https://angelopillon.com/zh/tools/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://angelopillon.com/tools/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://angelopillon.com/it/strumenti/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://angelopillon.com/de/tools/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://angelopillon.com/es/herramientas/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://angelopillon.com/pt/ferramentas/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://angelopillon.com/zh/tools/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://angelopillon.com/ja/tools/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://angelopillon.com/tools/"/>
+  </url>
+  <url>
+    <loc>https://angelopillon.com/ja/tools/lufs-meter</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://angelopillon.com/loudness-meter"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://angelopillon.com/it/strumenti/misuratore-lufs"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://angelopillon.com/de/tools/lufs-meter"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://angelopillon.com/es/herramientas/medidor-lufs"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://angelopillon.com/pt/ferramentas/medidor-lufs"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://angelopillon.com/zh/tools/lufs-meter"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://angelopillon.com/ja/tools/lufs-meter"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://angelopillon.com/loudness-meter"/>
+  </url>
+  <url>
+    <loc>https://angelopillon.com/ja/tools/key-bpm-finder</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://angelopillon.com/tools/key-bpm-finder"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://angelopillon.com/it/strumenti/trova-tonalita-bpm"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://angelopillon.com/de/tools/tonart-bpm-finder"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://angelopillon.com/es/herramientas/tonalidad-bpm"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://angelopillon.com/pt/ferramentas/descobrir-tom-bpm"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://angelopillon.com/zh/tools/key-bpm-finder"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://angelopillon.com/ja/tools/key-bpm-finder"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://angelopillon.com/tools/key-bpm-finder"/>
+  </url>
+  <url>
+    <loc>https://angelopillon.com/ja/tools/stereo-phase-analyzer</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://angelopillon.com/tools/stereo-phase-analyzer"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://angelopillon.com/it/strumenti/analizzatore-fase-stereo"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://angelopillon.com/de/tools/stereo-phasen-analysator"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://angelopillon.com/es/herramientas/analizador-fase-estereo"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://angelopillon.com/pt/ferramentas/analisador-fase-estereo"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://angelopillon.com/zh/tools/stereo-phase-analyzer"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://angelopillon.com/ja/tools/stereo-phase-analyzer"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://angelopillon.com/tools/stereo-phase-analyzer"/>
+  </url>
+  <url>
+    <loc>https://angelopillon.com/ja/tools/ab-reference-player</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://angelopillon.com/tools/ab-reference-player"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://angelopillon.com/it/strumenti/confronto-ab-reference"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://angelopillon.com/de/tools/ab-referenz-player"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://angelopillon.com/es/herramientas/reproductor-ab-referencia"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://angelopillon.com/pt/ferramentas/player-ab-referencia"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://angelopillon.com/zh/tools/ab-reference-player"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://angelopillon.com/ja/tools/ab-reference-player"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://angelopillon.com/tools/ab-reference-player"/>
+  </url>
+  <url>
+    <loc>https://angelopillon.com/ja/tools/delay-reverb-calculator</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://angelopillon.com/tools/delay-reverb-calculator"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://angelopillon.com/it/strumenti/calcolatore-delay-riverbero"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://angelopillon.com/de/tools/delay-hall-rechner"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://angelopillon.com/es/herramientas/calculadora-delay-reverb"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://angelopillon.com/pt/ferramentas/calculadora-delay-reverb"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://angelopillon.com/zh/tools/delay-reverb-calculator"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://angelopillon.com/ja/tools/delay-reverb-calculator"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://angelopillon.com/tools/delay-reverb-calculator"/>
+  </url>
+  <url>
+    <loc>https://angelopillon.com/ja/tools/streaming-loudness-calculator</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://angelopillon.com/tools/streaming-loudness-calculator"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://angelopillon.com/it/strumenti/calcolatore-loudness-streaming"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://angelopillon.com/de/tools/streaming-lautheit-rechner"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://angelopillon.com/es/herramientas/calculadora-sonoridad-streaming"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://angelopillon.com/pt/ferramentas/calculadora-loudness-streaming"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://angelopillon.com/zh/tools/streaming-loudness-calculator"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://angelopillon.com/ja/tools/streaming-loudness-calculator"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://angelopillon.com/tools/streaming-loudness-calculator"/>
+  </url>
+  <url>
+    <loc>https://angelopillon.com/ja/tools/camelot-wheel</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://angelopillon.com/tools/camelot-wheel"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://angelopillon.com/it/strumenti/ruota-camelot"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://angelopillon.com/de/tools/camelot-rad"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://angelopillon.com/es/herramientas/rueda-camelot"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://angelopillon.com/pt/ferramentas/roda-camelot"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://angelopillon.com/zh/tools/camelot-wheel"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://angelopillon.com/ja/tools/camelot-wheel"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://angelopillon.com/tools/camelot-wheel"/>
+  </url>
+  <url>
+    <loc>https://angelopillon.com/ja/tools/streaming-royalties-calculator</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://angelopillon.com/tools/streaming-royalties-calculator"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://angelopillon.com/it/strumenti/calcolatore-guadagni-streaming"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://angelopillon.com/de/tools/streaming-einnahmen-rechner"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://angelopillon.com/es/herramientas/calculadora-royalties-streaming"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://angelopillon.com/pt/ferramentas/calculadora-royalties-streaming"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://angelopillon.com/zh/tools/streaming-royalties-calculator"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://angelopillon.com/ja/tools/streaming-royalties-calculator"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://angelopillon.com/tools/streaming-royalties-calculator"/>
+  </url>
+  <url>
+    <loc>https://angelopillon.com/ja/tools/kick-808-tuning</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://angelopillon.com/tools/kick-808-tuning"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://angelopillon.com/it/strumenti/accordatura-kick-808"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://angelopillon.com/de/tools/kick-808-stimmen"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://angelopillon.com/es/herramientas/afinar-kick-808"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://angelopillon.com/pt/ferramentas/afinar-kick-808"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://angelopillon.com/zh/tools/kick-808-tuning"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://angelopillon.com/ja/tools/kick-808-tuning"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://angelopillon.com/tools/kick-808-tuning"/>
+  </url>
+  <url>
+    <loc>https://angelopillon.com/ja/tools/audio-file-size-calculator</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://angelopillon.com/tools/audio-file-size-calculator"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://angelopillon.com/it/strumenti/calcolatore-dimensione-file-audio"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://angelopillon.com/de/tools/audio-dateigroesse-rechner"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://angelopillon.com/es/herramientas/calculadora-tamano-audio"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://angelopillon.com/pt/ferramentas/calculadora-tamanho-audio"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://angelopillon.com/zh/tools/audio-file-size-calculator"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://angelopillon.com/ja/tools/audio-file-size-calculator"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://angelopillon.com/tools/audio-file-size-calculator"/>
+  </url>
+  <url>
+    <loc>https://angelopillon.com/ja/tools/tone-generator</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://angelopillon.com/tools/tone-generator"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://angelopillon.com/it/strumenti/generatore-di-toni"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://angelopillon.com/de/tools/tongenerator"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://angelopillon.com/es/herramientas/generador-de-tonos"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://angelopillon.com/pt/ferramentas/gerador-de-tons"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://angelopillon.com/zh/tools/tone-generator"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://angelopillon.com/ja/tools/tone-generator"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://angelopillon.com/tools/tone-generator"/>
+  </url>
+  <url>
+    <loc>https://angelopillon.com/ja/tools/speaker-headphone-test</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://angelopillon.com/tools/speaker-headphone-test"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://angelopillon.com/it/strumenti/test-casse-cuffie"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://angelopillon.com/de/tools/lautsprecher-kopfhoerer-test"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://angelopillon.com/es/herramientas/prueba-altavoces-auriculares"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://angelopillon.com/pt/ferramentas/teste-caixas-fones"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://angelopillon.com/zh/tools/speaker-headphone-test"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://angelopillon.com/ja/tools/speaker-headphone-test"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://angelopillon.com/tools/speaker-headphone-test"/>
+  </url>
+  <url>
+    <loc>https://angelopillon.com/ja/tools/online-metronome</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://angelopillon.com/tools/online-metronome"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://angelopillon.com/it/strumenti/metronomo-online"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://angelopillon.com/de/tools/metronom-online"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://angelopillon.com/es/herramientas/metronomo-online"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://angelopillon.com/pt/ferramentas/metronomo-online"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://angelopillon.com/zh/tools/online-metronome"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://angelopillon.com/ja/tools/online-metronome"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://angelopillon.com/tools/online-metronome"/>
+  </url>
+  <url>
+    <loc>https://angelopillon.com/ja/tools/db-calculator</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://angelopillon.com/tools/db-calculator"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://angelopillon.com/it/strumenti/calcolatore-decibel"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://angelopillon.com/de/tools/dezibel-rechner"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://angelopillon.com/es/herramientas/calculadora-decibelios"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://angelopillon.com/pt/ferramentas/calculadora-decibeis"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://angelopillon.com/zh/tools/db-calculator"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://angelopillon.com/ja/tools/db-calculator"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://angelopillon.com/tools/db-calculator"/>
+  </url>
+  <url>
+    <loc>https://angelopillon.com/ja/tools/note-frequency-chart</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://angelopillon.com/tools/note-frequency-chart"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://angelopillon.com/it/strumenti/tabella-frequenze-note"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://angelopillon.com/de/tools/noten-frequenz-tabelle"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://angelopillon.com/es/herramientas/tabla-frecuencias-notas"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://angelopillon.com/pt/ferramentas/tabela-frequencias-notas"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://angelopillon.com/zh/tools/note-frequency-chart"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://angelopillon.com/ja/tools/note-frequency-chart"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://angelopillon.com/tools/note-frequency-chart"/>
+  </url>
+  <url>
+    <loc>https://angelopillon.com/ja/tools/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://angelopillon.com/tools/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://angelopillon.com/it/strumenti/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://angelopillon.com/de/tools/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://angelopillon.com/es/herramientas/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://angelopillon.com/pt/ferramentas/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://angelopillon.com/zh/tools/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://angelopillon.com/ja/tools/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://angelopillon.com/tools/"/>
   </url>
   <url>
