@@ -19,7 +19,7 @@ import markdown
 import yaml
 from bs4 import BeautifulSoup
 from jinja2 import Environment, FileSystemLoader
-from markupsafe import Markup
+from markupsafe import Markup, escape
 from PIL import Image
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -539,8 +539,14 @@ def tool_section(lang, key):
     return _SECTIONS[lang].get(key, "")
 
 
+def hinted(text):
+    """A heading whose data marks where the line may break (Japanese, see tools.HINT): the marks become <wbr>."""
+    return Markup("<wbr>".join(str(escape(part)) for part in text.split(TL.HINT)))
+
+
 def tool_list(lang):
-    return [dict(href=t["path"][lang], name=t["name"][lang], short=t["short"][lang], mini=t["mini"][lang], id=t["id"], face=Markup(TF.face(t["id"], lang))) for t in TL.TOOLS]
+    return [dict(href=t["path"][lang], name=t["name"][lang], name_html=hinted(t.get("name_hint", {}).get(lang) or t["name"][lang]), short=t["short"][lang], mini=t["mini"][lang], id=t["id"],
+                 face=Markup(TF.face(t["id"], lang))) for t in TL.TOOLS]
 
 
 def tool_seo(lang):
@@ -579,7 +585,7 @@ def tool_pages(arts):
             frag = env.get_template(f"tools/{t['id']}.html").render(L=L)
             explain = tool_section(lang, t["id"])
             others = [cards[i] for i in TL.RELATED[t["id"]]]
-            main = env.get_template("tool.html").render(ui=ui, t=dict(name=t["name"][lang], h1=t["h1"][lang], lead=t["lead"][lang], cta_text=TL.CTA_TEXT[lang] if t["id"] in TL.CTA_OWN else None), ui_html=Markup(frag), explain=Markup(explain),
+            main = env.get_template("tool.html").render(ui=ui, t=dict(name=t["name"][lang], h1=t["h1"][lang], h1_html=hinted(t.get("h1_hint", {}).get(lang) or t["h1"][lang]), lead=t["lead"][lang], cta_text=TL.CTA_TEXT[lang] if t["id"] in TL.CTA_OWN else None), ui_html=Markup(frag), explain=Markup(explain),
                                                        seo=seo, ad_after=ad_unit("slot_after_tool", ui["ad_label"]), ad_end=ad_unit("slot_end", ui["ad_label"]),
                                                        others=others, guides=tool_guides(t["id"], lang, arts_by_group), i18n_json=Markup(json.dumps(L, ensure_ascii=False).replace("</", "<\\/")))
             jl = [{"@context": "https://schema.org", "@type": "WebApplication", "name": t["h1"][lang], "description": t["description"][lang], "url": SITE + t["path"][lang], "inLanguage": lang,
@@ -604,7 +610,7 @@ def tool_pages(arts):
         hub_path = TL.HUB_PATH[lang]
         body = tool_section(lang, "hub")
         other_hubs = [dict(name=TL.HUB_OTHER[l][0], label=TL.HUB_OTHER[l][1], href=TL.HUB_PATH[l], lang=l) for l in TL.LANGS if l != lang]
-        main = env.get_template("tools_hub.html").render(ui=ui, h=dict(h, body=Markup(body)), tools=tool_list(lang), other_hubs=other_hubs)
+        main = env.get_template("tools_hub.html").render(ui=ui, h=dict(h, body=Markup(body), h1_html=hinted(h.get("h1_hint") or h["h1"])), tools=tool_list(lang), other_hubs=other_hubs)
         jl = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": h["h1"], "description": h["description"], "inLanguage": lang, "url": SITE + hub_path,
                "mainEntity": {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": SITE + t["path"][lang], "name": t["name"][lang]} for i, t in enumerate(TL.TOOLS)]}},
               crumbs_ld([(ui["home_label"], S.HOMES[lang]), (ui["tools_label"], hub_path)])]

@@ -635,7 +635,10 @@ L["de"]["notes"] = dict(
     th_note="Note", sharps=NOTES_EN, flats=FLATS_EN,
 )
 
-# The languages kept in their own modules join the same structures here
+# The languages kept in their own modules join the same structures here.
+# In a Japanese heading or tool name, HINT marks the places where the line may break: the page turns it into <wbr> and breaks nowhere else,
+# so a long word in katakana is never cut in half. The mark is removed everywhere else (titles, structured data, share images).
+HINT = "¦"
 import importlib
 _X = {_l: importlib.import_module("tools_" + _l) for _l in EXTRA_LANGS}
 for _l, _m in _X.items():
@@ -643,6 +646,9 @@ for _l, _m in _X.items():
     L[_l] = {_k: dict(_v) for _k, _v in _m.L.items()}
     for _t in TOOLS:
         for _k, _v in _m.META[_t["id"]].items():
+            if HINT in _v:
+                _t.setdefault(_k + "_hint", {})[_l] = _v
+                _v = _v.replace(HINT, "")
             _t[_k][_l] = _v
 
 _PATHS = {t["id"]: t["path"] for t in TOOLS}
@@ -662,4 +668,7 @@ HUB = {
 # Hubs in the other languages, linked under each hub
 HUB_OTHER = {"en": ("English", "tools in English"), "it": ("Italiano", "strumenti in italiano"), "de": ("Deutsch", "Tools auf Deutsch")}
 for _l, _m in _X.items():
-    HUB[_l], HUB_OTHER[_l] = _m.HUB, _m.HUB_OTHER
+    HUB[_l], HUB_OTHER[_l] = dict(_m.HUB), _m.HUB_OTHER
+    if HINT in HUB[_l]["h1"]:
+        HUB[_l]["h1_hint"] = HUB[_l]["h1"]
+        HUB[_l]["h1"] = HUB[_l]["h1"].replace(HINT, "")
