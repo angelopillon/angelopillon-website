@@ -269,6 +269,8 @@ def ui_for(lang):
     for i, link in enumerate(u["ft_cols"][0]["links"]):
         link["href"] = by_index.get(i, link["href"])
     u["ft_cols"][0]["links"].append(dict(label=pd_footer, href=pd["path"], ext=False))
+    if CFG.get("instagram"):
+        u["ft_cols"][-1]["links"].insert(0, dict(label="Instagram", href=CFG["instagram"], ext=True))
     u["svc_links"] = service_links(site)
     return u
 
@@ -305,7 +307,7 @@ def crumbs_ld(items):
 
 PERSON = {"@type": "Person", "@id": SITE + "/#angelo", "name": "Angelo Pillon", "givenName": "Angelo", "familyName": "Pillon",
           "jobTitle": "Sound engineer, mix and mastering engineer", "url": SITE + "/",
-          "sameAs": [CFG["fiverr"], "https://pro.fiverr.com/freelancers/angelopillon", CFG["soundbetter"]], "image": SITE + "/assets/img/angelo-240.jpg",
+          "sameAs": [CFG["fiverr"], "https://pro.fiverr.com/freelancers/angelopillon", CFG["soundbetter"]] + ([CFG["instagram"]] if CFG.get("instagram") else []), "image": SITE + "/assets/img/angelo-240.jpg",
           "knowsAbout": ["Audio mixing", "Audio mastering", "Stem mastering", "Analog mastering", "Loudness (LUFS)", "Apple Digital Masters"],
           "alumniOf": {"@type": "CollegeOrUniversity", "name": "Conservatorio di Musica Benedetto Marcello di Venezia", "url": "https://www.conservatoriovenezia.net",
                        "sameAs": "https://en.wikipedia.org/wiki/Conservatorio_di_Musica_Benedetto_Marcello_di_Venezia"},
@@ -780,7 +782,8 @@ HOME_V3 = {
         home_city="Milan", kicker="Mix and mastering engineer · Milan", drag_hint="Drag the globe to spin it.", countries_label="Countries I have worked for",
         h1="Release-ready.", h1a="Your track,", h1b="mixed and mastered.", id_role="Apple Digital Masters certified",
         lead="Hybrid analog studio in Milan. Send your stems or your mix and get back a record that is balanced, deep and ready for Spotify, the club and radio.",
-        cta1="Send a track", adm_label="Certified engineer", pf_label="Masters ready for every platform", adm_more="What it means", manifesto_label="How I work",
+        cta1="Send a track", adm_label="Certified engineer", pf_label="Masters ready for every platform", adm_more="What it means", manifesto_label="How I work", end_label="Platforms and Instagram", dsp_label="Where your music is released", ig_cta="Follow on Instagram",
+        ig_text="The vocal chains behind well-known records, sound seen up close and short explanations of mixing and mastering.",
         manifesto="A track comes in as a mix and leaves as a record. Balanced, as loud as it should be, the same on headphones, in a club and in the car. I work on it myself from start to finish, with a real analog chain and fifteen years of listening.",
         lb_h2="Built for labels.", lb_intro="One engineer for the whole catalogue. Clear timing and pricing before we start.",
         lb_facts=[("48 hours", "to master a single"), ("3-5 days", "to mix and master from the stems"), ("Custom", "quote and schedule for EPs, albums and catalogues"), ("4 languages", "English, Italian, German and Spanish")],
@@ -789,7 +792,8 @@ HOME_V3 = {
         home_city="Milano", kicker="Ingegnere del suono e fonico · Milano", drag_hint="Trascina il globo per farlo girare.", countries_label="Paesi per cui ho lavorato",
         h1="Pronto per l’uscita.", h1a="Il tuo brano,", h1b="mixato e masterizzato.", id_role="Certificato Apple Digital Masters",
         lead="Studio ibrido analogico a Milano. Mandami le tracce o il mix: ti torna un disco bilanciato, profondo e pronto per Spotify, club e radio.",
-        cta1="Invia un brano", adm_label="Fonico certificato", pf_label="Master pronti per tutte le piattaforme", adm_more="Cosa significa", manifesto_label="Come lavoro",
+        cta1="Invia un brano", adm_label="Fonico certificato", pf_label="Master pronti per tutte le piattaforme", adm_more="Cosa significa", manifesto_label="Come lavoro", end_label="Piattaforme e Instagram", dsp_label="Dove esce la tua musica", ig_cta="Seguimi su Instagram",
+        ig_text="Le catene vocali dei dischi famosi, il suono visto da vicino e brevi spiegazioni di mix e mastering.",
         manifesto="Un brano entra come mix ed esce come disco. Bilanciato, forte quanto deve esserlo, uguale in cuffia, in club e in macchina. Lo lavoro io dall’inizio alla fine, con una catena analogica vera e quindici anni di ascolto.",
         lb_h2="Fatto per le etichette.", lb_intro="Un solo fonico per tutto il catalogo. Tempi e prezzi chiari prima di iniziare.",
         lb_facts=[("48 ore", "per il mastering di un singolo"), ("3-5 giorni", "per mix e master dalle tracce"), ("Su misura", "offerta e calendario per EP, album e cataloghi"), ("4 lingue", "italiano, inglese, tedesco e spagnolo")],
@@ -798,7 +802,8 @@ HOME_V3 = {
         home_city="Mailand", kicker="Mixing- und Mastering-Engineer · Mailand", drag_hint="Zieh den Globus, um ihn zu drehen.", countries_label="Länder, für die ich gearbeitet habe",
         h1="Bereit für den Release.", h1a="Dein Track,", h1b="gemischt und gemastert.", id_role="Apple Digital Masters zertifiziert",
         lead="Hybrides Analogstudio in Mailand. Schick mir deine Spuren oder deinen Mix und du bekommst eine Platte zurück, die ausgewogen, tief und bereit für Spotify, Club und Radio ist.",
-        cta1="Track senden", adm_label="Zertifizierter Engineer", pf_label="Master bereit für jede Plattform", adm_more="Was das bedeutet", manifesto_label="So arbeite ich",
+        cta1="Track senden", adm_label="Zertifizierter Engineer", pf_label="Master bereit für jede Plattform", adm_more="Was das bedeutet", manifesto_label="So arbeite ich", end_label="Plattformen und Instagram", dsp_label="Wo deine Musik erscheint", ig_cta="Auf Instagram folgen",
+        ig_text="Die Vocal Chains bekannter Platten, Klang aus der Nähe und kurze Erklärungen zu Mixing und Mastering.",
         manifesto="Ein Track kommt als Mix und geht als Platte. Ausgewogen, so laut wie er sein soll, gleich auf Kopfhörern, im Club und im Auto. Ich bearbeite ihn selbst von Anfang bis Ende, mit einer echten Analogkette und fünfzehn Jahren Hörerfahrung.",
         lb_h2="Gemacht für Labels.", lb_intro="Ein Engineer für den ganzen Katalog. Klare Zeiten und Preise, bevor wir anfangen.",
         lb_facts=[("48 Stunden", "für das Mastering einer Single"), ("3-5 Tage", "für Mix und Master aus den Spuren"), ("Individuell", "Angebot und Zeitplan für EPs, Alben und Kataloge"), ("4 Sprachen", "Deutsch, Englisch, Italienisch und Spanisch")],
@@ -807,7 +812,8 @@ HOME_V3 = {
         home_city="Milán", kicker="Ingeniero de mezcla y mastering · Milán", drag_hint="Arrastra el globo para girarlo.", countries_label="Países para los que he trabajado",
         h1="Listo para publicar.", h1a="Tu tema,", h1b="mezclado y masterizado.", id_role="Certificado Apple Digital Masters",
         lead="Estudio híbrido analógico en Milán. Envíame tus pistas o tu mezcla y te devuelvo un disco equilibrado, profundo y listo para Spotify, el club y la radio.",
-        cta1="Envía un tema", adm_label="Ingeniero certificado", pf_label="Masters listos para todas las plataformas", adm_more="Qué significa", manifesto_label="Cómo trabajo",
+        cta1="Envía un tema", adm_label="Ingeniero certificado", pf_label="Masters listos para todas las plataformas", adm_more="Qué significa", manifesto_label="Cómo trabajo", end_label="Plataformas e Instagram", dsp_label="Dónde se publica tu música", ig_cta="Seguir en Instagram",
+        ig_text="Las cadenas vocales de discos conocidos, el sonido visto de cerca y explicaciones breves de mezcla y mastering.",
         manifesto="Un tema entra como mezcla y sale como disco. Equilibrado, tan fuerte como debe ser, igual en auriculares, en el club y en el coche. Lo trabajo yo de principio a fin, con una cadena analógica real y quince años de escucha.",
         lb_h2="Hecho para sellos.", lb_intro="Un solo ingeniero para todo el catálogo. Plazos y precios claros antes de empezar.",
         lb_facts=[("48 horas", "para masterizar un single"), ("3-5 días", "para mezcla y master desde las pistas"), ("A medida", "presupuesto y calendario para EP, álbumes y catálogos"), ("4 idiomas", "español, inglés, italiano y alemán")],
@@ -816,7 +822,44 @@ HOME_V3 = {
 
 
 # Where the masters go. Names only, set in the site's own type: no third-party logos.
-PLATFORMS = ["Spotify", "Apple Music", "YouTube Music", "Amazon Music", "Tidal", "Deezer", "Beatport", "SoundCloud"]
+# Every store and streaming service a master is released on, in the order they are shown. The first eight are the band under the hero; the whole list closes the home.
+# A service shows its official logo as soon as the file is in assets/img/platforms/, named by the slug below (.svg, .png or .webp) and used exactly as the service
+# supplies it. Until then its name is set in type: the logos are trademarks and are never redrawn here.
+DSPS = [("Spotify", "spotify"), ("Apple Music", "apple-music"), ("YouTube Music", "youtube-music"), ("Amazon Music", "amazon-music"), ("Tidal", "tidal"), ("Deezer", "deezer"),
+        ("Beatport", "beatport"), ("SoundCloud", "soundcloud"), ("Bandcamp", "bandcamp"), ("Traxsource", "traxsource"), ("Juno Download", "juno-download"), ("Qobuz", "qobuz"),
+        ("Pandora", "pandora"), ("Audiomack", "audiomack"), ("Anghami", "anghami"), ("Boomplay", "boomplay"), ("JioSaavn", "jiosaavn"), ("KKBOX", "kkbox")]
+DSP_DIR = "assets/img/platforms"
+
+
+def _logo_size(path):
+    """Width and height of a logo file, so the page keeps its place before the image loads."""
+    try:
+        if path.suffix == ".svg":
+            head = path.read_text(errors="ignore")[:6000]
+            m = re.search(r'viewBox\s*=\s*["\']\s*[-\d.eE]+[\s,]+[-\d.eE]+[\s,]+([\d.eE]+)[\s,]+([\d.eE]+)', head)
+            if not m:
+                w, h = (re.search(r'<svg[^>]*?\s%s\s*=\s*["\']([\d.]+)' % k, head) for k in ("width", "height"))
+                m = w and h and re.match(r"(.+) (.+)", f"{w.group(1)} {h.group(1)}")
+            return (float(m.group(1)), float(m.group(2))) if m else None
+        from PIL import Image
+        with Image.open(path) as im:
+            return tuple(float(x) for x in im.size)
+    except Exception:
+        return None
+
+
+def dsp_list():
+    """The services with, for those whose file is there, the logo and the height it is shown at: a wide wordmark is set lower than a square mark so they carry the same weight."""
+    out = []
+    for name, slug in DSPS:
+        f = next((ROOT / DSP_DIR / f"{slug}.{ext}" for ext in ("svg", "png", "webp") if (ROOT / DSP_DIR / f"{slug}.{ext}").exists()), None)
+        d = dict(name=name, logo=None)
+        if f:
+            size = _logo_size(f)
+            ratio = size[0] / size[1] if size and size[1] else 4.0
+            d.update(logo=f"/{DSP_DIR}/{f.name}", w=round(size[0]) if size else None, h=round(size[1]) if size else None, lh=round(min(34.0, max(18.0, (2704.0 / ratio) ** 0.5)), 1))
+        out.append(d)
+    return out
 
 
 def country_rows(lang):
@@ -849,7 +892,8 @@ def home_pages(arts):
         s["services"] = [dict(sv, href=by_index[i]) for i, sv in enumerate(s["services"])]
         s["sv_more"] = SV.UI[lang]["details"]
         adm = next((a for a in pool if "apple-digital-masters" in a["path"]), None)
-        main = env.get_template("home.html").render(platforms=PLATFORMS, adm_href=adm["path"] if adm else None, asset_v=V,
+        main = env.get_template("home.html").render(platforms=dsp_list()[:8], dsps=dsp_list(), instagram=CFG.get("instagram"), ig_handle=(CFG.get("instagram") or "").rstrip("/").rsplit("/", 1)[-1],
+                                                     adm_href=adm["path"] if adm else None, asset_v=V,
                                                      s=s, c=S.COSMOS[lang], lang=lang, reviews=S.REVIEWS, tools=tool_list(lang if lang in TL.LANGS else cl), posts=posts, channels=channels_html(lang),
                                                      meter_href=ui["meter_href"], tools_href=ui["tools_href"], privacy_href=ui["privacy_href"], form_action=(S.HOMES[lang] if S.HOMES[lang] != "/" else "/about.html"),
                                                      codes=S.CLIENT_CODES, reviews_live=reviews_live(), playlist=S.SPOTIFY_PLAYLIST, proof=proof, ab=ab, abt=AB_TEXT[lang], v=HOME_V3[lang], country_rows=country_rows(lang), about=AB.ABOUT[lang],
@@ -857,7 +901,7 @@ def home_pages(arts):
         org = {"@context": "https://schema.org", "@type": "ProfessionalService", "@id": SITE + "/#service", "name": "Angelo Pillon, mixing and mastering",
                "description": s["description"], "url": SITE + S.HOMES[lang], "image": SITE + "/assets/img/studio-1-1400.jpg", "logo": SITE + "/assets/img/icon-512.png",
                "address": {"@type": "PostalAddress", "addressLocality": "Milano", "addressCountry": "IT"}, "areaServed": "Worldwide", "knowsLanguage": ["en", "it", "de", "es"],
-               "founder": PERSON, "sameAs": [CFG["fiverr"], CFG["soundbetter"]], **({"vatID": "IT" + CFG["piva"]} if CFG.get("piva") else {}),
+               "founder": PERSON, "sameAs": [CFG["fiverr"], CFG["soundbetter"]] + ([CFG["instagram"]] if CFG.get("instagram") else []), **({"vatID": "IT" + CFG["piva"]} if CFG.get("piva") else {}),
                "aggregateRating": {"@type": "AggregateRating", "ratingValue": "4.9", "bestRating": "5", "ratingCount": "789"},
                "makesOffer": [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": sv["name"]}, "priceSpecification": {"@type": "PriceSpecification", "minPrice": sv["p"], "priceCurrency": "USD"}} for sv in s["services"]]}
         faq = {"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": lang, "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in s["faqs"]]}
