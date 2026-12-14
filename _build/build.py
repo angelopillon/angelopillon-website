@@ -825,10 +825,30 @@ HOME_V3 = {
 # Every store and streaming service a master is released on, in the order they are shown. The first eight are the band under the hero; the whole list closes the home.
 # A service shows its official logo as soon as the file is in assets/img/platforms/, named by the slug below (.svg, .png or .webp) and used exactly as the service
 # supplies it. Until then its name is set in type: the logos are trademarks and are never redrawn here.
-DSPS = [("Spotify", "spotify"), ("Apple Music", "apple-music"), ("YouTube Music", "youtube-music"), ("Amazon Music", "amazon-music"), ("Tidal", "tidal"), ("Deezer", "deezer"),
-        ("Beatport", "beatport"), ("SoundCloud", "soundcloud"), ("Bandcamp", "bandcamp"), ("Traxsource", "traxsource"), ("Juno Download", "juno-download"), ("Qobuz", "qobuz"),
-        ("Pandora", "pandora"), ("Audiomack", "audiomack"), ("Anghami", "anghami"), ("Boomplay", "boomplay"), ("JioSaavn", "jiosaavn"), ("KKBOX", "kkbox")]
+DSPS = [("Spotify", "spotify"), ("Apple Music", "apple-music"), ("YouTube Music", "youtube-music"), ("Tidal", "tidal"), ("Deezer", "deezer"), ("Beatport", "beatport"),
+        ("SoundCloud", "soundcloud"), ("Bandcamp", "bandcamp"), ("Traxsource", "traxsource"), ("Pandora", "pandora"), ("Audiomack", "audiomack"), ("Amazon Music", "amazon-music"),
+        ("Qobuz", "qobuz"), ("Juno Download", "juno-download"), ("Anghami", "anghami"), ("Boomplay", "boomplay"), ("JioSaavn", "jiosaavn"), ("KKBOX", "kkbox")]
 DSP_DIR = "assets/img/platforms"
+# One-colour marks, one .svg per slug in the icons folder: shown before the name, in the colour of the page. Those in the repository come from
+# Simple Icons 16.41 (CC0); the marks themselves belong to their owners. The build gathers them into one file, so the page asks for them once.
+DSP_ICONS = DSP_DIR + "/icons"
+DSP_SPRITE = DSP_DIR + "/icons.svg"
+_DSP_MARKS = None
+
+
+def dsp_marks():
+    global _DSP_MARKS
+    if _DSP_MARKS is None:
+        syms = []
+        for f in sorted((ROOT / DSP_ICONS).glob("*.svg")):
+            s = f.read_text()
+            vb = re.search(r'viewBox\s*=\s*"([^"]+)"', s)
+            inner = re.sub(r"<title>.*?</title>", "", re.search(r"<svg[^>]*>(.*)</svg>", s, re.S).group(1), flags=re.S).strip()
+            syms.append(f'<symbol id="{f.stem}" viewBox="{vb.group(1) if vb else "0 0 24 24"}">{inner}</symbol>')
+        if syms:
+            (ROOT / DSP_SPRITE).write_text('<svg xmlns="http://www.w3.org/2000/svg">' + "".join(syms) + "</svg>\n")
+        _DSP_MARKS = {f.stem for f in (ROOT / DSP_ICONS).glob("*.svg")}
+    return _DSP_MARKS
 
 
 def _logo_size(path):
@@ -853,7 +873,7 @@ def dsp_list():
     out = []
     for name, slug in DSPS:
         f = next((ROOT / DSP_DIR / f"{slug}.{ext}" for ext in ("svg", "png", "webp") if (ROOT / DSP_DIR / f"{slug}.{ext}").exists()), None)
-        d = dict(name=name, logo=None)
+        d = dict(name=name, slug=slug, logo=None, icon=slug in dsp_marks())
         if f:
             size = _logo_size(f)
             ratio = size[0] / size[1] if size and size[1] else 4.0

@@ -35,7 +35,7 @@
     {% if adm_href %}</a>{% else %}</div>{% endif %}
     <div class="ah-platforms__strip">
       <p class="ah-platforms__label">{{ v.pf_label }}</p>
-      <ul class="ah-platforms__list{% if platforms|selectattr("logo")|list %} ah-platforms__list--logos{% endif %}">{% for p in platforms %}<li>{% if p.logo %}<img src="{{ p.logo }}?v={{ asset_v }}" alt="{{ p.name }}"{% if p.w %} width="{{ p.w }}" height="{{ p.h }}"{% endif %} style="--lh:{{ p.lh }}" loading="lazy" decoding="async">{% else %}{{ p.name }}{% endif %}</li>{% endfor %}</ul>
+      <ul class="ah-platforms__list{% if platforms|selectattr("logo")|list %} ah-platforms__list--logos{% endif %}{% if platforms|selectattr("icon")|list %} ah-platforms__list--marks{% endif %}">{% for p in platforms %}<li>{% if p.logo %}<img src="{{ p.logo }}?v={{ asset_v }}" alt="{{ p.name }}"{% if p.w %} width="{{ p.w }}" height="{{ p.h }}"{% endif %} style="--lh:{{ p.lh }}" loading="lazy" decoding="async">{% else %}{% if p.icon %}<svg class="dsp-ic" aria-hidden="true" focusable="false"><use href="/assets/img/platforms/icons.svg?v={{ asset_v }}#{{ p.slug }}"></use></svg>{% endif %}{{ p.name }}{% endif %}</li>{% endfor %}</ul>
     </div>
   </div>
 </section>
@@ -305,7 +305,7 @@
   <div class="ah-wrap ah-wrap--wide ah-center">
     <div class="ah-dsp">
       <p class="ah-platforms__label">{{ v.dsp_label }}</p>
-      <ul class="ah-dsp__list{% if dsps|selectattr("logo")|list %} ah-dsp__list--logos{% endif %}">{% for p in dsps %}<li>{% if p.logo %}<img src="{{ p.logo }}?v={{ asset_v }}" alt="{{ p.name }}"{% if p.w %} width="{{ p.w }}" height="{{ p.h }}"{% endif %} style="--lh:{{ p.lh }}" loading="lazy" decoding="async">{% else %}{{ p.name }}{% endif %}</li>{% endfor %}</ul>
+      <ul class="ah-dsp__list{% if dsps|selectattr("logo")|list %} ah-dsp__list--logos{% endif %}{% if dsps|selectattr("icon")|list %} ah-dsp__list--marks{% endif %}">{% for p in dsps %}<li>{% if p.logo %}<img src="{{ p.logo }}?v={{ asset_v }}" alt="{{ p.name }}"{% if p.w %} width="{{ p.w }}" height="{{ p.h }}"{% endif %} style="--lh:{{ p.lh }}" loading="lazy" decoding="async">{% else %}{% if p.icon %}<svg class="dsp-ic" aria-hidden="true" focusable="false"><use href="/assets/img/platforms/icons.svg?v={{ asset_v }}#{{ p.slug }}"></use></svg>{% endif %}{{ p.name }}{% endif %}</li>{% endfor %}</ul>
     </div>
     {% if instagram %}<a class="ah-ig" href="{{ instagram }}" rel="me noopener" target="_blank">
       <span class="ah-ig__kicker">Instagram</span>
