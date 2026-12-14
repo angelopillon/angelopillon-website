@@ -599,7 +599,7 @@ def tool_pages(arts):
                 scripts.insert(1, "/assets/js/dsp.js")
             add_page(path=t["path"][lang], lang=lang, title=t["title"][lang], description=t["description"][lang], main=main, alt_key="tool-" + t["id"], nav_current="tools", ads=True,
                      scripts=scripts, jsonld=jl, og_image=f"/assets/og/{lang}-tool-{t['id']}.png", og_title=t["h1"][lang],
-                     og_args=dict(title=t["h1"][lang], kicker=ui["tools_label"], readout=t["mini"][lang], lang=lang, fallback=(t["h1"]["en"], "Tools")))
+                     og_args=dict(title=t["h1"][lang], kicker=ui["tools_label"], readout=t["mini"][lang], lang=lang, fallback=(t["h1"]["en"], "Tools", t["mini"]["en"])))
         h = TL.HUB[lang]
         hub_path = TL.HUB_PATH[lang]
         body = tool_section(lang, "hub")
@@ -609,7 +609,7 @@ def tool_pages(arts):
                "mainEntity": {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": SITE + t["path"][lang], "name": t["name"][lang]} for i, t in enumerate(TL.TOOLS)]}},
               crumbs_ld([(ui["home_label"], S.HOMES[lang]), (ui["tools_label"], hub_path)])]
         add_page(path=hub_path, lang=lang, title=h["title"], description=h["description"], main=main, alt_key="hub-tools", nav_current="tools", jsonld=jl,
-                 og_image=f"/assets/og/{lang}-tools.png", og_args=dict(title=h["h1"], kicker=ui["tools_label"], readout="−14.0 LUFS  −0.3 dBTP", lang=lang, fallback=(TL.HUB["en"]["h1"], "Tools")))
+                 og_image=f"/assets/og/{lang}-tools.png", og_args=dict(title=h["h1"], kicker=ui["tools_label"], readout="−14.0 LUFS  −0.3 dBTP", lang=lang, fallback=(TL.HUB["en"]["h1"], "Tools", "−14.0 LUFS  −0.3 dBTP")))
 
 
 # ---------------------------------------------------------------- home

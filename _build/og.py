@@ -117,7 +117,7 @@ def og_image(path, title, kicker="", cat=None, readout="angelopillon.com", lang=
     cjk = cjk_font(lang)
     if lang in CJK_FACE and not cjk and fallback:
         # no font for these characters here: the image carries the English title instead of empty boxes
-        title, kicker = fallback
+        title, kicker, readout = fallback
     W, H = 1200, 630
     tint = CAPS.get(cat, SPEC[1])
     im = _glow(W, H, [(980, 80, 260, tuple(int(c * 0.30) for c in tint)), (1150, 520, 220, (40, 40, 46)), (200, 700, 260, (18, 30, 70))])
@@ -145,7 +145,9 @@ def og_image(path, title, kicker="", cat=None, readout="angelopillon.com", lang=
     for i, ln in enumerate(lines[:3]):
         d.text((80, y + i * lh), ln, font=f, fill=INK)
     # spectrum trace and readout
-    d.text((80, 520), readout, font=ImageFont.truetype(F["read"], 28), fill=INK2)
+    # a readout with Chinese or Japanese words in it needs the same font as the title
+    wide = cjk and re.search(r"[\u3000-\u9fff\uff00-\uffef]", readout)
+    d.text((80, 518 if wide else 520), readout, font=ImageFont.truetype(cjk[0], 27, index=cjk[1]) if wide else ImageFont.truetype(F["read"], 28), fill=INK2)
     pts = []
     for i in range(161):
         x = i / 160
