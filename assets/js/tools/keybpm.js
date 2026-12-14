@@ -5,13 +5,13 @@
   if (!root || !A) return;
   var $ = function (s) { return root.querySelector(s); };
   var state = $("[data-state-text]"), out = $("[data-out]");
-  var IT = (d.documentElement.lang || "en").slice(0, 2) === "it";
+  var LANG = (d.documentElement.lang || "en").slice(0, 2), COMMA = LANG === "it" || LANG === "de";
   var R = null, NAME = "";
   function say(s, err) { if (state) { state.lastChild.textContent = " " + s; state.classList.toggle("is-err", !!err); } }
-  function num(v, dg) { var s = v.toFixed(dg == null ? 1 : dg); return IT ? s.replace(".", ",") : s; }
+  function num(v, dg) { var s = v.toFixed(dg == null ? 1 : dg); return COMMA ? s.replace(".", ",") : s; }
   function keyName(root12, minor) {
     var n = A.t(minor ? "notes_min" : "notes_maj");
-    return (Array.isArray(n) ? n[root12] : A.KEYS[root12]) + " " + A.t(minor ? "min" : "maj");
+    return A.keyLabel(Array.isArray(n) ? n[root12] : A.KEYS[root12], A.t(minor ? "min" : "maj"));
   }
   /* Camelot code -> key */
   var FROM = {};
@@ -39,9 +39,9 @@
     }
     $("[data-note]").textContent = k && k.conf === "Low" ? A.t("lowNote") : "";
     var wheel = $("[data-wheel]"), delay = $("[data-delay]");
-    var base = IT ? "/it/strumenti/" : "/tools/";
-    if (k) { wheel.href = (IT ? base + "ruota-camelot" : base + "camelot-wheel") + "?key=" + k.cam; wheel.hidden = false; } else wheel.hidden = true;
-    if (R.bpm) { delay.href = (IT ? base + "calcolatore-delay-riverbero" : base + "delay-reverb-calculator") + "?bpm=" + R.bpm.toFixed(1); delay.hidden = false; } else delay.hidden = true;
+    /* the two links open the wheel and the delay calculator of this page's language (addresses come with the page strings) */
+    if (k) { wheel.href = A.t("wheel_href") + "?key=" + k.cam; wheel.hidden = false; } else wheel.hidden = true;
+    if (R.bpm) { delay.href = A.t("delay_href") + "?bpm=" + R.bpm.toFixed(1); delay.hidden = false; } else delay.hidden = true;
     var tb = $("[data-compat]");
     tb.innerHTML = k ? neighbours(k.cam).map(function (c, i) {
       var f = FROM[c];

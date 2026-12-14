@@ -8,12 +8,12 @@
 </header>
 <section class="wrap thub" aria-label="{{ ui.tools_label }}">
   <div class="tgrid">
-    {% for t in tools %}{{ card(t, ui.open, "tcard--wide" if t.id in ("meter", "streaming") else "") }}
+    {% for t in tools %}{{ card(t, ui.open, "tcard--wide" if t.id in ("meter", "streaming", "tone") else "") }}
     {% endfor %}
   </div>
 </section>
 <section class="wrap thub-more" style="padding-bottom:var(--sec)">
   <div class="explain prose">{{ h.body }}</div>
   <aside class="thub-cta"><p>{{ ui.tool_cta_text }}</p><a class="btn" href="{{ ui.contact_href }}">{{ ui.tool_cta }}</a></aside>
-  <p class="lang-note">{{ h.other }} <a class="link" href="{{ h.other_href }}" hreflang="{{ h.other_lang }}">{{ h.other_label }}</a></p>
+  <p class="lang-note">{% for o in other_hubs %}{{ o.name }}: <a class="link" href="{{ o.href }}" hreflang="{{ o.lang }}" lang="{{ o.lang }}">{{ o.label }}</a>{% if not loop.last %} · {% endif %}{% endfor %}</p>
 </section>

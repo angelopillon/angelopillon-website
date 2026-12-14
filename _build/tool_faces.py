@@ -22,7 +22,12 @@ def _svg(body, label):
 
 def _n(v, lang, d=1):
     s = f"{v:.{d}f}".replace("-", "−")
-    return s.replace(".", ",") if lang == "it" else s
+    return s.replace(".", ",") if lang in ("it", "de") else s
+
+
+def _w(lang, en, it, de):
+    """One short label in the language of the page."""
+    return {"it": it, "de": de}.get(lang, en)
 
 
 def meter(lang):
@@ -81,7 +86,7 @@ def stereo(lang):
     out.append(f'<circle cx="{xm:.1f}" cy="{y}" r="3.6" fill="{GOLD}"/>')
     out.append(f'<text x="{x0 - 10}" y="{y + 3.5}" text-anchor="end" font-size="9.5" fill="{T3}">−1</text><text x="{x1 + 10}" y="{y + 3.5}" font-size="9.5" fill="{T3}">+1</text>')
     out.append(f'<text x="{cx + s + 24}" y="{cy + 4}" font-size="22" font-weight="300" fill="{INK}">{_n(0.82, lang, 2).replace("0,", "+0,").replace("0.", "+0.")}</text>')
-    out.append(f'<text x="{cx + s + 24}" y="{cy + 20}" font-size="9" letter-spacing="1.4" fill="{T2}">CORR</text>')
+    out.append(f'<text x="{cx + s + 24}" y="{cy + 20}" font-size="9" letter-spacing="1.4" fill="{T2}">{_w(lang, "CORR", "CORR", "KORR")}</text>')
     return _svg("".join(out), "Stereo and phase analyzer")
 
 
@@ -135,7 +140,7 @@ def delay(lang):
             out.append(f'<path d="M{x - step + 9:.1f} {base - 104 * 0.62 ** (k - 1) - 6:.1f} Q{x - step / 2:.1f} {base - 104 * 0.62 ** (k - 1) - 22:.1f} {x - 4:.1f} {base - h - 6:.1f}" fill="none" stroke="{L2}" stroke-dasharray="2 3"/>')
     out.append(f'<text x="{x1}" y="40" text-anchor="end" font-size="26" font-weight="300" fill="{INK}">484 ms</text>')
     out.append(f'<text x="{x1}" y="57" text-anchor="end" font-size="9" letter-spacing="1.4" fill="{T2}">124 BPM · 1/4</text>')
-    out.append(f'<text x="{x1}" y="74" text-anchor="end" font-size="9" letter-spacing="1.4" fill="{T3}">{"PUNTATA 1/8 · 363 ms" if lang == "it" else "DOTTED 1/8 · 363 ms"}</text>')
+    out.append(f'<text x="{x1}" y="74" text-anchor="end" font-size="9" letter-spacing="1.4" fill="{T3}">{_w(lang, "DOTTED 1/8", "PUNTATA 1/8", "PUNKTIERT 1/8")} · 363 ms</text>')
     return _svg("".join(out), "Delay calculator")
 
 
@@ -163,7 +168,7 @@ def tuning(lang):
         x = kx + (i + 1) * kw - kw * 0.3
         out.append(f'<rect x="{x:.1f}" y="{ky}" width="{kw * .6:.1f}" height="{kh * .56:.1f}" rx="3" fill="#000" stroke="{L2}"/>')
     out.append(f'<text x="326" y="30" text-anchor="end" font-size="24" font-weight="300" fill="{INK}">{_n(43.7, lang)} Hz</text>')
-    out.append(f'<text x="326" y="46" text-anchor="end" font-size="9" letter-spacing="1.4" fill="{T2}">{"FA1 · FONDAMENTALE" if lang == "it" else "F1 · ROOT"}</text>')
+    out.append(f'<text x="326" y="46" text-anchor="end" font-size="9" letter-spacing="1.4" fill="{T2}">{_w(lang, "F1 · ROOT", "FA1 · FONDAMENTALE", "F1 · GRUNDTON")}</text>')
     return _svg("".join(out), "Kick and 808 tuning")
 
 
@@ -212,7 +217,7 @@ def camelot(lang):
             out.append(f'<text x="{cx + rr * math.cos(a):.1f}" y="{cy + rr * math.sin(a) + 3.5:.1f}" text-anchor="middle" font-size="{9.5 if ring == "B" else 8.5}" font-weight="{600 if c else 400}" fill="{tc}">{num}{ring}</text>')
     out.append(f'<circle cx="{cx}" cy="{cy}" r="{ri - 4}" fill="#000" stroke="{L2}"/>')
     out.append(f'<text x="{cx}" y="{cy + 2}" text-anchor="middle" font-size="14" font-weight="500" fill="{GOLD}">8A</text>')
-    out.append(f'<text x="{cx}" y="{cy + 15}" text-anchor="middle" font-size="7.5" letter-spacing="1" fill="{T2}">{"LA MIN" if lang == "it" else "A MIN"}</text>')
+    out.append(f'<text x="{cx}" y="{cy + 15}" text-anchor="middle" font-size="7.5" letter-spacing="1" fill="{T2}">{_w(lang, "A MIN", "LA MIN", "A-MOLL")}</text>')
     return _svg("".join(out), "Camelot wheel")
 
 
@@ -230,7 +235,7 @@ def keybpm(lang):
         out.append(f'<text x="{cx + rr * math.cos(a):.1f}" y="{cy + rr * math.sin(a) + 3.2:.1f}" text-anchor="middle" font-size="8.5" font-weight="{600 if lit else 400}" fill="{"#0B0B0C" if lit else T3}">{i + 1}A</text>')
     out.append(f'<circle cx="{cx}" cy="{cy}" r="{ri - 6}" fill="#000" stroke="{L2}"/>')
     out.append(f'<text x="{cx}" y="{cy + 3}" text-anchor="middle" font-size="17" font-weight="500" fill="{GOLD}">8A</text>')
-    out.append(f'<text x="{cx}" y="{cy + 17}" text-anchor="middle" font-size="7.5" letter-spacing="1" fill="{T2}">{"LA MIN" if lang == "it" else "A MIN"}</text>')
+    out.append(f'<text x="{cx}" y="{cy + 17}" text-anchor="middle" font-size="7.5" letter-spacing="1" fill="{T2}">{_w(lang, "A MIN", "LA MIN", "A-MOLL")}</text>')
     x0 = 214
     out.append(f'<text x="{x0}" y="92" font-size="44" font-weight="300" letter-spacing="-1" fill="{INK}">{_n(124.0, lang)}</text>')
     out.append(f'<text x="{x0 + 2}" y="112" font-size="9.5" letter-spacing="1.6" fill="{T2}">BPM</text>')
@@ -250,7 +255,7 @@ def royalties(lang):
         out.append(f'<text x="{x0}" y="{y + 4}" font-size="10.5" fill="{INK if n == "Spotify" else T2}">{n}</text>')
         out.append(f'<rect class="{"" if n == "Spotify" else "tf-glow"}" x="{bar0}" y="{y - 4.5}" width="{v * scale:.1f}" height="9" rx="4.5" fill="{GOLD if n == "Spotify" else INK}" fill-opacity="{1 if n == "Spotify" else .5}"/>')
         out.append(f'<text x="{bar0 + v * scale + 8:.1f}" y="{y + 3.5}" font-size="9.5" fill="{GOLD if n == "Spotify" else T3}">${_n(v, lang, 2)}</text>')
-    out.append(f'<text x="{x0}" y="184" font-size="9" letter-spacing="1.4" fill="{T3}">{"PER 1.000 STREAM" if lang == "it" else "PER 1,000 STREAMS"}</text>')
+    out.append(f'<text x="{x0}" y="184" font-size="9" letter-spacing="1.4" fill="{T3}">{_w(lang, "PER 1,000 STREAMS", "PER 1.000 STREAM", "PRO 1.000 STREAMS")}</text>')
     return _svg("".join(out), "Streaming royalties calculator")
 
 
@@ -261,7 +266,7 @@ def filesize(lang):
     for i, (n, mb) in enumerate(rows):
         y = y0 + i * step
         hi = n == "WAV 24/48"
-        label = n.replace("44.1", "44,1") if lang == "it" else n
+        label = n.replace("44.1", "44,1") if lang in ("it", "de") else n
         out.append(f'<text x="{x0}" y="{y + 4}" font-size="10.5" fill="{INK if hi else T2}">{label}</text>')
         out.append(f'<rect class="{"" if hi else "tf-glow"}" x="{bar0}" y="{y - 4.5}" width="{mb * scale:.1f}" height="9" rx="4.5" fill="{GOLD if hi else INK}" fill-opacity="{1 if hi else .45}"/>')
         out.append(f'<text x="{bar0 + mb * scale + 8:.1f}" y="{y + 3.5}" font-size="9.5" fill="{GOLD if hi else T3}">{_n(mb, lang)} MB</text>')
@@ -269,8 +274,132 @@ def filesize(lang):
     return _svg("".join(out), "Audio file size calculator")
 
 
-FACES = dict(meter=meter, stereo=stereo, ab=ab, delay=delay, tuning=tuning, streaming=streaming, camelot=camelot, keybpm=keybpm, royalties=royalties, filesize=filesize)
+def tone(lang):
+    x0, x1, mid, amp = 34, 326, 96, 34
+    out = [f'<line x1="{x0}" y1="{mid}" x2="{x1}" y2="{mid}" stroke="{L1}"/>']
+    cycles = 3.5
+    pts = [f"{x0 + i:.1f},{mid - amp * math.sin(i / (x1 - x0) * math.pi * 2 * cycles):.1f}" for i in range(0, x1 - x0 + 1)]
+    out.append(f'<polyline class="tf-glow" points="{" ".join(pts)}" fill="none" stroke="{INK}" stroke-opacity=".85" stroke-width="1.6"/>')
+    # one period, marked in gold under the first cycle
+    per = (x1 - x0) / cycles
+    out.append(f'<path d="M{x0} {mid + amp + 12} v6 h{per:.1f} v-6" fill="none" stroke="{GOLD}" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>')
+    out.append(f'<text x="{x0 + per / 2:.1f}" y="{mid + amp + 31}" text-anchor="middle" font-size="9" letter-spacing="1" fill="{GOLD}">{_n(2.27, lang, 2)} ms</text>')
+    out.append(f'<circle cx="{x0 + per / 4:.1f}" cy="{mid - amp}" r="3.2" fill="{GOLD}"/>')
+    # frequency scale, logarithmic, 20 Hz to 20 kHz
+    y = 176
+    fx = lambda f: x0 + math.log10(f / 20) / 3 * (x1 - x0)
+    out.append(f'<line x1="{x0}" y1="{y}" x2="{x1}" y2="{y}" stroke="{L2}"/>')
+    for f, lab in ((20, "20"), (100, "100"), (1000, "1k"), (10000, "10k"), (20000, "20k")):
+        out.append(f'<line x1="{fx(f):.1f}" y1="{y - 4}" x2="{fx(f):.1f}" y2="{y + 4}" stroke="{L3}"/>')
+        out.append(f'<text x="{fx(f):.1f}" y="{y + 16}" text-anchor="middle" font-size="9" fill="{T3}">{lab}</text>')
+    for f in (30, 40, 50, 60, 70, 80, 90, 200, 300, 400, 500, 600, 700, 800, 900, 2000, 3000, 4000, 5000, 6000, 7000, 8000, 9000):
+        out.append(f'<line x1="{fx(f):.1f}" y1="{y - 2}" x2="{fx(f):.1f}" y2="{y + 2}" stroke="{L1}"/>')
+    out.append(f'<circle cx="{fx(440):.1f}" cy="{y}" r="3.6" fill="{GOLD}"/>')
+    out.append(f'<text x="{x1}" y="30" text-anchor="end" font-size="26" font-weight="300" fill="{INK}">440 Hz</text>')
+    out.append(f'<text x="{x1}" y="46" text-anchor="end" font-size="9" letter-spacing="1.4" fill="{T2}">{_w(lang, "A4 · SINE", "LA4 · SINUSOIDE", "A4 · SINUS")}</text>')
+    return _svg("".join(out), "Tone generator")
+
+
+def speakers(lang):
+    out = []
+
+    def cab(x, lit):
+        col = GOLD if lit else L3
+        o = [f'<rect x="{x}" y="34" width="68" height="118" rx="10" fill="#0E0E10" stroke="{L2}"/>',
+             f'<circle cx="{x + 34}" cy="66" r="9" fill="none" stroke="{col}" stroke-width="1.2"/>', f'<circle cx="{x + 34}" cy="66" r="2.4" fill="{col}"/>',
+             f'<circle cx="{x + 34}" cy="114" r="23" fill="none" stroke="{col}" stroke-width="1.4"/>', f'<circle cx="{x + 34}" cy="114" r="13" fill="none" stroke="{L2}"/>',
+             f'<circle cx="{x + 34}" cy="114" r="4" fill="{col}"/>']
+        return "".join(o)
+
+    out.append(cab(40, True))
+    out.append(cab(252, False))
+    # sound leaving the left speaker towards the listener; the right one is quiet
+    for i, r in enumerate((16, 30, 44)):
+        a0, a1 = math.radians(-38), math.radians(38)
+        cx, cy = 116, 94
+        p0 = (cx + r * math.cos(a0), cy + r * math.sin(a0)); p1 = (cx + r * math.cos(a1), cy + r * math.sin(a1))
+        out.append(f'<path class="tf-glow" d="M{p0[0]:.1f} {p0[1]:.1f} A{r} {r} 0 0 1 {p1[0]:.1f} {p1[1]:.1f}" fill="none" stroke="{GOLD}" stroke-opacity="{.95 - i * .28:.2f}" stroke-width="1.6" stroke-linecap="round"/>')
+        cx2 = 244
+        q0 = (cx2 - r * math.cos(a0), cy + r * math.sin(a0)); q1 = (cx2 - r * math.cos(a1), cy + r * math.sin(a1))
+        out.append(f'<path d="M{q0[0]:.1f} {q0[1]:.1f} A{r} {r} 0 0 0 {q1[0]:.1f} {q1[1]:.1f}" fill="none" stroke="{L1}" stroke-width="1.4" stroke-linecap="round"/>')
+    out.append(f'<line x1="180" y1="52" x2="180" y2="136" stroke="{L1}" stroke-dasharray="2 4"/>')
+    out.append(f'<text x="74" y="176" text-anchor="middle" font-size="12" font-weight="600" fill="{GOLD}">L</text>')
+    out.append(f'<text x="286" y="176" text-anchor="middle" font-size="12" font-weight="600" fill="{T3}">R</text>')
+    out.append(f'<text x="180" y="176" text-anchor="middle" font-size="9" letter-spacing="1.4" fill="{T2}">{_w(lang, "LEFT · RIGHT · PHASE", "SINISTRA · DESTRA · FASE", "LINKS · RECHTS · PHASE")}</text>')
+    return _svg("".join(out), "Speaker and headphone test")
+
+
+def metronome(lang):
+    # the body of a mechanical metronome, with the pendulum leaning and the weight in gold
+    bx, top, base = 96, 26, 172
+    out = [f'<path d="M{bx - 22} {top} L{bx + 22} {top} L{bx + 50} {base} L{bx - 50} {base} Z" fill="#0E0E10" stroke="{L2}" stroke-linejoin="round"/>',
+           f'<line x1="{bx - 44}" y1="{base - 22}" x2="{bx + 44}" y2="{base - 22}" stroke="{L1}"/>']
+    for i in range(9):
+        y = top + 16 + i * 12
+        w = 5 if i % 2 == 0 else 3
+        out.append(f'<line x1="{bx - w}" y1="{y}" x2="{bx + w}" y2="{y}" stroke="{L2}"/>')
+    px, py = bx, base - 22
+    out.append(f'<g class="tf-pend" style="transform-origin:{px}px {py}px"><line x1="{px}" y1="{py}" x2="{px}" y2="{top + 4}" stroke="{INK}" stroke-width="1.8" stroke-linecap="round"/>'
+               f'<rect x="{px - 8}" y="{top + 34}" width="16" height="13" rx="3" fill="{GOLD}"/></g>')
+    out.append(f'<circle cx="{px}" cy="{py}" r="3" fill="{INK}"/>')
+    x0 = 196
+    out.append(f'<text x="{x0}" y="88" font-size="46" font-weight="300" letter-spacing="-1" fill="{INK}">120</text>')
+    out.append(f'<text x="{x0 + 2}" y="108" font-size="9.5" letter-spacing="1.6" fill="{T2}">BPM · 4/4</text>')
+    for k in range(4):
+        h = 30 if k == 0 else 18
+        out.append(f'<rect class="{"" if k == 0 else "tf-glow"}" x="{x0 + 2 + k * 30}" y="{160 - h}" width="8" height="{h}" rx="4" fill="{GOLD if k == 0 else INK}" fill-opacity="{1 if k == 0 else .5}"/>')
+    out.append(f'<line x1="{x0}" y1="166" x2="{x0 + 104}" y2="166" stroke="{L2}"/>')
+    return _svg("".join(out), "Metronome")
+
+
+def db(lang):
+    x0, x1 = 34, 326
+    out = [f'<text x="{x0}" y="44" font-size="30" font-weight="300" letter-spacing="-.5" fill="{INK}">{_n(-6.0, lang)} dB</text>',
+           f'<text x="{x1}" y="44" text-anchor="end" font-size="13" fill="{T2}">× {_n(0.5, lang, 2)}</text>',
+           f'<text x="{x1}" y="60" text-anchor="end" font-size="9" letter-spacing="1.4" fill="{T3}">{_w(lang, "AMPLITUDE", "AMPIEZZA", "AMPLITUDE")}</text>']
+    # the reference level and the level 6 dB below it: half the amplitude
+    out.append(f'<rect class="tf-glow" x="{x0}" y="78" width="{x1 - x0}" height="10" rx="5" fill="{INK}" fill-opacity=".42"/>')
+    out.append(f'<rect x="{x0}" y="98" width="{(x1 - x0) / 2:.1f}" height="10" rx="5" fill="{GOLD}"/>')
+    # dB scale
+    y = 150
+    sx = lambda v: x0 + (v + 60) / 60 * (x1 - x0)
+    out.append(f'<line x1="{x0}" y1="{y}" x2="{x1}" y2="{y}" stroke="{L2}"/>')
+    for v in range(-60, 1, 3):
+        major = v % 12 == 0
+        out.append(f'<line x1="{sx(v):.1f}" y1="{y - (7 if major else 3)}" x2="{sx(v):.1f}" y2="{y}" stroke="{L3 if major else L2}"/>')
+        if major:
+            out.append(f'<text x="{sx(v):.1f}" y="{y + 16}" text-anchor="middle" font-size="9" fill="{T3}">{_n(v, lang, 0) if v else "0"}</text>')
+    out.append(f'<path d="M{sx(-6):.1f} {y - 10} l-4.5 -8 h9 Z" fill="{GOLD}"/>')
+    return _svg("".join(out), "dB calculator")
+
+
+def notes(lang):
+    # four octaves of the chart, one cell per note, A4 in gold
+    names = ["Do", "", "Re", "", "Mi", "Fa", "", "Sol", "", "La", "", "Si"] if lang == "it" else ["C", "", "D", "", "E", "F", "", "G", "", "A", "", "B"]
+    x0, y0, cw, ch, gap = 34, 30, 20.5, 20, 4
+    out = []
+    for c, nm in enumerate(names):
+        if nm:
+            out.append(f'<text x="{x0 + c * (cw + gap) + cw / 2:.1f}" y="{y0 - 8}" text-anchor="middle" font-size="8.5" fill="{T3}">{nm}</text>')
+    for r, octv in enumerate((5, 4, 3, 2)):
+        y = y0 + r * (ch + gap)
+        out.append(f'<text x="{x0 - 8}" y="{y + ch / 2 + 3:.1f}" text-anchor="end" font-size="8.5" fill="{T3}">{octv}</text>')
+        for c in range(12):
+            x = x0 + c * (cw + gap)
+            gold = octv == 4 and c == 9
+            near = (octv == 4 or c == 9) and not gold
+            fill = GOLD if gold else (INK if near else "#1D1D1F")
+            op = 1 if gold else (.2 if near else 1)
+            out.append(f'<rect class="{"tf-glow" if near else ""}" x="{x:.1f}" y="{y}" width="{cw}" height="{ch}" rx="5" fill="{fill}" fill-opacity="{op}" stroke="{L1}"/>')
+    out.append(f'<text x="{x0}" y="166" font-size="24" font-weight="300" fill="{INK}">{_n(440.0, lang)} Hz</text>')
+    out.append(f'<text x="{x0}" y="183" font-size="9" letter-spacing="1.4" fill="{T2}">{_w(lang, "A4", "LA4", "A4")} · MIDI 69</text>')
+    out.append(f'<text x="326" y="183" text-anchor="end" font-size="9" letter-spacing="1.4" fill="{T3}">{_w(lang, "C0 TO B8", "DO0 – SI8", "C0 BIS B8")}</text>')
+    return _svg("".join(out), "Note frequency chart")
+
+
+FACES = dict(meter=meter, stereo=stereo, ab=ab, delay=delay, tuning=tuning, streaming=streaming, camelot=camelot, keybpm=keybpm, royalties=royalties, filesize=filesize,
+             tone=tone, speakers=speakers, metronome=metronome, db=db, notes=notes)
 
 
 def face(tool_id, lang):
-    return FACES[tool_id]("it" if lang == "it" else "en")
+    return FACES[tool_id](lang if lang in ("it", "de") else "en")

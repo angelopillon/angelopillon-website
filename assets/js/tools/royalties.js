@@ -5,8 +5,8 @@
   var A = window.APT, d = document, root = d.getElementById("royalties");
   if (!root || !A) return;
   var $ = function (s) { return root.querySelector(s); };
-  var IT = (d.documentElement.lang || "en").slice(0, 2) === "it";
-  var LOC = IT ? "it-IT" : "en-US";
+  var LANG = (d.documentElement.lang || "en").slice(0, 2);
+  var LOC = LANG === "it" ? "it-IT" : LANG === "de" ? "de-DE" : "en-US";
   var money = new Intl.NumberFormat(LOC, { style: "currency", currency: "USD", currencyDisplay: "narrowSymbol", maximumFractionDigits: 2, minimumFractionDigits: 2 });
   var money4 = new Intl.NumberFormat(LOC, { style: "currency", currency: "USD", currencyDisplay: "narrowSymbol", maximumFractionDigits: 4, minimumFractionDigits: 4 });
   var int = new Intl.NumberFormat(LOC, { maximumFractionDigits: 0 });

@@ -32,7 +32,8 @@
     var ctx = cv.getContext("2d"); ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
     return { ctx: ctx, W: W, H: H };
   }
-  var COL = { vfd: "#7CF2DC", mid: "rgba(124,242,220,0.62)", dim: "rgba(124,242,220,0.16)", ghost: "rgba(124,242,220,0.07)", over: "#FF5A40", grid: "rgba(124,242,220,0.10)", white: "#E9FFF9" };
+  /* silver for the traces, like the panels; the champagne accent marks targets and selections */
+  var COL = { vfd: "#E8E8ED", mid: "rgba(232,232,237,0.62)", dim: "rgba(232,232,237,0.16)", ghost: "rgba(232,232,237,0.07)", over: "#FF5A40", grid: "rgba(232,232,237,0.10)", white: "#FFFFFF", accent: "#D4B26A" };
 
   /* File input + drag and drop on a zone */
   function dropzone(zone, onFile) {
@@ -90,10 +91,41 @@
     if (navigator.clipboard) navigator.clipboard.writeText(text).then(done, function () { prompt("", text); });
     else prompt("", text);
   }
+  /* Four seconds of white or pink noise that loop without a seam, stored at 0 dBFS RMS measured like a sine (AES17).
+     Returns the buffer and the highest level, in whole dB, it can be played at before its peaks clip. One buffer per context and kind. */
+  var noiseCache = [];
+  function noise(ctx, kind) {
+    for (var c = 0; c < noiseCache.length; c++) if (noiseCache[c].ctx === ctx && noiseCache[c].kind === kind) return noiseCache[c].out;
+    var sr = ctx.sampleRate, n = Math.floor(sr * 4), fade = Math.floor(sr * 0.05), warm = Math.floor(sr * 0.25), x = new Float32Array(warm + n + fade), i;
+    if (kind === "white") { for (i = 0; i < x.length; i++) x[i] = Math.random() * 2 - 1; }
+    else {
+      /* Paul Kellet's filter: white noise shaped to -3 dB per octave */
+      var b0 = 0, b1 = 0, b2 = 0, b3 = 0, b4 = 0, b5 = 0, b6 = 0, w;
+      for (i = 0; i < x.length; i++) {
+        w = Math.random() * 2 - 1;
+        b0 = 0.99886 * b0 + w * 0.0555179; b1 = 0.99332 * b1 + w * 0.0750759; b2 = 0.96900 * b2 + w * 0.1538520;
+        b3 = 0.86650 * b3 + w * 0.3104856; b4 = 0.55000 * b4 + w * 0.5329522; b5 = -0.7616 * b5 - w * 0.0168980;
+        x[i] = b0 + b1 + b2 + b3 + b4 + b5 + b6 + w * 0.5362; b6 = w * 0.115926;
+      }
+    }
+    var y = new Float32Array(n), k, sum = 0, pk = 0;
+    for (i = 0; i < n; i++) y[i] = x[warm + i];
+    for (i = 0; i < fade; i++) { k = i / fade; y[i] = x[warm + i] * Math.sqrt(k) + x[warm + n + i] * Math.sqrt(1 - k); }
+    for (i = 0; i < n; i++) sum += y[i] * y[i];
+    var g = 1 / (Math.sqrt(sum / n) * Math.SQRT2);
+    for (i = 0; i < n; i++) { y[i] *= g; if (Math.abs(y[i]) > pk) pk = Math.abs(y[i]); }
+    var buf = ctx.createBuffer(1, n, sr); buf.getChannelData(0).set(y);
+    var out = { buf: buf, max: Math.floor(-20 * Math.log(pk) / Math.LN10 - 0.2) };
+    noiseCache.push({ ctx: ctx, kind: kind, out: out });
+    return out;
+  }
+  /* "A minor", "La minore", "A-Moll": German joins the note and the mode with a hyphen */
+  var PAGE_LANG = (d.documentElement.lang || "en").slice(0, 2);
+  function keyLabel(note, word) { return note + (PAGE_LANG === "de" ? "-" : " ") + word; }
   var KEYS = ["C", "C#", "D", "D#", "E", "F", "F#", "G", "G#", "A", "A#", "B"];
   var FLAT = { "C#": "D♭", "D#": "E♭", "F#": "G♭", "G#": "A♭", "A#": "B♭" };
   var CAM_MAJ = { 0: "8B", 7: "9B", 2: "10B", 9: "11B", 4: "12B", 11: "1B", 6: "2B", 1: "3B", 8: "4B", 3: "5B", 10: "6B", 5: "7B" };
   var CAM_MIN = { 9: "8A", 4: "9A", 11: "10A", 6: "11A", 1: "12A", 8: "1A", 3: "2A", 10: "3A", 5: "4A", 0: "5A", 7: "6A", 2: "7A" };
 
-  window.APT = { t: t, fmt: fmt, fmtSigned: fmtSigned, fmtTime: fmtTime, canvas: canvas, COL: COL, dropzone: dropzone, isAudio: isAudio, PLATFORMS: PLATFORMS, platformGain: platformGain, dsp: dsp, copy: copy, KEYS: KEYS, FLAT: FLAT, CAM_MAJ: CAM_MAJ, CAM_MIN: CAM_MIN };
+  window.APT = { t: t, fmt: fmt, fmtSigned: fmtSigned, fmtTime: fmtTime, canvas: canvas, COL: COL, dropzone: dropzone, isAudio: isAudio, PLATFORMS: PLATFORMS, platformGain: platformGain, dsp: dsp, copy: copy, noise: noise, keyLabel: keyLabel, KEYS: KEYS, FLAT: FLAT, CAM_MAJ: CAM_MAJ, CAM_MIN: CAM_MIN };
 })();

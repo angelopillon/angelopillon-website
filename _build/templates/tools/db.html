@@ -1,0 +1,38 @@
+<div class="glass panel" id="db">
+  <h2>{{ L.h_ratio }}</h2>
+  <div class="controls" style="margin-top:12px">
+    <label class="gfield"><span>{{ L.db }}</span><input type="number" step="any" value="-6" inputmode="decimal" data-r="db" style="width:150px"></label>
+    <label class="gfield"><span>{{ L.amp }}</span><input type="number" step="any" min="0" value="0.5012" inputmode="decimal" data-r="amp" style="width:170px"></label>
+    <label class="gfield"><span>{{ L.pow }}</span><input type="number" step="any" min="0" value="0.2512" inputmode="decimal" data-r="pow" style="width:170px"></label>
+  </div>
+  <p class="bridge__verdict" data-r-out aria-live="polite" style="margin-top:14px"></p>
+
+  <section class="tsec"><h2>{{ L.h_sum }}</h2>
+    <p class="note">{{ L.sum_text }}</p>
+    <div class="controls" data-sum-rows></div>
+    <div class="controls"><button class="btn btn--glass btn--small" type="button" data-sum-add>{{ L.add }}</button><button class="btn btn--glass btn--small" type="button" data-sum-del>{{ L.remove }}</button></div>
+    <dl class="grid-readouts" style="margin-top:22px;grid-template-columns:repeat(auto-fill, minmax(240px, 1fr))">
+      <div class="readout"><dt>{{ L.sum_inc }}</dt><dd><b data-sum-inc>—</b><small>dB</small></dd><p class="note" style="margin:0">{{ L.sum_inc_note }}</p></div>
+      <div class="readout"><dt>{{ L.sum_coh }}</dt><dd><b data-sum-coh>—</b><small>dB</small></dd><p class="note" style="margin:0">{{ L.sum_coh_note }}</p></div>
+    </dl>
+  </section>
+
+  <section class="tsec"><h2>{{ L.h_volt }}</h2>
+    <div class="controls">
+      <label class="gfield"><span>{{ L.dbu }}</span><input type="number" step="any" value="4" inputmode="decimal" data-v="dbu" style="width:150px"></label>
+      <label class="gfield"><span>{{ L.dbv }}</span><input type="number" step="any" value="1.78" inputmode="decimal" data-v="dbv" style="width:150px"></label>
+      <label class="gfield"><span>{{ L.volt }}</span><input type="number" step="any" min="0" value="1.228" inputmode="decimal" data-v="volt" style="width:170px"></label>
+    </div>
+    <div class="tchips"><button type="button" data-v-set="dbu:4">{{ L.pro }}</button><button type="button" data-v-set="dbv:-10">{{ L.cons }}</button><button type="button" data-v-set="dbu:0">0 dBu</button><button type="button" data-v-set="dbv:0">0 dBV</button></div>
+  </section>
+
+  <section class="tsec"><h2>{{ L.h_dist }}</h2>
+    <div class="controls">
+      <label class="gfield"><span>{{ L.l1 }}</span><input type="number" step="any" value="85" inputmode="decimal" data-d="l1" style="width:150px"></label>
+      <label class="gfield"><span>{{ L.d1 }}</span><input type="number" step="any" min="0.01" value="1" inputmode="decimal" data-d="d1" style="width:150px"></label>
+      <label class="gfield"><span>{{ L.d2 }}</span><input type="number" step="any" min="0.01" value="2" inputmode="decimal" data-d="d2" style="width:150px"></label>
+    </div>
+    <p class="bridge__verdict" data-d-out aria-live="polite" style="margin-top:14px"></p>
+    <p class="note">{{ L.dist_note }}</p>
+  </section>
+</div>

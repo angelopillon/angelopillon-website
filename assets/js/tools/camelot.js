@@ -10,7 +10,7 @@
   Object.keys(A.CAM_MAJ).forEach(function (pc) { CODE[A.CAM_MAJ[pc]] = { pc: +pc, minor: false }; });
   Object.keys(A.CAM_MIN).forEach(function (pc) { CODE[A.CAM_MIN[pc]] = { pc: +pc, minor: true }; });
   function keyName(code) { var k = CODE[code], n = A.KEYS[k.pc]; n = A.FLAT[n] ? A.FLAT[n] : n; return n + (k.minor ? "m" : ""); }
-  function longName(code) { var k = CODE[code], n = A.KEYS[k.pc]; n = A.FLAT[n] ? n.replace("#", "♯") + "/" + A.FLAT[n] : n; return n + " " + (k.minor ? A.t("minor") : A.t("major")); }
+  function longName(code) { var k = CODE[code], n = A.KEYS[k.pc]; n = A.FLAT[n] ? n.replace("#", "♯") + "/" + A.FLAT[n] : n; return A.keyLabel(n, k.minor ? A.t("minor") : A.t("major")); }
   function wrap(n) { return ((n - 1 + 12) % 12) + 1; }
   function rel(code) {
     var n = parseInt(code, 10), L = code.slice(-1), O = L === "A" ? "B" : "A";
@@ -47,12 +47,13 @@
     }
     var hub = d.createElementNS(NS, "text"); hub.setAttribute("x", cx); hub.setAttribute("y", cy + 6); hub.setAttribute("text-anchor", "middle"); hub.setAttribute("font-size", "22"); hub.setAttribute("data-hub", "1"); svg.appendChild(hub);
   }
-  var FILL = { same: "#7CF2DC", adj: "rgba(124,242,220,0.55)", rel: "rgba(124,242,220,0.55)", boost: "rgba(124,242,220,0.28)", semi: "rgba(124,242,220,0.2)" };
+  /* the chosen key in champagne, the compatible ones in silver, lighter as the move gets bolder */
+  var FILL = { same: "#D4B26A", adj: "rgba(232,232,237,0.55)", rel: "rgba(232,232,237,0.55)", boost: "rgba(232,232,237,0.28)", semi: "rgba(232,232,237,0.2)" };
   function select(code) {
     var map = {}; rel(code).forEach(function (r) { if (!map[r.c]) map[r.c] = r.kind; });
-    Object.keys(segs).forEach(function (c) { segs[c].setAttribute("fill", map[c] ? FILL[map[c]] : "rgba(124,242,220,0.05)"); segs[c].setAttribute("stroke", "rgba(124,242,220,0.18)"); });
-    Array.prototype.forEach.call(svg.querySelectorAll("text[data-code]"), function (t) { var k = map[t.getAttribute("data-code")]; t.setAttribute("fill", k === "same" || k === "adj" || k === "rel" ? "#0C1210" : "rgba(124,242,220,0.85)"); });
-    svg.querySelector("[data-hub]").setAttribute("fill", "#7CF2DC"); svg.querySelector("[data-hub]").textContent = code;
+    Object.keys(segs).forEach(function (c) { segs[c].setAttribute("fill", map[c] ? FILL[map[c]] : "rgba(232,232,237,0.05)"); segs[c].setAttribute("stroke", "rgba(232,232,237,0.18)"); });
+    Array.prototype.forEach.call(svg.querySelectorAll("text[data-code]"), function (t) { var k = map[t.getAttribute("data-code")]; t.setAttribute("fill", k === "same" || k === "adj" || k === "rel" ? "#0B0B0C" : "rgba(232,232,237,0.85)"); });
+    svg.querySelector("[data-hub]").setAttribute("fill", "#D4B26A"); svg.querySelector("[data-hub]").textContent = code;
     var sel = $("[data-key]"); if (sel) sel.value = code;
     $("[data-list]").innerHTML = rel(code).map(function (r) { return "<tr" + (r.kind === "same" ? " class=\"is-hi\"" : "") + "><td>" + r.c + "</td><td>" + longName(r.c) + "</td><td class=\"is-dim\">" + A.t("k_" + r.kind) + "</td></tr>"; }).join("");
     try { history.replaceState(null, "", "?key=" + code); } catch (e) {}

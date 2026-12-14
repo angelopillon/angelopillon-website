@@ -1,0 +1,30 @@
+<div class="glass panel" id="speakers">
+  <div class="panel__head"><span class="state" data-state-text><i></i> {{ L.idle }}</span><button class="btn btn--glass btn--small" type="button" data-stop disabled>{{ L.stop }}</button></div>
+  <label class="gfield" style="max-width:420px"><span>{{ L.vol }}: <b data-vol-read>−30 dB</b></span><input type="range" min="-50" max="-10" step="1" value="-30" data-vol></label>
+  <p class="note" style="margin-top:12px">{{ L.warn }}</p>
+
+  <section class="tsec"><h2>{{ L.h_lr }}</h2>
+    <p class="note">{{ L.lr_text }}</p>
+    <div class="tbtns"><button type="button" data-lr="left" aria-pressed="false">{{ L.left }}</button><button type="button" data-lr="both" aria-pressed="false">{{ L.both }}</button><button type="button" data-lr="right" aria-pressed="false">{{ L.right }}</button></div>
+  </section>
+
+  <section class="tsec"><h2>{{ L.h_pol }}</h2>
+    <p class="note">{{ L.pol_text }}</p>
+    <div class="tbtns tbtns--2"><button type="button" data-pol="in" aria-pressed="false">{{ L.in_phase }}</button><button type="button" data-pol="out" aria-pressed="false">{{ L.out_phase }}</button></div>
+  </section>
+
+  <section class="tsec"><h2>{{ L.h_bass }}</h2>
+    <p class="note">{{ L.bass_text }}</p>
+    <div class="tchips" role="group" aria-label="{{ L.h_bass }}">{% for f in [200, 160, 125, 100, 80, 63, 50, 40, 31.5, 25, 20] %}<button type="button" data-tone="{{ f }}" aria-pressed="false">{{ ("%g"|format(f))|replace(".", L.dec) }} Hz</button>{% endfor %}</div>
+  </section>
+
+  <section class="tsec"><h2>{{ L.h_treble }}</h2>
+    <p class="note">{{ L.treble_text }}</p>
+    <div class="tchips" role="group" aria-label="{{ L.h_treble }}">{% for f in [8, 10, 12, 14, 15, 16, 17, 18, 20] %}<button type="button" data-tone="{{ f * 1000 }}" aria-pressed="false">{{ f }} kHz</button>{% endfor %}</div>
+  </section>
+
+  <section class="tsec"><h2>{{ L.h_sweep }}</h2>
+    <p class="note">{{ L.sweep_text }}</p>
+    <div class="controls"><button class="btn btn--glass" type="button" data-sweep aria-pressed="false">{{ L.sweep_start }}</button></div>
+  </section>
+</div>

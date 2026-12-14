@@ -58,6 +58,11 @@ Angelo Pillon is an Italian sound engineer (in Italian: ingegnere del suono e fo
 - [Streaming royalties calculator](https://angelopillon.com/tools/streaming-royalties-calculator): What your streams earn on each platform, and how many you need for a target.
 - [Kick and 808 tuning chart](https://angelopillon.com/tools/kick-808-tuning): Notes to frequencies, and the low fundamentals that fit your key.
 - [Audio file size and bitrate calculator](https://angelopillon.com/tools/audio-file-size-calculator): Size and bitrate of WAV, FLAC, MP3 and AAC files, from format and length.
+- [Online tone generator](https://angelopillon.com/tools/tone-generator): Sine, sweeps and pink noise from 20 Hz to 20 kHz, at a set level and per channel.
+- [Speaker and headphone test](https://angelopillon.com/tools/speaker-headphone-test): Left and right, polarity, bass and treble limits and a full sweep, for speakers and headphones.
+- [Online metronome with tap tempo](https://angelopillon.com/tools/online-metronome): A steady click from 30 to 300 BPM, with tap tempo, accents and subdivisions.
+- [dB calculator for audio](https://angelopillon.com/tools/db-calculator): Decibels to ratios, adding levels, dBu, dBV and volts, and level over distance.
+- [Note frequency chart and Hz to note converter](https://angelopillon.com/tools/note-frequency-chart): The frequency of every note from C0 to B8, with an Hz to note converter.
 - [Misuratore LUFS online](https://angelopillon.com/it/strumenti/misuratore-lufs): Loudness integrata, short-term e momentary, true peak, range, tonalità e BPM.
 - [Trova tonalità e BPM di un brano](https://angelopillon.com/it/strumenti/trova-tonalita-bpm): Tonalità, codice Camelot e BPM di qualsiasi brano, dal file.
 - [Analizzatore di fase e stereo](https://angelopillon.com/it/strumenti/analizzatore-fase-stereo): Correlazione, bilanciamento mid e side e compatibilità mono, in totale e per banda.
@@ -68,6 +73,26 @@ Angelo Pillon is an Italian sound engineer (in Italian: ingegnere del suono e fo
 - [Calcolatore dei guadagni dello streaming](https://angelopillon.com/it/strumenti/calcolatore-guadagni-streaming): Quanto rendono i tuoi stream su ogni piattaforma, e quanti ne servono per una cifra.
 - [Tabella per accordare kick e 808](https://angelopillon.com/it/strumenti/accordatura-kick-808): Note in frequenze, e le fondamentali basse adatte alla tua tonalità.
 - [Calcolatore di dimensione e bitrate dei file audio](https://angelopillon.com/it/strumenti/calcolatore-dimensione-file-audio): Dimensione e bitrate di file WAV, FLAC, MP3 e AAC, da formato e durata.
+- [Generatore di toni online](https://angelopillon.com/it/strumenti/generatore-di-toni): Sinusoide, sweep e rumore rosa da 20 Hz a 20 kHz, a un livello preciso e per canale.
+- [Test audio per casse e cuffie](https://angelopillon.com/it/strumenti/test-casse-cuffie): Sinistra e destra, polarità, limiti di bassi e alti e uno sweep completo, per casse e cuffie.
+- [Metronomo online con tap tempo](https://angelopillon.com/it/strumenti/metronomo-online): Un click stabile da 30 a 300 BPM, con tap tempo, accenti e suddivisioni.
+- [Calcolatore di decibel per l’audio](https://angelopillon.com/it/strumenti/calcolatore-decibel): Decibel e rapporti, somma di livelli, dBu, dBV e volt, e livello con la distanza.
+- [Tabella delle frequenze delle note, da Hz a nota](https://angelopillon.com/it/strumenti/tabella-frequenze-note): La frequenza di ogni nota da Do0 a Si8, con un convertitore da Hz a nota.
+- [LUFS-Meter online](https://angelopillon.com/de/tools/lufs-meter): Integrierte, Short-Term- und Momentary-Lautheit, True Peak, Range, Tonart und Tempo.
+- [Tonart und BPM eines Songs ermitteln](https://angelopillon.com/de/tools/tonart-bpm-finder): Tonart, Camelot-Code und Tempo jedes Tracks, direkt aus der Datei.
+- [Stereo- und Phasenanalysator](https://angelopillon.com/de/tools/stereo-phasen-analysator): Korrelation, Verhältnis von Mitte und Seite und Monokompatibilität, insgesamt und pro Band.
+- [A/B-Vergleich mit einem Referenztrack](https://angelopillon.com/de/tools/ab-referenz-player): Dein Track gegen eine Referenz, bei gleicher Lautheit, ohne Lücke umgeschaltet.
+- [Delay- und Hallzeiten berechnen](https://angelopillon.com/de/tools/delay-hall-rechner): Tempo tippen und Delay-Zeiten, Pre-Delay und Decay in Millisekunden erhalten.
+- [Lautheitsrechner für Streaming](https://angelopillon.com/de/tools/streaming-lautheit-rechner): Um wie viel jede Plattform deinen Master leiser stellt und was mit den Peaks passiert.
+- [Interaktives Camelot-Rad](https://angelopillon.com/de/tools/camelot-rad): Kompatible Tonarten für harmonisches Mixen, aus jeder Tonart oder jedem Camelot-Code.
+- [Rechner für Streaming-Einnahmen](https://angelopillon.com/de/tools/streaming-einnahmen-rechner): Was deine Streams auf jeder Plattform einbringen und wie viele du für einen Zielbetrag brauchst.
+- [Kick und 808 stimmen: Noten und Frequenzen](https://angelopillon.com/de/tools/kick-808-stimmen): Noten in Frequenzen und die tiefen Grundtöne, die zu deiner Tonart passen.
+- [Dateigröße und Bitrate von Audiodateien berechnen](https://angelopillon.com/de/tools/audio-dateigroesse-rechner): Größe und Bitrate von WAV-, FLAC-, MP3- und AAC-Dateien, aus Format und Länge.
+- [Tongenerator online](https://angelopillon.com/de/tools/tongenerator): Sinus, Sweeps und rosa Rauschen von 20 Hz bis 20 kHz, mit festem Pegel und pro Kanal.
+- [Lautsprecher- und Kopfhörertest](https://angelopillon.com/de/tools/lautsprecher-kopfhoerer-test): Links und rechts, Polung, Grenzen von Bass und Höhen und ein voller Sweep, für Lautsprecher und Kopfhörer.
+- [Online-Metronom mit Tap Tempo](https://angelopillon.com/de/tools/metronom-online): Ein stabiler Klick von 30 bis 300 BPM, mit Tap Tempo, Akzenten und Unterteilungen.
+- [Dezibel-Rechner für Audio](https://angelopillon.com/de/tools/dezibel-rechner): Dezibel und Faktoren, Pegel addieren, dBu, dBV und Volt sowie Pegel über Entfernung.
+- [Frequenztabelle der Noten, Hz in Note umrechnen](https://angelopillon.com/de/tools/noten-frequenz-tabelle): Die Frequenz jeder Note von C0 bis B8, mit einem Umrechner von Hz in Note.
 
 ## Articles and guides (English)
 

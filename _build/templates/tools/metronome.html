@@ -1,0 +1,29 @@
+<div class="glass panel" id="metronome">
+  <div class="two-col">
+    <div>
+      <div class="gfield"><span>{{ L.bpm }}</span>
+        <div class="controls"><input type="number" min="30" max="300" step="1" value="120" inputmode="decimal" data-bpm aria-label="{{ L.bpm }}" style="width:140px;font-size:1.5rem"><button class="btn btn--glass btn--small" type="button" data-nudge="-5" aria-label="{{ L.slower }} (−5)">− 5</button><button class="btn btn--glass btn--small" type="button" data-nudge="-1" aria-label="{{ L.slower }} (−1)">− 1</button><button class="btn btn--glass btn--small" type="button" data-nudge="1" aria-label="{{ L.faster }} (+1)">+ 1</button><button class="btn btn--glass btn--small" type="button" data-nudge="5" aria-label="{{ L.faster }} (+5)">+ 5</button></div>
+      </div>
+      <input type="range" min="30" max="300" step="1" value="120" data-slider aria-label="{{ L.bpm }}" style="margin-top:16px">
+      <div class="controls" style="margin-top:20px">
+        <label class="gfield"><span>{{ L.beats }}</span><select data-beats>{% for n in range(1, 13) %}<option value="{{ n }}"{% if n == 4 %} selected{% endif %}>{{ n }}</option>{% endfor %}</select></label>
+        <div class="gfield"><span>{{ L.sub }}</span>
+          <div class="seg seg--wrap" role="group" aria-label="{{ L.sub }}"><button type="button" data-sub="1" aria-pressed="true">{{ L.sub1 }}</button><button type="button" data-sub="2" aria-pressed="false">{{ L.sub2 }}</button><button type="button" data-sub="3" aria-pressed="false">{{ L.sub3 }}</button><button type="button" data-sub="4" aria-pressed="false">{{ L.sub4 }}</button></div>
+        </div>
+      </div>
+      <label class="chk" style="display:flex;gap:10px;align-items:center;margin-top:18px"><input type="checkbox" data-accent checked> <span class="note" style="margin:0">{{ L.accent }}</span></label>
+      <label class="gfield" style="margin-top:18px;max-width:360px"><span>{{ L.vol }}</span><input type="range" min="0" max="1" step="0.05" value="0.6" data-vol></label>
+    </div>
+    <div>
+      <button class="tap" type="button" data-start aria-pressed="false" style="min-height:150px"><b data-bpm-read>120</b><span data-start-label>{{ L.start }}</span></button>
+      <div class="mdots" data-dots aria-hidden="true"></div>
+      <button class="tap" type="button" data-tap style="min-height:76px;margin-top:22px;font-size:1rem"><span>{{ L.tap }}</span><span class="note" data-tap-n>&nbsp;</span></button>
+    </div>
+  </div>
+  <dl class="grid-readouts" style="margin-top:28px">
+    <div class="readout"><dt>{{ L.r_beat }}</dt><dd><b data-beat-ms>500</b><small>ms</small></dd></div>
+    <div class="readout"><dt>{{ L.r_bar }}</dt><dd><b data-bar-s>2.00</b><small>s</small></dd></div>
+    <div class="readout"><dt>{{ L.r_mark }}</dt><dd><b data-mark-read style="font-size:1.6rem">Moderato</b></dd></div>
+  </dl>
+  <p class="note" style="margin-top:18px">{{ L["keys"] }}</p>
+</div>

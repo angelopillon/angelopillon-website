@@ -43,32 +43,32 @@
     var step = R.dur > 600 ? 120 : R.dur > 240 ? 60 : 30;
     for (var s = 0; s <= R.dur; s += step) ctx.fillText(A.fmtTime(s), X(s), H - 6);
     if (R.mo && R.mo.length) {
-      ctx.strokeStyle = "rgba(124,242,220,0.22)"; ctx.beginPath();
+      ctx.strokeStyle = "rgba(232,232,237,0.22)"; ctx.beginPath();
       for (var i = 0; i < R.mo.length; i++) { var xm = X(i * 0.1 + 0.2), ym = Y(R.mo[i]); if (i) ctx.lineTo(xm, ym); else ctx.moveTo(xm, ym); }
       ctx.stroke();
     }
     var yt = Math.round(Y(target)) + 0.5;
-    ctx.setLineDash([3, 4]); ctx.strokeStyle = "rgba(124,242,220,0.5)"; ctx.beginPath(); ctx.moveTo(mL, yt); ctx.lineTo(W, yt); ctx.stroke(); ctx.setLineDash([]);
-    if (isFinite(R.I)) { var yi = Math.round(Y(R.I)) + 0.5; ctx.strokeStyle = "rgba(233,255,249,0.55)"; ctx.beginPath(); ctx.moveTo(mL, yi); ctx.lineTo(W, yi); ctx.stroke(); }
+    ctx.setLineDash([3, 4]); ctx.strokeStyle = "rgba(212,178,106,0.85)"; ctx.beginPath(); ctx.moveTo(mL, yt); ctx.lineTo(W, yt); ctx.stroke(); ctx.setLineDash([]);
+    if (isFinite(R.I)) { var yi = Math.round(Y(R.I)) + 0.5; ctx.strokeStyle = "rgba(255,255,255,0.55)"; ctx.beginPath(); ctx.moveTo(mL, yi); ctx.lineTo(W, yi); ctx.stroke(); }
     ctx.strokeStyle = A.COL.vfd; ctx.lineWidth = 1.7; ctx.beginPath();
     for (var k = 0; k < R.tl.length; k++) { var x = X(R.tlT[k]), yy = Y(R.tl[k]); if (k) ctx.lineTo(x, yy); else ctx.moveTo(x, yy); }
     ctx.stroke();
     ctx.textAlign = "left"; ctx.fillStyle = A.COL.mid;
     ctx.fillText(A.t("target") + " " + target, mL + 6, yt - 5);
-    if (isFinite(R.I)) { ctx.fillStyle = "rgba(233,255,249,0.75)"; ctx.fillText(A.t("integrated") + " " + A.fmt(R.I, 1), mL + 6, Math.round(Y(R.I)) + 13); }
+    if (isFinite(R.I)) { ctx.fillStyle = "rgba(255,255,255,0.75)"; ctx.fillText(A.t("integrated") + " " + A.fmt(R.I, 1), mL + 6, Math.round(Y(R.I)) + 13); }
   }
   function wave() {
     var cv = $("[data-wave]"); if (!cv || !buf) return;
     var c = A.canvas(cv), ctx = c.ctx, W = c.W, H = c.H;
     ctx.clearRect(0, 0, W, H);
     var pk = window.APDSP.makePeaks(buf, Math.max(64, Math.floor(W / 2))), mid = H / 2;
-    ctx.fillStyle = "rgba(124,242,220,0.75)";
+    ctx.fillStyle = "rgba(232,232,237,0.75)";
     for (var i = 0; i < pk.length; i++) { var h = Math.max(1, pk[i] * (H / 2 - 4)); ctx.fillRect(i * 2, mid - h, 1.4, h * 2); }
     ctx.strokeStyle = A.COL.grid; ctx.beginPath(); ctx.moveTo(0, mid + 0.5); ctx.lineTo(W, mid + 0.5); ctx.stroke();
     if (isFinite(R.loudAt)) {
-      var x = R.loudAt / R.dur * W; ctx.strokeStyle = "rgba(233,255,249,0.7)"; ctx.setLineDash([2, 3]);
+      var x = R.loudAt / R.dur * W; ctx.strokeStyle = "rgba(255,255,255,0.7)"; ctx.setLineDash([2, 3]);
       ctx.beginPath(); ctx.moveTo(x + 0.5, 0); ctx.lineTo(x + 0.5, H); ctx.stroke(); ctx.setLineDash([]);
-      ctx.fillStyle = "rgba(233,255,249,0.8)"; ctx.font = "600 10px 'Hubot Sans', sans-serif"; ctx.textAlign = x > W - 120 ? "right" : "left";
+      ctx.fillStyle = "rgba(255,255,255,0.8)"; ctx.font = "600 10px 'Hubot Sans', sans-serif"; ctx.textAlign = x > W - 120 ? "right" : "left";
       ctx.fillText(A.t("loudest") + " " + A.fmtTime(R.loudAt), x + (x > W - 120 ? -6 : 6), 12);
     }
   }
