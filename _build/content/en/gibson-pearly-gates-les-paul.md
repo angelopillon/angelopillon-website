@@ -2,8 +2,8 @@
 slug: gibson-pearly-gates-les-paul
 group: gibson-pearly-gates-les-paul
 title: "Gibson Pearly Gates: Billy Gibbons’ ’59 Les Paul in two versions"
-seo_title: "Gibson Pearly Gates Les Paul: specs and prices"
-description: "Gibson has put two Les Pauls inspired by Pearly Gates, Billy Gibbons’ ’59, into production: the USA Standard in Slow Iced Tea Fade at $3,199 and the Murphy Lab Gibson Custom at $19,999. Specs, Alnico 3 and 5 pickups, differences and what matters when you record."
+seo_title: "Gibson Pearly Gates Les Paul: Custom Shop vs USA, price"
+description: "Billy Gibbons’ ’59 Les Paul in two versions: the USA Standard ($3,199) and the Murphy Lab Custom Shop ($19,999). Specs, Alnico pickups and the real differences."
 dek: "One of the most famous Les Pauls in history leaves the Custom Shop and joins the USA catalogue. Here is what is inside both versions, and why the pickups are the most interesting part."
 date: 2026-12-07
 category: news

@@ -2,8 +2,8 @@
 slug: saturation-in-mix-and-master
 group: saturazione-mix-master
 title: "Saturation in mixing and mastering: warmth, density and when to stop"
-seo_title: "Saturation in the mix and master: a practical guide"
-description: "Types of saturation (tape, tube, transformer, clipper), where to use them in the mix and the master, how to set them at matched loudness and the signs you are overdoing it."
+seo_title: "Saturation in mixing and mastering: tape, tube and clipper"
+description: "How to use saturation in mixing and mastering: tape, tube, transformer and clipper, where each one works, how to set it at matched loudness and when it’s too much."
 dek: "Saturation adds harmonics that our ears hear as warmth, presence and density. Used well, it makes a mix feel louder without turning it up; used badly, it makes it tiring."
 date: 2025-10-02
 category: mastering
