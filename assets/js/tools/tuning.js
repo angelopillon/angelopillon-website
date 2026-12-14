@@ -16,7 +16,7 @@
     var root_ = parseInt($("[data-root]").value, 10), minor = $("[data-mode]").value === "minor";
     var scale = (minor ? MIN : MAJ).map(function (s) { return (root_ + s) % 12; });
     var cam = minor ? A.CAM_MIN[root_] : A.CAM_MAJ[root_], flats = (minor ? FLAT_MIN : FLAT_MAJ).indexOf(root_) >= 0;
-    $("[data-key-name]").textContent = spell(root_, flats) + (minor ? " " + A.t("minor") : " " + A.t("major")) + " · " + cam;
+    $("[data-key-name]").textContent = A.keyLabel(spell(root_, flats), minor ? A.t("minor") : A.t("major")) + " · " + cam;
     var rows = [];
     for (var m = 21; m <= 47; m++) {
       var pc = m % 12; if (scale.indexOf(pc) < 0) continue;

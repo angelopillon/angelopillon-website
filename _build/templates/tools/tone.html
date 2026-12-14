@@ -1,0 +1,37 @@
+<div class="glass panel" id="tone">
+  <div class="two-col">
+    <div>
+      <div class="gfield"><span>{{ L.wave }}</span>
+        <div class="seg seg--wrap" role="group" aria-label="{{ L.wave }}">
+          <button type="button" data-wave="sine" aria-pressed="true">{{ L.sine }}</button><button type="button" data-wave="triangle" aria-pressed="false">{{ L.triangle }}</button><button type="button" data-wave="square" aria-pressed="false">{{ L.square }}</button><button type="button" data-wave="sawtooth" aria-pressed="false">{{ L.sawtooth }}</button><button type="button" data-wave="pink" aria-pressed="false">{{ L.pink }}</button><button type="button" data-wave="white" aria-pressed="false">{{ L.white }}</button>
+        </div>
+      </div>
+      <div class="gfield" style="margin-top:20px"><span>{{ L.freq }}</span>
+        <div class="controls"><input type="number" min="1" max="22000" step="any" value="440" inputmode="decimal" data-freq aria-label="{{ L.freq }}" style="width:150px;font-size:1.5rem"><button class="btn btn--glass btn--small" type="button" data-oct="0.5" aria-label="{{ L.oct_down }}" title="{{ L.oct_down }}">÷ 2</button><button class="btn btn--glass btn--small" type="button" data-oct="2" aria-label="{{ L.oct_up }}" title="{{ L.oct_up }}">× 2</button></div>
+      </div>
+      <div class="tslider" style="margin-top:16px"><input type="range" min="0" max="1000" step="1" value="447" data-slider aria-label="{{ L.freq }}"><div class="tslider__scale" aria-hidden="true"><span style="left:0%">20</span><span style="left:23.3%">100</span><span style="left:56.6%">1k</span><span style="left:90%">10k</span><span style="left:100%">20k</span></div></div>
+      <div class="tchips" role="group" aria-label="{{ L.presets }}" style="margin-top:14px"><button type="button" data-set="40">40 Hz</button><button type="button" data-set="100">100 Hz</button><button type="button" data-set="440">440 Hz</button><button type="button" data-set="1000">1 kHz</button><button type="button" data-set="3000">3 kHz</button><button type="button" data-set="10000">10 kHz</button></div>
+    </div>
+    <div>
+      <button class="tap" type="button" data-play aria-pressed="false"><b data-read>440 Hz</b><span data-play-label>{{ L.play }}</span><span class="note" data-note-read>&nbsp;</span></button>
+      <label class="gfield" style="margin-top:20px"><span>{{ L.level }}: <b data-level-read>−20 dBFS</b></span><input type="range" min="-60" max="0" step="1" value="-20" data-level></label>
+      <div class="gfield" style="margin-top:20px"><span>{{ L.chan }}</span>
+        <div class="seg" role="group" aria-label="{{ L.chan }}"><button type="button" data-ch="left" aria-pressed="false">{{ L.ch_l }}</button><button type="button" data-ch="both" aria-pressed="true">{{ L.ch_both }}</button><button type="button" data-ch="right" aria-pressed="false">{{ L.ch_r }}</button></div>
+      </div>
+    </div>
+  </div>
+  <p class="note" style="margin-top:20px">{{ L.warn }} {{ L.space }}</p>
+  <dl class="grid-readouts" style="margin-top:24px">
+    <div class="readout"><dt>{{ L.r_note }}</dt><dd><b data-note>—</b><small data-cents></small></dd></div>
+    <div class="readout"><dt>{{ L.r_period }}</dt><dd><b data-period>—</b><small data-period-u>ms</small></dd></div>
+    <div class="readout"><dt>{{ L.r_wave }}</dt><dd><b data-wl>—</b><small data-wl-u>m</small></dd></div>
+  </dl>
+  <h2 style="margin-top:30px">{{ L.h_sweep }}</h2>
+  <div class="controls" style="margin-top:12px">
+    <label class="gfield"><span>{{ L.sw_from }}</span><input type="number" min="1" max="22000" step="any" value="20" inputmode="decimal" data-sw-from></label>
+    <label class="gfield"><span>{{ L.sw_to }}</span><input type="number" min="1" max="22000" step="any" value="20000" inputmode="decimal" data-sw-to></label>
+    <label class="gfield"><span>{{ L.sw_dur }}</span><input type="number" min="1" max="600" step="1" value="20" inputmode="numeric" data-sw-dur></label>
+    <button class="btn btn--glass btn--small" type="button" data-sweep>{{ L.sw_start }}</button>
+  </div>
+  <p class="note" data-sw-now aria-live="off" style="margin-top:12px">{{ L.sw_idle }}</p>
+</div>

@@ -89,3 +89,8 @@
   from = "/tools"
   to = "/tools/"
   status = 301
+
+[[redirects]]
+  from = "/de/tools"
+  to = "/de/tools/"
+  status = 301

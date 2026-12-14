@@ -8,7 +8,7 @@ meter:
     - [Check the platforms, "See how much Spotify, Apple Music and YouTube turn your master up or down, and compare it with a reference."]
   faq:
     - ["How many LUFS should a song be for Spotify?", "Spotify normalizes to −14 LUFS integrated: a louder master is turned down, a quieter one is raised only as far as its peaks allow. Electronic and club music is often mastered between −9 and −7 LUFS, knowing streaming will turn it down."]
-    - ["Is this LUFS meter free?", "Yes, it is free, with no sign-up and no file limit. It also works offline after your first visit."]
+    - ["Is this LUFS meter free?", "Yes, it is free, with no sign-up and no file limit."]
     - ["Are my files uploaded to a server?", "No. Decoding and analysis run on your computer through the Web Audio API, so unreleased music never leaves your device."]
     - ["What true peak ceiling should a master use?", "With a proper true peak limiter, a ceiling between −0.3 and −0.2 dBTP stays safe after AAC or Ogg encoding. Going down to −1 dBTP gives away loudness for no real benefit."]
     - ["How accurate is the meter?", "It follows ITU-R BS.1770-4 with K-weighting, gating and four-times oversampled true peak: a 997 Hz stereo sine at −20 dBFS reads −20.0 LUFS, like a reference meter."]
@@ -105,3 +105,58 @@ filesize:
     - ["What is the bitrate of a WAV file?", "Sample rate × bit depth × channels: 1,411 kbps for CD quality, 2,304 kbps for 24-bit and 48 kHz stereo."]
     - ["How much smaller is FLAC than WAV?", "Usually 50 to 70% of the WAV size, with no loss of quality. Dense, loud masters compress less than quiet recordings."]
     - ["Why is my WAV file limited to 4 GB?", "The standard WAV header stores the size in 32 bits. Longer files need RF64 or BWF64, which most DAWs can export."]
+tone:
+  steps:
+    - ["Pick a waveform", "Sine, triangle, square or sawtooth, or pink and white noise."]
+    - ["Set frequency and level", "From 20 Hz to 20 kHz, by typing, with the slider or the octave buttons, at a level in dBFS and on the left, the right or both channels."]
+    - ["Play, or start a sweep", "A steady tone for measuring and tuning, or a logarithmic sweep to listen to your room and speakers."]
+  faq:
+    - ["How do I play a 440 Hz tone?", "Choose sine, tap 440 Hz and press play. 440 Hz is A4, the reference pitch most instruments are tuned to."]
+    - ["What is pink noise used for?", "Pink noise has the same energy in every octave and sounds balanced. In a studio it is used to set monitor levels, usually at −20 dBFS, and to compare speakers."]
+    - ["What is the difference between pink and white noise?", "White noise has the same energy at every frequency and sounds bright and hissy. Pink noise falls by 3 dB per octave, closer to the way we perceive loudness across the spectrum."]
+    - ["Can a test tone damage my speakers?", "At high level, yes: very low tones overload small woofers and very high tones can overheat tweeters. Start low and keep steady tones short."]
+    - ["Is the tone generator free?", "Yes, free and with no sign-up. The sound is generated in your browser."]
+speakers:
+  steps:
+    - ["Start low", "Set the test volume low and turn up only once you hear the first sound."]
+    - ["Check channels and polarity", "Left, right and both, then in phase and out of phase: this finds swapped cables and speakers wired backwards."]
+    - ["Listen to bass, treble and sweep", "The tones show where your system stops; the sweep shows resonances and anything that rattles in the room."]
+  faq:
+    - ["How do I test if left and right are connected correctly?", "Press Left: the noise must come only from the left speaker or the left earcup. If it comes from the right, the cables are swapped or the headphones are on backwards."]
+    - ["How can I tell if a speaker is out of phase?", "With the in-phase signal the noise sits firmly in the middle. If it sounds diffuse and thin there and only becomes solid with the out-of-phase signal, plus and minus are swapped on one speaker."]
+    - ["How low should studio monitors go?", "Small nearfield monitors usually reach 50 or 60 Hz, larger ones about 40 Hz. Below that you need a subwoofer, good headphones or an analyzer to judge the low end safely."]
+    - ["Why can't I hear the highest tones?", "It can be the speakers or your hearing: the upper limit of hearing drops with age, and many adults hear nothing above 15 or 16 kHz. This test checks the system; it does not replace a hearing test."]
+    - ["Does the test work with headphones and Bluetooth speakers?", "Yes. A Bluetooth speaker with a single driver mixes both channels together, so the left and right test will not show a difference there."]
+metronome:
+  steps:
+    - ["Set the tempo", "From 30 to 300 BPM, by typing, with the slider or with tap tempo."]
+    - ["Choose bar and subdivision", "1 to 12 beats per bar, with an accent on the first, plus eighths, triplets or sixteenths."]
+    - ["Press start", "The click runs sample-accurate and the dots show the current beat. The space bar starts and stops."]
+  faq:
+    - ["Is this online metronome accurate?", "Yes. Every click is scheduled ahead on the browser's audio clock instead of being fired by a timer, so the gap between clicks is accurate to the sample."]
+    - ["How do I find the tempo of a song?", "Tap along with the music on the tap button or the T key. After a few taps the tempo shows in BPM."]
+    - ["How do I set a 6/8 time signature?", "Set 6 beats per bar and count the eighths. For the feel in two, use 2 beats with the triplet subdivision instead."]
+    - ["What do Andante, Allegro and Presto mean?", "They are the Italian tempo markings used in sheet music: Andante is roughly 76 to 108 BPM, Allegro 120 to 156 BPM and Presto 176 to 200 BPM."]
+    - ["Why is there no sound on my iPhone?", "Usually silent mode is on: it also mutes sound from web pages. Turn it off and raise the media volume."]
+db:
+  steps:
+    - ["Type decibels or a ratio", "The three fields are linked: dB, amplitude ratio and power ratio convert into each other."]
+    - ["Add levels", "Enter up to eight sources and read the sum for different signals and for identical ones."]
+    - ["Convert voltage and distance", "dBu, dBV and volts for analog levels, plus how level drops with distance."]
+  faq:
+    - ["How much is 6 dB?", "For voltage and amplitude, a factor of 2: +6 dB doubles, −6 dB halves. For power, 6 dB is a factor of 4."]
+    - ["How do you add decibels?", "Not by adding the numbers. Two different signals at 80 dB each give 83 dB, two identical signals in phase give 86 dB. The calculator does the conversion through power and amplitude."]
+    - ["What is the difference between dBu and dBV?", "The reference: 0 dBu is 0.775 volts, 0 dBV is 1 volt. A level in dBu therefore reads 2.2 dB higher than the same level in dBV."]
+    - ["How many volts is +4 dBu?", "About 1.23 volts RMS, the usual professional line level. The consumer level of −10 dBV is 0.316 volts, just under 12 dB lower."]
+    - ["How many dB does sound drop with distance?", "In a free field, 6 dB each time the distance from a point source doubles. In rooms it is less, because of reflections."]
+notes:
+  steps:
+    - ["Choose the reference pitch", "440 Hz is the standard; 432, 442 and 444 Hz are one tap away, and you can type any other value."]
+    - ["Convert", "Hz to the nearest note with the offset in cents, or note and octave to frequency, wavelength and MIDI number."]
+    - ["Use the chart", "Every note from C0 to B8 at a glance. Click one to hear it."]
+  faq:
+    - ["What is the frequency of A4?", "440 Hz. It is the international standard reference pitch; some orchestras tune slightly higher, to 442 or 443 Hz."]
+    - ["What is the frequency of middle C?", "With A4 at 440 Hz, middle C, which is C4 and MIDI note 60, is 261.63 Hz."]
+    - ["How do I convert Hz to a musical note?", "Type the frequency: the converter shows the nearest note and how many cents above or below it is. The formula behind it is 12 × log2 of the frequency divided by the reference pitch."]
+    - ["What is the MIDI number of a note?", "MIDI numbers the notes in semitones: C4 is 60, A4 is 69, and every octave adds 12. The note to Hz panel shows the number for any note."]
+    - ["What changes at 432 Hz?", "Every note is about 32 cents lower than at 440 Hz. Set the reference to 432 and the chart shows the new frequencies."]

@@ -1,0 +1,162 @@
+# Für jedes Tool: drei Schritte „So nutzt du es“ und die Fragen, die Leute wirklich bei Google eingeben.
+steps_h: So nutzt du es
+faq_h: Häufige Fragen
+meter:
+  steps:
+    - ["Datei hierher ziehen", "WAV, AIFF, FLAC oder MP3: Das Meter dekodiert die Datei im Browser und lädt nichts hoch."]
+    - ["Werte ablesen", "Integrierte, Short-Term- und Momentary-LUFS, True Peak, LRA, Tonart und Tempo, mit dem Verlauf der Lautheit über die Zeit."]
+    - ["Plattformen prüfen", "Sieh, um wie viel Spotify, Apple Music und YouTube deinen Master lauter oder leiser stellen, und vergleich ihn mit einer Referenz."]
+  faq:
+    - ["Wie viel LUFS sollte ein Song für Spotify haben?", "Spotify normalisiert auf −14 LUFS integriert: Ein lauterer Master wird leiser gestellt, ein leiserer nur so weit angehoben, wie seine Peaks es erlauben. Elektronische Musik und Club-Tracks werden oft zwischen −9 und −7 LUFS gemastert, im Wissen, dass Streaming sie leiser stellt."]
+    - ["Ist dieses LUFS-Meter kostenlos?", "Ja, kostenlos, ohne Anmeldung und ohne Begrenzung der Dateigröße."]
+    - ["Werden meine Dateien auf einen Server geladen?", "Nein. Dekodierung und Analyse laufen auf deinem Computer über die Web Audio API, unveröffentlichte Musik verlässt dein Gerät also nie."]
+    - ["Welche True-Peak-Decke sollte ein Master haben?", "Mit einem guten True-Peak-Limiter bleibt eine Decke zwischen −0,3 und −0,2 dBTP auch nach dem Encoding in AAC oder Ogg sicher. Bis auf −1 dBTP herunterzugehen verschenkt Lautheit ohne echten Vorteil."]
+    - ["Wie genau ist das Meter?", "Es folgt ITU-R BS.1770-4 mit K-Bewertung, Gating und True Peak mit vierfachem Oversampling: Ein Stereo-Sinus mit 997 Hz bei −20 dBFS ergibt −20,0 LUFS, wie bei einem Referenz-Meter."]
+stereo:
+  steps:
+    - ["Mix oder Master laden", "Die Analyse läuft in deinem Browser und lädt nichts hoch."]
+    - ["Korrelation und Bänder lesen", "Mittlere und niedrigste Korrelation, Mitte-Seite-Breite und Monokompatibilität, insgesamt und in sechs Bändern von Sub bis Air."]
+    - ["In Mono anhören", "Wechsle zwischen Stereo, Mono und Side, während das Vektorskop zeigt, wo sich das Bild öffnet oder auslöscht."]
+  faq:
+    - ["Was bedeutet eine negative Phasenkorrelation?", "Dass die beiden Kanäle weitgehend gegenphasig sind: In Mono summiert verlieren diese Stellen Pegel oder verschwinden. Eine Korrelation, die dauerhaft unter null bleibt, ist ein Problem, das im Mix gelöst werden muss."]
+    - ["Wie prüfe ich, ob mein Mix monokompatibel ist?", "Schau, wie viel Lautheit der Track in Mono verliert, und auf die Korrelation pro Band: Unter 200 Hz sollte der Bass fast mono sein, besonders für Vinyl und Clubanlagen."]
+    - ["Welcher Korrelationswert ist gut?", "Zwischen +0,3 und +0,9 für die meiste Musik. Nahe +1 ist der Track fast mono; nahe null ist er sehr breit und braucht einen Mono-Check."]
+    - ["Ist der Stereo-Analysator kostenlos?", "Ja, kostenlos und ohne Anmeldung. Deine Datei bleibt auf deinem Computer."]
+ab:
+  steps:
+    - ["Track und Referenz laden", "Zwei beliebige Dateien: dein Mix oder Master und ein kommerzieller Track aus demselben Genre."]
+    - ["Lautheit angleichen", "Das Tool misst beide in LUFS und bringt sie auf denselben wahrgenommenen Pegel."]
+    - ["Ohne Lücke umschalten", "Wechsle mit den Tasten A, B oder X zwischen den Tracks, auf Wunsch blind, ohne dass die Wiedergabe stoppt."]
+  faq:
+    - ["Warum bei gleicher Lautheit vergleichen?", "Weil der lautere Track immer besser klingt: mehr Bass, mehr Details, mehr Wucht. Nur bei gleicher Lautheit hörst du echte Unterschiede in Klangbalance, Dynamik und Raum."]
+    - ["Wie wähle ich einen Referenztrack?", "Ein Track aus deinem Genre, mit einem Sound, der dir gefällt, und einem ähnlichen Arrangement, aus einer guten Quelle. Das passende Genre zählt mehr als die Bekanntheit."]
+    - ["Kann ich einen Blindtest machen?", "Ja: Der Blindmodus verbirgt, welcher Track gerade läuft, und löst es erst am Ende auf."]
+    - ["Werden meine Dateien hochgeladen?", "Nein, alles läuft im Browser. Du kannst es auch mit unveröffentlichter Musik nutzen."]
+delay:
+  steps:
+    - ["BPM eingeben oder tippen", "Gib das Tempo des Tracks ein oder tippe es, auch mit der Leertaste."]
+    - ["Zeiten in Millisekunden ablesen", "Gerade, punktierte und triolische Noten, von der ganzen Note bis zur Vierundsechzigstel."]
+    - ["Wert kopieren", "Ein Klick kopiert ihn: Füg ihn in dein Delay, das Pre-Delay deines Halls oder das Release deines Kompressors ein."]
+  faq:
+    - ["Wie rechnet man BPM in Millisekunden um?", "Eine Viertelnote dauert 60.000 geteilt durch die BPM: Bei 120 BPM sind das 500 ms. Eine Achtel ist die Hälfte davon, eine punktierte Note das Anderthalbfache, eine Triole zwei Drittel."]
+    - ["Welches Pre-Delay passt für den Hall auf einer Stimme?", "Ein temposynchrones Pre-Delay, oft eine Vierundsechzigstel oder Zweiunddreißigstel, trennt die Stimme vom Hall und hält sie vorne, ohne dass sie trocken wirkt."]
+    - ["Wie stelle ich das Release eines Kompressors im Tempo ein?", "Der Rechner gibt ein Release passend zu den BPM an, damit der Kompressor mit dem Groove atmet, statt außerhalb des Tempos zu pumpen."]
+    - ["Funktioniert das auch für LFOs und Sidechain?", "Ja: Er zeigt temposynchrone LFO-Raten sowie Zeiten für Sidechain-Ducking und Gate-Hold."]
+tuning:
+  steps:
+    - ["Tonart des Tracks wählen", "Grundton und Tongeschlecht, Dur oder Moll, dazu der Kammerton, falls er nicht bei 440 Hz liegt."]
+    - ["Tiefe Töne finden", "Die Tabelle zeigt Grundton, Terz und Quinte zwischen 25 und 130 Hz mit ihrer genauen Frequenz."]
+    - ["Nach Gehör stimmen", "Spiel den Referenzton ab und stimm Kick und 808 in deinem Sampler."]
+  faq:
+    - ["Wie stimmt man eine Kick oder eine 808?", "Leg den Grundton der Kick oder der 808 auf einen Ton der Tonart, meist den Grundton oder die Quinte. Der Bass reibt sich dann nicht mehr mit der Basslinie, und der Track bleibt voll und sauber."]
+    - ["Welche Frequenz hat F1?", "Mit A4 bei 440 Hz liegt F1 bei etwa 43,7 Hz. Die Tabelle zeigt jede Note zwischen 25 und 130 Hz."]
+    - ["Wie rechne ich Hz in eine Note um?", "Gib die Frequenz in den Umrechner ein: Du bekommst die nächste Note und die Abweichung in Cent."]
+    - ["Muss eine 808 immer gestimmt werden?", "Wenn sie wie eine Basslinie spielt, ja. Eine sehr kurze, perkussive Kick kommt auch ohne aus, aber gestimmt wird der Bassbereich sauberer."]
+streaming:
+  steps:
+    - ["LUFS und True Peak eingeben", "Oder miss eine Datei direkt in deinem Browser."]
+    - ["Gain jeder Plattform ablesen", "Spotify, Apple Music, YouTube, Tidal, Amazon Music und Deezer, mit dem Pegel, mit dem dein Master spielt."]
+    - ["Peaks prüfen", "Sieh, wo die Peaks nach der Normalisierung landen und ob Spotifys Limiter eingreift."]
+  faq:
+    - ["Um wie viel stellt Spotify einen lauten Master leiser?", "Spotify bringt alles auf −14 LUFS: Ein Master mit −8 LUFS spielt 6 dB leiser, als er gemacht wurde. In der Einstellung Laut liegt die Referenz bei −11 LUFS, mit einem Limiter."]
+    - ["Mit welcher Lautheit arbeitet Apple Music?", "Apple Music normalisiert mit eingeschaltetem Sound Check auf −16 LUFS und stellt laute Master deshalb am stärksten leiser."]
+    - ["Hebt YouTube leise Songs an?", "Nein: YouTube, Tidal, Amazon Music und Deezer stellen Tracks leiser, die lauter sind als ihre Referenz, heben leisere aber nicht an."]
+    - ["Sollte ich auf −14 LUFS mastern?", "Nicht unbedingt. Der richtige Pegel hängt vom Genre ab: Ein dichter, lauter Master wird nur leiser gestellt, seine Energie bleibt. Es zählt, wie er klingt, nicht die Zahl."]
+camelot:
+  steps:
+    - ["Tonart oder Code wählen", "Klick ins Rad oder wähle Tonart und Tongeschlecht."]
+    - ["Kompatible Tonarten sehen", "Benachbarte Tonarten, die Paralleltonart, der Energy Boost und der Halbtonwechsel leuchten auf."]
+    - ["Set planen", "Nutz die Art des Wechsels, um eine harmonische Reihenfolge zu bauen, in der nichts aneinanderreibt."]
+  faq:
+    - ["Was ist das Camelot-Rad?", "Ein System, das jeder Tonart einen Code von 1A bis 12B gibt: Benachbarte Zahlen sind kompatibel, A steht für Moll, B für Dur. DJs nutzen es, um harmonisch zu mixen."]
+    - ["Welche Tonarten passen zu 8A?", "8A ist A-Moll: Es passt zu 7A, 9A und zur Paralleltonart 8B. Der Wechsel zu 10A ist ein Energy Boost."]
+    - ["Was ist ein Energy Boost beim harmonischen Mixen?", "Ein Sprung um zwei Positionen im Rad nach oben: Die Tonart bleibt nah, aber der nächste Track klingt heller und treibender."]
+    - ["Ist das Camelot-Rad kostenlos?", "Ja, kostenlos und ohne Anmeldung, und es funktioniert auch auf dem Handy."]
+keybpm:
+  steps:
+    - ["Track hierher ziehen", "WAV, AIFF, FLAC oder MP3: Die Datei wird im Browser dekodiert und analysiert, nichts wird hochgeladen."]
+    - ["Tonart und Tempo ablesen", "Die Tonart mit Camelot-Code und Paralleltonart, die BPM mit halbem und doppeltem Tempo und eine Angabe zur Zuverlässigkeit."]
+    - ["Ergebnis nutzen", "Sieh die Tonarten, zu denen er passt, öffne sie im Camelot-Rad oder hol dir die Delay-Zeiten für dieses Tempo."]
+  faq:
+    - ["Wie finde ich die Tonart eines Songs heraus?", "Zieh die Datei auf diese Seite: Sie vergleicht die Verteilung der zwölf Töne im Track mit den 24 Dur- und Molltonarten und zeigt die ähnlichste, mit ihrem Camelot-Code. Bestätige sie, indem du den Grundton über die Basslinie spielst."]
+    - ["Wie finde ich die BPM eines Songs heraus?", "Dieselbe Analyse findet das Tempo über den Rhythmus der Onsets. Ist das Ergebnis halb oder doppelt so hoch wie erwartet, stehen halbes und doppeltes Tempo darunter."]
+    - ["Was ist der Camelot-Code?", "Eine Zahl von 1 bis 12 plus A für Moll oder B für Dur. Tracks mit demselben oder einem benachbarten Code passen harmonisch zusammen: 8A passt zu 7A, 9A und 8B."]
+    - ["Ist der Tonart- und BPM-Finder kostenlos?", "Ja, kostenlos und ohne Anmeldung. Deine Datei bleibt auf deinem Computer, du kannst ihn also auch für unveröffentlichte Musik nutzen."]
+    - ["Warum zeigt ein Trap-Beat 70 statt 140 BPM?", "Half-Time-Grooves setzen die Snare auf die Drei, deshalb stimmen beide Werte. Nimm den, der zur Einstellung deiner DAW-Session passt."]
+royalties:
+  steps:
+    - ["Streams eintragen", "Trag die Streams eines Tracks oder eines Releases pro Plattform ein oder starte mit einer typischen Verteilung von 100.000 Streams."]
+    - ["Anteil festlegen", "Trag ein, was dein Vertrieb oder Label behält, von 0 % bei einem Vertrieb mit Pauschalpreis bis zu dem, was in deinem Vertrag steht."]
+    - ["Schätzung ablesen", "Einnahmen brutto und netto, der Schnitt pro 1.000 Streams und wie viele Streams du für einen Zielbetrag brauchst."]
+  faq:
+    - ["Wie viel zahlt Spotify pro 1.000 Streams?", "Unabhängige Artists bekamen 2024 im Schnitt etwa 3 $ pro 1.000 Spotify-Streams. Der tatsächliche Wert ändert sich mit dem Land der Hörer und damit, wie viele von ihnen Premium bezahlen."]
+    - ["Welcher Streamingdienst zahlt am meisten pro Stream?", "Unter den großen zahlen Amazon Music, Tidal und Apple Music pro Stream mehr als Spotify und YouTube. Insgesamt zahlt Spotify den meisten Artists trotzdem am meisten, weil es die meisten Hörer hat."]
+    - ["Wie viele Streams brauche ich für 1.000 $?", "Bei Spotifys Durchschnittssatz etwa 333.000 Streams, vor dem Anteil deines Vertriebs. Mit einem Mix aus Plattformen sinkt die Zahl: Der Rechner ermittelt sie aus deiner eigenen Verteilung."]
+    - ["Zahlt Spotify für Tracks unter 1.000 Streams?", "Keine Einnahmen aus der Aufnahme: Seit 2024 braucht ein Track mindestens 1.000 Streams in den letzten 12 Monaten. Die Urheberrechtsvergütung für Songwriter wird weiterhin gezahlt."]
+    - ["Sind diese Zahlen exakt?", "Nein, es sind Schätzungen auf Basis von Durchschnittssätzen. Die genauen Beträge stehen in den Abrechnungen deines Vertriebs, aufgeschlüsselt nach Land und Plattform."]
+filesize:
+  steps:
+    - ["Format wählen", "WAV oder AIFF, FLAC, MP3 oder AAC, mit Samplerate und Bittiefe oder der Bitrate."]
+    - ["Dauer eingeben", "Minuten und Sekunden des Tracks, des Albums oder der Session."]
+    - ["Größe und Bitrate ablesen", "Die Größe in MB, wie macOS und Windows sie anzeigen, die Bitrate und dieselbe Länge in den Formaten, die du am häufigsten lieferst."]
+  faq:
+    - ["Wie groß ist eine WAV-Datei mit 3 Minuten?", "Bei 16 Bit und 44,1 kHz Stereo etwa 31,8 MB, bei 24 Bit und 48 kHz etwa 51,8 MB, bei 32 Bit Float und 48 kHz etwa 69,1 MB."]
+    - ["Wie berechne ich die Größe einer Audiodatei?", "Multipliziere Samplerate, Bittiefe und Kanalzahl zu Bits pro Sekunde, teile durch 8 für Bytes und multipliziere mit der Dauer in Sekunden."]
+    - ["Welche Bitrate hat eine WAV-Datei?", "Samplerate × Bittiefe × Kanäle: 1.411 kbps bei CD-Qualität, 2.304 kbps bei 24 Bit und 48 kHz Stereo."]
+    - ["Wie viel kleiner ist FLAC als WAV?", "Meist 50 bis 70 % der WAV-Größe, ohne Qualitätsverlust. Dichte, laute Master lassen sich weniger komprimieren als leise Aufnahmen."]
+    - ["Warum ist meine WAV-Datei auf 4 GB begrenzt?", "Der normale WAV-Header speichert die Größe in 32 Bit. Längere Dateien brauchen RF64 oder BWF64, das die meisten DAWs exportieren können."]
+tone:
+  steps:
+    - ["Wellenform wählen", "Sinus, Dreieck, Rechteck oder Sägezahn, oder rosa und weißes Rauschen."]
+    - ["Frequenz und Pegel einstellen", "Von 20 Hz bis 20 kHz, per Eingabe, Regler oder Oktavtasten, mit dem Pegel in dBFS und links, rechts oder auf beiden Kanälen."]
+    - ["Abspielen oder Sweep starten", "Ein Dauerton zum Messen und Stimmen oder ein logarithmischer Sweep, um Raum und Lautsprecher abzuhören."]
+  faq:
+    - ["Wie erzeuge ich einen Ton mit 440 Hz?", "Wähle Sinus, tipp auf 440 Hz und drück Play. 440 Hz ist der Kammerton A4, auf den die meisten Instrumente gestimmt werden."]
+    - ["Wofür braucht man rosa Rauschen?", "Rosa Rauschen hat in jeder Oktave gleich viel Energie und klingt ausgewogen. Im Studio pegelt man damit die Monitore ein, üblich ist ein Pegel von −20 dBFS, und vergleicht Lautsprecher."]
+    - ["Was ist der Unterschied zwischen rosa und weißem Rauschen?", "Weißes Rauschen hat bei jeder Frequenz gleich viel Energie und klingt hell und zischend. Rosa Rauschen fällt um 3 dB pro Oktave ab und entspricht eher dem, wie wir Lautstärke über das Spektrum wahrnehmen."]
+    - ["Kann ein Testton meine Lautsprecher beschädigen?", "Bei hohem Pegel ja: Sehr tiefe Töne überlasten kleine Tieftöner, sehr hohe Töne können Hochtöner überhitzen. Fang leise an und spiel Dauertöne nur kurz."]
+    - ["Ist der Tongenerator kostenlos?", "Ja, kostenlos und ohne Anmeldung. Der Ton wird direkt in deinem Browser erzeugt."]
+speakers:
+  steps:
+    - ["Leise anfangen", "Stell die Testlautstärke niedrig ein und dreh erst auf, wenn du den ersten Ton hörst."]
+    - ["Kanäle und Polung prüfen", "Links, rechts und beide, dann in Phase und gegenphasig: So findest du vertauschte Kabel und verpolte Lautsprecher."]
+    - ["Bass, Höhen und Sweep hören", "Die Töne zeigen, wo deine Anlage aufhört, der Sweep zeigt Resonanzen und alles, was im Raum mitscheppert."]
+  faq:
+    - ["Wie teste ich, ob links und rechts richtig angeschlossen sind?", "Drück auf Links: Das Rauschen darf nur aus dem linken Lautsprecher oder der linken Hörmuschel kommen. Kommt es von rechts, sind die Kabel vertauscht oder der Kopfhörer sitzt verkehrt herum."]
+    - ["Woran erkenne ich einen verpolten Lautsprecher?", "Beim gleichphasigen Signal steht das Rauschen fest in der Mitte. Klingt es dort diffus und bassarm und wird erst beim gegenphasigen Signal klar, ist bei einem Lautsprecher Plus und Minus vertauscht."]
+    - ["Wie tief sollten Studiomonitore spielen?", "Kleine Nahfeldmonitore reichen meist bis 50 oder 60 Hz, größere bis etwa 40 Hz. Darunter brauchst du einen Subwoofer, gute Kopfhörer oder einen Analyzer, um den Bass sicher zu beurteilen."]
+    - ["Warum höre ich die hohen Töne nicht?", "Das kann an den Lautsprechern liegen oder an deinem Gehör: Die obere Hörgrenze sinkt mit dem Alter, und viele Erwachsene hören über 15 oder 16 kHz nichts mehr. Dieser Test prüft die Anlage, er ersetzt keinen Hörtest."]
+    - ["Funktioniert der Test auch mit Kopfhörern und Bluetooth-Boxen?", "Ja. Bei Bluetooth-Lautsprechern mit nur einer Box werden beide Kanäle zusammengemischt, der Links-rechts-Test zeigt dort also keinen Unterschied."]
+metronome:
+  steps:
+    - ["Tempo einstellen", "Von 30 bis 300 BPM, per Eingabe, Regler oder Tap Tempo."]
+    - ["Takt und Unterteilung wählen", "1 bis 12 Schläge pro Takt, mit Betonung auf der Eins, dazu Achtel, Triolen oder Sechzehntel."]
+    - ["Start drücken", "Der Klick läuft samplegenau, die Punkte zeigen den aktuellen Schlag. Die Leertaste startet und stoppt."]
+  faq:
+    - ["Ist das Online-Metronom genau?", "Ja. Jeder Klick wird im Voraus auf der Audio-Clock des Browsers eingeplant, nicht mit einem Timer ausgelöst. Der Abstand zwischen den Klicks stimmt deshalb auf das Sample genau."]
+    - ["Wie finde ich das Tempo eines Songs?", "Tipp im Takt der Musik auf die Tap-Taste oder die Taste T. Nach ein paar Taps steht das Tempo in BPM da."]
+    - ["Wie stelle ich einen 6/8-Takt ein?", "Stell 6 Schläge pro Takt ein und zähl die Achtel. Für das Gefühl in zwei Schlägen nimm stattdessen 2 Schläge mit der Unterteilung in Triolen."]
+    - ["Was bedeuten Andante, Allegro und Presto?", "Es sind die italienischen Tempobezeichnungen aus der Notenschrift: Andante liegt etwa bei 76 bis 108 BPM, Allegro bei 120 bis 156 BPM, Presto bei 176 bis 200 BPM."]
+    - ["Warum höre ich auf dem iPhone keinen Klick?", "Meist ist der Stummmodus aktiv: Er schaltet auch den Ton von Webseiten ab. Schalte ihn aus und dreh die Medienlautstärke auf."]
+db:
+  steps:
+    - ["Dezibel oder Faktor eintippen", "Die drei Felder hängen zusammen: dB, Amplitudenverhältnis und Leistungsverhältnis rechnen sich gegenseitig um."]
+    - ["Pegel addieren", "Trag bis zu acht Quellen ein und lies die Summe für verschiedene und für identische Signale ab."]
+    - ["Spannung und Entfernung umrechnen", "dBu, dBV und Volt für analoge Pegel, dazu der Pegelabfall mit der Entfernung."]
+  faq:
+    - ["Wie viel sind 6 dB?", "Bei Spannung und Amplitude der Faktor 2: +6 dB verdoppeln, −6 dB halbieren. Bei der Leistung entsprechen 6 dB dem Faktor 4."]
+    - ["Wie addiert man Dezibel?", "Nicht durch einfaches Zusammenzählen. Zwei verschiedene Signale mit je 80 dB ergeben 83 dB, zwei identische Signale in Phase 86 dB. Der Rechner erledigt die Umrechnung über die Leistung und die Amplitude."]
+    - ["Was ist der Unterschied zwischen dBu und dBV?", "Der Bezugswert: 0 dBu sind 0,775 Volt, 0 dBV ist 1 Volt. Ein Pegel in dBu ist deshalb um 2,2 dB höher als derselbe Pegel in dBV."]
+    - ["Wie viel Volt sind +4 dBu?", "Etwa 1,23 Volt RMS: der übliche Studiopegel. Der Consumer-Pegel von −10 dBV entspricht 0,316 Volt, also knapp 12 dB weniger."]
+    - ["Um wie viel dB nimmt der Schall mit der Entfernung ab?", "Im Freifeld um 6 dB bei jeder Verdopplung der Entfernung von einer Punktquelle. In Räumen ist es wegen der Reflexionen weniger."]
+notes:
+  steps:
+    - ["Kammerton wählen", "440 Hz ist der Standard; 432, 442 und 444 Hz liegen als Tasten bereit, jeder andere Wert lässt sich eintippen."]
+    - ["Umrechnen", "Hz in die nächste Note mit Abweichung in Cent, oder Note und Oktave in Frequenz, Wellenlänge und MIDI-Nummer."]
+    - ["Tabelle nutzen", "Alle Noten von C0 bis B8 auf einen Blick. Ein Klick spielt den Ton ab."]
+  faq:
+    - ["Welche Frequenz hat der Kammerton A?", "A4 liegt bei 440 Hz. Das ist der international übliche Stimmton; manche Orchester stimmen etwas höher, auf 442 oder 443 Hz."]
+    - ["Welche Frequenz hat das mittlere C?", "Bei einem Kammerton von 440 Hz liegt das mittlere C, also C4 mit der MIDI-Nummer 60, bei 261,63 Hz."]
+    - ["Wie rechne ich Hertz in eine Note um?", "Gib die Frequenz ein: Der Umrechner zeigt die nächste Note und wie viele Cent sie darüber oder darunter liegt. Dahinter steht die Formel 12 × log2 der Frequenz geteilt durch den Kammerton."]
+    - ["Warum steht in der Tabelle B statt H?", "Die Tabelle nutzt die internationale Schreibweise, die auch DAWs, Synthesizer und Stimmgeräte zeigen. Das internationale B ist das deutsche H, das internationale B♭ das deutsche B."]
+    - ["Was ändert sich bei 432 Hz?", "Alle Noten liegen etwa 32 Cent tiefer als bei 440 Hz. Stell den Kammerton auf 432 und die Tabelle zeigt die neuen Frequenzen."]

@@ -103,27 +103,43 @@ SKIP_AD_HEADS = {"domande frequenti", "frequently asked questions", "häufige fr
 TOOL_LINKS = {
     "lufs-explained": ["meter", "streaming"], "lufs-streaming-2026": ["streaming", "meter"], "how-loud-should-your-master-be": ["meter", "streaming"],
     "true-peak-1-dbtp": ["meter"], "limiter-mastering": ["meter"], "come-rendere-un-mix-piu-forte": ["meter", "ab"], "perche-il-volume-cambia-tra-le-canzoni": ["streaming"],
-    "nugen-vislm-3": ["meter"], "beatport-vs-spotify-mastering": ["streaming"], "errori-premaster": ["meter", "filesize"], "gain-staging-daw": ["meter"],
-    "fase-compatibilita-mono": ["stereo"], "profondita-mix": ["stereo"], "eq-mid-side-mastering": ["stereo"], "low-end-melodic-techno-mixing": ["tuning", "stereo"],
-    "mixare-in-cuffia": ["ab"], "tracce-di-riferimento": ["ab"], "ozone-12-vs-fonico-mastering": ["ab", "meter"], "perche-una-canzone-suona-diversa-in-macchina": ["ab"],
-    "riverbero-delay-spazio-mix": ["delay"], "sidechain-compression-edm": ["delay"], "compressione-voce": ["delay"], "compressione-bus-mix": ["delay"], "mixing-vocals-pop-rnb": ["delay"],
-    "accordare-kick-808": ["tuning", "keybpm"], "frequenze-degli-strumenti-eq": ["tuning"], "camelot-wheel-harmonic-mixing": ["keybpm", "camelot"],
+    "nugen-vislm-3": ["meter"], "beatport-vs-spotify-mastering": ["streaming"], "errori-premaster": ["meter", "filesize"], "gain-staging-daw": ["meter", "db"],
+    "fase-compatibilita-mono": ["stereo", "speakers"], "profondita-mix": ["stereo"], "eq-mid-side-mastering": ["stereo"], "low-end-melodic-techno-mixing": ["tuning", "stereo"],
+    "mixare-in-cuffia": ["ab", "speakers"], "tracce-di-riferimento": ["ab"], "ozone-12-vs-fonico-mastering": ["ab", "meter"], "perche-una-canzone-suona-diversa-in-macchina": ["ab", "speakers"],
+    "riverbero-delay-spazio-mix": ["delay"], "sidechain-compression-edm": ["delay"], "compressione-voce": ["delay", "db"], "compressione-bus-mix": ["delay", "db"], "mixing-vocals-pop-rnb": ["delay"],
+    "accordare-kick-808": ["tuning", "keybpm"], "frequenze-degli-strumenti-eq": ["notes", "tone"], "camelot-wheel-harmonic-mixing": ["keybpm", "camelot"],
     "mastering-techno": ["meter", "keybpm"], "mastering-afro-house": ["meter"], "mastering-album-ep": ["meter"], "mastering-analogico": ["meter"], "hybrid-vs-itb-mastering": ["meter"],
     "apple-digital-masters-explained": ["meter"], "quanto-paga-spotify-per-stream": ["royalties"], "come-pubblicare-la-prima-canzone-su-spotify": ["royalties", "filesize"],
     "come-mandare-una-demo-a-un-etichetta": ["keybpm"], "formati-consegna-master": ["filesize"], "musica-lossless-spotify-apple-music-tidal": ["filesize"],
-    "esportare-tracce-mix-mastering": ["filesize", "keybpm"], "stem-preparation-guide": ["filesize", "keybpm"], "cuffie-bluetooth-qualita-audio-codec": ["filesize"],
-    "vinile-suona-meglio-dello-streaming": ["streaming"], "mix-e-mastering-online-come-funziona": ["filesize"], "voce-rap-trap-autotune": ["keybpm"],
-    "autotune-advanced": ["keybpm"], "intonare-la-voce-con-melodyne": ["keybpm"],
+    "esportare-tracce-mix-mastering": ["filesize", "keybpm"], "stem-preparation-guide": ["filesize", "keybpm"], "cuffie-bluetooth-qualita-audio-codec": ["speakers", "filesize"],
+    "vinile-suona-meglio-dello-streaming": ["streaming"], "mix-e-mastering-online-come-funziona": ["filesize"], "voce-rap-trap-autotune": ["keybpm", "notes"],
+    "autotune-advanced": ["keybpm", "notes"], "intonare-la-voce-con-melodyne": ["keybpm", "notes"],
     "loudness-tiktok-instagram-youtube": ["meter", "streaming"], "frequenza-campionamento-44-48-96": ["filesize"], "dither-quando-usarlo": ["filesize", "meter"],
     "clipper-vs-limiter": ["meter", "ab"], "attack-release-compressore": ["delay"], "traccia-dj-friendly": ["keybpm", "camelot"],
-    "allargare-stereo-senza-problemi-fase": ["stereo"], "transient-shaper": ["ab"], "automazione-nel-mix": ["delay"], "multibanda-vs-eq-dinamico": ["meter"],
+    "allargare-stereo-senza-problemi-fase": ["stereo", "speakers"], "transient-shaper": ["ab"], "automazione-nel-mix": ["delay"], "multibanda-vs-eq-dinamico": ["meter"],
     "compressione-verso-l-alto": ["meter"], "psp-stereoenhancer2": ["stereo"], "rawl-mixsphere": ["stereo"], "spotify-wrapped-2026-artisti": ["royalties"],
     "izotope-photon-separazione-stem": ["filesize"], "ableton-live-13-novita": ["keybpm"],
+    "trattamento-acustico-home-studio": ["tone", "speakers"], "arc-on-ear-vs-soundid-reference": ["speakers", "ab"], "budget-home-studio": ["speakers", "meter"],
+    "audio-spaziale-dolby-atmos-musica": ["speakers", "stereo"], "eq-sottrattiva": ["notes", "tone"], "saturazione-mix-master": ["tone", "ab"],
+    "come-registrare-la-voce-a-casa": ["metronome", "meter"], "come-nasce-una-canzone-dalla-demo-al-master": ["metronome", "keybpm"],
+    "come-mixare-la-batteria": ["tuning", "delay"], "mixare-chitarre-elettriche-distorte": ["delay", "notes"], "differenza-mix-mastering": ["meter", "ab"],
+    "ua-volt-gen-2-volt-max": ["db"], "audient-horizon": ["db"],
+}
+# Articles suggested under each tool, on top of the ones that already send readers to it (most relevant first)
+TOOL_GUIDES = {
+    "meter": ["lufs-explained", "how-loud-should-your-master-be", "true-peak-1-dbtp"], "keybpm": ["camelot-wheel-harmonic-mixing", "accordare-kick-808", "traccia-dj-friendly"],
+    "stereo": ["fase-compatibilita-mono", "allargare-stereo-senza-problemi-fase", "eq-mid-side-mastering"], "ab": ["tracce-di-riferimento", "mixare-in-cuffia", "come-rendere-un-mix-piu-forte"],
+    "delay": ["riverbero-delay-spazio-mix", "attack-release-compressore", "sidechain-compression-edm"], "streaming": ["lufs-streaming-2026", "perche-il-volume-cambia-tra-le-canzoni", "beatport-vs-spotify-mastering"],
+    "camelot": ["camelot-wheel-harmonic-mixing", "traccia-dj-friendly", "come-mandare-una-demo-a-un-etichetta"], "royalties": ["quanto-paga-spotify-per-stream", "come-pubblicare-la-prima-canzone-su-spotify", "spotify-wrapped-2026-artisti"],
+    "tuning": ["accordare-kick-808", "low-end-melodic-techno-mixing", "frequenze-degli-strumenti-eq"], "filesize": ["formati-consegna-master", "frequenza-campionamento-44-48-96", "esportare-tracce-mix-mastering"],
+    "tone": ["frequenze-degli-strumenti-eq", "trattamento-acustico-home-studio", "saturazione-mix-master"], "speakers": ["mixare-in-cuffia", "fase-compatibilita-mono", "perche-una-canzone-suona-diversa-in-macchina"],
+    "metronome": ["come-registrare-la-voce-a-casa", "come-nasce-una-canzone-dalla-demo-al-master", "riverbero-delay-spazio-mix"], "db": ["gain-staging-daw", "lufs-explained", "compressione-bus-mix"],
+    "notes": ["frequenze-degli-strumenti-eq", "accordare-kick-808", "intonare-la-voce-con-melodyne"],
 }
 TOOL_BOX = {
     "en": dict(one="Free tool", many="Free tools", open="Open the tool"),
     "it": dict(one="Strumento gratuito", many="Strumenti gratuiti", open="Apri lo strumento"),
-    "de": dict(one="Kostenloses Tool (auf Englisch)", many="Kostenlose Tools (auf Englisch)", open="Tool öffnen"),
+    "de": dict(one="Kostenloses Tool", many="Kostenlose Tools", open="Tool öffnen"),
 }
 
 
@@ -160,12 +176,31 @@ def affiliate_links(soup, lang):
         soup.append(note)
 
 
+TOOL_BY_PATH = {}
+for _t in TL.TOOLS:
+    for _p in _t["path"].values():
+        TOOL_BY_PATH[_p] = _t["path"]
+for _p in TL.HUB_PATH.values():
+    TOOL_BY_PATH[_p] = TOOL_BY_PATH[_p.rstrip("/")] = TL.HUB_PATH
+TOOL_HREF = re.compile(r"^(?:https://angelopillon\.com)?(/[^?#]*)(.*)$")
+
+
+def localize_tool_links(soup, lang):
+    """A link to a tool written with another language's address opens the tool in the article's own language (German articles used to send readers to the English tools)."""
+    if lang not in TL.LANGS:
+        return
+    for a in soup.find_all("a", href=True):
+        m = TOOL_HREF.match(a["href"])
+        if m and m.group(1) in TOOL_BY_PATH:
+            a["href"] = TOOL_BY_PATH[m.group(1)][lang] + m.group(2)
+
+
 def tool_box(group, lang):
     """A short box in the article that sends the reader to the free tools that go with it."""
     ids = TOOL_LINKS.get(group) or []
     if not ids:
         return ""
-    tl = "it" if lang == "it" else "en"
+    tl = lang if lang in TL.LANGS else "en"
     by_id = {t["id"]: t for t in TL.TOOLS}
     box = TOOL_BOX.get(lang, TOOL_BOX["en"])
     arrow = '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>'
@@ -184,14 +219,15 @@ def tool_box(group, lang):
 
 
 def article_body_with_ad(soup, label, box=""):
-    """Article HTML with one ad space before the content h2 closest to the middle of the text (never before FAQ or sources),
+    """Article HTML with one ad space before the content h2 closest to the middle of the text, and never later than the third one,
+    so that long articles show it while people are still reading (never before FAQ or sources),
     and the tool box before the second content h2 (or the third, when the second already has the ad)."""
     html = str(soup)
     ad = str(ad_unit("slot_after_tool", label))
     heads = [h for h in soup.find_all("h2") if h.get("id") and h.get_text(" ", strip=True).lower() not in SKIP_AD_HEADS]
     marks = {}
     if ad and len(heads) >= 3:
-        marks[len(heads) // 2] = ad
+        marks[min(2, len(heads) // 2)] = ad
     if box:
         idx = 1 if 1 not in marks else 2
         if len(heads) > idx and idx not in marks:
@@ -222,7 +258,7 @@ def ui_for(lang):
     u["privacy_href"] = S.PRIVACY_HREF[lang]
     u["feed_href"] = S.FEEDS[lang]
     cl = S.CONTENT_LANG[lang]
-    u["tools_href"] = "/it/strumenti/" if cl == "it" else "/tools/"
+    u["tools_href"] = TL.HUB_PATH[cl]
     u["meter_href"] = TL.TOOLS[0]["path"][cl]
     u["ft_cols"] = [dict(title=t, links=[dict(label=l, href=h, ext=h.startswith("http")) for l, h in items]) for t, items in S.FOOTER[lang]]
     # the service column of the footer points at the service pages, in the order of the price list
@@ -377,6 +413,7 @@ def load_articles():
                          soup=soup, tutorial=bool(meta.get("tutorial")), howto=meta.get("howto"), order=int(meta.get("order", 0))))
     for a in arts:
         affiliate_links(a["soup"], a["lang"])
+        localize_tool_links(a["soup"], a["lang"])
         stack_tables(a["soup"])
         a["toc"] = add_ids(a["soup"])
         a["cat_label"] = S.CATS[a["cat"]][a["lang"]]
@@ -508,20 +545,39 @@ def tool_seo(lang):
     return yaml.safe_load(f.read_text()) if f.exists() else {}
 
 
-def tool_pages():
-    for lang in ("en", "it"):
+def tool_guides(tool_id, lang, arts_by_group):
+    """Up to three articles to read next to a tool: the ones picked by hand first, then the articles whose own tool box points at it."""
+    groups = list(TOOL_GUIDES.get(tool_id, [])) + [g for g, ids in TOOL_LINKS.items() if ids and ids[0] == tool_id] + [g for g, ids in TOOL_LINKS.items() if tool_id in ids]
+    out, seen = [], set()
+    for g in groups:
+        a = arts_by_group.get(g, {}).get(lang)
+        if a and g not in seen:
+            seen.add(g)
+            out.append(dict(href=a["path"], title=a["title"], cat=a["cat"], cat_label=a["cat_label"], minutes=a["minutes"]))
+    return out[:3]
+
+
+DSP_TOOLS = ("meter", "stereo", "ab", "streaming", "keybpm")
+
+
+def tool_pages(arts):
+    arts_by_group = {}
+    for x in arts:
+        arts_by_group.setdefault(x["group"], {})[x["lang"]] = x
+    for lang in TL.LANGS:
         ui = ui_for(lang)
         SEO = tool_seo(lang)
+        cards = {c["id"]: c for c in tool_list(lang)}
         for t in TL.TOOLS:
             L = TL.L[lang][t["id"]]
             ts = SEO.get(t["id"], {})
             seo = dict(steps_h=SEO.get("steps_h"), faq_h=SEO.get("faq_h"), steps=ts.get("steps", []), faq=ts.get("faq", []))
             frag = env.get_template(f"tools/{t['id']}.html").render(L=L)
             explain = tool_section(lang, t["id"])
-            others = [o for o in tool_list(lang) if o["id"] != t["id"]][:3]
-            main = env.get_template("tool.html").render(ui=ui, t=dict(name=t["name"][lang], h1=t["h1"][lang], lead=t["lead"][lang]), ui_html=Markup(frag), explain=Markup(explain),
+            others = [cards[i] for i in TL.RELATED[t["id"]]]
+            main = env.get_template("tool.html").render(ui=ui, t=dict(name=t["name"][lang], h1=t["h1"][lang], lead=t["lead"][lang], cta_text=TL.CTA_TEXT[lang] if t["id"] in TL.CTA_OWN else None), ui_html=Markup(frag), explain=Markup(explain),
                                                        seo=seo, ad_after=ad_unit("slot_after_tool", ui["ad_label"]), ad_end=ad_unit("slot_end", ui["ad_label"]),
-                                                       others=others, i18n_json=Markup(json.dumps(L, ensure_ascii=False).replace("</", "<\\/")))
+                                                       others=others, guides=tool_guides(t["id"], lang, arts_by_group), i18n_json=Markup(json.dumps(L, ensure_ascii=False).replace("</", "<\\/")))
             jl = [{"@context": "https://schema.org", "@type": "WebApplication", "name": t["h1"][lang], "description": t["description"][lang], "url": SITE + t["path"][lang], "inLanguage": lang,
                    "applicationCategory": "MultimediaApplication", "operatingSystem": "Any (web browser)", "isAccessibleForFree": True,
                    "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "author": PERSON,
@@ -535,16 +591,18 @@ def tool_pages():
                 jl.append({"@context": "https://schema.org", "@type": "HowTo", "name": seo["steps_h"] + ": " + t["name"][lang], "inLanguage": lang, "tool": {"@type": "HowToTool", "name": t["h1"][lang]},
                            "step": [{"@type": "HowToStep", "position": i + 1, "name": a, "text": b} for i, (a, b) in enumerate(seo["steps"])]})
             scripts = ["/assets/js/tools/common.js", f"/assets/js/tools/{t['js']}"]
-            if t["id"] in ("meter", "stereo", "ab", "streaming", "keybpm"):
+            if t["id"] in DSP_TOOLS:
                 scripts.insert(1, "/assets/js/dsp.js")
             add_page(path=t["path"][lang], lang=lang, title=t["title"][lang], description=t["description"][lang], main=main, alt_key="tool-" + t["id"], nav_current="tools", ads=True,
                      scripts=scripts, jsonld=jl, og_image=f"/assets/og/{lang}-tool-{t['id']}.png", og_title=t["h1"][lang],
                      og_args=dict(title=t["h1"][lang], kicker=ui["tools_label"], readout=t["mini"][lang]))
         h = TL.HUB[lang]
-        hub_path = "/tools/" if lang == "en" else "/it/strumenti/"
+        hub_path = TL.HUB_PATH[lang]
         body = tool_section(lang, "hub")
-        main = env.get_template("tools_hub.html").render(ui=ui, h=dict(h, body=Markup(body)), tools=tool_list(lang))
-        jl = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": h["h1"], "description": h["description"], "inLanguage": lang, "url": SITE + hub_path},
+        other_hubs = [dict(name=TL.HUB_OTHER[l][0], label=TL.HUB_OTHER[l][1], href=TL.HUB_PATH[l], lang=l) for l in TL.LANGS if l != lang]
+        main = env.get_template("tools_hub.html").render(ui=ui, h=dict(h, body=Markup(body)), tools=tool_list(lang), other_hubs=other_hubs)
+        jl = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": h["h1"], "description": h["description"], "inLanguage": lang, "url": SITE + hub_path,
+               "mainEntity": {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": SITE + t["path"][lang], "name": t["name"][lang]} for i, t in enumerate(TL.TOOLS)]}},
               crumbs_ld([(ui["home_label"], S.HOMES[lang]), (ui["tools_label"], hub_path)])]
         add_page(path=hub_path, lang=lang, title=h["title"], description=h["description"], main=main, alt_key="hub-tools", nav_current="tools", jsonld=jl,
                  og_image=f"/assets/og/{lang}-tools.png", og_args=dict(title=h["h1"], kicker=ui["tools_label"], readout="−14.0 LUFS  −0.3 dBTP"))
@@ -1042,7 +1100,7 @@ def write_llms():
     for l in S.LANGS:
         lines += [f"- [{SV.PAGES[l][k]['name']} ({l})]({SITE}{SV.PAGES[l][k]['path']})" for k in SV.ORDER]
     lines += ["", "## Free audio tools (run in the browser, nothing is uploaded)", ""]
-    for l in ("en", "it"):
+    for l in TL.LANGS:
         lines += [f"- [{t['h1'][l]}]({SITE}{t['path'][l]}): {t['short'][l]}" for t in TL.TOOLS]
     for lang, head in (("en", "## Articles and guides (English)"), ("it", "## Articoli e guide (italiano)"), ("de", "## Artikel und Leitfäden (Deutsch)")):
         items = sorted([p for p in PAGES if p.get("feed") and p["feed"]["lang"] == lang], key=lambda p: p["feed"]["date"], reverse=True)
@@ -1212,6 +1270,11 @@ def write_netlify():
   from = "/tools"
   to = "/tools/"
   status = 301
+
+[[redirects]]
+  from = "/de/tools"
+  to = "/de/tools/"
+  status = 301
 """
     (OUT / "netlify.toml").write_text(toml)
 
@@ -1286,7 +1349,7 @@ def main():
     about_pages()
     production_pages()
     article_pages(arts)
-    tool_pages()
+    tool_pages(arts)
     legal_pages()
     reviews_pages()
     OUT.mkdir(parents=True, exist_ok=True)

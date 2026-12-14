@@ -5,7 +5,7 @@ I take measurements every day: loudness before and after mastering, correlation 
 
 ## How they work
 
-Every tool runs in your browser. Audio files are decoded and analyzed on your computer with the Web Audio API and are never sent to a server. After your first visit, the tools also work offline.
+Every tool runs in your browser. Audio files are decoded and analyzed on your computer with the Web Audio API and are never sent to a server. The tools that make sound themselves, the tone generator, the speaker test and the metronome, also synthesize it right in the browser.
 
 ## What they don’t replace
 
@@ -190,3 +190,91 @@ The calculator shows sizes in decimal megabytes, as macOS and storage manufactur
 - **To a mix or mastering engineer:** WAV or AIFF at the sample rate of the session, 24-bit or 32-bit float, never MP3. How to export stems properly is in [Export tracks for mixing and mastering](/export-tracks-for-mixing-and-mastering).
 - **To a distributor:** usually WAV at 16 or 24-bit and 44.1 kHz or higher, following their specifications. The full list is in [Master delivery formats](/master-delivery-formats).
 - **Over 4 GB:** a standard WAV file can’t go beyond 4 GB. Long multitrack recordings at high sample rates need RF64 or BWF64.
+
+=== tone ===
+## What a tone generator is for in a studio
+
+A pure tone is the simplest test signal there is, and that is exactly why it shows things music hides. With a sine wave you find the frequency where your room booms, the point where a speaker starts to rattle, or the note a resonance in a recording sits on. Send it through a saturation plug-in and watch on an analyzer which harmonics it adds.
+
+## Waveforms and noise
+
+- **Sine** contains only the fundamental: the signal for measuring, tuning and checking a system by ear.
+- **Triangle, square and sawtooth** contain harmonics, from the soft triangle to the bright sawtooth. They are the building blocks of subtractive synthesis.
+- **Pink noise** has the same energy in every octave, so it sounds balanced: the usual signal for setting monitor levels and comparing speakers.
+- **White noise** has the same energy at every frequency and sounds brighter.
+
+## The level
+
+For the four waveforms the level is the peak in dBFS. A sine at −18 or −20 dBFS is the classic reference tone for lining up equipment and converters. For noise it is the RMS level, measured like a sine: pink noise at −20 dBFS is the standard signal for calibrating your monitoring level. Noise has high peaks, so its level cannot be pushed all the way to 0 dBFS.
+
+## Sweep, period and wavelength
+
+The sweep moves logarithmically from one frequency to the other, so every octave takes the same time. Play it quietly on your monitors and listen for notes that get louder or almost disappear: that is where the modes and cancellations of your room are. The wavelength helps make sense of it: 100 Hz is 3.43 m long in air, which is why small rooms react so strongly in the bass. What to do about the room is in [Home studio acoustic treatment](/home-studio-acoustic-treatment).
+
+=== speakers ===
+## Why check your monitoring
+
+Every mix decision depends on what your speakers or headphones show you. Swapped channels, one speaker wired with reversed polarity, or bass that stops at 60 Hz can go unnoticed for years while you listen to music, and they still distort every judgement. The five tests take about a minute together.
+
+## The five tests
+
+1. **Left and right:** does the noise come from the correct side? Swapped channels are more common than you would think, above all after moving a setup or changing cables. With Both, the noise must sit exactly in the middle: if it leans to one side, one channel is louder or you are not sitting in the centre.
+2. **Polarity:** with both speakers wired the same way, the noise is a solid point in the middle. With one reversed it turns diffuse and hard to place, and the bass goes missing. On headphones the out-of-phase signal sounds wide, as if it were outside your head.
+3. **Bass:** the tones from 200 down to 20 Hz show how low your system really plays. Many small monitors stop around 50 to 60 Hz: below that you are mixing blind and need an analyzer or a second system.
+4. **Treble:** the tones from 8 to 20 kHz show the upper limit of the system and your hearing together. This checks your equipment; it is not a hearing test.
+5. **Sweep:** an even run through every frequency. Whatever rattles, resonates or suddenly gets louder here does the same with music.
+
+## What to do with the result
+
+Fix what can be fixed first: plug the cables in correctly, put the speakers at the same distance, take rattling objects out of the room. What is left you need to know and allow for when you mix, for example with reference tracks. More in [Mixing on headphones](/mixing-on-headphones) and in [Why the same song sounds different in the car](/why-a-song-sounds-different-in-the-car).
+
+=== metronome ===
+## Why this metronome does not drift
+
+Many online metronomes fire each click from a browser timer, and that timer wobbles whenever the computer has something else to do. Here every click is scheduled ahead on the audio clock, the same clock that drives playback. The gap between two clicks is therefore accurate to the sample, even when the page is busy or running in the background.
+
+## Bar, accent and subdivision
+
+Set the beats per bar, from 1 to 12: 4 for a bar of 4/4, 3 for a waltz, 6 for 6/8 if you count the eighths. The first beat gets a higher pitch when the accent is on. The subdivision adds quieter clicks between the beats: eighths, triplets or sixteenths. It helps most at slow tempos, where the gap between two beats is too long to feel reliably.
+
+## Tap tempo and tempo markings
+
+To find the tempo of a song, tap along on the tap button or the T key. Under the number you see the Italian tempo marking, from Largo through Andante and Allegro to Presto, as it appears in sheet music.
+
+## For practice and for recording
+
+Practise a difficult passage slowly until it is clean, then raise the tempo in small steps of 5 BPM. When you record, the click pays off twice: a take at a fixed tempo can be edited, combined with other takes and later mixed with tempo-synced delays. The matching times are in the [delay and reverb calculator](/tools/delay-reverb-calculator).
+
+=== db ===
+## Decibels in one sentence
+
+A decibel is not a value but a ratio on a logarithmic scale. For voltages and amplitudes, dB = 20 × log10 of the ratio; for power, dB = 10 × log10. That gives the numbers worth knowing by heart: +6 dB doubles the amplitude, −6 dB halves it, +20 dB is a factor of 10. For power, +3 dB is already double.
+
+## Adding levels
+
+Two signals at 80 dB each never make 160 dB. If they are different, uncorrelated like two instruments, their powers add: 83 dB together. If they are identical and in phase, the same track twice for example, their amplitudes add: 86 dB together. That explains why a mix bus fills up so quickly, and why the same track doubled is 6 dB louder and not just 3.
+
+## dBu, dBV and volts
+
+Analog levels have fixed references: 0 dBu is 0.775 V, 0 dBV is 1 V. Professional gear works at +4 dBu (1.23 V), consumer gear at −10 dBV (0.316 V). The difference between the two is just under 12 dB, which is why a consumer device arrives too quiet at a professional input. How to keep levels clean inside the DAW is in the [gain staging tutorial](/gain-staging-in-your-daw).
+
+## Level and distance
+
+In a free field, a point source loses 6 dB every time the distance doubles. In a room it is less, because reflections bring energy back. The figure is still a useful rule of thumb, for example to estimate how loud a monitor is at the listening position.
+
+=== notes ===
+## Where the frequencies come from
+
+In equal temperament every semitone is higher than the one before by the same factor: the twelfth root of 2, about 1.0595. Twelve semitones make an octave, exactly double the frequency. Everything starts from the reference pitch A4, normally 440 Hz. For any note: frequency = reference × 2 to the power of (distance in semitones ÷ 12).
+
+## Hz to note and note to Hz
+
+Type a frequency, for example a resonance you found with an EQ, and you see the nearest note and how far off it is in cents. A cent is one hundredth of a semitone. The other way round, the second panel gives the frequency, the wavelength and the MIDI number of any note.
+
+## Why it helps when you mix
+
+Knowing which note a frequency sits on makes for better EQ decisions. A resonance on the root of the key often belongs to the music; one that falls between notes nearly always gets in the way. For kick and 808 the note decides whether the low end carries the track or fights it: that is what the [kick and 808 tuning](/tools/kick-808-tuning) tool is for. Where each instrument sits in the spectrum is in the [instrument frequency chart](/instrument-frequency-chart-eq).
+
+## Reference pitch and notation
+
+440 Hz is the standard. Some orchestras tune to 442 or 443 Hz, some productions to 432 Hz: change the reference and the whole chart recalculates. The chart uses scientific pitch notation: middle C is C4 and MIDI note 60, though some DAWs call it C3.

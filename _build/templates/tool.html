@@ -13,13 +13,20 @@
   </section>{% endif %}
   <div class="explain prose">
     {{ explain }}
-    <aside class="callout"><p>{{ ui.tool_cta_text }}</p><a class="cta" href="{{ ui.contact_href }}">{{ ui.tool_cta }}</a></aside>
+    <aside class="callout"><p>{{ t.cta_text or ui.tool_cta_text }}</p><a class="cta" href="{{ ui.contact_href }}">{{ ui.tool_cta }}</a></aside>
   </div>
   {% if seo.faq %}<section class="tfaq" aria-labelledby="h-faq">
     <h2 id="h-faq">{{ seo.faq_h }}</h2>
     <div class="faq">{% for q, a in seo.faq %}<details{% if loop.first %} open{% endif %}><summary>{{ q }}</summary><div><p>{{ a }}</p></div></details>{% endfor %}</div>
   </section>{% endif %}
   {{ ad_end }}
+  {% if guides %}<section class="related tguides" aria-labelledby="h-guides">
+    <h2 id="h-guides">{{ ui.tool_guides }}</h2>
+    <div class="rule-list">
+      {% for p in guides %}<a class="post-row" href="{{ p.href }}"><span class="cap" data-cat="{{ p.cat }}">{{ p.cat_label }}</span><h3>{{ p.title }}</h3><span class="post-row__meta">{{ p.minutes }} {{ ui.min }}</span></a>
+      {% endfor %}
+    </div>
+  </section>{% endif %}
   <div class="related trel">
     <h2>{{ ui.other_tools }}</h2>
     <div class="tgrid tgrid--3">

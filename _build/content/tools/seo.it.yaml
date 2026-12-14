@@ -8,7 +8,7 @@ meter:
     - [Confronta con le piattaforme, "Vedi di quanto Spotify, Apple Music e YouTube alzano o abbassano il master, e confrontalo con una reference."]
   faq:
     - ["Quanti LUFS deve avere un brano per Spotify?", "Spotify normalizza a −14 LUFS integrati: un master più forte viene abbassato, uno più basso viene alzato solo finché i picchi lo permettono. Per la musica elettronica e il club si masterizza spesso tra −9 e −7 LUFS, sapendo che in streaming verrà abbassato."]
-    - ["Il misuratore LUFS è gratuito?", "Sì, è gratuito, senza registrazione e senza limiti di file. Funziona anche offline dopo la prima visita."]
+    - ["Il misuratore LUFS è gratuito?", "Sì, è gratuito, senza registrazione e senza limiti di file."]
     - ["I miei file vengono caricati su un server?", "No. Decodifica e analisi avvengono sul tuo computer con la Web Audio API: la musica inedita non lascia mai il tuo dispositivo."]
     - ["Quale true peak usare nel master?", "Con un buon limiter true peak un tetto tra −0,3 e −0,2 dBTP è sicuro anche dopo la codifica in AAC o Ogg. Scendere a −1 dBTP regala loudness senza un vero vantaggio."]
     - ["Il misuratore è preciso?", "Segue la ITU-R BS.1770-4 con pesatura K, gating e true peak sovracampionato quattro volte: una sinusoide stereo a 997 Hz a −20 dBFS legge −20,0 LUFS, come un misuratore di riferimento."]
@@ -105,3 +105,58 @@ filesize:
     - ["Qual è il bitrate di un file WAV?", "Frequenza × risoluzione × canali: 1.411 kbps per la qualità CD, 2.304 kbps per 24 bit e 48 kHz stereo."]
     - ["Quanto è più piccolo un FLAC di un WAV?", "Di solito tra il 50 e il 70% del WAV, senza perdita di qualità. I master densi e forti si comprimono meno delle registrazioni tranquille."]
     - ["Perché un file WAV è limitato a 4 GB?", "L’intestazione del WAV standard registra la dimensione in 32 bit. I file più lunghi richiedono RF64 o BWF64, che la maggior parte delle DAW esporta."]
+tone:
+  steps:
+    - ["Scegli la forma d’onda", "Sinusoide, triangolare, quadra o dente di sega, oppure rumore rosa e bianco."]
+    - ["Imposta frequenza e livello", "Da 20 Hz a 20 kHz, scrivendo il valore, con il cursore o con i pulsanti di ottava, a un livello in dBFS e sul canale sinistro, destro o su entrambi."]
+    - ["Premi play o avvia uno sweep", "Un tono fisso per misurare e accordare, oppure uno sweep logaritmico per ascoltare stanza e casse."]
+  faq:
+    - ["Come genero un tono a 440 Hz?", "Scegli la sinusoide, tocca 440 Hz e premi play. 440 Hz è il La4, il diapason su cui si accorda la maggior parte degli strumenti."]
+    - ["A cosa serve il rumore rosa?", "Il rumore rosa ha la stessa energia in ogni ottava e suona equilibrato. In studio si usa per regolare il livello dei monitor, di solito a −20 dBFS, e per confrontare le casse."]
+    - ["Che differenza c’è tra rumore rosa e rumore bianco?", "Il rumore bianco ha la stessa energia a ogni frequenza e suona chiaro e sibilante. Il rumore rosa scende di 3 dB per ottava, più vicino a come percepiamo il volume lungo lo spettro."]
+    - ["Un tono di test può rovinare le casse?", "Ad alto volume sì: i toni molto bassi sovraccaricano i woofer piccoli e quelli molto alti possono surriscaldare i tweeter. Parti basso e tieni i toni fissi per poco tempo."]
+    - ["Il generatore di toni è gratuito?", "Sì, gratuito e senza registrazione. Il suono viene generato nel tuo browser."]
+speakers:
+  steps:
+    - ["Parti basso", "Tieni basso il volume del test e alzalo solo quando senti il primo suono."]
+    - ["Controlla canali e polarità", "Sinistra, destra ed entrambi, poi in fase e in controfase: così trovi cavi invertiti e casse collegate al rovescio."]
+    - ["Ascolta bassi, alti e sweep", "I toni mostrano dove si ferma il tuo impianto, lo sweep mostra risonanze e tutto quello che vibra nella stanza."]
+  faq:
+    - ["Come controllo se sinistra e destra sono collegate bene?", "Premi Sinistra: il rumore deve uscire solo dalla cassa sinistra o dal padiglione sinistro. Se esce da destra, i cavi sono invertiti o hai le cuffie al contrario."]
+    - ["Come capisco se una cassa è in controfase?", "Con il segnale in fase il rumore sta fermo al centro. Se lì suona diffuso e senza bassi e diventa solido solo con il segnale in controfase, su una cassa più e meno sono invertiti."]
+    - ["Fin dove devono scendere i monitor da studio?", "I monitor nearfield piccoli arrivano di solito a 50 o 60 Hz, quelli più grandi a circa 40 Hz. Sotto servono un subwoofer, buone cuffie o un analizzatore per giudicare le basse con sicurezza."]
+    - ["Perché non sento i toni più alti?", "Può dipendere dalle casse o dal tuo udito: il limite superiore dell’udito scende con l’età, e molti adulti non sentono nulla sopra i 15 o 16 kHz. Questo test controlla l’impianto: non sostituisce un esame dell’udito."]
+    - ["Il test funziona con cuffie e casse Bluetooth?", "Sì. Una cassa Bluetooth con un solo altoparlante somma i due canali, quindi lì il test sinistra/destra non mostra differenze."]
+metronome:
+  steps:
+    - ["Imposta il tempo", "Da 30 a 300 BPM, scrivendo il valore, con il cursore o con il tap tempo."]
+    - ["Scegli misura e suddivisione", "Da 1 a 12 battiti per misura, con l’accento sul primo, più ottavi, terzine o sedicesimi."]
+    - ["Premi start", "Il click è preciso al campione e i pallini mostrano il battito corrente. La barra spaziatrice avvia e ferma."]
+  faq:
+    - ["Questo metronomo online è preciso?", "Sì. Ogni click viene programmato in anticipo sul clock audio del browser, non lanciato da un timer: la distanza tra i click è precisa al campione."]
+    - ["Come trovo il tempo di una canzone?", "Batti a tempo con la musica sul pulsante del tap o sul tasto T. Dopo qualche battuta compare il tempo in BPM."]
+    - ["Come imposto un tempo in 6/8?", "Metti 6 battiti per misura e conta gli ottavi. Per sentirlo in due, usa invece 2 battiti con la suddivisione in terzine."]
+    - ["Cosa significano Andante, Allegro e Presto?", "Sono le indicazioni di tempo degli spartiti: Andante sta più o meno tra 76 e 108 BPM, Allegro tra 120 e 156 BPM, Presto tra 176 e 200 BPM."]
+    - ["Perché sull’iPhone non sento il click?", "Di solito è attiva la modalità silenziosa, che toglie l’audio anche alle pagine web. Disattivala e alza il volume dei contenuti multimediali."]
+db:
+  steps:
+    - ["Scrivi i decibel o un rapporto", "I tre campi sono collegati: dB, rapporto di ampiezza e rapporto di potenza si convertono a vicenda."]
+    - ["Somma i livelli", "Inserisci fino a otto sorgenti e leggi la somma per segnali diversi e per segnali identici."]
+    - ["Converti tensione e distanza", "dBu, dBV e volt per i livelli analogici, più il calo di livello con la distanza."]
+  faq:
+    - ["Quanto sono 6 dB?", "Per tensione e ampiezza un fattore 2: +6 dB raddoppiano, −6 dB dimezzano. Per la potenza 6 dB sono un fattore 4."]
+    - ["Come si sommano i decibel?", "Non sommando i numeri. Due segnali diversi a 80 dB ciascuno danno 83 dB, due segnali identici in fase 86 dB. Il calcolatore fa la conversione passando per potenza e ampiezza."]
+    - ["Che differenza c’è tra dBu e dBV?", "Il riferimento: 0 dBu sono 0,775 volt, 0 dBV è 1 volt. Lo stesso livello in dBu risulta quindi più alto di 2,2 dB rispetto ai dBV."]
+    - ["Quanti volt sono +4 dBu?", "Circa 1,23 volt RMS, il livello di linea professionale. Il livello consumer di −10 dBV corrisponde a 0,316 volt, poco meno di 12 dB sotto."]
+    - ["Di quanti dB cala il suono con la distanza?", "In campo libero, 6 dB a ogni raddoppio della distanza da una sorgente puntiforme. In una stanza meno, per via delle riflessioni."]
+notes:
+  steps:
+    - ["Scegli il diapason", "440 Hz è lo standard; 432, 442 e 444 Hz sono a portata di tocco e puoi scrivere qualsiasi altro valore."]
+    - ["Converti", "Da Hz alla nota più vicina con lo scarto in cent, oppure da nota e ottava a frequenza, lunghezza d’onda e numero MIDI."]
+    - ["Usa la tabella", "Tutte le note da Do0 a Si8 in un colpo d’occhio. Clicca una frequenza per ascoltarla."]
+  faq:
+    - ["Qual è la frequenza del La?", "Il La4 è a 440 Hz: è il diapason standard internazionale. Alcune orchestre accordano un po’ più in alto, a 442 o 443 Hz."]
+    - ["Qual è la frequenza del Do centrale?", "Con il La4 a 440 Hz, il Do centrale, cioè Do4 (C4) e nota MIDI 60, è a 261,63 Hz."]
+    - ["Come converto gli Hz in una nota?", "Scrivi la frequenza: il convertitore mostra la nota più vicina e di quanti cent è sopra o sotto. La formula è 12 × log2 della frequenza divisa per il diapason."]
+    - ["Che cos’è il numero MIDI di una nota?", "Il MIDI numera le note per semitoni: Do4 è 60, La4 è 69, e ogni ottava aggiunge 12. Il riquadro da nota a Hz mostra il numero di qualsiasi nota."]
+    - ["Cosa cambia a 432 Hz?", "Ogni nota è più bassa di circa 32 cent rispetto a 440 Hz. Imposta il riferimento a 432 e la tabella mostra le nuove frequenze."]

@@ -64,7 +64,7 @@
   function plot(ctx, g, L, R, n, alpha) {
     var peak = 1e-6; for (var i = 0; i < n; i++) { var a = Math.abs(L[i]) + Math.abs(R[i]); if (a > peak) peak = a; }
     var k = g.r / Math.max(0.25, peak) * 0.95;
-    ctx.fillStyle = "rgba(124,242,220," + alpha + ")";
+    ctx.fillStyle = "rgba(232,232,237," + alpha + ")";
     for (var j = 0; j < n; j++) { var m = (L[j] + R[j]) * 0.7071, s = (L[j] - R[j]) * 0.7071; ctx.fillRect(g.cx - s * k, g.cy - m * k, 1.2, 1.2); }
   }
   function drawScope() {

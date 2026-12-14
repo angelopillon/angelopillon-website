@@ -5,7 +5,7 @@ Ogni giorno faccio misure: il loudness prima e dopo il mastering, la correlazion
 
 ## Come funzionano
 
-Ogni strumento gira nel tuo browser. I file audio vengono decodificati e analizzati sul tuo computer con la Web Audio API e non vengono mai inviati a un server. Dopo la prima visita, gli strumenti funzionano anche offline.
+Ogni strumento gira nel tuo browser. I file audio vengono decodificati e analizzati sul tuo computer con la Web Audio API e non vengono mai inviati a un server. Anche gli strumenti che producono suono, cioè il generatore di toni, il test di casse e cuffie e il metronomo, lo sintetizzano direttamente nel browser.
 
 ## Cosa non sostituiscono
 
@@ -192,3 +192,91 @@ Il calcolatore mostra le dimensioni in megabyte decimali, come li contano macOS 
 - **A un fonico di mix o mastering:** WAV o AIFF alla frequenza della sessione, a 24 bit o 32 bit float, mai MP3. Come esportare bene le tracce lo spiego in [Esportare le tracce per mix e mastering](/it/articoli/esportare-tracce-mix-mastering).
 - **A un distributore:** di solito WAV a 16 o 24 bit e 44,1 kHz o più, secondo le sue specifiche. L’elenco completo è in [Formati di consegna del master](/it/articoli/formati-consegna-master).
 - **Oltre i 4 GB:** un WAV standard non può superare i 4 GB. Registrazioni multitraccia lunghe ad alta frequenza di campionamento richiedono RF64 o BWF64.
+
+=== tone ===
+## A cosa serve un generatore di toni in studio
+
+Un tono puro è il segnale di test più semplice che esista, ed è proprio per questo che mostra cose che la musica nasconde. Con una sinusoide trovi la frequenza a cui la stanza rimbomba, il punto in cui un altoparlante comincia a vibrare, o la nota su cui cade una risonanza in una registrazione. Mandala in un plugin di saturazione e guarda su un analizzatore quali armoniche aggiunge.
+
+## Forme d’onda e rumore
+
+- **La sinusoide** contiene solo la fondamentale: è il segnale per misurare, accordare e controllare a orecchio un impianto.
+- **Triangolare, quadra e dente di sega** contengono armoniche, dalla triangolare più morbida al dente di sega più brillante. Sono i mattoni della sintesi sottrattiva.
+- **Il rumore rosa** ha la stessa energia in ogni ottava e per questo suona equilibrato: è il segnale abituale per regolare il livello dei monitor e confrontare le casse.
+- **Il rumore bianco** ha la stessa energia a ogni frequenza e suona più chiaro.
+
+## Il livello
+
+Per le quattro forme d’onda il livello è il picco in dBFS. Una sinusoide a −18 o −20 dBFS è il classico tono di riferimento per allineare macchine e convertitori. Per il rumore è il livello RMS, misurato come per una sinusoide: il rumore rosa a −20 dBFS è il segnale standard per calibrare il volume di ascolto. Il rumore ha picchi alti, quindi il suo livello non può arrivare fino a 0 dBFS.
+
+## Sweep, periodo e lunghezza d’onda
+
+Lo sweep passa da una frequenza all’altra in modo logaritmico, quindi ogni ottava dura lo stesso tempo. Fallo suonare piano sui monitor e ascolta le note che diventano più forti o che quasi spariscono: lì stanno i modi e le cancellazioni della tua stanza. La lunghezza d’onda aiuta a capire perché: 100 Hz in aria sono lunghi 3,43 m, ed è per questo che le stanze piccole reagiscono così tanto sulle basse. Cosa fare con la stanza è spiegato in [Trattamento acustico dell’home studio](/it/articoli/trattamento-acustico-home-studio).
+
+=== speakers ===
+## Perché controllare l’ascolto
+
+Ogni decisione di mix dipende da quello che casse o cuffie ti fanno sentire. Canali invertiti, una cassa collegata con la polarità al rovescio o bassi che si fermano a 60 Hz possono passare inosservati per anni mentre ascolti musica, e intanto falsano ogni giudizio. I cinque test durano in tutto circa un minuto.
+
+## I cinque test
+
+1. **Sinistra e destra:** il rumore arriva dal lato giusto? I canali invertiti sono più frequenti di quanto si pensi, soprattutto dopo aver spostato l’impianto o cambiato i cavi. Con Entrambi il rumore deve stare esattamente al centro: se pende da un lato, un canale è più forte o non sei seduto al centro.
+2. **Polarità:** con le due casse collegate allo stesso modo, il rumore è un punto fermo al centro. Con una al rovescio diventa diffuso, difficile da localizzare, e i bassi spariscono. In cuffia il segnale in controfase suona largo, come se fosse fuori dalla testa.
+3. **Bassi:** i toni da 200 a 20 Hz mostrano fin dove scende davvero il tuo impianto. Molti monitor piccoli si fermano intorno a 50 o 60 Hz: sotto mixi alla cieca e ti serve un analizzatore o un secondo ascolto.
+4. **Alti:** i toni da 8 a 20 kHz mostrano il limite superiore di impianto e udito insieme. Questo test controlla l’attrezzatura: non è un test dell’udito.
+5. **Sweep:** una passata uniforme su tutte le frequenze. Quello che qui vibra, risuona o diventa di colpo più forte fa lo stesso con la musica.
+
+## Cosa fare con il risultato
+
+Sistema prima quello che si può sistemare: collega bene i cavi, metti le casse alla stessa distanza, togli dalla stanza gli oggetti che vibrano. Quello che resta va conosciuto e messo in conto quando mixi, per esempio con le tracce di riferimento. Approfondisci in [Mixare in cuffia](/it/articoli/mixare-in-cuffia) e in [Perché la stessa canzone suona diversa in macchina](/it/articoli/perche-una-canzone-suona-diversa-in-macchina).
+
+=== metronome ===
+## Perché questo metronomo non sbanda
+
+Molti metronomi online fanno partire ogni click con un timer del browser, e quel timer oscilla ogni volta che il computer ha altro da fare. Qui ogni click viene programmato in anticipo sul clock audio, lo stesso che governa la riproduzione. La distanza tra due click è quindi precisa al campione, anche quando la pagina è occupata o lavora in background.
+
+## Misura, accento e suddivisione
+
+Imposta i battiti per misura, da 1 a 12: 4 per un 4/4, 3 per un valzer, 6 per un 6/8 se conti gli ottavi. Il primo battito ha una nota più alta quando l’accento è attivo. La suddivisione aggiunge click più bassi tra un battito e l’altro: ottavi, terzine o sedicesimi. Aiuta soprattutto ai tempi lenti, dove la distanza tra due battiti è troppo lunga per sentirla con sicurezza.
+
+## Tap tempo e indicazioni di tempo
+
+Per trovare il tempo di una canzone, batti a tempo sul pulsante del tap o sul tasto T. Sotto il numero trovi l’indicazione di tempo, da Largo ad Andante, Allegro e Presto, come la leggi sugli spartiti.
+
+## Per studiare e per registrare
+
+Studia un passaggio difficile lentamente finché non è pulito, poi alza il tempo a piccoli passi di 5 BPM. In registrazione il click rende due volte: una take a tempo fisso si può editare, unire ad altre take e mixare poi con delay sincronizzati al tempo. I tempi giusti li trovi nel [calcolatore di delay e riverbero](/it/strumenti/calcolatore-delay-riverbero).
+
+=== db ===
+## I decibel in una frase
+
+Un decibel non è un valore ma un rapporto su scala logaritmica. Per tensioni e ampiezze dB = 20 × log10 del rapporto, per le potenze dB = 10 × log10. Da qui i numeri da sapere a memoria: +6 dB raddoppiano l’ampiezza, −6 dB la dimezzano, +20 dB sono un fattore 10. Per la potenza bastano +3 dB per raddoppiare.
+
+## Somma di livelli
+
+Due segnali a 80 dB ciascuno non fanno mai 160 dB. Se sono diversi, cioè non correlati come due strumenti, si sommano le potenze: insieme fanno 83 dB. Se sono identici e in fase, per esempio la stessa traccia due volte, si sommano le ampiezze: insieme fanno 86 dB. Ecco perché un bus di mix si riempie così in fretta, e perché la stessa traccia raddoppiata è più forte di 6 dB e non di 3.
+
+## dBu, dBV e volt
+
+I livelli analogici hanno riferimenti fissi: 0 dBu sono 0,775 V, 0 dBV è 1 V. Le macchine professionali lavorano a +4 dBu (1,23 V), quelle consumer a −10 dBV (0,316 V). Tra le due ci sono poco meno di 12 dB: per questo un apparecchio consumer arriva basso a un ingresso professionale. Come tenere puliti i livelli dentro il DAW è nel [tutorial sul gain staging](/it/articoli/gain-staging-daw).
+
+## Livello e distanza
+
+In campo libero una sorgente puntiforme perde 6 dB a ogni raddoppio della distanza. In una stanza si perde meno, perché le riflessioni riportano energia. Resta una buona regola pratica, per esempio per stimare quanto è forte un monitor nel punto di ascolto.
+
+=== notes ===
+## Da dove vengono le frequenze
+
+Nel temperamento equabile ogni semitono è più alto del precedente dello stesso fattore: la radice dodicesima di 2, circa 1,0595. Dodici semitoni fanno un’ottava, cioè esattamente il doppio della frequenza. Tutto parte dal diapason, il La4, di norma a 440 Hz. Per qualsiasi nota: frequenza = diapason × 2 elevato a (distanza in semitoni ÷ 12).
+
+## Da Hz a nota e da nota a Hz
+
+Scrivi una frequenza, per esempio una risonanza trovata con l’EQ, e vedi la nota più vicina e di quanti cent si discosta. Un cent è un centesimo di semitono. Al contrario, il secondo riquadro ti dà frequenza, lunghezza d’onda e numero MIDI di qualsiasi nota.
+
+## Perché serve quando mixi
+
+Sapere su quale nota cade una frequenza porta a decisioni di EQ migliori. Una risonanza sulla fondamentale della tonalità spesso fa parte della musica; una che cade tra due note dà quasi sempre fastidio. Per kick e 808 è la nota a decidere se le basse sostengono il brano o gli lavorano contro: per questo c’è lo strumento per [accordare kick e 808](/it/strumenti/accordatura-kick-808). Dove sta ogni strumento nello spettro lo trovi nell’articolo sulle [frequenze degli strumenti](/it/articoli/frequenze-degli-strumenti-eq).
+
+## Diapason e notazione
+
+440 Hz è lo standard. Alcune orchestre accordano a 442 o 443 Hz, alcune produzioni a 432 Hz: cambia il riferimento e tutta la tabella si ricalcola. La tabella usa i nomi italiani delle note con accanto la lettera che vedi nei DAW (La = A, Si = B) e la notazione scientifica delle ottave: il Do centrale è Do4, cioè C4 e nota MIDI 60, anche se alcuni DAW lo chiamano C3.

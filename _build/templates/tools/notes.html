@@ -1,0 +1,34 @@
+<div class="glass panel" id="notes">
+  <div class="controls">
+    <label class="gfield"><span>{{ L.a4 }}</span><input type="number" min="400" max="480" step="0.1" value="440" inputmode="decimal" data-a4></label>
+    <div class="gfield"><span>&nbsp;</span><div class="seg" role="group" aria-label="{{ L.a4 }}"><button type="button" data-a4-set="432">432</button><button type="button" data-a4-set="440">440</button><button type="button" data-a4-set="442">442</button><button type="button" data-a4-set="444">444</button></div></div>
+    <div class="gfield"><span>{{ L.acc }}</span><div class="seg" role="group" aria-label="{{ L.acc }}"><button type="button" data-acc="sharps" aria-pressed="true" aria-label="{{ L.sharp }}" title="{{ L.sharp }}">♯</button><button type="button" data-acc="flats" aria-pressed="false" aria-label="{{ L.flat }}" title="{{ L.flat }}">♭</button></div></div>
+    <label class="gfield" style="min-width:160px"><span>{{ L.vol }}</span><input type="range" min="0.05" max="0.6" step="0.05" value="0.2" data-vol></label>
+  </div>
+  <div class="two-col" style="margin-top:28px">
+    <div>
+      <h2>{{ L.h_hz }}</h2>
+      <div class="controls" style="margin-top:12px"><label class="gfield"><span>{{ L.hz }}</span><input type="number" min="1" max="22000" step="any" value="440" inputmode="decimal" data-hz style="width:150px"></label></div>
+      <dl class="grid-readouts" style="margin-top:18px">
+        <div class="readout"><dt>{{ L.r_note }}</dt><dd><b data-hz-note>—</b><small data-hz-cents></small></dd></div>
+        <div class="readout"><dt>{{ L.midi }}</dt><dd><b data-hz-midi>—</b></dd></div>
+      </dl>
+      <p class="note" data-hz-exact style="margin-top:12px"></p>
+    </div>
+    <div>
+      <h2>{{ L.h_note }}</h2>
+      <div class="controls" style="margin-top:12px">
+        <label class="gfield"><span>{{ L.note }}</span><select data-n-name></select></label>
+        <label class="gfield"><span>{{ L.octave }}</span><select data-n-oct>{% for o in range(0, 9) %}<option value="{{ o }}"{% if o == 4 %} selected{% endif %}>{{ o }}</option>{% endfor %}</select></label>
+        <label class="gfield"><span>{{ L.midi }}</span><input type="number" min="12" max="119" step="1" value="69" inputmode="numeric" data-n-midi style="width:100px"></label>
+      </div>
+      <dl class="grid-readouts" style="margin-top:18px">
+        <div class="readout"><dt>{{ L.r_freq }}</dt><dd><b data-n-freq>—</b><small>Hz</small></dd></div>
+        <div class="readout"><dt>{{ L.r_wave }}</dt><dd><b data-n-wl>—</b><small data-n-wl-u>m</small></dd></div>
+      </dl>
+    </div>
+  </div>
+  <h2 style="margin-top:30px">{{ L.h_chart }}</h2>
+  <p class="note" style="margin-top:8px;max-width:72ch">{{ L.chart_note }}</p>
+  <div class="table-scroll" style="margin-top:12px"><table class="vtable nchart"><thead><tr><th>{{ L.th_note }}</th>{% for o in range(0, 9) %}<th scope="col">{{ o }}</th>{% endfor %}</tr></thead><tbody data-chart></tbody></table></div>
+</div>
