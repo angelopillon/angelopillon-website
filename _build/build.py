@@ -124,6 +124,9 @@ TOOL_LINKS = {
     "come-registrare-la-voce-a-casa": ["metronome", "meter"], "come-nasce-una-canzone-dalla-demo-al-master": ["metronome", "keybpm"],
     "come-mixare-la-batteria": ["tuning", "delay"], "mixare-chitarre-elettriche-distorte": ["delay", "notes"], "differenza-mix-mastering": ["meter", "ab"],
     "ua-volt-gen-2-volt-max": ["db"], "audient-horizon": ["db"],
+    "trucco-pultec-basse-frequenze": ["tone", "tuning"], "la-2a-vs-1176-voce": ["delay", "db"], "catena-vocale-ordine-plugin": ["delay", "notes"],
+    "mixare-cori-armonie-ad-lib": ["delay", "stereo"], "a-che-volume-mixare": ["db", "speakers"], "catena-mastering-ordine": ["meter", "ab"],
+    "musica-ai-streaming-tidal-youtube": ["royalties"], "acon-mix-mastering-suite-2": ["meter"], "migliori-plugin-mix-mastering-2026": ["ab"],
 }
 # Articles suggested under each tool, on top of the ones that already send readers to it (most relevant first)
 TOOL_GUIDES = {
