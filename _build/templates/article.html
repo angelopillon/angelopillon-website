@@ -8,7 +8,7 @@
     {% if translations|length > 1 %}<nav class="lang-seg lang-seg--small" aria-label="{{ tr_label }}"><span>{{ tr_label }}</span>{% for t in translations %}<a href="{{ t.href }}" hreflang="{{ t.code }}" lang="{{ t.code }}"{% if t.current %} aria-current="page"{% endif %}>{{ t.name }}</a>{% endfor %}</nav>{% endif %}
     <p class="t-lead dek">{{ a.dek }}</p>
     <div class="meta">
-      <span>{{ ui.by }} Angelo Pillon</span>
+      <span>{{ ui.by }} <a href="{{ ui.about_href }}" rel="author">Angelo Pillon</a></span>
       <time datetime="{{ a.date }}">{{ a.date_label }}</time>
       <span>{{ a.minutes }} {{ ui.min_read }}</span>
       {% if a.updated %}<span>{{ ui.updated }} <time datetime="{{ a.updated }}">{{ a.updated_label }}</time></span>{% endif %}
@@ -35,10 +35,18 @@
         <aside class="author-box" aria-label="{{ ui.about_author }}">
           <img src="/assets/img/angelo-240.jpg" alt="Angelo Pillon" width="88" height="88" loading="lazy">
           <div>
-            <b>Angelo Pillon</b>
+            <b><a href="{{ ui.about_href }}" rel="author">Angelo Pillon</a></b>
             <p>{{ ui.author_bio }}</p>
             <div class="btn-row"><a class="btn btn--small" href="{{ ui.contact_href }}">{{ ui.work_with }}</a><a class="btn btn--ghost btn--small" href="{{ ui.meter_href }}">{{ ui.try_meter }}</a></div>
             <p class="author-box__svc">{% for sv in ui.svc_links %}<a href="{{ sv.href }}">{{ sv.name }}</a>{% endfor %}</p>
+          </div>
+        </aside>
+        <aside class="pref-src" aria-label="{{ ui.pref_title }}">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8-4.3-4.1 5.9-.9z"/></svg>
+          <div>
+            <b>{{ ui.pref_title }}</b>
+            <p>{{ ui.pref_text }}</p>
+            <a class="btn btn--ghost btn--small" href="{{ ui.pref_url }}" rel="noopener" target="_blank">{{ ui.pref_btn }}</a>
           </div>
         </aside>
         {% if related %}<section class="related" aria-labelledby="h-rel">
