@@ -74,4 +74,6 @@ Jede Woche bekomme ich Premaster aller Art. Die meisten sind völlig in Ordnung.
 
 Für das komplette Vorgehen in deiner DAW folg dem [Tutorial zum Export der Spuren](/de/artikel/spuren-exportieren-fuer-mixing-und-mastering).
 
+Wie viel Platz vor dem Mastering wirklich nötig ist, steht mit Messwerten in [Headroom fürs Mastering](/de/artikel/headroom-fuers-mastering).
+
 <div class="callout"><p><strong>Premaster fertig?</strong> Mastering ab $60, Lieferung in 48 Stunden. Stimmt etwas mit der Datei nicht, sage ich es dir, bevor ich anfange.</p><a class="cta" href="/de/#contact">Projekt starten</a></div>

@@ -54,6 +54,8 @@ Double the sample rate and you double CPU load and disk space. A 24-bit stereo f
 
 <div class="callout">Not sure your sessions are set up right before sending them to mix? Ask me before you export. <a class="cta" href="/#contact">Get in touch</a></div>
 
+With the same buffer, latency is halved at 96 kHz: the numbers are in the [latency chart](/audio-interface-latency-buffer-size-chart).
+
 ## Frequently asked questions
 
 **Does 96 kHz sound better than 48 kHz?** In blind listening the difference on finished music is very small or absent. The advantage is inside some processing, not in playback.

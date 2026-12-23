@@ -54,4 +54,6 @@ Change one thing at a time and go back to the reference after each change, for a
 
 When you send a track for mixing or mastering, include one or two references and write what you like in each: "the kick in this one", "the vocal in that one". It is the most useful information you can give.
 
+If your mix comes out closed in the comparison, the most likely cause is in [why your mix sounds muddy](/why-does-my-mix-sound-muddy).
+
 <div class="callout"><p><strong>Have a specific reference in mind?</strong> Send it with your stems: the mix and master starts from there. From $125.</p><a class="cta" href="/#contact">Start a project</a></div>

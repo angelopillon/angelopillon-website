@@ -65,4 +65,6 @@ Nel frattempo, gli strumenti per misurare il tuo lavoro sono gratuiti: il [misur
 
 Se una parte del budget va nella stanza, qui trovi da dove partire: [trattamento acustico dell’home studio](/it/articoli/trattamento-acustico-home-studio).
 
+Per spendere bene conviene leggere anche [cuffie aperte o chiuse](/it/articoli/cuffie-aperte-o-chiuse-per-mixare), [dove mettere le casse](/it/articoli/posizionare-le-casse-monitor) e [quale abbonamento plugin conviene](/it/articoli/abbonamenti-plugin-confronto).
+
 <div class="callout"><p><strong>Investi nello studio dove conta, e lascia il master a chi lo fa ogni giorno.</strong> Mastering da $60, mix e master da $125.</p><a class="cta" href="/it/#contact">Inizia un progetto</a></div>

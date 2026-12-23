@@ -91,6 +91,8 @@ For rap, the full chain is in the article on [rap and trap vocals with Auto-Tune
 
 **Judging in solo and at different levels.** Every link has to be judged in the mix and level-matched against the bypass. Louder always sounds better.
 
+For the last link, space, there are settings by genre in [vocal reverb settings](/vocal-reverb-settings).
+
 ## Frequently asked questions
 
 **In what order do EQ and compressor go on vocals?** Subtractive EQ before the compressor, colour EQ after. That way the compressor does not react to useless frequencies and the boosts do not get squashed.

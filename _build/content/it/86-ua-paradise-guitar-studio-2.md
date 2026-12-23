@@ -81,6 +81,8 @@ Una nota da fonico: un simulatore non rovina un mix, lo rovina un suono scelto s
 
 <div class="callout">Hai registrato chitarre con un simulatore e vuoi un mix che le faccia suonare grandi senza coprire la voce? <a class="cta" href="/it/#contact">Scrivimi</a></div>
 
+Per entrare nel plugin con il segnale giusto, livello e impedenza compresi, c’è la guida per [registrare la chitarra senza ampli](/it/articoli/registrare-la-chitarra-elettrica-senza-ampli).
+
 ## Domande frequenti
 
 **Serve una scheda Apollo o un UAD-2?** No. Paradise Guitar Studio 2 è un plugin nativo e funziona su Mac e PC con qualsiasi interfaccia.

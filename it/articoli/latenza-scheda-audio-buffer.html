@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="it" data-ads="1" data-ga="G-P6VWVPE565" data-sw="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Latenza scheda audio: tabella buffer in ms e come ridurla</title>
+<meta name="description" content="Quanti millisecondi vale un buffer da 64, 128 o 512 campioni? La tabella a 44,1, 48 e 96 kHz, quanta latenza si sente cantando o suonando e come ridurla.">
+<link rel="canonical" href="https://angelopillon.com/it/articoli/latenza-scheda-audio-buffer">
+<link rel="alternate" hreflang="it" href="https://angelopillon.com/it/articoli/latenza-scheda-audio-buffer">
+<link rel="alternate" hreflang="en" href="https://angelopillon.com/audio-interface-latency-buffer-size-chart">
+<link rel="alternate" hreflang="de" href="https://angelopillon.com/de/artikel/audio-interface-latenz-puffergroesse">
+<link rel="alternate" hreflang="x-default" href="https://angelopillon.com/audio-interface-latency-buffer-size-chart">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Angelo Pillon">
+<meta property="og:locale" content="it_IT">
+<meta property="og:title" content="Latenza della scheda audio: tabella dei buffer, quanti ms si sentono e come ridurla">
+<meta property="og:description" content="Quanti millisecondi vale un buffer da 64, 128 o 512 campioni? La tabella a 44,1, 48 e 96 kHz, quanta latenza si sente cantando o suonando e come ridurla.">
+<meta property="og:url" content="https://angelopillon.com/it/articoli/latenza-scheda-audio-buffer">
+<meta property="og:image" content="https://angelopillon.com/assets/og/it-latenza-scheda-audio-buffer.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Latenza della scheda audio: tabella dei buffer, quanti ms si sentono e come ridurla">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://angelopillon.com/assets/og/it-latenza-scheda-audio-buffer.png">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="google-site-verification" content="wnxrK4aFqeS4J8hFOd8uIUWCX_LBy9Z-C9fXz6y48zY">
+<meta name="theme-color" content="#000000">
+<meta name="color-scheme" content="dark">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="Angelo Pillon, articoli in italiano" href="/it/feed.xml">
+<link rel="preload" href="/assets/fonts/mona-sans-vf.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/site.css?v=202612231102">
+<meta name="google-adsense-account" content="ca-pub-1931563231268808">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1931563231268808" crossorigin="anonymous"></script>
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Latenza della scheda audio: tabella dei buffer, quanti ms si sentono e come ridurla","description":"Quanti millisecondi vale un buffer da 64, 128 o 512 campioni? La tabella a 44,1, 48 e 96 kHz, quanta latenza si sente cantando o suonando e come ridurla.","inLanguage":"it","datePublished":"2026-12-23","dateModified":"2026-12-23","author":{"@type":"Person","@id":"https://angelopillon.com/#angelo","name":"Angelo Pillon","givenName":"Angelo","familyName":"Pillon","jobTitle":"Sound engineer, mix and mastering engineer","url":"https://angelopillon.com/","sameAs":["https://www.fiverr.com/angelopillon","https://pro.fiverr.com/freelancers/angelopillon","https://soundbetter.com/profiles/618271-angelo-pillon","https://www.instagram.com/angelopillon.studio/"],"image":"https://angelopillon.com/assets/img/angelo-240.jpg","knowsAbout":["Audio mixing","Audio mastering","Stem mastering","Analog mastering","Loudness (LUFS)","Apple Digital Masters"],"alumniOf":{"@type":"CollegeOrUniversity","name":"Conservatorio di Musica Benedetto Marcello di Venezia","url":"https://www.conservatoriovenezia.net","sameAs":"https://en.wikipedia.org/wiki/Conservatorio_di_Musica_Benedetto_Marcello_di_Venezia"},"hasCredential":{"@type":"EducationalOccupationalCredential","name":"Apple Digital Masters","credentialCategory":"certification","recognizedBy":{"@type":"Organization","name":"Apple"}},"hasOccupation":[{"@type":"Occupation","name":"Sound engineer"},{"@type":"Occupation","name":"Mixing engineer"},{"@type":"Occupation","name":"Mastering engineer"}],"workLocation":[{"@type":"Place","name":"Milano","address":{"@type":"PostalAddress","addressLocality":"Milano","addressCountry":"IT"}},{"@type":"Place","name":"Friuli","address":{"@type":"PostalAddress","addressRegion":"Friuli-Venezia Giulia","addressCountry":"IT"}}],"knowsLanguage":["it","en","de","es"],"address":{"@type":"PostalAddress","addressLocality":"Milano","addressCountry":"IT"}},"publisher":{"@type":"Person","@id":"https://angelopillon.com/#angelo","name":"Angelo Pillon","givenName":"Angelo","familyName":"Pillon","jobTitle":"Sound engineer, mix and mastering engineer","url":"https://angelopillon.com/","sameAs":["https://www.fiverr.com/angelopillon","https://pro.fiverr.com/freelancers/angelopillon","https://soundbetter.com/profiles/618271-angelo-pillon","https://www.instagram.com/angelopillon.studio/"],"image":"https://angelopillon.com/assets/img/angelo-240.jpg","knowsAbout":["Audio mixing","Audio mastering","Stem mastering","Analog mastering","Loudness (LUFS)","Apple Digital Masters"],"alumniOf":{"@type":"CollegeOrUniversity","name":"Conservatorio di Musica Benedetto Marcello di Venezia","url":"https://www.conservatoriovenezia.net","sameAs":"https://en.wikipedia.org/wiki/Conservatorio_di_Musica_Benedetto_Marcello_di_Venezia"},"hasCredential":{"@type":"EducationalOccupationalCredential","name":"Apple Digital Masters","credentialCategory":"certification","recognizedBy":{"@type":"Organization","name":"Apple"}},"hasOccupation":[{"@type":"Occupation","name":"Sound engineer"},{"@type":"Occupation","name":"Mixing engineer"},{"@type":"Occupation","name":"Mastering engineer"}],"workLocation":[{"@type":"Place","name":"Milano","address":{"@type":"PostalAddress","addressLocality":"Milano","addressCountry":"IT"}},{"@type":"Place","name":"Friuli","address":{"@type":"PostalAddress","addressRegion":"Friuli-Venezia Giulia","addressCountry":"IT"}}],"knowsLanguage":["it","en","de","es"],"address":{"@type":"PostalAddress","addressLocality":"Milano","addressCountry":"IT"}},"mainEntityOfPage":"https://angelopillon.com/it/articoli/latenza-scheda-audio-buffer","image":"https://angelopillon.com/assets/og/it-latenza-scheda-audio-buffer.png","articleSection":"Tutorial","wordCount":1049}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://angelopillon.com/it/"},{"@type":"ListItem","position":2,"name":"Articoli","item":"https://angelopillon.com/it/articoli/"},{"@type":"ListItem","position":3,"name":"Latenza della scheda audio: tabella dei buffer, quanti ms si sentono e come ridurla","item":"https://angelopillon.com/it/articoli/latenza-scheda-audio-buffer"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"HowTo","name":"Latenza della scheda audio: tabella dei buffer, quanti ms si sentono e come ridurla","description":"Quanti millisecondi vale un buffer da 64, 128 o 512 campioni? La tabella a 44,1, 48 e 96 kHz, quanta latenza si sente cantando o suonando e come ridurla.","inLanguage":"it","step":[{"@type":"HowToStep","name":"Usa il driver giusto","text":"Usa il driver giusto Su Windows scegli il driver ASIO del produttore, non quello generico. Su Mac ci pensa Core Audio. È il passaggio che fa più differenza, più della porta USB o Thunderbolt."},{"@type":"HowToStep","name":"Abbassa il buffer solo mentre registri","text":"Abbassa il buffer solo mentre registri Parti da 128 campioni. Se il computer regge, scendi a 64. Se senti clic, risali. Finita la ripresa, torna a 512 o 1024."},{"@type":"HowToStep","name":"Attiva la modalità a bassa latenza","text":"Attiva la modalità a bassa latenza Limiter con look-ahead, EQ a fase lineare, de-noiser e riverberi a convoluzione aggiungono ritardo che il buffer non mostra. Quasi ogni DAW ha una modalità che li sospende mentre registri: usala, oppure disattivali a mano."},{"@type":"HowToStep","name":"Passa al monitoraggio diretto","text":"Passa al monitoraggio diretto Molte schede mandano il microfono in cuffia senza passare dal computer: latenza quasi zero. Le interfacce con DSP fanno lo stesso con compressore e riverbero inseriti. Io lavoro con una UA Apollo, che fa esattamente questo: chi canta si sente con un suono già bello e senza ritardo."},{"@type":"HowToStep","name":"Congela le tracce pesanti","text":"Congela le tracce pesanti Synth e catene di plugin complesse occupano la CPU. Congelale o esportale in audio prima di abbassare il buffer."},{"@type":"HowToStep","name":"Misura la latenza vera","text":"Misura la latenza vera Collega un’uscita a un ingresso con un cavo, manda un clic e registralo su un’altra traccia. La distanza tra i due è il ritardo che la DAW non sta compensando. Se è più di qualche campione, correggilo nelle impostazioni audio."}],"totalTime":"PT15M","tool":[{"@type":"HowToTool","name":"Scheda audio con il suo driver"},{"@type":"HowToTool","name":"DAW"},{"@type":"HowToTool","name":"Cavo per il test di loopback"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"it","mainEntity":[{"@type":"Question","name":"Che buffer devo usare per registrare la voce?","acceptedAnswer":{"@type":"Answer","text":"64 o 128 campioni a 48 kHz, oppure monitoraggio diretto della scheda con un buffer qualsiasi. La seconda strada è quella più comoda per chi canta."}},{"@type":"Question","name":"Che buffer per mixare?","acceptedAnswer":{"@type":"Answer","text":"512 o 1024 campioni. La CPU respira e puoi usare più plugin. L’audio esportato è identico, qualunque sia il buffer."}},{"@type":"Question","name":"Perché sento clic e scrocchi?","acceptedAnswer":{"@type":"Answer","text":"Il computer non fa in tempo a riempire il buffer. Alzalo, congela le tracce pesanti, chiudi gli altri programmi e collega la scheda direttamente al computer, senza hub."}},{"@type":"Question","name":"Thunderbolt ha meno latenza di USB?","acceptedAnswer":{"@type":"Answer","text":"Può averne meno, ma conta soprattutto la qualità del driver. Una buona scheda USB batte una scheda Thunderbolt con un driver mediocre."}}]}</script>
+</head>
+<body class="">
+<a class="skip" href="#main">Vai al contenuto</a>
+<div class="progress" aria-hidden="true"></div>
+<header class="site-header">
+  <div class="wrap hdr">
+    <a class="brand" href="/it/"><svg class="brand__mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 43 56" aria-hidden="true" focusable="false"><g fill="currentColor"><rect x="0" y="0" width="7" height="56" rx="3.5"/><rect x="12" y="9" width="7" height="38" rx="3.5"/><rect x="24" y="15.5" width="7" height="25" rx="3.5"/><rect x="36" y="20.5" width="7" height="15" rx="3.5"/></g></svg><span>Angelo Pillon</span></a>
+    <nav class="nav" aria-label="Principale">
+      <a href="/it/#services">Servizi</a>
+      <a href="/it/produzione-musicale">Produzione</a>
+      <a href="/it/chi-sono">Chi sono</a>
+      <a href="/it/strumenti/">Strumenti</a>
+      <a href="/it/articoli/" aria-current="page">Articoli</a>
+      <a href="/it/#contact">Contatti</a>
+      
+    </nav>
+    <div class="hdr-actions">
+      <details class="lang">
+        <summary><span class="sr-only">Lingua: </span>IT <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></summary>
+        <ul>
+          <li><a href="/audio-interface-latency-buffer-size-chart" hreflang="en" lang="en">English <span>EN</span></a></li>
+          <li><a href="/it/articoli/latenza-scheda-audio-buffer" hreflang="it" lang="it" aria-current="true">Italiano <span>IT</span></a></li>
+          <li><a href="/de/artikel/audio-interface-latenz-puffergroesse" hreflang="de" lang="de">Deutsch <span>DE</span></a></li>
+          <li><a href="/es/" hreflang="es" lang="es">Español <span>ES</span></a></li>
+          
+        </ul>
+      </details>
+      <a class="btn btn--small" href="/it/#contact">Inizia un progetto</a>
+    </div>
+    <button class="menu-btn" type="button" aria-label="Menu" aria-expanded="false"><span></span><span></span></button>
+  </div>
+</header>
+<main id="main">
+<article>
+  <header class="article-head wrap">
+    <ol class="crumbs" aria-label="Percorso">
+      <li><a href="/it/">Home</a></li><li><a href="/it/articoli/">Articoli</a></li><li><span aria-current="page">Tutorial</span></li>
+    </ol>
+    <span class="cap" data-cat="tutorial">Tutorial</span>
+    <h1 class="t-h1">Latenza della scheda audio: tabella dei buffer, quanti ms si sentono e come ridurla</h1>
+    <nav class="lang-seg lang-seg--small" aria-label="Leggi in"><span>Leggi in</span><a href="/it/articoli/latenza-scheda-audio-buffer" hreflang="it" lang="it" aria-current="page">Italiano</a><a href="/audio-interface-latency-buffer-size-chart" hreflang="en" lang="en">English</a><a href="/de/artikel/audio-interface-latenz-puffergroesse" hreflang="de" lang="de">Deutsch</a></nav>
+    <p class="t-lead dek">Canti e ti senti in ritardo, oppure la DAW gracchia. È lo stesso cursore, spostato dalla parte sbagliata. Ecco i numeri e cosa impostare quando registri e quando mixi.</p>
+    <div class="meta">
+      <span>Di Angelo Pillon</span>
+      <time datetime="2026-12-23">23 dicembre 2026</time>
+      <span>5 min di lettura</span>
+      
+      <span class="share">
+        <button type="button" data-share="copy" data-done="Link copiato" aria-label="Copia link" title="Copia link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M10 14a5 5 0 0 0 7.07 0l3-3a5 5 0 0 0-7.07-7.07l-1 1"/><path d="M14 10a5 5 0 0 0-7.07 0l-3 3a5 5 0 0 0 7.07 7.07l1-1"/></svg></button>
+        <a href="https://wa.me/?text=Latenza%20della%20scheda%20audio%3A%20tabella%20dei%20buffer%2C%20quanti%20ms%20si%20sentono%20e%20come%20ridurla%20https%3A%2F%2Fangelopillon.com%2Fit%2Farticoli%2Flatenza-scheda-audio-buffer" rel="noopener" target="_blank" aria-label="Condividi su WhatsApp" title="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.6.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.8-1.4a.5.5 0 0 0 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.7-1.2 2.2 2.2 0 0 0 .2-1.2c-.1-.1-.3-.2-.5-.3z"/></svg></a>
+        <a href="https://t.me/share/url?url=https%3A%2F%2Fangelopillon.com%2Fit%2Farticoli%2Flatenza-scheda-audio-buffer&amp;text=Latenza%20della%20scheda%20audio%3A%20tabella%20dei%20buffer%2C%20quanti%20ms%20si%20sentono%20e%20come%20ridurla" rel="noopener" target="_blank" aria-label="Condividi su Telegram" title="Telegram"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.9 4.3 18.7 19.4c-.2 1-.9 1.3-1.7.8l-4.8-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.9 9-8.1c.4-.3-.1-.5-.6-.2L6.4 13.2l-4.7-1.5c-1-.3-1-1 .2-1.5l18.4-7.1c.9-.3 1.6.2 1.6 1.2z"/></svg></a>
+        <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fangelopillon.com%2Fit%2Farticoli%2Flatenza-scheda-audio-buffer" rel="noopener" target="_blank" aria-label="Condividi su LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.3c0-1.3 0-2.9-1.8-2.9s-2 1.4-2 2.8V21h-4z"/></svg></a>
+        <button type="button" data-share="native" aria-label="Condividi" title="Condividi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3v13M7 8l5-5 5 5"/><path d="M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/></svg></button>
+      </span>
+    </div>
+  </header>
+  <div class="wrap">
+    <div class="article-grid">
+      <nav class="toc" aria-label="In questa pagina">
+        <details open><summary>In questa pagina</summary>
+        <h2 aria-hidden="true">In questa pagina</h2>
+        <ol><li><a href="#la-tabella-quanti-millisecondi-vale-il-tuo-buffer">La tabella: quanti millisecondi vale il tuo buffer</a></li><li><a href="#quanta-latenza-e-troppa">Quanta latenza è troppa?</a></li><li><a href="#come-ridurla-passo-per-passo">Come ridurla, passo per passo</a></li><li><a href="#la-latenza-rovina-la-registrazione">La latenza rovina la registrazione?</a></li><li><a href="#conviene-lavorare-a-96-khz-per-avere-meno-latenza">Conviene lavorare a 96 kHz per avere meno latenza?</a></li><li><a href="#domande-frequenti">Domande frequenti</a></li><li><a href="#fonti">Fonti</a></li></ol>
+        </details>
+      </nav>
+      <div class="prose">
+        <div class="howto-meta"><span><b>Tempo</b>15 minuti</span><span><b>Livello</b>Base</span><span><b>Serve</b>La tua scheda audio, la DAW, il driver aggiornato</span></div>
+<div class="tldr"><span class="box__title">In breve</span>
+<ul>
+<li>Latenza di un buffer = campioni ÷ frequenza. 128 campioni a 48 kHz sono 2,7 ms, che diventano almeno 5,3 tra andata e ritorno.</li>
+<li>Per registrare usa 64 o 128 campioni. Per mixare 512 o 1024: la latenza lì non ti serve bassa.</li>
+<li>Chi canta in cuffia è il più sensibile. Se senti il ritardo, attiva il monitoraggio diretto della scheda.</li>
+<li>Clic e interruzioni vogliono dire buffer troppo basso per il lavoro che la CPU sta facendo.</li>
+</ul></div>
+<figure class="fig-web"><img alt="Interfaccia audio USB Focusrite Forte accanto a una tastiera" decoding="async" height="933" loading="lazy" sizes="(max-width: 760px) 100vw, 760px" src="/.netlify/images?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F5%2F58%2FFocusrite_Forte_2x4_USB_audio_interface_-_2014_NAMM_Show_%2528by_Matt_Vanacoro%2529.jpg%2F1920px-Focusrite_Forte_2x4_USB_audio_interface_-_2014_NAMM_Show_%2528by_Matt_Vanacoro%2529.jpg&amp;w=1400&amp;q=80" srcset="/.netlify/images?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F5%2F58%2FFocusrite_Forte_2x4_USB_audio_interface_-_2014_NAMM_Show_%2528by_Matt_Vanacoro%2529.jpg%2F1920px-Focusrite_Forte_2x4_USB_audio_interface_-_2014_NAMM_Show_%2528by_Matt_Vanacoro%2529.jpg&amp;w=800&amp;q=80 800w, /.netlify/images?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F5%2F58%2FFocusrite_Forte_2x4_USB_audio_interface_-_2014_NAMM_Show_%2528by_Matt_Vanacoro%2529.jpg%2F1920px-Focusrite_Forte_2x4_USB_audio_interface_-_2014_NAMM_Show_%2528by_Matt_Vanacoro%2529.jpg&amp;w=1400&amp;q=80 1400w" width="1400"/><figcaption>Tutto quello che senti in cuffia mentre registri passa due volte da qui: in entrata e in uscita. <span class="credit">Foto: <a href="https://commons.wikimedia.org/wiki/File:Focusrite_Forte_2x4_USB_audio_interface_-_2014_NAMM_Show_(by_Matt_Vanacoro).jpg" rel="noopener" target="_blank">Matt Vanacoro</a>, <a href="https://creativecommons.org/licenses/by/2.0/" rel="noopener" target="_blank">CC BY 2.0</a>, via Wikimedia Commons</span></figcaption></figure>
+<p>La latenza è il tempo che passa tra quando canti o suoni e quando ti senti in cuffia. Il computer non lavora campione per campione: li raccoglie a gruppi, il buffer, li elabora e li rimanda fuori. Più il gruppo è grande, più il computer lavora tranquillo e più aspetti.</p>
+<h2 id="la-tabella-quanti-millisecondi-vale-il-tuo-buffer">La tabella: quanti millisecondi vale il tuo buffer</h2>
+
+<table class="t-grid" tabindex="0">
+<thead>
+<tr>
+<th>Buffer</th>
+<th>44,1 kHz</th>
+<th>48 kHz</th>
+<th>96 kHz</th>
+<th>Andata e ritorno a 48 kHz</th>
+<th>Come stare a</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>32</strong></td>
+<td>0,7 ms</td>
+<td>0,7 ms</td>
+<td>0,3 ms</td>
+<td>1,3 ms</td>
+<td>0,5 m</td>
+</tr>
+<tr>
+<td><strong>64</strong></td>
+<td>1,5 ms</td>
+<td>1,3 ms</td>
+<td>0,7 ms</td>
+<td>2,7 ms</td>
+<td>0,9 m</td>
+</tr>
+<tr>
+<td><strong>128</strong></td>
+<td>2,9 ms</td>
+<td>2,7 ms</td>
+<td>1,3 ms</td>
+<td>5,3 ms</td>
+<td>1,8 m</td>
+</tr>
+<tr>
+<td><strong>256</strong></td>
+<td>5,8 ms</td>
+<td>5,3 ms</td>
+<td>2,7 ms</td>
+<td>10,7 ms</td>
+<td>3,7 m</td>
+</tr>
+<tr>
+<td><strong>512</strong></td>
+<td>11,6 ms</td>
+<td>10,7 ms</td>
+<td>5,3 ms</td>
+<td>21,3 ms</td>
+<td>7,3 m</td>
+</tr>
+<tr>
+<td><strong>1024</strong></td>
+<td>23,2 ms</td>
+<td>21,3 ms</td>
+<td>10,7 ms</td>
+<td>42,7 ms</td>
+<td>14,6 m</td>
+</tr>
+<tr>
+<td><strong>2048</strong></td>
+<td>46,4 ms</td>
+<td>42,7 ms</td>
+<td>21,3 ms</td>
+<td>85,3 ms</td>
+<td>29,3 m</td>
+</tr>
+</tbody>
+</table>
+<p>Le prime tre colonne sono il ritardo di un solo buffer. Nella realtà ne attraversi almeno due, uno in ingresso e uno in uscita: è la colonna «andata e ritorno». A questo si aggiungono i convertitori e un margine di sicurezza del driver, di solito tra 1 e 3 ms.</p>
+<p>L’ultima colonna traduce il numero in qualcosa che conosci: il suono in aria percorre circa 34 centimetri per millisecondo. Suonare la chitarra con 10,7 ms di latenza è come stare a meno di quattro metri dall’amplificatore. Nessuno, su un palco, lo chiama ritardo.</p>
+<aside class="art-tool" aria-label="Strumento gratuito"><span class="art-tool__kicker">Strumento gratuito</span><a class="art-tool__card" href="/it/strumenti/metronomo-online"><span class="art-tool__face" aria-hidden="true"><svg class="tface" viewBox="0 0 360 200" role="img" aria-label="Metronome" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', sans-serif"><path d="M74 26 L118 26 L146 172 L46 172 Z" fill="#0E0E10" stroke="rgba(255,255,255,.16)" stroke-linejoin="round"/><line x1="52" y1="150" x2="140" y2="150" stroke="rgba(255,255,255,.08)"/><line x1="91" y1="42" x2="101" y2="42" stroke="rgba(255,255,255,.16)"/><line x1="93" y1="54" x2="99" y2="54" stroke="rgba(255,255,255,.16)"/><line x1="91" y1="66" x2="101" y2="66" stroke="rgba(255,255,255,.16)"/><line x1="93" y1="78" x2="99" y2="78" stroke="rgba(255,255,255,.16)"/><line x1="91" y1="90" x2="101" y2="90" stroke="rgba(255,255,255,.16)"/><line x1="93" y1="102" x2="99" y2="102" stroke="rgba(255,255,255,.16)"/><line x1="91" y1="114" x2="101" y2="114" stroke="rgba(255,255,255,.16)"/><line x1="93" y1="126" x2="99" y2="126" stroke="rgba(255,255,255,.16)"/><line x1="91" y1="138" x2="101" y2="138" stroke="rgba(255,255,255,.16)"/><g class="tf-pend" style="transform-origin:96px 150px"><line x1="96" y1="150" x2="96" y2="30" stroke="#F5F5F7" stroke-width="1.8" stroke-linecap="round"/><rect x="88" y="60" width="16" height="13" rx="3" fill="#D4B26A"/></g><circle cx="96" cy="150" r="3" fill="#F5F5F7"/><text x="196" y="88" font-size="46" font-weight="300" letter-spacing="-1" fill="#F5F5F7">120</text><text x="198" y="108" font-size="9.5" letter-spacing="1.6" fill="#A1A1A6">BPM · 4/4</text><rect class="" x="198" y="130" width="8" height="30" rx="4" fill="#D4B26A" fill-opacity="1"/><rect class="tf-glow" x="228" y="142" width="8" height="18" rx="4" fill="#F5F5F7" fill-opacity="0.5"/><rect class="tf-glow" x="258" y="142" width="8" height="18" rx="4" fill="#F5F5F7" fill-opacity="0.5"/><rect class="tf-glow" x="288" y="142" width="8" height="18" rx="4" fill="#F5F5F7" fill-opacity="0.5"/><line x1="196" y1="166" x2="300" y2="166" stroke="rgba(255,255,255,.16)"/></svg></span><span class="art-tool__body"><span class="art-tool__name">Metronomo</span><span class="art-tool__text">Un click stabile da 30 a 300 BPM, con tap tempo, accenti e suddivisioni.</span><span class="art-tool__go">Apri lo strumento<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span></a></aside><h2 id="quanta-latenza-e-troppa">Quanta latenza è troppa?</h2>
+<p>Dipende da cosa fai e da come ti ascolti. Uno studio presentato alla Audio Engineering Society da Lester e Boley ha trovato che la latenza accettabile va da 42 ms a meno di 1,4 ms, secondo lo strumento e il monitoraggio, e che con le casse si tollera più ritardo che con gli auricolari. Questi sono i valori pratici che consiglio:</p>
+<table tabindex="0">
+<thead>
+<tr>
+<th>Cosa fai</th>
+<th>Resta sotto</th>
+<th>Perché</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Cantare in cuffia</td>
+<td>5 ms, o monitoraggio diretto</td>
+<td>la voce ti arriva subito dalle ossa della testa e si somma a quella in ritardo</td>
+</tr>
+<tr>
+<td>Batteria, percussioni, finger drumming</td>
+<td>6-8 ms</td>
+<td>l’attacco è tutto</td>
+</tr>
+<tr>
+<td>Chitarra o basso con amp sim</td>
+<td>10 ms</td>
+<td>come stare a tre metri dall’ampli</td>
+</tr>
+<tr>
+<td>Tastiere e synth MIDI</td>
+<td>10-12 ms</td>
+<td>gli attacchi morbidi perdonano</td>
+</tr>
+<tr>
+<td>Mixare e fare editing</td>
+<td>non importa</td>
+<td>stai ascoltando, non suonando</td>
+</tr>
+</tbody>
+</table>
+<aside class="adbox" aria-label="Pubblicità"><span class="adbox__label">Pubblicità</span><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-1931563231268808" data-ad-slot="8662380533" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({});</script></aside><h2 id="come-ridurla-passo-per-passo">Come ridurla, passo per passo</h2>
+<ol class="steps-list">
+<li><div><h3 id="usa-il-driver-giusto">Usa il driver giusto</h3><p>Su Windows scegli il driver ASIO del produttore, non quello generico. Su Mac ci pensa Core Audio. È il passaggio che fa più differenza, più della porta USB o Thunderbolt.</p></div></li>
+<li><div><h3 id="abbassa-il-buffer-solo-mentre-registri">Abbassa il buffer solo mentre registri</h3><p>Parti da 128 campioni. Se il computer regge, scendi a 64. Se senti clic, risali. Finita la ripresa, torna a 512 o 1024.</p></div></li>
+<li><div><h3 id="attiva-la-modalita-a-bassa-latenza">Attiva la modalità a bassa latenza</h3><p>Limiter con look-ahead, EQ a fase lineare, de-noiser e riverberi a convoluzione aggiungono ritardo che il buffer non mostra. Quasi ogni DAW ha una modalità che li sospende mentre registri: usala, oppure disattivali a mano.</p></div></li>
+<li><div><h3 id="passa-al-monitoraggio-diretto">Passa al monitoraggio diretto</h3><p>Molte schede mandano il microfono in cuffia senza passare dal computer: latenza quasi zero. Le interfacce con DSP fanno lo stesso con compressore e riverbero inseriti. Io lavoro con una UA Apollo, che fa esattamente questo: chi canta si sente con un suono già bello e senza ritardo.</p></div></li>
+<li><div><h3 id="congela-le-tracce-pesanti">Congela le tracce pesanti</h3><p>Synth e catene di plugin complesse occupano la CPU. Congelale o esportale in audio prima di abbassare il buffer.</p></div></li>
+<li><div><h3 id="misura-la-latenza-vera">Misura la latenza vera</h3><p>Collega un’uscita a un ingresso con un cavo, manda un clic e registralo su un’altra traccia. La distanza tra i due è il ritardo che la DAW non sta compensando. Se è più di qualche campione, correggilo nelle impostazioni audio.</p></div></li>
+</ol>
+<blockquote class="pull">Buffer basso quando suoni, buffer alto quando mixi. È l’unica regola da ricordare.</blockquote>
+<h2 id="la-latenza-rovina-la-registrazione">La latenza rovina la registrazione?</h2>
+<p>No, di norma. La DAW sa quanto ritardo introduce la scheda e sposta indietro la traccia registrata, così resta a tempo. Il problema è solo quello che senti mentre suoni, che però cambia come suoni: chi si ascolta in ritardo tende a rallentare.</p>
+<p>Se le tracce risultano sempre in ritardo rispetto al clic, il driver sta comunicando un valore sbagliato. Il test con il cavo te lo dice in un minuto.</p>
+<h2 id="conviene-lavorare-a-96-khz-per-avere-meno-latenza">Conviene lavorare a 96 kHz per avere meno latenza?</h2>
+<p>A parità di buffer il ritardo si dimezza, ma il computer deve elaborare il doppio dei campioni, quindi spesso ti costringe a un buffer più grande. Il guadagno è piccolo e i file raddoppiano. Scegli la frequenza per altri motivi: li trovi in <a href="/it/articoli/frequenza-di-campionamento-44-48-96-khz">44,1, 48 o 96 kHz</a>.</p>
+<h2 id="domande-frequenti">Domande frequenti</h2>
+<p><strong>Che buffer devo usare per registrare la voce?</strong> 64 o 128 campioni a 48 kHz, oppure monitoraggio diretto della scheda con un buffer qualsiasi. La seconda strada è quella più comoda per chi canta.</p>
+<p><strong>Che buffer per mixare?</strong> 512 o 1024 campioni. La CPU respira e puoi usare più plugin. L’audio esportato è identico, qualunque sia il buffer.</p>
+<p><strong>Perché sento clic e scrocchi?</strong> Il computer non fa in tempo a riempire il buffer. Alzalo, congela le tracce pesanti, chiudi gli altri programmi e collega la scheda direttamente al computer, senza hub.</p>
+<p><strong>Thunderbolt ha meno latenza di USB?</strong> Può averne meno, ma conta soprattutto la qualità del driver. Una buona scheda USB batte una scheda Thunderbolt con un driver mediocre.</p>
+<div class="callout"><p><strong>Hai registrato in casa e vuoi che suoni come un disco?</strong> Mandami le tracce: le pulisco, le allineo e le porto a mix e master.</p><a class="cta" href="/it/mix-e-mastering-online">Mix e mastering online</a></div>
+<h2 id="fonti">Fonti</h2>
+<ul>
+<li><a href="https://aes2.org/publications/elibrary-page/?id=14256">Lester e Boley, The Effects of Latency on Live Sound Monitoring, AES 123</a></li>
+<li><a href="https://www.prosoundweb.com/a-matter-of-timing-clarifying-latency-and-putting-it-into-context/">ProSoundWeb, la latenza messa in contesto</a></li>
+</ul>
+        <aside class="adbox" aria-label="Pubblicità"><span class="adbox__label">Pubblicità</span><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-1931563231268808" data-ad-slot="5167269919" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({});</script></aside>
+        <aside class="author-box" aria-label="L’autore">
+          <img src="/assets/img/angelo-240.jpg" alt="Angelo Pillon" width="88" height="88" loading="lazy">
+          <div>
+            <b>Angelo Pillon</b>
+            <p>Fonico di mix e mastering a Milano. Oltre 15 anni in studio, una catena ibrida analogica e digitale, certificazione Apple Digital Masters e una media di 4,9/5 su più di 700 recensioni.</p>
+            <div class="btn-row"><a class="btn btn--small" href="/it/#contact">Lavora con Angelo</a><a class="btn btn--ghost btn--small" href="/it/strumenti/misuratore-lufs">Prova il misuratore LUFS gratuito</a></div>
+            <p class="author-box__svc"><a href="/it/mix-e-mastering-online">Mix e master</a><a href="/it/mastering-online">Mastering</a><a href="/it/stem-mastering">Stem mastering</a><a href="/it/feedback-mix">Feedback sul mix</a></p>
+          </div>
+        </aside>
+        <section class="related" aria-labelledby="h-rel">
+          <h2 id="h-rel">Continua a leggere</h2>
+          <div class="rule-list">
+            <a class="post-row" href="/it/articoli/come-registrare-la-voce-a-casa"><span class="cap" data-cat="tutorial">Tutorial</span><h3>Come registrare la voce a casa, passo per passo</h3><span class="post-row__meta">5 min</span></a>
+            <a class="post-row" href="/it/articoli/ua-volt-gen-2-volt-max"><span class="cap" data-cat="news">News</span><h3>UA Volt Gen 2 e Volt Max: le nuove interfacce USB con compressori a bordo</h3><span class="post-row__meta">4 min</span></a>
+            <a class="post-row" href="/it/articoli/frequenza-di-campionamento-44-48-96-khz"><span class="cap" data-cat="mixing">Mix</span><h3>44,1, 48 o 96 kHz: a che frequenza di campionamento registrare e mixare?</h3><span class="post-row__meta">3 min</span></a>
+            
+          </div>
+        </section>
+        <nav class="prevnext" aria-label="Altri articoli">
+          <a href="/it/articoli/registrare-la-chitarra-elettrica-senza-ampli"><span>Più recente</span><b>Registrare la chitarra elettrica senza ampli: DI, amp sim e IR, passo per passo</b></a>
+          <a href="/it/articoli/tabella-bpm-millisecondi-delay"><span>Precedente</span><b>BPM in millisecondi: la tabella dei tempi di delay, da 60 a 180 BPM</b></a>
+        </nav>
+        
+      </div>
+    </div>
+  </div>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="ft-cols">
+      <div class="ft-brand">
+        <b><svg class="brand__mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 43 56" aria-hidden="true" focusable="false"><g fill="currentColor"><rect x="0" y="0" width="7" height="56" rx="3.5"/><rect x="12" y="9" width="7" height="38" rx="3.5"/><rect x="24" y="15.5" width="7" height="25" rx="3.5"/><rect x="36" y="20.5" width="7" height="15" rx="3.5"/></g></svg>Angelo Pillon</b>
+        <p>Ingegnere del suono e fonico di mix e mastering. Studio ibrido analogico e digitale a Milano, certificato Apple Digital Masters.</p>
+      </div>
+      <div class="ft-col">
+        <h2>Servizi</h2>
+        <ul><li><a href="/it/mastering-online">Mastering</a></li><li><a href="/it/mix-e-mastering-online">Mix e master</a></li><li><a href="/it/stem-mastering">Stem mastering</a></li><li><a href="/it/feedback-mix">Feedback sul mix</a></li><li><a href="/it/produzione-musicale">Produzione e arrangiamento</a></li></ul>
+      </div>
+      <div class="ft-col">
+        <h2>Sito</h2>
+        <ul><li><a href="/it/chi-sono">Chi sono</a></li><li><a href="/it/strumenti/">Strumenti gratuiti</a></li><li><a href="/it/articoli/">Articoli</a></li><li><a href="/articles">Articles in English</a></li><li><a href="/de/artikel/">Artikel auf Deutsch</a></li><li><a href="/it/feed.xml">Feed RSS</a></li></ul>
+      </div>
+      <div class="ft-col">
+        <h2>Altrove</h2>
+        <ul><li><a href="https://www.instagram.com/angelopillon.studio/" rel="noopener" target="_blank">Instagram</a></li><li><a href="https://www.fiverr.com/angelopillon" rel="noopener" target="_blank">Fiverr</a></li><li><a href="https://soundbetter.com/profiles/618271-angelo-pillon" rel="noopener" target="_blank">SoundBetter</a></li></ul>
+      </div>
+      
+    </div>
+    <div class="ft-bottom">
+      <span>© <span data-year>2026</span> Angelo Pillon, Milano · P.IVA 01981550930</span>
+      <nav aria-label="Note legali"><a href="/it/privacy">Privacy policy</a><button type="button" data-consent-open data-consent-none="Nella tua zona non serve una scelta sui cookie: le statistiche girano senza identificatori pubblicitari.">Impostazioni cookie</button></nav>
+    </div>
+  </div>
+</footer>
+
+<script src="/assets/js/site.js?v=202612231102" defer></script>
+<script src="/assets/js/motion.js?v=202612231102" defer></script>
+
+</body>
+</html>

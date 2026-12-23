@@ -77,6 +77,8 @@ Più di quanto si pensi. Chi ascolta le demo confronta il tuo brano con quelli c
 
 <blockquote class="pull">Chi ascolta le demo ha trenta secondi e cento brani in coda. Il tuo deve presentarsi subito, e suonare finito.</blockquote>
 
+Se mandi un link privato, controlla prima [che formato caricare su SoundCloud](/it/articoli/soundcloud-formato-lufs-qualita-audio): la perdita di un MP3 si sente.
+
 ## Domande frequenti
 
 **Quanti brani mandare a un’etichetta?** Da uno a tre, i più forti e i più coerenti con il catalogo dell’etichetta. Meglio un brano eccellente che tre buoni.

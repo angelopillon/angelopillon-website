@@ -72,6 +72,8 @@ Wenn du wissen willst, was ein Stream bringt und wie das Geld wirklich bei den A
 
 <div class="callout"><p><strong>Du hast einen Track, der mit KI entstanden ist, und willst daraus eine echte Platte machen?</strong> Ich höre ihn mir an und sage dir, was neu aufgenommen, gemischt und gemastert werden muss, von einem Engineer aus Fleisch und Blut.</p><a class="cta" href="/de/#contact">Schreib mir</a></div>
 
+Arbeitest du mit generierten Songs, steht die Arbeit am Klang in [Suno-Songs besser klingen lassen](/de/artikel/suno-songs-besser-klingen-lassen).
+
 ## Häufige Fragen
 
 **Löscht Tidal auch Musik, die mit Hilfe von KI entstanden ist?** Nein. Tidal entfernt nur komplett KI-generierte Tracks; Musik, die Artists mit Hilfe von KI-Werkzeugen gemacht haben, bleibt auf der Plattform.

@@ -82,4 +82,6 @@ Der True Peak misst die Spitzen, die zwischen zwei Samples entstehen, wenn das S
 2. Wenn du die Zahlen schon kennst, zeigt der [Streaming-Lautheitsrechner](/tools/streaming-loudness-calculator), wie stark jeder Dienst den Track anhebt oder absenkt und wo die Peaks landen.
 3. Vergleich ihn bei gleicher Lautheit mit einem Referenztrack aus deinem Genre, mit dem [A/B-Referenzplayer](/tools/ab-reference-player). Das ist der Test, der dir wirklich sagt, ob der Master trägt.
 
+Zwei Sonderfälle haben ihren eigenen Leitfaden: [Spotify gegen Apple Music](/de/artikel/warum-ist-spotify-lauter-als-apple-music) und [SoundCloud](/de/artikel/soundcloud-upload-format-lufs-klangqualitaet).
+
 <div class="callout"><p><strong>Du willst einen Master, der auf jeder Plattform trägt?</strong> Mastering ab $60, Lieferung in 48 Stunden, mit einer Club-Version, wenn der Track eine braucht.</p><a class="cta" href="/de/#contact">Projekt starten</a></div>

@@ -80,6 +80,8 @@ Il dettaglio di bit, frequenze e dither è nell’articolo sui [formati di conse
 
 Per album ed EP preparo un’offerta su misura, in base al numero di brani e alle versioni. Se i mix non sono ancora pronti, controlla prima gli [errori più comuni nel premaster](/it/articoli/errori-premaster): ogni problema risolto prima è tempo guadagnato su tutto il disco.
 
+Se il disco esce anche in vinile, durata dei lati e ordine dei brani cambiano: ne parlo in [mastering per vinile](/it/articoli/mastering-per-vinile).
+
 ## Domande frequenti
 
 **Tutti i brani di un album devono avere gli stessi LUFS?** No. Devono avere livelli coerenti all’ascolto: un brano più intimo può e deve restare più piano di uno energico.

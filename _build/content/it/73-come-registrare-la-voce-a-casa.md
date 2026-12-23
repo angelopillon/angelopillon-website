@@ -72,6 +72,8 @@ Quando la voce è registrata, prepara il pacchetto per il mix. Ogni elemento fa 
 
 Se la voce va intonata, la differenza tra un risultato naturale e uno robotico sta tutta nel lavoro nota per nota: è compreso nel mio servizio di mix. Se vuoi capire come lavoro sulla compressione della voce, c’è il tutorial sulla [compressione della voce con due compressori in serie](/it/articoli/compressione-voce).
 
+Se riascoltandoti non ti riconosci, è normale: [perché la voce registrata suona diversa](/it/articoli/perche-la-voce-registrata-suona-diversa). Se invece ti senti in ritardo in cuffia, guarda la [tabella della latenza](/it/articoli/latenza-scheda-audio-buffer).
+
 ## Domande frequenti
 
 **Meglio un microfono dinamico o a condensatore per registrare in casa?** In una stanza non trattata spesso il dinamico, perché raccoglie meno ambiente. In una stanza con un minimo di assorbimento il condensatore dà più dettaglio e aria.

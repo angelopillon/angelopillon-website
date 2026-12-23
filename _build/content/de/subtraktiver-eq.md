@@ -55,4 +55,6 @@ Wenn der ganze Mix unausgewogen wirkt, prüfe vor dem EQ dein [Gain Staging](/de
 
 Wo du die Resonanzen jedes Instruments suchen musst, zeigt dir die [Frequenztabelle der Instrumente](/de/artikel/frequenzen-der-instrumente-eq).
 
+Am häufigsten braucht man ihn gegen den Matsch zwischen 200 und 500 Hz: Die ganze Methode steht in [warum dein Mix matschig klingt](/de/artikel/warum-klingt-mein-mix-matschig).
+
 <div class="callout"><p><strong>Klingt dein Mix pappig oder überladen?</strong> Ich höre auf einem kalibrierten System und schicke dir einen Bericht mit Korrekturen nach Priorität. Mix-Feedback ab $45.</p><a class="cta" href="/de/#contact">Feedback anfragen</a></div>

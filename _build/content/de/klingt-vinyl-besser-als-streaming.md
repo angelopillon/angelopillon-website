@@ -91,6 +91,8 @@ Wenn du eine Platte pressen lässt, reicht der Streaming-Master nicht. Es brauch
 
 Ein Vinyl-Master ist eine eigene Arbeit. Was sich ändert, steht im Artikel über [analoges Mastering](/de/artikel/analoges-mastering), über [Master-Lieferformate](/de/artikel/master-lieferformate) und im Leitfaden zu [De-Essern](/de/artikel/de-esser-zischlaute).
 
+Spielzeit pro Seite, Bass, Zischlaute und die Dateien zur Abgabe stehen im Leitfaden zum [Mastering für Vinyl](/de/artikel/mastering-fuer-vinyl).
+
 ## Häufige Fragen
 
 **Ist eine Platte „analog“, auch wenn der Song digital aufgenommen wurde?** Das Medium ist analog, aber die Kette davor kann komplett digital sein. Heute beginnen fast alle Platten mit einem digitalen Master.

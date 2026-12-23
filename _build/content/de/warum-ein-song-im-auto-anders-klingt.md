@@ -96,6 +96,8 @@ Korrigiere nicht alles, was du im Auto hörst, sondern das, was du im Auto und a
 - **Stell die Balance in die Mitte** oder nutze die Fahrerplatz-Optimierung, falls vorhanden.
 - **Nutze gute Quellen**: Kabel, CarPlay oder Android Auto klingen besser als eine alte Bluetooth-Verbindung.
 
+Täuscht dich dein Raum beim Bass, ist der erste Schritt, die [Boxen richtig aufzustellen](/de/artikel/studiomonitore-richtig-aufstellen).
+
 ## Häufige Fragen
 
 **Warum höre ich im Auto zu viel Bass?** Der Innenraum verstärkt tiefe Frequenzen. Hat der Song schon viel davon, wird es zu viel.

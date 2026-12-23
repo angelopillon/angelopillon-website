@@ -60,4 +60,6 @@ Hör den Master von Anfang bis Ende, prüfe Lautheit und True Peak mit dem [LUFS
 
 Stellst du gerade eine Platte fertig, gibt es auch den Leitfaden zum [Album- und EP-Mastering](/de/artikel/album-und-ep-mastering), mit Reihenfolge, Pausen und Formaten für CD und Vinyl.
 
+Für die Codes gibt es den Leitfaden zum [ISRC](/de/artikel/isrc-code-erklaert), und wenn du eine Platte presst, den zum [Mastering für Vinyl](/de/artikel/mastering-fuer-vinyl).
+
 <div class="callout"><p><strong>Willst du einen Master, der für jede Plattform bereit ist?</strong> Analoges Mastering ab $60: Du bekommst die Dateien in den Formaten, die dein Vertrieb verlangt.</p><a class="cta" href="/de/#contact">Mastering anfragen</a></div>

@@ -74,6 +74,8 @@ Eine saubere, dynamische Datei gibt mir viel mehr Möglichkeiten als eine schon 
 
 Die Volts richten sich an Einsteiger oder an alle, die vor allem Stimme und ein, zwei Instrumente aufnehmen. Brauchst du mehr hochwertige Eingänge, bessere Wandlung oder Thunderbolt, schau dir das [Audient Horizon](/de/artikel/audient-horizon) an. Aber denk daran: Auf diesem Niveau machen Raum, Mikrofon und Performance auf dem fertigen Song viel mehr aus.
 
+Bei jedem Interface stellst du zuerst den Puffer ein: Die echten Millisekunden stehen in der [Latenz-Tabelle](/de/artikel/audio-interface-latenz-puffergroesse).
+
 ## Häufige Fragen
 
 **Brauche ich LUNA?** Nein, sie funktionieren mit jeder DAW. Mit LUNA lassen sie sich direkt steuern.

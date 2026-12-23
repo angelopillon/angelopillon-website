@@ -40,4 +40,6 @@ Zuerst die Ohren, immer, aber Zahlen fangen auf, was müde Ohren übersehen. Sch
 
 Wie ich Kick und Rumble in der letzten Phase schütze, erkläre ich im Leitfaden zum [Techno-Mastering](/de/artikel/techno-mastering).
 
+Phase, Zusammenspiel und Messwerte der beiden, für jedes Genre, stehen in [Kick und Bass mischen](/de/artikel/kick-und-bass-mischen).
+
 <div class="callout"><p><strong>Kämpft der Bass gegen dich?</strong> Stem-Mastering gibt mir getrennte Kontrolle über Kick und Bass: Oft ist das alles, was ein Techno-Track braucht. Bis zu 40 Stems, $100.</p><a class="cta" href="/de/#contact">Track schicken</a></div>

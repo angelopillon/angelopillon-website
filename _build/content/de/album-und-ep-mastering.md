@@ -81,6 +81,8 @@ Die Details zu Bittiefe, Samplerate und Dither stehen im Artikel über [Master-L
 
 Für Alben und EPs erstelle ich ein individuelles Angebot. Sind die Mixe noch nicht fertig, prüf vorher die häufigsten [Fehler im Premaster](/de/artikel/fehler-im-premaster): Jedes früh gelöste Problem spart Zeit bei der ganzen Platte.
 
+Erscheint das Album auch auf Vinyl, ändern sich Seitenlängen und Reihenfolge: Darum geht es in [Mastering für Vinyl](/de/artikel/mastering-fuer-vinyl).
+
 ## Häufige Fragen
 
 **Müssen alle Tracks eines Albums dieselben LUFS haben?** Nein. Sie müssen beim Hören stimmige Pegel haben: Ein intimerer Track kann und soll leiser bleiben als ein energiegeladener.

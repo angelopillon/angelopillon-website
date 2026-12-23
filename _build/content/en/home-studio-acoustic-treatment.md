@@ -101,6 +101,8 @@ The order I recommend: speaker placement (free), panels at the first reflections
 
 It happens: a rented room, a shared space, no free corners. In that case headphones become your main reference and the speakers the check. Read how to do it well in [mixing on headphones](/mixing-on-headphones), and always work with [reference tracks](/reference-tracks) from your genre, at the same volume as your mix.
 
+Before the panels, though, sort out the speakers: [placing your monitors properly in a small room](/studio-monitor-placement-small-room) costs nothing and changes the bass straight away.
+
 ## Frequently asked questions
 
 **Is acoustic foam enough for a home studio?** No. Thin foam only absorbs the highs and leaves the problems below 300 Hz untouched, and those are the worst ones for mixing.

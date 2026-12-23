@@ -79,6 +79,8 @@ Gli ingredienti comuni a quasi tutti: studiare le basi tecniche, mixare tanto, s
 
 Se vuoi affidare il tuo brano a un fonico, qui trovi [come funziona un mix e mastering online](/it/articoli/mix-e-mastering-online-come-funziona) e [quanto costa nel 2026](/it/articoli/quanto-costa-mix-e-mastering). Per capire come lavoro sulla voce, leggi come [intonarla con Melodyne](/it/articoli/intonare-la-voce-con-melodyne) senza farla suonare robotica.
 
+E sui soldi, con dati e fonti: [quanto guadagna un fonico](/it/articoli/quanto-guadagna-un-fonico).
+
 ## Domande frequenti
 
 **Che differenza c’è tra fonico di mix e fonico di mastering?** Il fonico di mix lavora sulle singole tracce e decide il bilanciamento del brano. Il fonico di mastering lavora sul mix finito e lo prepara per la pubblicazione: coerenza, loudness, formati.

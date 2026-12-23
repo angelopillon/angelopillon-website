@@ -91,6 +91,8 @@ If you are pressing a record, the streaming master is not enough. It needs diffe
 
 A vinyl master is a job of its own. To see what changes, read the article on [analog mastering](/analog-mastering), the one on [master delivery formats](/master-delivery-formats) and the guide to [de-essing](/de-essing-vocals).
 
+Side lengths, bass, sibilance and the files to deliver are in the guide to [mastering for vinyl](/mastering-for-vinyl).
+
 ## Frequently asked questions
 
 **Is a record “analogue” even if the song was recorded digitally?** The medium is analogue, but the chain before it can be entirely digital. Today almost all records start from a digital master.

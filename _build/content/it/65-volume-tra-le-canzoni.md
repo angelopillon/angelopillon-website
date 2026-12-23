@@ -81,6 +81,8 @@ I brani più forti del livello scelto vengono abbassati. Quelli più piano vengo
 
 Se vuoi provare, misura un brano con il mio [misuratore LUFS gratuito](/it/strumenti/). Se fai musica, nell’articolo [quanto forte deve essere il master](/it/articoli/quanto-forte-deve-essere-il-master) spiego come scegliere il livello giusto, e in quello sui [LUFS spiegati](/it/articoli/lufs-spiegati) trovi tutti i dettagli.
 
+Se è lo stesso brano a sembrarti più forte su un’app che su un’altra, il motivo è in [perché Spotify suona più forte di Apple Music](/it/articoli/perche-spotify-suona-piu-forte-di-apple-music).
+
 ## Domande frequenti
 
 **Devo attivare la normalizzazione?** Per ascoltare playlist miste sì: eviti salti di volume. Per un album, la modalità per album mantiene le differenze volute dall’artista.

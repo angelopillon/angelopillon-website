@@ -40,4 +40,6 @@ Was auch immer du lieferst, prüf es: Mein kostenloser [LUFS-Meter](/loudness-me
 
 Die Details zu Kick, Sub und Club-Lautheit findest du im Leitfaden zum [Techno-Mastering](/de/artikel/techno-mastering).
 
+Und für die dritte DJ-Plattform gibt es den Leitfaden zu [SoundCloud: Format, LUFS und Qualität](/de/artikel/soundcloud-upload-format-lufs-klangqualitaet).
+
 <div class="callout"><p><strong>Release für Club und Streaming?</strong> Auf Wunsch liefere ich beide Versionen aus derselben Session. Mastering ab $60.</p><a class="cta" href="/de/#contact">Release planen</a></div>

@@ -74,4 +74,6 @@ Every week I receive premasters of every kind. Most are perfectly fine. Some arr
 
 For the complete procedure in your DAW, follow the [tutorial on exporting your tracks](/export-tracks-for-mixing-and-mastering).
 
+How much space you really need before mastering, with measurements, is in [how much headroom for mastering](/how-much-headroom-for-mastering).
+
 <div class="callout"><p><strong>Premaster ready?</strong> Mastering from $60, delivered in 48 hours. If something in the file is off, I will tell you before I start.</p><a class="cta" href="/#contact">Start a project</a></div>

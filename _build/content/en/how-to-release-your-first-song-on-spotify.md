@@ -102,6 +102,8 @@ To understand how earnings work, read [how much Spotify pays per stream](/how-mu
 
 If you would rather release with a label, here is [how to send a demo to a record label](/how-to-send-a-demo-to-a-record-label) and get it heard.
 
+When the distributor asks whether you already have a code, the answer is in [what an ISRC is and when you need a new one](/isrc-code-explained).
+
 ## Frequently asked questions
 
 **Can I release without a distributor?** On the big services, no: you need a distributor or a label.

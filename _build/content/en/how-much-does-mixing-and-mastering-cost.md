@@ -89,6 +89,8 @@ That does not mean you need to spend thousands. It means looking for a price tha
 
 Together they usually cost less and the sound is consistent from start to finish, because whoever masters already knows the mix. Separately they give you a second pair of ears. Both are valid choices: I explain the difference between the two stages in [mixing vs mastering](/mixing-vs-mastering), and how a remote project runs in [online mixing and mastering: how it works](/online-mixing-and-mastering-how-it-works).
 
+On the other side of the quote there is someone working: if you are curious, here is [what a mixing engineer really earns](/mixing-engineer-salary).
+
 ## Frequently asked questions
 
 **How much does it cost to master a song?** From an experienced online engineer, usually $40 to $150 per track. Automated mastering costs a few dollars, the most established studios several hundred.

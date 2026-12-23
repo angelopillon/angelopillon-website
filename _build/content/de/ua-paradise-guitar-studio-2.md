@@ -81,6 +81,8 @@ Eine Anmerkung aus Mix-Sicht: Eine Amp-Simulation ruiniert keinen Mix, ein Sound
 
 <div class="callout">Gitarren mit einer Amp-Simulation aufgenommen und du willst einen Mix, in dem sie groß klingen, ohne die Stimme zu verdecken? <a class="cta" href="/de/#contact">Schreib mir</a></div>
 
+Wie du mit dem richtigen Signal ins Plugin gehst, samt Pegel und Impedanz, steht in [E-Gitarre aufnehmen ohne Verstärker](/de/artikel/e-gitarre-aufnehmen-ohne-verstaerker).
+
 ## Häufige Fragen
 
 **Brauche ich ein Apollo oder eine UAD-2-Karte?** Nein. Paradise Guitar Studio 2 ist ein natives Plugin und läuft auf Mac und PC mit jedem Interface.

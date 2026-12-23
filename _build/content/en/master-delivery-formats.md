@@ -60,4 +60,6 @@ Listen to the master from start to finish, check loudness and true peak with the
 
 If you are finishing a record, there is also the guide to [album and EP mastering](/album-and-ep-mastering), with sequencing, gaps and formats for CD and vinyl.
 
+For the codes there is the guide to the [ISRC](/isrc-code-explained), and if you are pressing a record the one to [mastering for vinyl](/mastering-for-vinyl).
+
 <div class="callout"><p><strong>Want a master ready for every platform?</strong> Analog mastering from $60: you get the files in the formats your distributor requires.</p><a class="cta" href="/#contact">Get it mastered</a></div>

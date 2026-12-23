@@ -50,6 +50,8 @@ Wenn du die Originalspuren hast, ist [Stem-Mastering](/de/artikel/was-ist-stem-m
 
 <div class="callout">Du hast nur einen Stereomix, und er soll im Streaming bestehen? Schick ihn mir: Ich entscheide von Fall zu Fall, ob Separation hilft oder schadet. <a class="cta" href="/de/#contact">Schreib mir</a></div>
 
+Ein praktischer Fall, in dem die Stem-Trennung den Unterschied macht: [Suno-Songs besser klingen lassen](/de/artikel/suno-songs-besser-klingen-lassen).
+
 ## Häufige Fragen
 
 **Lädt Photon mein Audio in die Cloud?** Nein. Laut iZotope laufen alle Modelle lokal auf der GPU.

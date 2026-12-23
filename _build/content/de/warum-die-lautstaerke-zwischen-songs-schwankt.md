@@ -82,6 +82,8 @@ Songs, die lauter sind als das gewählte Niveau, werden abgesenkt. Leisere werde
 
 Wenn du es ausprobieren willst, miss einen Song mit meinem [kostenlosen LUFS-Meter](/loudness-meter). Wenn du Musik machst, erklärt der Artikel [Wie laut sollte ein Master sein](/de/artikel/wie-laut-sollte-ein-master-sein), wie du das richtige Niveau wählst.
 
+Wirkt derselbe Song in einer App lauter als in einer anderen, liegt der Grund in [warum Spotify lauter ist als Apple Music](/de/artikel/warum-ist-spotify-lauter-als-apple-music).
+
 ## Häufige Fragen
 
 **Soll ich die Normalisierung einschalten?** Für gemischte Playlists ja: Du vermeidest Lautstärkesprünge. Für ein Album erhält der Albummodus die vom Künstler gewollten Unterschiede.

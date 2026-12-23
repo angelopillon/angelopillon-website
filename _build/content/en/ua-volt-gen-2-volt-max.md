@@ -74,6 +74,8 @@ A clean, dynamic file gives me far more options than a squashed one. More in the
 
 The Volts are aimed at beginners or people who mainly record vocals plus one or two instruments. If you need more high-quality inputs, higher-end conversion or Thunderbolt, look at the [Audient Horizon](/audient-horizon). But remember that at this level, the room, the mic and the performance make far more difference on the finished song.
 
+With any interface the first thing to set is the buffer: the real milliseconds are in the [latency chart](/audio-interface-latency-buffer-size-chart).
+
 ## Frequently asked questions
 
 **Do I need LUNA to use them?** No, they work with any DAW. LUNA lets you control them directly.

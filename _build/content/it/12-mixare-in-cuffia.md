@@ -69,4 +69,6 @@ Se conosci la tendenza della tua cuffia, puoi correggerla in anticipo. È il van
 
 Se invece vuoi rendere affidabile l’ascolto sulle casse, il primo passo è la stanza: [trattamento acustico dell’home studio](/it/articoli/trattamento-acustico-home-studio).
 
+Se devi ancora scegliere il modello, parti da [cuffie aperte o chiuse per mixare](/it/articoli/cuffie-aperte-o-chiuse-per-mixare).
+
 <div class="callout"><p><strong>Mixi in cuffia e vuoi un secondo ascolto?</strong> Con il feedback sul mix, a $45, ti mando un report con cosa cambierei prima del mastering, punto per punto.</p><a class="cta" href="/it/#contact">Inizia un progetto</a></div>

@@ -73,6 +73,8 @@ Un file pulito e dinamico mi dà molte più possibilità di un file già schiacc
 
 Le Volt sono pensate per chi inizia o per chi registra principalmente voce e uno o due strumenti. Se ti servono più ingressi di qualità, conversione di fascia superiore o Thunderbolt, guarda le [Audient Horizon](/it/articoli/audient-horizon). Ma ricordati che, a questo livello, la differenza sul brano finito la fanno molto di più la stanza, il microfono e la performance.
 
+Con qualsiasi scheda la prima cosa da regolare è il buffer: i millisecondi veri sono nella [tabella della latenza](/it/articoli/latenza-scheda-audio-buffer).
+
 ## Domande frequenti
 
 **Serve LUNA per usarle?** No, funzionano con qualsiasi DAW. LUNA permette di controllarle direttamente.
