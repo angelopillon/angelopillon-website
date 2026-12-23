@@ -75,7 +75,7 @@ You don't need one master per platform. A good master is turned down by a few de
 
 **Why is Spotify louder than Apple Music in my car?** For the same reason: different reference levels, plus whatever EQ the car applies. Check that Sound Check and normalisation are in the same state in both apps.
 
-**Where do I find Sound Check?** In the settings of the Music app on iPhone and iPad, and in the playback preferences on a Mac.
+**Where do I find Sound Check?** On iPhone in Settings > Apps > Music. On a Mac it is in the playback settings of the Music app.
 
 **Should I turn normalisation off?** Only if you listen to whole albums and want the original level. In mixed playlists you will be adjusting the volume all the time.
 

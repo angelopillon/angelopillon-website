@@ -75,7 +75,7 @@ Du brauchst keinen Master pro Plattform. Ein guter Master wird um ein paar Dezib
 
 **Warum ist Spotify im Auto lauter als Apple Music?** Aus demselben Grund: verschiedene Referenzpegel, dazu eventuell der EQ des Autos. Prüf, dass Sound Check und Normalisierung in beiden Apps gleich eingestellt sind.
 
-**Wo finde ich Sound Check?** In den Einstellungen der Musik-App auf iPhone und iPad und in den Wiedergabeeinstellungen am Mac. Auf Deutsch heißt die Funktion „Lautstärke anpassen“.
+**Wo finde ich Sound Check?** Auf dem iPhone unter Einstellungen > Apps > Musik, dort heißt die Funktion „Lautstärke anpassen“. Am Mac steht sie in den Wiedergabeeinstellungen der Musik-App.
 
 **Soll ich die Normalisierung ausschalten?** Nur, wenn du ganze Alben hörst und den Originalpegel willst. In gemischten Playlists regelst du sonst ständig nach.
 
