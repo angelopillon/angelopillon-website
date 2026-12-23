@@ -25,14 +25,14 @@ La domanda arriva da chi ha appena cambiato servizio: «ho pagato la qualità mi
 
 Tutti i grandi servizi misurano il volume medio dei brani, in LUFS, e lo portano verso un valore comune, così non devi toccare il volume a ogni canzone. Il punto è che il valore comune non è lo stesso:
 
-- **Spotify** usa −14 LUFS di base. Con Premium puoi scegliere Alto (−11) o Basso (−19), oppure spegnere tutto. Lo dichiara nella sua documentazione per artisti.
-- **Apple Music** usa Sound Check, che lavora intorno a −16 LUFS. Apple non pubblica il numero, ma le misure indipendenti concordano.
+- **Spotify** usa −14 LUFS di base. Con Premium puoi scegliere Forte (−11) o Basso (−19), oppure spegnere tutto. Lo dichiara nella sua documentazione per artisti.
+- **Apple Music** usa Sound Check, che sull’iPhone in italiano si chiama “Verifica volume” e lavora intorno a −16 LUFS. Apple non pubblica il numero, ma le misure indipendenti concordano.
 
 Ecco a che livello arriva alle tue orecchie lo stesso brano, partendo da master diversi:
 
 <!--grid-->
 
-| Master | Spotify Normale | Spotify Alto | Apple Music, Sound Check attivo | Apple Music, spento |
+| Master | Spotify Normale | Spotify Forte | Apple Music, Sound Check attivo | Apple Music, spento |
 |---|---|---|---|---|
 | **−6 LUFS** | −14 | −11 | −16 | −6 |
 | **−8 LUFS** | −14 | −11 | −16 | −8 |
@@ -74,7 +74,7 @@ Non serve un master per ogni piattaforma. Un master ben fatto viene abbassato di
 
 **Perché in macchina Spotify è più forte di Apple Music?** Per lo stesso motivo: riferimenti di volume diversi, più l’eventuale EQ dell’auto. Controlla che Sound Check e normalizzazione siano nello stesso stato in tutte e due le app.
 
-**Dove si trova Sound Check?** Nelle impostazioni dell’app Musica su iPhone e iPad, e nelle preferenze di riproduzione su Mac.
+**Dove si trova Sound Check?** Su iPhone in Impostazioni > App > Musica, con il nome “Verifica volume”. Sul Mac è nelle impostazioni di riproduzione dell’app Musica.
 
 **Conviene spegnere la normalizzazione?** Solo se ascolti album interi e vuoi il livello originale. Nelle playlist miste ti ritrovi a regolare il volume di continuo.
 

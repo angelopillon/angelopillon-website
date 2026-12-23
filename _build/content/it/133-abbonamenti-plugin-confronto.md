@@ -25,14 +25,14 @@ Ogni dicembre arriva la stessa domanda: compro o mi abbono? I quattro cataloghi 
 
 | Abbonamento | Al mese | All’anno | Plugin | Cosa ti resta se smetti |
 |---|---|---|---|---|
-| UAD Spark Studio | 19,99 $ | 149,99 $ | oltre 60 nativi, più LUNA Studio | niente dal catalogo |
+| UAD Spark Studio | 19,99 $ | 149,99 $ | oltre 65 nativi, più LUNA Studio | niente dal catalogo |
 | Slate Digital Complete Access | 19,99 $ | 199,99 $ | oltre 180 | 2 plugin per ogni anno |
 | Waves Essential | 14,99 $ | 149,99 $ | oltre 120 | niente dal catalogo |
 | Waves Ultimate | 24,99 $ | 249,99 $ | oltre 250, più 30 crediti di mastering online | niente dal catalogo |
 | Plugin Alliance MEGA CORE | 14,99 $ | 149,99 $ | oltre 200 | 3 plugin per ogni anno |
 | Plugin Alliance MEGA PRO | 29,99 $ | 299,99 $ | gli stessi, più sconti su altri marchi | 10 plugin per ogni anno |
 
-Sono prezzi di listino dei siti ufficiali, in dollari, controllati il 23 dicembre 2026: tasse e offerte cambiano in fretta. In questi giorni UAD Spark annuale è in promozione a 79 dollari.
+Sono prezzi di listino dei siti ufficiali, in dollari, controllati il 23 dicembre 2026: tasse e offerte cambiano in fretta. In questi giorni UAD Spark annuale è in promozione a 79 dollari per il primo anno, poi torna a 149,99.
 
 <p class="disclaimer">Opinione personale e professionale: nessuna sponsorizzazione né affiliazione con i marchi citati.</p>
 

@@ -263,7 +263,7 @@ const ARTICLES = [
  {
   "loc": "https://angelopillon.com/it/articoli/gibson-pearly-gates-les-paul",
   "lang": "it",
-  "title": "Gibson Pearly Gates: la Les Paul ’59 di Billy Gibbons in due versioni",
+  "title": "Gibson Pearly Gates Les Paul: prezzo, versioni e differenze",
   "date": "2026-12-07"
  },
  {
@@ -275,7 +275,7 @@ const ARTICLES = [
  {
   "loc": "https://angelopillon.com/gibson-pearly-gates-les-paul",
   "lang": "en",
-  "title": "Gibson Pearly Gates: Billy Gibbons’ ’59 Les Paul in two versions",
+  "title": "Gibson Pearly Gates Les Paul: price, versions and the real differences",
   "date": "2026-12-07"
  },
  {
@@ -287,7 +287,7 @@ const ARTICLES = [
  {
   "loc": "https://angelopillon.com/de/artikel/gibson-pearly-gates-les-paul",
   "lang": "de",
-  "title": "Gibson Pearly Gates: Billy Gibbons’ ’59er Les Paul in zwei Versionen",
+  "title": "Gibson Pearly Gates Les Paul: Preis, Versionen und Unterschiede",
   "date": "2026-12-07"
  },
  {
@@ -311,19 +311,19 @@ const ARTICLES = [
  {
   "loc": "https://angelopillon.com/it/articoli/uad-spark-studio-abbonamento",
   "lang": "it",
-  "title": "UAD Spark Studio: abbonamento o plugin comprati uno per uno?",
+  "title": "UAD Spark Studio: prezzo, cosa include e quando conviene",
   "date": "2026-11-12"
  },
  {
   "loc": "https://angelopillon.com/uad-spark-studio-subscription",
   "lang": "en",
-  "title": "UAD Spark Studio: subscription or plug-ins bought one by one?",
+  "title": "UAD Spark Studio: price, what’s included and when it’s worth it",
   "date": "2026-11-12"
  },
  {
   "loc": "https://angelopillon.com/de/artikel/uad-spark-studio-abo",
   "lang": "de",
-  "title": "UAD Spark Studio: Abo oder Plug-ins einzeln kaufen?",
+  "title": "UAD Spark Studio: Preis, Inhalt und wann es sich lohnt",
   "date": "2026-11-12"
  },
  {
@@ -347,19 +347,19 @@ const ARTICLES = [
  {
   "loc": "https://angelopillon.com/it/articoli/imac-m6-vs-mac-mini-studio",
   "lang": "it",
-  "title": "iMac M6 o Mac mini M6 per lo studio: quale comprare nel 2026",
+  "title": "Mac mini M6 o iMac M6 per fare musica: quale comprare",
   "date": "2026-11-09"
  },
  {
   "loc": "https://angelopillon.com/imac-m6-vs-mac-mini-for-music",
   "lang": "en",
-  "title": "M6 iMac or M6 Mac mini for a music studio: which to buy in 2026",
+  "title": "Mac mini M6 or iMac M6 for music production: which one to buy",
   "date": "2026-11-09"
  },
  {
   "loc": "https://angelopillon.com/de/artikel/imac-m6-vs-mac-mini-studio",
   "lang": "de",
-  "title": "iMac M6 oder Mac mini M6 fürs Musikstudio: Was 2026 kaufen?",
+  "title": "Mac mini M6 oder iMac M6 für Musikproduktion: Was kaufen?",
   "date": "2026-11-09"
  },
  {
@@ -383,19 +383,19 @@ const ARTICLES = [
  {
   "loc": "https://angelopillon.com/it/articoli/logic-pro-13-novita",
   "lang": "it",
-  "title": "Logic Pro 13 è uscito: browser unificato, Stem Splitter per la batteria e assistente AI",
+  "title": "Logic Pro 13: prezzo, requisiti e novità della versione 13.0.1",
   "date": "2026-11-06"
  },
  {
   "loc": "https://angelopillon.com/logic-pro-13-whats-new",
   "lang": "en",
-  "title": "Logic Pro 13 is out: a unified browser, drum stem splitting and an AI assistant",
+  "title": "Logic Pro 13: price, requirements and what’s new in 13.0.1",
   "date": "2026-11-06"
  },
  {
   "loc": "https://angelopillon.com/de/artikel/logic-pro-13-neuerungen",
   "lang": "de",
-  "title": "Logic Pro 13 ist da: einheitlicher Browser, Stem Splitter für Drums und KI-Assistent",
+  "title": "Logic Pro 13: Preis, Voraussetzungen und Neuerungen in 13.0.1",
   "date": "2026-11-06"
  },
  {
