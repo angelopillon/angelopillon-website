@@ -91,6 +91,8 @@ Für Rap steht die komplette Kette im Artikel über [Rap- und Trap-Vocals mit Au
 
 **Im Solo und bei anderer Lautstärke urteilen.** Jedes Glied wird im Mix und pegelgleich zum Bypass beurteilt. Lauter klingt immer besser.
 
+Für das letzte Glied, den Raum, gibt es Werte nach Genre in [Hall auf Gesang](/de/artikel/hall-auf-gesang-einstellungen).
+
 ## Häufige Fragen
 
 **In welcher Reihenfolge kommen EQ und Kompressor auf den Gesang?** Subtraktiver EQ vor dem Kompressor, Klang-EQ danach. So reagiert der Kompressor nicht auf nutzlose Frequenzen, und die Boosts werden nicht plattgedrückt.

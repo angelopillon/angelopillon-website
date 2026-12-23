@@ -96,6 +96,8 @@ Do not fix everything you hear in the car: fix what you hear in the car and on a
 - **Centre the balance**, or use the driver-seat optimisation if your car has it.
 - **Use quality sources**: cable, CarPlay or Android Auto sound better than an old Bluetooth connection.
 
+If it is your room that misleads you about the bass, the first step is [placing your speakers properly](/studio-monitor-placement-small-room).
+
 ## Frequently asked questions
 
 **Why do I hear too much bass in the car?** The cabin reinforces low frequencies. If the song already has a lot, it becomes too much.

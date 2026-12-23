@@ -82,6 +82,8 @@ Distorted rhythm parts work best dry or with a short room: a long reverb pushes 
 
 **Guitars over the vocal.** The song feels powerful in the verse, but the lyrics disappear in the chorus.
 
+If you still have to record them, start from [recording electric guitar without an amp](/how-to-record-electric-guitar-without-an-amp).
+
 ## Frequently asked questions
 
 **How many rhythm guitar tracks do you need?** Two performances panned left and right are the foundation. Four, two per side with different tones, make a bigger wall but need more cleaning in the low mids.

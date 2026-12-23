@@ -53,4 +53,6 @@ Cambia una cosa alla volta e torna alla reference dopo ogni modifica, per pochi 
 
 Quando mandi un brano a mixare o masterizzare, allega una o due reference e scrivi cosa ti piace di ognuna: "la cassa di questo brano", "la voce di quest'altro". È l'informazione più utile che puoi dare.
 
+Se nel confronto il tuo mix risulta chiuso, la causa più probabile è in [perché il mix suona impastato](/it/articoli/perche-il-mix-suona-impastato).
+
 <div class="callout"><p><strong>Hai una reference precisa in mente?</strong> Mandamela insieme agli stem: il mix e master parte da lì. Da $125.</p><a class="cta" href="/it/#contact">Inizia un progetto</a></div>

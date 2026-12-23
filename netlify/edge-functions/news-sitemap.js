@@ -3,6 +3,24 @@
 const SITE_NAME = "Angelo Pillon";
 const ARTICLES = [
  {
+  "loc": "https://angelopillon.com/it/articoli/abbonamenti-plugin-confronto",
+  "lang": "it",
+  "title": "Abbonamenti plugin a confronto: UAD Spark, Slate Digital, Waves e Plugin Alliance",
+  "date": "2026-12-23"
+ },
+ {
+  "loc": "https://angelopillon.com/best-plugin-subscriptions-compared",
+  "lang": "en",
+  "title": "Best plugin subscriptions compared: UAD Spark, Slate Digital, Waves, Plugin Alliance",
+  "date": "2026-12-23"
+ },
+ {
+  "loc": "https://angelopillon.com/de/artikel/plugin-abos-im-vergleich",
+  "lang": "de",
+  "title": "Plugin-Abos im Vergleich: UAD Spark, Slate Digital, Waves und Plugin Alliance",
+  "date": "2026-12-23"
+ },
+ {
   "loc": "https://angelopillon.com/it/articoli/migliori-plugin-mix-mastering-2026",
   "lang": "it",
   "title": "I migliori plugin di mix e mastering del 2026: la mia selezione",

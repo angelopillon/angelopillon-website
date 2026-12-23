@@ -54,4 +54,6 @@ In mastering, saturation is about cohesion and about how the track holds up as i
 - Cymbals and sibilants start to fizz.
 - The mix sounds louder but less deep.
 
+One very concrete use is making the bass audible on a phone: see [why music sounds bad on TikTok and Instagram](/why-music-sounds-bad-on-tiktok-and-instagram).
+
 <div class="callout"><p><strong>Want more density without losing dynamics?</strong> Analog mastering through a chain with tape and compression. From $60 per track.</p><a class="cta" href="/#contact">Get it mastered</a></div>

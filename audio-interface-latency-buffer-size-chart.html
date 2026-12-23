@@ -1,0 +1,325 @@
+<!doctype html>
+<html lang="en" data-ads="1" data-ga="G-P6VWVPE565" data-sw="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Audio interface latency: buffer size chart in ms | Angelo Pillon</title>
+<meta name="description" content="How many milliseconds is a 64, 128 or 512 sample buffer? A chart at 44.1, 48 and 96 kHz, how much latency you notice when singing or playing, and how to cut it.">
+<link rel="canonical" href="https://angelopillon.com/audio-interface-latency-buffer-size-chart">
+<link rel="alternate" hreflang="it" href="https://angelopillon.com/it/articoli/latenza-scheda-audio-buffer">
+<link rel="alternate" hreflang="en" href="https://angelopillon.com/audio-interface-latency-buffer-size-chart">
+<link rel="alternate" hreflang="de" href="https://angelopillon.com/de/artikel/audio-interface-latenz-puffergroesse">
+<link rel="alternate" hreflang="x-default" href="https://angelopillon.com/audio-interface-latency-buffer-size-chart">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Angelo Pillon">
+<meta property="og:locale" content="en_GB">
+<meta property="og:title" content="Audio interface latency: buffer size chart, how many ms you can hear, how to cut it">
+<meta property="og:description" content="How many milliseconds is a 64, 128 or 512 sample buffer? A chart at 44.1, 48 and 96 kHz, how much latency you notice when singing or playing, and how to cut it.">
+<meta property="og:url" content="https://angelopillon.com/audio-interface-latency-buffer-size-chart">
+<meta property="og:image" content="https://angelopillon.com/assets/og/en-audio-interface-latency-buffer-size-chart.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Audio interface latency: buffer size chart, how many ms you can hear, how to cut it">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://angelopillon.com/assets/og/en-audio-interface-latency-buffer-size-chart.png">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="google-site-verification" content="wnxrK4aFqeS4J8hFOd8uIUWCX_LBy9Z-C9fXz6y48zY">
+<meta name="theme-color" content="#000000">
+<meta name="color-scheme" content="dark">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="Angelo Pillon, studio journal" href="/feed.xml">
+<link rel="preload" href="/assets/fonts/mona-sans-vf.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/site.css?v=202612231118">
+<meta name="google-adsense-account" content="ca-pub-1931563231268808">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1931563231268808" crossorigin="anonymous"></script>
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Audio interface latency: buffer size chart, how many ms you can hear, how to cut it","description":"How many milliseconds is a 64, 128 or 512 sample buffer? A chart at 44.1, 48 and 96 kHz, how much latency you notice when singing or playing, and how to cut it.","inLanguage":"en","datePublished":"2026-12-23","dateModified":"2026-12-23","author":{"@type":"Person","@id":"https://angelopillon.com/#angelo","name":"Angelo Pillon","givenName":"Angelo","familyName":"Pillon","jobTitle":"Sound engineer, mix and mastering engineer","url":"https://angelopillon.com/about","sameAs":["https://www.fiverr.com/angelopillon","https://pro.fiverr.com/freelancers/angelopillon","https://soundbetter.com/profiles/618271-angelo-pillon","https://www.instagram.com/angelopillon.studio/"],"image":"https://angelopillon.com/assets/img/angelo-240.jpg","knowsAbout":["Audio mixing","Audio mastering","Stem mastering","Analog mastering","Loudness (LUFS)","Apple Digital Masters"],"alumniOf":{"@type":"CollegeOrUniversity","name":"Conservatorio di Musica Benedetto Marcello di Venezia","url":"https://www.conservatoriovenezia.net","sameAs":"https://en.wikipedia.org/wiki/Conservatorio_di_Musica_Benedetto_Marcello_di_Venezia"},"hasCredential":{"@type":"EducationalOccupationalCredential","name":"Apple Digital Masters","credentialCategory":"certification","recognizedBy":{"@type":"Organization","name":"Apple"}},"hasOccupation":[{"@type":"Occupation","name":"Sound engineer"},{"@type":"Occupation","name":"Mixing engineer"},{"@type":"Occupation","name":"Mastering engineer"}],"workLocation":[{"@type":"Place","name":"Milano","address":{"@type":"PostalAddress","addressLocality":"Milano","addressCountry":"IT"}},{"@type":"Place","name":"Friuli","address":{"@type":"PostalAddress","addressRegion":"Friuli-Venezia Giulia","addressCountry":"IT"}}],"knowsLanguage":["it","en","de","es"],"address":{"@type":"PostalAddress","addressLocality":"Milano","addressCountry":"IT"}},"publisher":{"@type":"Person","@id":"https://angelopillon.com/#angelo","name":"Angelo Pillon","givenName":"Angelo","familyName":"Pillon","jobTitle":"Sound engineer, mix and mastering engineer","url":"https://angelopillon.com/","sameAs":["https://www.fiverr.com/angelopillon","https://pro.fiverr.com/freelancers/angelopillon","https://soundbetter.com/profiles/618271-angelo-pillon","https://www.instagram.com/angelopillon.studio/"],"image":"https://angelopillon.com/assets/img/angelo-240.jpg","knowsAbout":["Audio mixing","Audio mastering","Stem mastering","Analog mastering","Loudness (LUFS)","Apple Digital Masters"],"alumniOf":{"@type":"CollegeOrUniversity","name":"Conservatorio di Musica Benedetto Marcello di Venezia","url":"https://www.conservatoriovenezia.net","sameAs":"https://en.wikipedia.org/wiki/Conservatorio_di_Musica_Benedetto_Marcello_di_Venezia"},"hasCredential":{"@type":"EducationalOccupationalCredential","name":"Apple Digital Masters","credentialCategory":"certification","recognizedBy":{"@type":"Organization","name":"Apple"}},"hasOccupation":[{"@type":"Occupation","name":"Sound engineer"},{"@type":"Occupation","name":"Mixing engineer"},{"@type":"Occupation","name":"Mastering engineer"}],"workLocation":[{"@type":"Place","name":"Milano","address":{"@type":"PostalAddress","addressLocality":"Milano","addressCountry":"IT"}},{"@type":"Place","name":"Friuli","address":{"@type":"PostalAddress","addressRegion":"Friuli-Venezia Giulia","addressCountry":"IT"}}],"knowsLanguage":["it","en","de","es"],"address":{"@type":"PostalAddress","addressLocality":"Milano","addressCountry":"IT"}},"mainEntityOfPage":"https://angelopillon.com/audio-interface-latency-buffer-size-chart","image":"https://angelopillon.com/assets/og/en-audio-interface-latency-buffer-size-chart.png","articleSection":"Tutorial","wordCount":1062}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://angelopillon.com/"},{"@type":"ListItem","position":2,"name":"Articles","item":"https://angelopillon.com/articles"},{"@type":"ListItem","position":3,"name":"Audio interface latency: buffer size chart, how many ms you can hear, how to cut it","item":"https://angelopillon.com/audio-interface-latency-buffer-size-chart"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"HowTo","name":"Audio interface latency: buffer size chart, how many ms you can hear, how to cut it","description":"How many milliseconds is a 64, 128 or 512 sample buffer? A chart at 44.1, 48 and 96 kHz, how much latency you notice when singing or playing, and how to cut it.","inLanguage":"en","step":[{"@type":"HowToStep","name":"Use the right driver","text":"Use the right driver On Windows choose the manufacturer's ASIO driver, not the generic one. On a Mac, Core Audio takes care of it. This step makes the biggest difference, more than USB versus Thunderbolt."},{"@type":"HowToStep","name":"Lower the buffer only while recording","text":"Lower the buffer only while recording Start at 128 samples. If the computer copes, go to 64. If you hear clicks, go back up. When the take is done, return to 512 or 1024."},{"@type":"HowToStep","name":"Switch on low latency mode","text":"Switch on low latency mode Look-ahead limiters, linear phase EQs, de-noisers and convolution reverbs add delay that the buffer setting doesn't show. Almost every DAW has a mode that suspends them while you record: use it, or bypass them by hand."},{"@type":"HowToStep","name":"Go for direct monitoring","text":"Go for direct monitoring Many interfaces send the microphone to the headphones without passing through the computer: almost zero latency. Interfaces with DSP do the same with compression and reverb on. I work with a UA Apollo, which does exactly that: the singer hears a finished sound with no delay."},{"@type":"HowToStep","name":"Freeze the heavy tracks","text":"Freeze the heavy tracks Synths and long plugin chains eat CPU. Freeze or bounce them before you lower the buffer."},{"@type":"HowToStep","name":"Measure the real latency","text":"Measure the real latency Connect an output to an input with a cable, play a click and record it on another track. The gap between the two is the delay your DAW isn't compensating. If it is more than a few samples, correct it in the audio settings."}],"totalTime":"PT15M","tool":[{"@type":"HowToTool","name":"Audio interface with its own driver"},{"@type":"HowToTool","name":"DAW"},{"@type":"HowToTool","name":"Cable for a loopback test"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"en","mainEntity":[{"@type":"Question","name":"What buffer size should I use to record vocals?","acceptedAnswer":{"@type":"Answer","text":"64 or 128 samples at 48 kHz, or the interface’s direct monitoring with any buffer. The second way is the most comfortable for singers."}},{"@type":"Question","name":"What buffer size is best for mixing?","acceptedAnswer":{"@type":"Answer","text":"512 or 1024 samples. The CPU can breathe and you can run more plugins. The exported audio is identical whatever the buffer."}},{"@type":"Question","name":"Why do I hear clicks and crackles?","acceptedAnswer":{"@type":"Answer","text":"The computer can’t fill the buffer in time. Raise it, freeze heavy tracks, close other programs and plug the interface straight into the computer, with no hub."}},{"@type":"Question","name":"Does Thunderbolt have lower latency than USB?","acceptedAnswer":{"@type":"Answer","text":"It can, but driver quality matters most. A good USB interface beats a Thunderbolt one with a mediocre driver."}}]}</script>
+</head>
+<body class="">
+<a class="skip" href="#main">Skip to content</a>
+<div class="progress" aria-hidden="true"></div>
+<header class="site-header">
+  <div class="wrap hdr">
+    <a class="brand" href="/"><svg class="brand__mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 43 56" aria-hidden="true" focusable="false"><g fill="currentColor"><rect x="0" y="0" width="7" height="56" rx="3.5"/><rect x="12" y="9" width="7" height="38" rx="3.5"/><rect x="24" y="15.5" width="7" height="25" rx="3.5"/><rect x="36" y="20.5" width="7" height="15" rx="3.5"/></g></svg><span>Angelo Pillon</span></a>
+    <nav class="nav" aria-label="Main">
+      <a href="/#services">Services</a>
+      <a href="/music-production">Production</a>
+      <a href="/about">About</a>
+      <a href="/tools/">Tools</a>
+      <a href="/articles" aria-current="page">Articles</a>
+      <a href="/#contact">Contact</a>
+      
+    </nav>
+    <div class="hdr-actions">
+      <details class="lang">
+        <summary><span class="sr-only">Language: </span>EN <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></summary>
+        <ul>
+          <li><a href="/audio-interface-latency-buffer-size-chart" hreflang="en" lang="en" aria-current="true">English <span>EN</span></a></li>
+          <li><a href="/it/articoli/latenza-scheda-audio-buffer" hreflang="it" lang="it">Italiano <span>IT</span></a></li>
+          <li><a href="/de/artikel/audio-interface-latenz-puffergroesse" hreflang="de" lang="de">Deutsch <span>DE</span></a></li>
+          <li><a href="/es/" hreflang="es" lang="es">Español <span>ES</span></a></li>
+          
+        </ul>
+      </details>
+      <a class="btn btn--small" href="/#contact">Start a project</a>
+    </div>
+    <button class="menu-btn" type="button" aria-label="Menu" aria-expanded="false"><span></span><span></span></button>
+  </div>
+</header>
+<main id="main">
+<article>
+  <header class="article-head wrap">
+    <ol class="crumbs" aria-label="Breadcrumb">
+      <li><a href="/">Home</a></li><li><a href="/articles">Articles</a></li><li><span aria-current="page">Tutorial</span></li>
+    </ol>
+    <span class="cap" data-cat="tutorial">Tutorial</span>
+    <h1 class="t-h1">Audio interface latency: buffer size chart, how many ms you can hear, how to cut it</h1>
+    <nav class="lang-seg lang-seg--small" aria-label="Read in"><span>Read in</span><a href="/it/articoli/latenza-scheda-audio-buffer" hreflang="it" lang="it">Italiano</a><a href="/audio-interface-latency-buffer-size-chart" hreflang="en" lang="en" aria-current="page">English</a><a href="/de/artikel/audio-interface-latenz-puffergroesse" hreflang="de" lang="de">Deutsch</a></nav>
+    <p class="t-lead dek">You sing and hear yourself late, or the DAW crackles. It is the same slider, set to the wrong side. Here are the numbers, and what to use when you record and when you mix.</p>
+    <div class="meta">
+      <span>By <a href="/about" rel="author">Angelo Pillon</a></span>
+      <time datetime="2026-12-23">23 December 2026</time>
+      <span>5 min read</span>
+      
+      <span class="share">
+        <button type="button" data-share="copy" data-done="Link copied" aria-label="Copy link" title="Copy link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M10 14a5 5 0 0 0 7.07 0l3-3a5 5 0 0 0-7.07-7.07l-1 1"/><path d="M14 10a5 5 0 0 0-7.07 0l-3 3a5 5 0 0 0 7.07 7.07l1-1"/></svg></button>
+        <a href="https://wa.me/?text=Audio%20interface%20latency%3A%20buffer%20size%20chart%2C%20how%20many%20ms%20you%20can%20hear%2C%20how%20to%20cut%20it%20https%3A%2F%2Fangelopillon.com%2Faudio-interface-latency-buffer-size-chart" rel="noopener" target="_blank" aria-label="Share on WhatsApp" title="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.6.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.8-1.4a.5.5 0 0 0 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.7-1.2 2.2 2.2 0 0 0 .2-1.2c-.1-.1-.3-.2-.5-.3z"/></svg></a>
+        <a href="https://t.me/share/url?url=https%3A%2F%2Fangelopillon.com%2Faudio-interface-latency-buffer-size-chart&amp;text=Audio%20interface%20latency%3A%20buffer%20size%20chart%2C%20how%20many%20ms%20you%20can%20hear%2C%20how%20to%20cut%20it" rel="noopener" target="_blank" aria-label="Share on Telegram" title="Telegram"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.9 4.3 18.7 19.4c-.2 1-.9 1.3-1.7.8l-4.8-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.9 9-8.1c.4-.3-.1-.5-.6-.2L6.4 13.2l-4.7-1.5c-1-.3-1-1 .2-1.5l18.4-7.1c.9-.3 1.6.2 1.6 1.2z"/></svg></a>
+        <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fangelopillon.com%2Faudio-interface-latency-buffer-size-chart" rel="noopener" target="_blank" aria-label="Share on LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.3c0-1.3 0-2.9-1.8-2.9s-2 1.4-2 2.8V21h-4z"/></svg></a>
+        <button type="button" data-share="native" aria-label="Share" title="Share"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3v13M7 8l5-5 5 5"/><path d="M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/></svg></button>
+      </span>
+    </div>
+  </header>
+  <div class="wrap">
+    <div class="article-grid">
+      <nav class="toc" aria-label="On this page">
+        <details open><summary>On this page</summary>
+        <h2 aria-hidden="true">On this page</h2>
+        <ol><li><a href="#the-chart-how-many-milliseconds-is-your-buffer">The chart: how many milliseconds is your buffer?</a></li><li><a href="#how-much-latency-is-too-much">How much latency is too much?</a></li><li><a href="#how-to-reduce-it-step-by-step">How to reduce it, step by step</a></li><li><a href="#does-latency-ruin-the-recording">Does latency ruin the recording?</a></li><li><a href="#is-it-worth-working-at-96-khz-for-lower-latency">Is it worth working at 96 kHz for lower latency?</a></li><li><a href="#frequently-asked-questions">Frequently asked questions</a></li><li><a href="#sources">Sources</a></li></ol>
+        </details>
+      </nav>
+      <div class="prose">
+        <div class="howto-meta"><span><b>Time</b>15 minutes</span><span><b>Level</b>Beginner</span><span><b>You need</b>Your audio interface, your DAW, an up-to-date driver</span></div>
+<div class="tldr"><span class="box__title">In short</span>
+<ul>
+<li>Buffer latency = samples ÷ sample rate. 128 samples at 48 kHz is 2.7 ms, which becomes at least 5.3 for the round trip.</li>
+<li>Record at 64 or 128 samples. Mix at 512 or 1024: you don't need low latency there.</li>
+<li>Singers on headphones are the most sensitive. If you hear a delay, switch on your interface's direct monitoring.</li>
+<li>Clicks and dropouts mean the buffer is too small for the work your CPU is doing.</li>
+</ul></div>
+<figure class="fig-web"><img alt="Focusrite Forte USB audio interface next to a keyboard" decoding="async" height="933" loading="lazy" sizes="(max-width: 760px) 100vw, 760px" src="/.netlify/images?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F5%2F58%2FFocusrite_Forte_2x4_USB_audio_interface_-_2014_NAMM_Show_%2528by_Matt_Vanacoro%2529.jpg%2F1920px-Focusrite_Forte_2x4_USB_audio_interface_-_2014_NAMM_Show_%2528by_Matt_Vanacoro%2529.jpg&amp;w=1400&amp;q=80" srcset="/.netlify/images?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F5%2F58%2FFocusrite_Forte_2x4_USB_audio_interface_-_2014_NAMM_Show_%2528by_Matt_Vanacoro%2529.jpg%2F1920px-Focusrite_Forte_2x4_USB_audio_interface_-_2014_NAMM_Show_%2528by_Matt_Vanacoro%2529.jpg&amp;w=800&amp;q=80 800w, /.netlify/images?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F5%2F58%2FFocusrite_Forte_2x4_USB_audio_interface_-_2014_NAMM_Show_%2528by_Matt_Vanacoro%2529.jpg%2F1920px-Focusrite_Forte_2x4_USB_audio_interface_-_2014_NAMM_Show_%2528by_Matt_Vanacoro%2529.jpg&amp;w=1400&amp;q=80 1400w" width="1400"/><figcaption>Everything you hear on headphones while recording passes through here twice: once in, once out. <span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Focusrite_Forte_2x4_USB_audio_interface_-_2014_NAMM_Show_(by_Matt_Vanacoro).jpg" rel="noopener" target="_blank">Matt Vanacoro</a>, <a href="https://creativecommons.org/licenses/by/2.0/" rel="noopener" target="_blank">CC BY 2.0</a>, via Wikimedia Commons</span></figcaption></figure>
+<p>Latency is the time between singing or playing a note and hearing it on your headphones. The computer doesn’t work sample by sample: it collects them in groups, the buffer, processes them and sends them back out. The bigger the group, the calmer the computer, and the longer you wait.</p>
+<h2 id="the-chart-how-many-milliseconds-is-your-buffer">The chart: how many milliseconds is your buffer?</h2>
+
+<table class="t-grid" tabindex="0">
+<thead>
+<tr>
+<th>Buffer</th>
+<th>44.1 kHz</th>
+<th>48 kHz</th>
+<th>96 kHz</th>
+<th>Round trip at 48 kHz</th>
+<th>Like standing at</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>32</strong></td>
+<td>0.7 ms</td>
+<td>0.7 ms</td>
+<td>0.3 ms</td>
+<td>1.3 ms</td>
+<td>0.5 m</td>
+</tr>
+<tr>
+<td><strong>64</strong></td>
+<td>1.5 ms</td>
+<td>1.3 ms</td>
+<td>0.7 ms</td>
+<td>2.7 ms</td>
+<td>0.9 m</td>
+</tr>
+<tr>
+<td><strong>128</strong></td>
+<td>2.9 ms</td>
+<td>2.7 ms</td>
+<td>1.3 ms</td>
+<td>5.3 ms</td>
+<td>1.8 m</td>
+</tr>
+<tr>
+<td><strong>256</strong></td>
+<td>5.8 ms</td>
+<td>5.3 ms</td>
+<td>2.7 ms</td>
+<td>10.7 ms</td>
+<td>3.7 m</td>
+</tr>
+<tr>
+<td><strong>512</strong></td>
+<td>11.6 ms</td>
+<td>10.7 ms</td>
+<td>5.3 ms</td>
+<td>21.3 ms</td>
+<td>7.3 m</td>
+</tr>
+<tr>
+<td><strong>1024</strong></td>
+<td>23.2 ms</td>
+<td>21.3 ms</td>
+<td>10.7 ms</td>
+<td>42.7 ms</td>
+<td>14.6 m</td>
+</tr>
+<tr>
+<td><strong>2048</strong></td>
+<td>46.4 ms</td>
+<td>42.7 ms</td>
+<td>21.3 ms</td>
+<td>85.3 ms</td>
+<td>29.3 m</td>
+</tr>
+</tbody>
+</table>
+<p>The first three columns are the delay of a single buffer. In reality you go through at least two, one in and one out: that is the “round trip” column. Converters and a driver safety margin add a little more, usually between 1 and 3 ms.</p>
+<p>The last column turns the number into something familiar: sound travels about 34 centimetres per millisecond in air. Playing guitar with 10.7 ms of latency is like standing less than four metres from the amp. Nobody on a stage calls that a delay.</p>
+<aside class="art-tool" aria-label="Free tool"><span class="art-tool__kicker">Free tool</span><a class="art-tool__card" href="/tools/online-metronome"><span class="art-tool__face" aria-hidden="true"><svg class="tface" viewBox="0 0 360 200" role="img" aria-label="Metronome" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', sans-serif"><path d="M74 26 L118 26 L146 172 L46 172 Z" fill="#0E0E10" stroke="rgba(255,255,255,.16)" stroke-linejoin="round"/><line x1="52" y1="150" x2="140" y2="150" stroke="rgba(255,255,255,.08)"/><line x1="91" y1="42" x2="101" y2="42" stroke="rgba(255,255,255,.16)"/><line x1="93" y1="54" x2="99" y2="54" stroke="rgba(255,255,255,.16)"/><line x1="91" y1="66" x2="101" y2="66" stroke="rgba(255,255,255,.16)"/><line x1="93" y1="78" x2="99" y2="78" stroke="rgba(255,255,255,.16)"/><line x1="91" y1="90" x2="101" y2="90" stroke="rgba(255,255,255,.16)"/><line x1="93" y1="102" x2="99" y2="102" stroke="rgba(255,255,255,.16)"/><line x1="91" y1="114" x2="101" y2="114" stroke="rgba(255,255,255,.16)"/><line x1="93" y1="126" x2="99" y2="126" stroke="rgba(255,255,255,.16)"/><line x1="91" y1="138" x2="101" y2="138" stroke="rgba(255,255,255,.16)"/><g class="tf-pend" style="transform-origin:96px 150px"><line x1="96" y1="150" x2="96" y2="30" stroke="#F5F5F7" stroke-width="1.8" stroke-linecap="round"/><rect x="88" y="60" width="16" height="13" rx="3" fill="#D4B26A"/></g><circle cx="96" cy="150" r="3" fill="#F5F5F7"/><text x="196" y="88" font-size="46" font-weight="300" letter-spacing="-1" fill="#F5F5F7">120</text><text x="198" y="108" font-size="9.5" letter-spacing="1.6" fill="#A1A1A6">BPM · 4/4</text><rect class="" x="198" y="130" width="8" height="30" rx="4" fill="#D4B26A" fill-opacity="1"/><rect class="tf-glow" x="228" y="142" width="8" height="18" rx="4" fill="#F5F5F7" fill-opacity="0.5"/><rect class="tf-glow" x="258" y="142" width="8" height="18" rx="4" fill="#F5F5F7" fill-opacity="0.5"/><rect class="tf-glow" x="288" y="142" width="8" height="18" rx="4" fill="#F5F5F7" fill-opacity="0.5"/><line x1="196" y1="166" x2="300" y2="166" stroke="rgba(255,255,255,.16)"/></svg></span><span class="art-tool__body"><span class="art-tool__name">Metronome</span><span class="art-tool__text">A steady click from 30 to 300 BPM, with tap tempo, accents and subdivisions.</span><span class="art-tool__go">Open the tool<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span></a></aside><h2 id="how-much-latency-is-too-much">How much latency is too much?</h2>
+<p>It depends on what you do and how you listen. A study by Lester and Boley, presented at the Audio Engineering Society, found that acceptable latency ranges from 42 ms down to less than 1.4 ms depending on the instrument and the monitoring, and that people tolerate more delay from wedges than from in-ears. These are the practical limits I suggest:</p>
+<table tabindex="0">
+<thead>
+<tr>
+<th>What you do</th>
+<th>Stay below</th>
+<th>Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Singing on headphones</td>
+<td>5 ms, or direct monitoring</td>
+<td>your voice reaches you instantly through your skull and adds to the late one</td>
+</tr>
+<tr>
+<td>Drums, percussion, finger drumming</td>
+<td>6-8 ms</td>
+<td>attack is everything</td>
+</tr>
+<tr>
+<td>Guitar or bass through an amp sim</td>
+<td>10 ms</td>
+<td>like standing three metres from the amp</td>
+</tr>
+<tr>
+<td>MIDI keys and synths</td>
+<td>10-12 ms</td>
+<td>soft attacks are forgiving</td>
+</tr>
+<tr>
+<td>Mixing and editing</td>
+<td>doesn’t matter</td>
+<td>you are listening, not playing</td>
+</tr>
+</tbody>
+</table>
+<aside class="adbox" aria-label="Advertisement"><span class="adbox__label">Advertisement</span><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-1931563231268808" data-ad-slot="8662380533" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({});</script></aside><h2 id="how-to-reduce-it-step-by-step">How to reduce it, step by step</h2>
+<ol class="steps-list">
+<li><div><h3 id="use-the-right-driver">Use the right driver</h3><p>On Windows choose the manufacturer's ASIO driver, not the generic one. On a Mac, Core Audio takes care of it. This step makes the biggest difference, more than USB versus Thunderbolt.</p></div></li>
+<li><div><h3 id="lower-the-buffer-only-while-recording">Lower the buffer only while recording</h3><p>Start at 128 samples. If the computer copes, go to 64. If you hear clicks, go back up. When the take is done, return to 512 or 1024.</p></div></li>
+<li><div><h3 id="switch-on-low-latency-mode">Switch on low latency mode</h3><p>Look-ahead limiters, linear phase EQs, de-noisers and convolution reverbs add delay that the buffer setting doesn't show. Almost every DAW has a mode that suspends them while you record: use it, or bypass them by hand.</p></div></li>
+<li><div><h3 id="go-for-direct-monitoring">Go for direct monitoring</h3><p>Many interfaces send the microphone to the headphones without passing through the computer: almost zero latency. Interfaces with DSP do the same with compression and reverb on. I work with a UA Apollo, which does exactly that: the singer hears a finished sound with no delay.</p></div></li>
+<li><div><h3 id="freeze-the-heavy-tracks">Freeze the heavy tracks</h3><p>Synths and long plugin chains eat CPU. Freeze or bounce them before you lower the buffer.</p></div></li>
+<li><div><h3 id="measure-the-real-latency">Measure the real latency</h3><p>Connect an output to an input with a cable, play a click and record it on another track. The gap between the two is the delay your DAW isn't compensating. If it is more than a few samples, correct it in the audio settings.</p></div></li>
+</ol>
+<blockquote class="pull">Small buffer when you play, large buffer when you mix. That is the only rule to remember.</blockquote>
+<h2 id="does-latency-ruin-the-recording">Does latency ruin the recording?</h2>
+<p>Normally not. The DAW knows how much delay the interface introduces and shifts the recorded track back, so it stays in time. The only problem is what you hear while playing, but that changes how you play: people who hear themselves late tend to slow down.</p>
+<p>If your tracks are always late against the click, the driver is reporting the wrong value. The cable test tells you in a minute.</p>
+<h2 id="is-it-worth-working-at-96-khz-for-lower-latency">Is it worth working at 96 kHz for lower latency?</h2>
+<p>With the same buffer the delay halves, but the computer has twice as many samples to process, so it often forces you into a larger buffer. The gain is small and the files double in size. Choose your sample rate for other reasons: they are in <a href="/sample-rate-44-1-48-or-96-khz">44.1, 48 or 96 kHz</a>.</p>
+<h2 id="frequently-asked-questions">Frequently asked questions</h2>
+<p><strong>What buffer size should I use to record vocals?</strong> 64 or 128 samples at 48 kHz, or the interface’s direct monitoring with any buffer. The second way is the most comfortable for singers.</p>
+<p><strong>What buffer size is best for mixing?</strong> 512 or 1024 samples. The CPU can breathe and you can run more plugins. The exported audio is identical whatever the buffer.</p>
+<p><strong>Why do I hear clicks and crackles?</strong> The computer can’t fill the buffer in time. Raise it, freeze heavy tracks, close other programs and plug the interface straight into the computer, with no hub.</p>
+<p><strong>Does Thunderbolt have lower latency than USB?</strong> It can, but driver quality matters most. A good USB interface beats a Thunderbolt one with a mediocre driver.</p>
+<div class="callout"><p><strong>Recorded at home and want it to sound like a record?</strong> Send me the tracks: I clean them, align them and take them to a finished mix and master.</p><a class="cta" href="/mixing-engineer">Mixing and mastering</a></div>
+<h2 id="sources">Sources</h2>
+<ul>
+<li><a href="https://aes2.org/publications/elibrary-page/?id=14256">Lester and Boley, The Effects of Latency on Live Sound Monitoring, AES 123</a></li>
+<li><a href="https://www.prosoundweb.com/a-matter-of-timing-clarifying-latency-and-putting-it-into-context/">ProSoundWeb, putting latency into context</a></li>
+</ul>
+        <aside class="adbox" aria-label="Advertisement"><span class="adbox__label">Advertisement</span><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-1931563231268808" data-ad-slot="5167269919" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({});</script></aside>
+        <aside class="author-box" aria-label="About the author">
+          <img src="/assets/img/angelo-240.jpg" alt="Angelo Pillon" width="88" height="88" loading="lazy">
+          <div>
+            <b><a href="/about" rel="author">Angelo Pillon</a></b>
+            <p>Mixing and mastering engineer in Milan. 15+ years behind the console, a hybrid analog and digital chain, Apple Digital Masters certification and a 4.9/5 rating from more than 700 reviews.</p>
+            <div class="btn-row"><a class="btn btn--small" href="/#contact">Work with Angelo</a><a class="btn btn--ghost btn--small" href="/loudness-meter">Try the free LUFS meter</a></div>
+            <p class="author-box__svc"><a href="/mixing-engineer">Mix and master</a><a href="/mastering-engineer">Mastering</a><a href="/stem-mastering">Stem mastering</a><a href="/mix-feedback">Mix feedback</a></p>
+          </div>
+        </aside>
+        <aside class="pref-src" aria-label="Follow the studio journal on Google">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8-4.3-4.1 5.9-.9z"/></svg>
+          <div>
+            <b>Follow the studio journal on Google</b>
+            <p>Add angelopillon.com to your preferred sources: when you search a topic in the news, new articles from here will show up more often in Top Stories.</p>
+            <a class="btn btn--ghost btn--small" href="https://www.google.com/preferences/favorites?q=angelopillon.com" rel="noopener" target="_blank">Add as a preferred source on Google</a>
+          </div>
+        </aside>
+        <section class="related" aria-labelledby="h-rel">
+          <h2 id="h-rel">Keep reading</h2>
+          <div class="rule-list">
+            <a class="post-row" href="/how-to-record-electric-guitar-without-an-amp"><span class="cap" data-cat="tutorial">Tutorial</span><h3>How to record electric guitar without an amp: DI, amp sims and IRs, step by step</h3><span class="post-row__meta">5 min</span></a>
+            <a class="post-row" href="/how-to-record-vocals-at-home"><span class="cap" data-cat="tutorial">Tutorial</span><h3>How to record vocals at home, step by step</h3><span class="post-row__meta">5 min</span></a>
+            <a class="post-row" href="/sample-rate-44-1-48-or-96-khz"><span class="cap" data-cat="mixing">Mixing</span><h3>44.1, 48 or 96 kHz: which sample rate should you record and mix at?</h3><span class="post-row__meta">3 min</span></a>
+            
+          </div>
+        </section>
+        <nav class="prevnext" aria-label="More articles">
+          <a href="/how-to-record-electric-guitar-without-an-amp"><span>Newer</span><b>How to record electric guitar without an amp: DI, amp sims and IRs, step by step</b></a>
+          <a href="/bpm-to-ms-delay-chart"><span>Older</span><b>BPM to ms: the delay time chart, from 60 to 180 BPM</b></a>
+        </nav>
+        
+      </div>
+    </div>
+  </div>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="ft-cols">
+      <div class="ft-brand">
+        <b><svg class="brand__mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 43 56" aria-hidden="true" focusable="false"><g fill="currentColor"><rect x="0" y="0" width="7" height="56" rx="3.5"/><rect x="12" y="9" width="7" height="38" rx="3.5"/><rect x="24" y="15.5" width="7" height="25" rx="3.5"/><rect x="36" y="20.5" width="7" height="15" rx="3.5"/></g></svg>Angelo Pillon</b>
+        <p>Mixing and mastering engineer. Hybrid analog and digital studio in Milan, Apple Digital Masters certified.</p>
+      </div>
+      <div class="ft-col">
+        <h2>Services</h2>
+        <ul><li><a href="/mastering-engineer">Mastering</a></li><li><a href="/mixing-engineer">Mix and master</a></li><li><a href="/stem-mastering">Stem mastering</a></li><li><a href="/mix-feedback">Mix feedback</a></li><li><a href="/music-production">Production and arrangement</a></li></ul>
+      </div>
+      <div class="ft-col">
+        <h2>Site</h2>
+        <ul><li><a href="/about">About</a></li><li><a href="/tools/">Free tools</a></li><li><a href="/articles">Articles</a></li><li><a href="/it/articoli/">Articoli in italiano</a></li><li><a href="/de/artikel/">Artikel auf Deutsch</a></li><li><a href="/feed.xml">RSS feed</a></li></ul>
+      </div>
+      <div class="ft-col">
+        <h2>Elsewhere</h2>
+        <ul><li><a href="https://www.instagram.com/angelopillon.studio/" rel="noopener" target="_blank">Instagram</a></li><li><a href="https://www.fiverr.com/angelopillon" rel="noopener" target="_blank">Fiverr</a></li><li><a href="https://soundbetter.com/profiles/618271-angelo-pillon" rel="noopener" target="_blank">SoundBetter</a></li></ul>
+      </div>
+      
+    </div>
+    <div class="ft-bottom">
+      <span>© <span data-year>2026</span> Angelo Pillon, Milan, Italy · P.IVA 01981550930</span>
+      <nav aria-label="Legal"><a href="/privacy-policy">Privacy policy</a><button type="button" data-consent-open data-consent-none="No cookie choice is needed in your region: analytics run without advertising identifiers.">Cookie settings</button></nav>
+    </div>
+  </div>
+</footer>
+
+<script src="/assets/js/site.js?v=202612231118" defer></script>
+<script src="/assets/js/motion.js?v=202612231118" defer></script>
+
+</body>
+</html>

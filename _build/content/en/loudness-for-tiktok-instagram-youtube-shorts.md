@@ -49,6 +49,8 @@ Measure your master in the [LUFS meter](/loudness-meter) and see how each platfo
 
 <div class="callout">Promoting a release with short videos? I master for streaming and phone speakers at the same time. <a class="cta" href="/#contact">Get in touch</a></div>
 
+If the problem isn't loudness but quality, start from [why music sounds bad on TikTok and Instagram](/why-music-sounds-bad-on-tiktok-and-instagram): it has the export settings step by step.
+
 ## Frequently asked questions
 
 **What LUFS for TikTok?** TikTok publishes no target. Use your streaming master; extreme loudness brings no advantage after re-encoding.

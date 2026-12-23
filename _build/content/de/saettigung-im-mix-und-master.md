@@ -54,4 +54,6 @@ Im Mastering sorgt Sättigung für Zusammenhalt und dafür, dass der Track mit s
 - Becken und Zischlaute beginnen zu britzeln.
 - Der Mix klingt lauter, aber weniger tief.
 
+Ein sehr konkreter Einsatz: den Bass auf dem Handy hörbar machen, siehe [warum Musik auf TikTok und Instagram schlecht klingt](/de/artikel/warum-musik-auf-tiktok-und-instagram-schlecht-klingt).
+
 <div class="callout"><p><strong>Mehr Dichte, ohne Dynamik zu verlieren?</strong> Analoges Mastering durch eine Kette mit Band und Kompression. Ab $60 pro Track.</p><a class="cta" href="/de/#contact">Mastering anfragen</a></div>

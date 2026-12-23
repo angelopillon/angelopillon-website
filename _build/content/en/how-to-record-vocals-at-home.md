@@ -73,6 +73,8 @@ Once the vocal is recorded, put the mix package together. Every item saves time 
 
 If the vocal needs tuning, the difference between a natural and a robotic result lies entirely in note-by-note work: it is included in my mixing service. If you want to see how I handle vocal compression, there is a tutorial on [vocal compression with two compressors in series](/vocal-compression).
 
+If you don't recognise yourself when you listen back, that's normal: [why your voice sounds different on recordings](/why-does-my-voice-sound-different-on-recordings). If you hear yourself late in the headphones, look at the [latency chart](/audio-interface-latency-buffer-size-chart).
+
 ## Frequently asked questions
 
 **Is a dynamic or a condenser microphone better for recording at home?** In an untreated room the dynamic often wins, because it picks up less of the room. In a room with even a little absorption, the condenser gives more detail and air.

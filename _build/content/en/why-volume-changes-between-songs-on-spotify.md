@@ -82,6 +82,8 @@ Tracks louder than the chosen level are turned down. Quieter ones are turned up 
 
 If you want to try, measure a track with my [free LUFS meter](/loudness-meter). If you make music, the article [how loud should your master be](/how-loud-should-your-master-be) explains how to choose the right level.
 
+If it is the same song that seems louder in one app than in another, the reason is in [why Spotify is louder than Apple Music](/why-is-spotify-louder-than-apple-music).
+
 ## Frequently asked questions
 
 **Should I turn normalisation on?** For mixed playlists, yes: you avoid volume jumps. For an album, album mode keeps the differences the artist intended.

@@ -89,6 +89,8 @@ Das heißt nicht, dass du Tausende ausgeben musst. Es heißt, nach einem Preis z
 
 Zusammen kosten sie meist weniger, und der Sound ist von Anfang bis Ende stimmig, weil der Mastering-Engineer den Mix schon kennt. Getrennt bekommst du ein zweites Paar Ohren. Beides ist eine gute Wahl: Den Unterschied zwischen den Phasen erkläre ich im Artikel über den [Unterschied zwischen Mixing und Mastering](/de/artikel/unterschied-mixing-mastering), und wie ein Projekt aus der Ferne abläuft, in [Online-Mixing und -Mastering: so läuft es ab](/de/artikel/online-mixing-und-mastering-ablauf).
 
+Auf der anderen Seite des Angebots arbeitet jemand: Wenn es dich interessiert, liest du hier, [was ein Toningenieur wirklich verdient](/de/artikel/toningenieur-gehalt).
+
 ## Häufige Fragen
 
 **Was kostet das Mastering eines Songs?** Bei einem erfahrenen Online-Tontechniker meist 40 bis 150 Dollar pro Track. Automatisches Mastering kostet ein paar Dollar, die etabliertesten Studios mehrere Hundert.

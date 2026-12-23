@@ -53,4 +53,6 @@ Nel mastering la saturazione serve a dare coesione e a far reggere il brano quan
 - I piatti e le sibilanti friggono.
 - Il mix suona più forte ma meno profondo.
 
+Un uso molto concreto è rendere udibile il basso dal telefono: vedi [perché la musica suona male su TikTok e Instagram](/it/articoli/perche-la-musica-suona-male-su-tiktok-e-instagram).
+
 <div class="callout"><p><strong>Vuoi più densità senza perdere dinamica?</strong> Il mastering analogico passa nella catena con nastro e compressione. Da $60 a brano.</p><a class="cta" href="/it/#contact">Richiedi il mastering</a></div>

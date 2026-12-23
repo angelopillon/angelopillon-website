@@ -78,4 +78,6 @@ If you do not know the BPM and key of the track, the [LUFS meter](/loudness-mete
 
 If you are sending the track for stem mastering, you will find how to group the stems in [what stem mastering is and when it is worth it](/what-is-stem-mastering). The full path, from sending to delivery, is in [online mixing and mastering: how it works](/online-mixing-and-mastering-how-it-works).
 
+If the exported file doesn't sound like the session, the checklist is in [why your mix sounds different after export](/why-does-my-mix-sound-different-after-export).
+
 <div class="callout"><p><strong>Folder ready?</strong> Send me the link through the contact form: I usually reply within a few hours.</p><a class="cta" href="/#contact">Start a project</a></div>

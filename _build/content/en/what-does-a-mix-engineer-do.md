@@ -80,6 +80,8 @@ The ingredients almost everyone shares: learn the technical basics, mix a lot, o
 
 If you want to hand your song to an engineer, here is [how online mixing and mastering works](/online-mixing-and-mastering-how-it-works) and [what it costs in 2026](/how-much-does-mixing-and-mastering-cost). To see how I work on vocals, read how to [tune them with Melodyne](/natural-vocal-tuning-with-melodyne) without making them sound robotic.
 
+And on the money side, with data and sources: [mixing engineer salary](/mixing-engineer-salary).
+
 ## Frequently asked questions
 
 **What is the difference between a mix engineer and a mastering engineer?** The mix engineer works on the individual tracks and decides the balance of the song. The mastering engineer works on the finished mix and prepares it for release: cohesion, loudness, formats.

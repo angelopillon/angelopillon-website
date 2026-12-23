@@ -64,4 +64,6 @@ Vocal and 808 share fewer frequencies than you might think: the 808’s fundamen
 
 When the job calls for invisible correction rather than the effect, I work note by note: that is the method in [tuning vocals with Melodyne](/natural-vocal-tuning-with-melodyne). And it all starts with a good take: [how to record vocals at home](/how-to-record-vocals-at-home).
 
+If the beat is already finished and you only have the stereo file, the method is in [how to mix vocals over a beat](/how-to-mix-vocals-over-a-beat).
+
 <div class="callout"><p><strong>Got a vocal that needs work before the mix?</strong> Vocal tuning, timing and de-essing are included in mix and master, from $125.</p><a class="cta" href="/#contact">Start a project</a></div>

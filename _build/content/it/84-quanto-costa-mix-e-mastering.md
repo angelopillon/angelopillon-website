@@ -88,6 +88,8 @@ Non significa che serva spendere migliaia di euro. Significa cercare un prezzo c
 
 Insieme costano di solito meno e il suono è coerente dall’inizio alla fine, perché chi masterizza conosce già il mix. Separati ti danno un secondo paio di orecchie. Sono entrambe scelte valide: la differenza tra le due fasi la spiego nell’articolo sulla [differenza tra mix e mastering](/it/articoli/differenza-mix-mastering), e come si svolge un progetto a distanza in [mix e mastering online: come funziona](/it/articoli/mix-e-mastering-online-come-funziona).
 
+Dall’altra parte del preventivo c’è chi lavora: se ti incuriosisce, qui trovi [quanto guadagna davvero un fonico](/it/articoli/quanto-guadagna-un-fonico).
+
 ## Domande frequenti
 
 **Quanto costa il mastering di una canzone?** Da un fonico online con esperienza, di solito tra 40 e 150 dollari a brano. Il mastering automatico costa pochi dollari, gli studi più affermati diverse centinaia.

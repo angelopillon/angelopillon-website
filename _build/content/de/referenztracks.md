@@ -54,4 +54,6 @@ Referenzen sind fertige Master, fast immer lauter als dein Mix. So verglichen kl
 
 Wenn du einen Track zum Mixen oder Mastern schickst, leg eine oder zwei Referenzen bei und schreib, was dir an jeder gefällt: „die Kick in diesem“, „die Stimme in jenem“. Das ist die nützlichste Information, die du geben kannst.
 
+Wirkt dein Mix im Vergleich dumpf, steht die wahrscheinlichste Ursache in [warum dein Mix matschig klingt](/de/artikel/warum-klingt-mein-mix-matschig).
+
 <div class="callout"><p><strong>Hast du eine bestimmte Referenz im Kopf?</strong> Schick sie mit deinen Stems: Mix und Master starten dort. Ab $125.</p><a class="cta" href="/de/#contact">Projekt starten</a></div>

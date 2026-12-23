@@ -90,6 +90,8 @@ Per il rap trovi la catena completa nell’articolo sulla [voce rap e trap con A
 
 **Giudicare in solo e a volume diverso.** Ogni anello va giudicato nel mix e a pari volume con il bypass. Più forte sembra sempre meglio.
 
+Per l’ultimo anello, lo spazio, ci sono i valori per genere in [riverbero sulla voce](/it/articoli/riverbero-sulla-voce-impostazioni).
+
 ## Domande frequenti
 
 **In che ordine vanno EQ e compressore sulla voce?** L’EQ sottrattivo prima del compressore, l’EQ di colore dopo. Così il compressore non reagisce a frequenze inutili e i boost non vengono schiacciati.

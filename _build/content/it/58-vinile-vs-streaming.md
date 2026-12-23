@@ -90,6 +90,8 @@ Se stai stampando un disco, il master per lo streaming non basta. Servono scelte
 
 Il master per vinile è un lavoro a sé. Se vuoi capire cosa cambia, leggi l’articolo sul [mastering analogico](/it/articoli/mastering-analogico), quello sui [formati di consegna del master](/it/articoli/formati-consegna-master) e la guida sul [de-esser](/it/articoli/de-esser-sibilanti).
 
+Durata dei lati, bassi, sibilanti e file da consegnare sono nella guida al [mastering per vinile](/it/articoli/mastering-per-vinile).
+
 ## Domande frequenti
 
 **Un vinile è “analogico” anche se il brano è stato registrato in digitale?** Il supporto è analogico, ma la catena prima può essere tutta digitale. Oggi quasi tutti i dischi partono da un master digitale.

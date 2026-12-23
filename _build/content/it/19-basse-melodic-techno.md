@@ -40,4 +40,6 @@ Prima le orecchie, sempre, ma i numeri colgono quello che le orecchie stanche pe
 
 Come proteggo cassa e rumble nella fase finale lo spiego nella guida al [mastering techno](/it/articoli/mastering-techno).
 
+Fase, incastro e misure tra i due strumenti, per qualsiasi genere, sono in [cassa e basso nel mix](/it/articoli/cassa-e-basso-nel-mix).
+
 <div class="callout"><p><strong>Le basse ti fanno la guerra?</strong> Lo stem mastering mi dà il controllo separato di cassa e basso: spesso è tutto quello che serve a un brano techno. Fino a 40 stem, $100.</p><a class="cta" href="/it/#contact">Mandami il brano</a></div>

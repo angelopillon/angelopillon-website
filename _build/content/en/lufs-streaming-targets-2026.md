@@ -82,4 +82,6 @@ True peak measures the peaks that form between one sample and the next when the 
 2. If you already know the numbers, the [streaming loudness calculator](/tools/streaming-loudness-calculator) shows how much each service raises or lowers the track and where the peaks end up.
 3. Compare it with a reference track in your genre at matched loudness, using the [A/B reference player](/tools/ab-reference-player). That is the test that really tells you whether the master holds up.
 
+Two special cases have their own guide: [Spotify against Apple Music](/why-is-spotify-louder-than-apple-music) and [SoundCloud](/soundcloud-upload-format-lufs-audio-quality).
+
 <div class="callout"><p><strong>Want a master that holds up on every platform?</strong> Mastering from $60, delivered in 48 hours, with a club version if the track needs one.</p><a class="cta" href="/#contact">Start a project</a></div>

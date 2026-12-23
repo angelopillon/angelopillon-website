@@ -102,6 +102,8 @@ Wie die Einnahmen funktionieren, steht in [Wie viel zahlt Spotify pro Stream](/d
 
 Willst du lieber mit einem Label veröffentlichen, liest du hier, wie du [ein Demo an ein Label schickst](/de/artikel/demo-an-ein-label-schicken) und gehört wirst.
 
+Fragt dich der Distributor nach einem vorhandenen Code, steht die Antwort in [was ein ISRC ist und wann du einen neuen brauchst](/de/artikel/isrc-code-erklaert).
+
 ## Häufige Fragen
 
 **Kann ich ohne Vertrieb veröffentlichen?** Bei den großen Diensten nicht: Du brauchst einen Vertrieb oder ein Label.

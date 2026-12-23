@@ -72,6 +72,8 @@ If you want to know what a stream pays and how money actually reaches artists, s
 
 <div class="callout"><p><strong>Have a track that started with AI and want to turn it into a real record?</strong> I listen to it and tell you what needs to be recorded, mixed and mastered properly, by a flesh-and-blood engineer.</p><a class="cta" href="/#contact">Get in touch</a></div>
 
+If you work with generated songs, the work on the sound is in [how to make Suno songs sound better](/how-to-make-suno-songs-sound-better).
+
 ## Frequently asked questions
 
 **Does Tidal also delete music made with the help of AI?** No. Tidal only removes fully AI-generated tracks; music created by artists with the help of AI tools stays on the platform.

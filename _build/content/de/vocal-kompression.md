@@ -66,4 +66,6 @@ Wenn das passiert, geh eine Stufe zurück und senk den Threshold, oder lass das 
 
 Für noch mehr Dichte, ohne die Stimme plattzudrücken, nimm einen Bus mit [Parallelkompression](/de/artikel/parallelkompression) dazu. Und vor der Kompression kommt die Intonation: So kannst du [Gesang mit Melodyne stimmen](/de/artikel/gesang-stimmen-mit-melodyne), ohne dass er roboterhaft klingt.
 
+Die Kompression in einer vollständigen Kette zeigt [Vocals auf fertigen Beat mischen](/de/artikel/vocals-auf-fertigen-beat-mischen).
+
 <div class="callout"><p><strong>Die Stimme ist das Zentrum des Tracks.</strong> Mix und Master ab $125, Tuning inklusive: Timing, Dynamik und Effekte, auf deine Stimme abgestimmt.</p><a class="cta" href="/de/#contact">Projekt starten</a></div>

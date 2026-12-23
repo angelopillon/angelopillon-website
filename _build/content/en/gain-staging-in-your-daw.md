@@ -61,4 +61,6 @@ A clean digital EQ or a compressor without analog modelling does not change char
 
 When the mix is ready, prepare the tracks or the premaster following [the tutorial on exporting for mixing and mastering](/export-tracks-for-mixing-and-mastering), and have a look at the [most common premaster mistakes](/premaster-mistakes).
 
+For the last link in the chain, the file you send to mastering, there is the guide to [headroom](/how-much-headroom-for-mastering).
+
 <div class="callout"><p><strong>Rather have me sort out the levels?</strong> Mix and master from $125: you send me the tracks, I send back a master ready for every platform.</p><a class="cta" href="/#contact">Start a project</a></div>

@@ -1821,6 +1821,16 @@ figure.fig-plugin--strip img{ aspect-ratio:3/1; object-fit:cover; }
   .prose table.t-stack td:first-child{ font-weight:650; font-size:1rem; color:var(--ink); padding-bottom:6px; }
   .prose table.t-stack td:first-child::before{ display:none; }
 }
+/* Reference charts full of numbers keep their grid on every screen: compact, aligned figures, first column easy to scan */
+.prose table.t-grid{ display:table; font-variant-numeric:tabular-nums; }
+.prose table.t-grid td{ white-space:nowrap; padding-top:8px; padding-bottom:8px; }
+.prose table.t-grid td:first-child strong{ color:var(--ink); }
+@media (max-width: 640px){
+  .prose table.t-grid{ font-size:.75rem; }
+  .prose table.t-grid th{ font-size:.6875rem; line-height:1.3; vertical-align:bottom; }
+  .prose table.t-grid th, .prose table.t-grid td{ padding:7px 6px 7px 0; }
+  .prose table.t-grid th:last-child, .prose table.t-grid td:last-child{ padding-right:0; }
+}
 
 /* Reading lists ("Keep reading" in articles, related reads on service pages):
    one grouped tile with padded rows and hairlines between them. Inside an article

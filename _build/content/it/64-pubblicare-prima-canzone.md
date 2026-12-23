@@ -101,6 +101,8 @@ Per capire come funzionano gli incassi, leggi [quanto paga Spotify per ogni stre
 
 Se invece vuoi uscire con un’etichetta, ecco [come mandare una demo a un’etichetta](/it/articoli/come-mandare-una-demo-a-un-etichetta) e farti ascoltare.
 
+Quando il distributore ti chiede se hai già un codice, la risposta è in [cos’è l’ISRC e quando ne serve uno nuovo](/it/articoli/codice-isrc).
+
 ## Domande frequenti
 
 **Posso pubblicare senza distributore?** Sui grandi servizi no: serve un distributore o un’etichetta.

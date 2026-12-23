@@ -80,6 +80,8 @@ Die Zutaten, die fast alle teilen: die technischen Grundlagen lernen, viel misch
 
 Willst du deinen Song einem Engineer anvertrauen, hier liest du, [wie Online-Mixing und -Mastering abläuft](/de/artikel/online-mixing-und-mastering-ablauf) und [was es 2026 kostet](/de/artikel/was-kostet-mixing-und-mastering). Wie ich mit Stimmen arbeite, zeigt der Artikel, wie man [Gesang mit Melodyne stimmt](/de/artikel/gesang-stimmen-mit-melodyne), ohne dass er roboterhaft klingt.
 
+Und zum Geld, mit Daten und Quellen: [Toningenieur-Gehalt](/de/artikel/toningenieur-gehalt).
+
 ## Häufige Fragen
 
 **Was ist der Unterschied zwischen Mixing- und Mastering-Engineer?** Der Mixing Engineer arbeitet an den einzelnen Spuren und bestimmt die Balance des Songs. Der Mastering-Engineer arbeitet am fertigen Mix und bereitet ihn für die Veröffentlichung vor: Zusammenhalt, Lautheit, Formate.

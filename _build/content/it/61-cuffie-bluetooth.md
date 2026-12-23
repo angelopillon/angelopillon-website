@@ -87,6 +87,8 @@ Prima del codec conta la cuffia: la sua risposta in frequenza, come aderisce all
 
 Io controllo ogni master anche sugli auricolari wireless più comuni, perché è lì che lo ascolterà una grande parte del pubblico. Se fai musica, leggi la guida per [mixare in cuffia](/it/articoli/mixare-in-cuffia).
 
+Se vuoi una cuffia per lavorare e non solo per ascoltare, leggi [cuffie aperte o chiuse per mixare](/it/articoli/cuffie-aperte-o-chiuse-per-mixare).
+
 ## Domande frequenti
 
 **Come vedo quale codec sto usando?** Su Android nelle opzioni sviluppatore, alla voce sul codec audio Bluetooth. Su iPhone è sempre AAC.

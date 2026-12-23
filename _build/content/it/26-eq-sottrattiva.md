@@ -54,4 +54,6 @@ Se il mix è sbilanciato su tutta la gamma, prima di equalizzare controlla il [g
 
 Per sapere dove cercare le risonanze di ogni strumento, tieni a portata di mano la mappa delle [frequenze degli strumenti](/it/articoli/frequenze-degli-strumenti-eq).
 
+L’uso più frequente è sul fango tra 200 e 500 Hz: il metodo completo è in [perché il mix suona impastato](/it/articoli/perche-il-mix-suona-impastato).
+
 <div class="callout"><p><strong>Il mix suona chiuso o impastato?</strong> Ascolto il tuo mix su un sistema calibrato e ti mando un report con le correzioni in ordine di priorità. Feedback sul mix da $45.</p><a class="cta" href="/it/#contact">Chiedi un feedback</a></div>

@@ -88,6 +88,8 @@ Vor dem Codec zählt der Kopfhörer: sein Frequenzgang, wie er sitzt, wie gut er
 
 Ich prüfe jeden Master auch auf den gängigsten kabellosen Earbuds, weil ein großer Teil des Publikums ihn dort hört. Wenn du Musik machst, lies den Leitfaden zum [Mischen mit Kopfhörern](/de/artikel/mischen-mit-kopfhoerern).
 
+Suchst du Kopfhörer zum Arbeiten und nicht nur zum Hören, lies [offene oder geschlossene Kopfhörer zum Mischen](/de/artikel/offene-oder-geschlossene-kopfhoerer-mixing).
+
 ## Häufige Fragen
 
 **Wie sehe ich, welcher Codec läuft?** Bei Android in den Entwickleroptionen unter dem Bluetooth-Audio-Codec. Beim iPhone ist es immer AAC.

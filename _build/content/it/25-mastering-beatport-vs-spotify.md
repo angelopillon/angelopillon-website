@@ -40,4 +40,6 @@ Qualsiasi cosa consegni, controllala: il mio [misuratore LUFS](/it/strumenti/mis
 
 Per i dettagli su cassa, sub e loudness da club, leggi la guida al [mastering techno](/it/articoli/mastering-techno).
 
+E per la terza piattaforma dei DJ c’è la guida a [SoundCloud: formato, LUFS e qualità](/it/articoli/soundcloud-formato-lufs-qualita-audio).
+
 <div class="callout"><p><strong>Uscita per club e streaming?</strong> Su richiesta consegno entrambe le versioni dalla stessa sessione. Mastering da $60.</p><a class="cta" href="/it/#contact">Pianifica l’uscita</a></div>

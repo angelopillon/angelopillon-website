@@ -100,6 +100,8 @@ L’ordine che consiglio: posizione delle casse (gratis), pannelli alle prime ri
 
 Capita: stanza in affitto, spazio condiviso, nessun angolo libero. In quel caso le cuffie diventano il riferimento principale e le casse il controllo. Leggi come farlo bene in [mixare in cuffia](/it/articoli/mixare-in-cuffia), e lavora sempre con [tracce di riferimento](/it/articoli/tracce-di-riferimento) dello stesso genere, al tuo stesso volume.
 
+Prima dei pannelli, però, sistema le casse: [posizionare bene i monitor in una stanza piccola](/it/articoli/posizionare-le-casse-monitor) non costa niente e cambia subito i bassi.
+
 ## Domande frequenti
 
 **La gommapiuma acustica basta per un home studio?** No. Quella sottile assorbe solo gli alti e lascia invariati i problemi sotto i 300 Hz, che sono i più gravi per chi mixa.
