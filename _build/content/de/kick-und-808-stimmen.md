@@ -49,6 +49,8 @@ Mit dem Kammerton A auf 440 Hz. Ich verwende die wissenschaftliche Notation, in 
 
 <p class="warn">Stimm-Tools verwenden in den tiefsten Frequenzen reine Sinuswellen: Fang immer leise an, vor allem auf Kopfhörern, und dreh langsam auf.</p>
 
+Ist die Kick gestimmt, muss sie im nächsten Schritt mit dem Bass auskommen: [Kick und Bass mischen](/de/artikel/kick-und-bass-mischen).
+
 ## Häufige Fragen
 
 ### Muss ich die Kick auch im House stimmen?

@@ -49,6 +49,8 @@ Se hai le tracce originali, lo [stem mastering](/it/articoli/stem-mastering-cos-
 
 <div class="callout">Hai solo un mix stereo e deve competere in streaming? Mandamelo: decido caso per caso se la separazione aiuta o peggiora. <a class="cta" href="/it/#contact">Scrivimi</a></div>
 
+Un caso pratico in cui la separazione degli stem fa la differenza è [far suonare meglio una canzone Suno](/it/articoli/come-far-suonare-meglio-una-canzone-suno).
+
 ## Domande frequenti
 
 **Photon carica il mio audio nel cloud?** No. iZotope dice che tutti i modelli girano in locale sulla GPU.

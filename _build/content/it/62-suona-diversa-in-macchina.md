@@ -95,6 +95,8 @@ Non correggere tutto quello che senti in macchina: correggi quello che senti in 
 - **Regola il bilanciamento verso il centro** o usa la funzione che ottimizza per il posto del guidatore, se c’è.
 - **Usa sorgenti di qualità**: il cavo o CarPlay e Android Auto suonano meglio di una vecchia connessione Bluetooth.
 
+Se è la tua stanza a ingannarti sui bassi, il primo passo è [posizionare bene le casse](/it/articoli/posizionare-le-casse-monitor).
+
 ## Domande frequenti
 
 **Perché in macchina sento troppi bassi?** L’abitacolo rinforza le frequenze basse. Se il brano ne ha già molte, diventano troppe.

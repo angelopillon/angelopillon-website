@@ -49,4 +49,6 @@ Su brani molto forti a volte uso due stadi: un clipper o un limiter leggero che 
 
 Il limiter lavora meglio su un mix denso e controllato: ecco [come rendere un mix più forte](/it/articoli/come-rendere-un-mix-piu-forte) prima ancora del mastering.
 
+Prima ancora del limiter conta il file che gli dai: quanto spazio lasciare è in [headroom per il mastering](/it/articoli/headroom-per-il-mastering).
+
 <div class="callout"><p><strong>Master forte ma stanco?</strong> Il mastering analogico porta il volume dove serve senza schiacciare il brano. Da $60.</p><a class="cta" href="/it/#contact">Richiedi il mastering</a></div>

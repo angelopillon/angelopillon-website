@@ -79,6 +79,8 @@ UAD plug-ins are among the best emulations around. I use them every day alongsid
 
 When you send me your tracks, print the effects that are part of the sound. If the reverb on a vocal or the saturation on a synth is a creative choice, export the track with the effect. That way the mix does not depend on what is or is not on my computer. Everything is in the guide to [stem preparation](/stem-preparation-guide).
 
+To see Spark next to Slate Digital, Waves and Plugin Alliance, there is the [comparison of plugin subscriptions](/best-plugin-subscriptions-compared).
+
 ## Frequently asked questions
 
 **Do I need an Apollo?** No, Spark Studio works without UA hardware.

@@ -49,6 +49,8 @@ Miss dein Master mit dem [LUFS-Meter](/loudness-meter) und sieh im [Streaming-La
 
 <div class="callout">Du bewirbst einen Release mit kurzen Videos? Ich mastere gleichzeitig für Streaming und Handylautsprecher. <a class="cta" href="/de/#contact">Schreib mir</a></div>
 
+Ist nicht die Lautheit das Problem, sondern die Qualität, lies [warum Musik auf TikTok und Instagram schlecht klingt](/de/artikel/warum-musik-auf-tiktok-und-instagram-schlecht-klingt): Dort steht der Export Schritt für Schritt.
+
 ## Häufige Fragen
 
 **Wie viele LUFS für TikTok?** TikTok veröffentlicht keinen Wert. Nutz dein Streaming-Master; extreme Lautheit bringt nach der Neucodierung keinen Vorteil.

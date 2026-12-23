@@ -43,6 +43,8 @@ Trotzdem ist der Wandler in den meisten Homestudios nicht der Engpass. Zuerst ko
 
 <div class="callout">Du willst ein Hybrid-Mastering mit analoger Kette und digitaler Kontrolle? <a class="cta" href="/de/#contact">Schreib mir</a></div>
 
+Welcher Puffer zum Aufnehmen und zum Mischen passt, erklärt der Leitfaden zur [Latenz des Audio-Interface](/de/artikel/audio-interface-latenz-puffergroesse).
+
 ## Quellen
 
 - [Audient, Horizon](https://audient.com/)

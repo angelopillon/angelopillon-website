@@ -78,4 +78,6 @@ Kennst du BPM und Tonart des Tracks nicht, schätzt der [LUFS-Meter](/loudness-m
 
 Schickst du den Track fürs Stem-Mastering, findest du in [Was ist Stem-Mastering](/de/artikel/was-ist-stem-mastering), wie du die Stems gruppierst. Den ganzen Ablauf, vom Senden bis zur Lieferung, beschreibt [Online-Mixing und -Mastering: so läuft es ab](/de/artikel/online-mixing-und-mastering-ablauf).
 
+Klingt die exportierte Datei nicht wie die Session, findest du die Checkliste in [warum dein Mix nach dem Export anders klingt](/de/artikel/mix-klingt-nach-export-anders).
+
 <div class="callout"><p><strong>Ordner fertig?</strong> Schick mir den Link über das Kontaktformular: Ich antworte meist innerhalb weniger Stunden.</p><a class="cta" href="/de/#contact">Projekt starten</a></div>

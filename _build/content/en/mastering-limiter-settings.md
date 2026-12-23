@@ -50,4 +50,6 @@ On very loud tracks I sometimes use two stages: a clipper or gentle limiter that
 
 A limiter works best on a dense, controlled mix: here is [how to make your mix louder](/how-to-make-your-mix-louder) before it even reaches mastering.
 
+Even before the limiter, the file you feed it matters: how much space to leave is in [how much headroom for mastering](/how-much-headroom-for-mastering).
+
 <div class="callout"><p><strong>Loud but tiring master?</strong> Analog mastering gets the level where it needs to be without squashing the track. From $60.</p><a class="cta" href="/#contact">Get it mastered</a></div>

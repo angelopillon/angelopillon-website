@@ -79,6 +79,8 @@ UAD-Plug-ins gehören zu den besten Emulationen überhaupt. Ich nutze sie tägli
 
 Wenn du mir deine Spuren schickst, druck die Effekte mit, die zum Sound gehören. Ist der Hall auf einer Stimme oder die Sättigung auf einem Synth eine kreative Entscheidung, exportiere die Spur mit Effekt. So hängt der Mix nicht davon ab, was auf meinem Rechner ist oder nicht. Alles dazu im Leitfaden zum [Vorbereiten von Stems](/de/artikel/stems-vorbereiten).
 
+Wie Spark neben Slate Digital, Waves und Plugin Alliance dasteht, zeigt der [Vergleich der Plugin-Abos](/de/artikel/plugin-abos-im-vergleich).
+
 ## Häufige Fragen
 
 **Brauche ich ein Apollo?** Nein, Spark Studio läuft ohne UA-Hardware.

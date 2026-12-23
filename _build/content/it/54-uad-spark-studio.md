@@ -78,6 +78,8 @@ I plugin UAD sono tra le emulazioni migliori in circolazione. Io li uso ogni gio
 
 Quando mi mandi le tracce, stampa gli effetti che fanno parte del suono. Se il riverbero di una voce o la saturazione di un synth sono una scelta creativa, esporta la traccia con l’effetto. Così il mix non dipende da quello che c’è o non c’è nel mio computer. Trovi tutto nella guida su come [preparare gli stem](/it/articoli/preparare-gli-stem).
 
+Per vedere Spark accanto a Slate Digital, Waves e Plugin Alliance c’è il [confronto tra gli abbonamenti plugin](/it/articoli/abbonamenti-plugin-confronto).
+
 ## Domande frequenti
 
 **Serve una scheda Apollo?** No, Spark Studio funziona senza hardware UA.

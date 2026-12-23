@@ -71,6 +71,8 @@ Se vuoi capire quanto rende uno stream e come arrivano davvero i soldi agli arti
 
 <div class="callout"><p><strong>Hai un brano nato con l’AI e vuoi trasformarlo in un disco vero?</strong> Lo ascolto e ti dico cosa va registrato, mixato e masterizzato da capo, con un fonico in carne e ossa.</p><a class="cta" href="/it/#contact">Scrivimi</a></div>
 
+Se lavori con brani generati, il lavoro sul suono è in [come far suonare meglio una canzone Suno](/it/articoli/come-far-suonare-meglio-una-canzone-suno).
+
 ## Domande frequenti
 
 **Tidal cancella anche la musica fatta con l’aiuto dell’AI?** No. Tidal rimuove solo i brani interamente generati dall’AI; la musica creata dagli artisti con l’aiuto di strumenti di AI resta sulla piattaforma.

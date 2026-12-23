@@ -73,6 +73,8 @@ Wenn der Gesang aufgenommen ist, stell das Paket für den Mix zusammen. Jedes El
 
 Muss der Gesang gestimmt werden, liegt der Unterschied zwischen einem natürlichen und einem roboterhaften Ergebnis ganz in der Arbeit Note für Note: Sie ist in meinem Mixing-Service enthalten. Wie ich Gesang komprimiere, zeigt das Tutorial zur [Vocal-Kompression mit zwei Kompressoren in Serie](/de/artikel/vocal-kompression).
 
+Erkennst du dich beim Anhören nicht wieder, ist das normal: [warum deine Stimme auf Aufnahmen anders klingt](/de/artikel/warum-klingt-meine-stimme-auf-aufnahmen-anders). Hörst du dich im Kopfhörer verzögert, hilft die [Latenz-Tabelle](/de/artikel/audio-interface-latenz-puffergroesse).
+
 ## Häufige Fragen
 
 **Dynamisches Mikrofon oder Kondensator für Aufnahmen zu Hause?** In einem unbehandelten Raum oft das dynamische, weil es weniger Raum aufnimmt. In einem Raum mit etwas Absorption liefert der Kondensator mehr Detail und Luft.

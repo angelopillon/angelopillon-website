@@ -50,6 +50,8 @@ If you have the original tracks, [stem mastering](/what-is-stem-mastering) from 
 
 <div class="callout">Only have a stereo mix and need it to compete on streaming? Send it to me: I decide case by case whether separation helps or hurts. <a class="cta" href="/#contact">Get in touch</a></div>
 
+One practical case where stem separation makes the difference is [making a Suno song sound better](/how-to-make-suno-songs-sound-better).
+
 ## Frequently asked questions
 
 **Does Photon upload my audio to the cloud?** No. iZotope says all models run locally on your GPU.

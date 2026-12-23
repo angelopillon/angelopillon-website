@@ -77,4 +77,6 @@ Se non conosci BPM e tonalità del brano, il [misuratore LUFS](/it/strumenti/mis
 
 Se mandi il brano per lo stem mastering, trovi come raggruppare gli stem in [stem mastering: cos’è e quando conviene](/it/articoli/stem-mastering-cos-e). Il percorso completo, dall’invio alla consegna, è in [mix e mastering online: come funziona](/it/articoli/mix-e-mastering-online-come-funziona).
 
+Se il file esportato non suona come la sessione, la lista dei controlli è in [perché il mix suona diverso dopo l’esportazione](/it/articoli/mix-suona-diverso-dopo-esportazione).
+
 <div class="callout"><p><strong>Cartella pronta?</strong> Mandami il link nel modulo di contatto: rispondo di solito entro poche ore.</p><a class="cta" href="/it/#contact">Inizia un progetto</a></div>

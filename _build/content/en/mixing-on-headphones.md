@@ -70,4 +70,6 @@ If you know your headphones’ tendency, you can correct for it in advance. That
 
 If instead you want your speakers to be reliable, the first step is the room: [home studio acoustic treatment](/home-studio-acoustic-treatment).
 
+If you still have to choose a pair, start from [open-back or closed-back headphones for mixing](/open-back-vs-closed-back-headphones-for-mixing).
+
 <div class="callout"><p><strong>Mixing on headphones and want a second opinion?</strong> With mix feedback, at $45, I send you a report with what I would change before mastering, point by point.</p><a class="cta" href="/#contact">Start a project</a></div>

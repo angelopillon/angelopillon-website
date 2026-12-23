@@ -81,6 +81,8 @@ Le ritmiche distorte stanno meglio asciutte o con una stanza corta: un riverbero
 
 **Chitarre sopra la voce.** Il brano sembra potente in strofa, ma il testo non si capisce più nel ritornello.
 
+Se devi ancora registrarle, parti da [registrare la chitarra elettrica senza ampli](/it/articoli/registrare-la-chitarra-elettrica-senza-ampli).
+
 ## Domande frequenti
 
 **Quante tracce di chitarra ritmica servono?** Due esecuzioni aperte a destra e a sinistra sono la base. Quattro, due per lato con suoni diversi, danno un muro più grande ma richiedono più pulizia nei medio-bassi.

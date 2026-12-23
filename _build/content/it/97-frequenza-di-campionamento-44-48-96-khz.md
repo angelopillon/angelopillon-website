@@ -54,6 +54,8 @@ Raddoppia la frequenza e raddoppi il carico sul processore e lo spazio su disco.
 
 <div class="callout">Non sei sicuro che le tue sessioni siano impostate bene prima di mandarle al mix? Chiedimelo prima di esportare. <a class="cta" href="/it/#contact">Scrivimi</a></div>
 
+A parità di buffer, a 96 kHz la latenza si dimezza: i numeri sono nella [tabella della latenza](/it/articoli/latenza-scheda-audio-buffer).
+
 ## Domande frequenti
 
 **96 kHz suona meglio di 48 kHz?** Negli ascolti alla cieca la differenza sulla musica finita è minima o assente. Il vantaggio sta dentro alcune elaborazioni, non nella riproduzione.

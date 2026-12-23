@@ -55,4 +55,6 @@ If the whole mix feels unbalanced, check your [gain staging](/gain-staging-in-yo
 
 To know where to look for each instrument’s resonances, keep the [instrument frequency chart](/instrument-frequency-chart-eq) close at hand.
 
+The most frequent use is on the mud between 200 and 500 Hz: the full method is in [why your mix sounds muddy](/why-does-my-mix-sound-muddy).
+
 <div class="callout"><p><strong>Does your mix sound boxy or cluttered?</strong> I listen on a calibrated system and send you a report with fixes in order of priority. Mix feedback from $45.</p><a class="cta" href="/#contact">Get feedback</a></div>

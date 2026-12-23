@@ -54,6 +54,8 @@ Doppelte Samplerate heißt doppelte CPU-Last und doppelter Speicherplatz. Eine 2
 
 <div class="callout">Du bist nicht sicher, ob deine Sessions richtig eingerichtet sind, bevor du sie zum Mix schickst? Frag mich vor dem Export. <a class="cta" href="/de/#contact">Schreib mir</a></div>
 
+Bei gleichem Puffer halbiert sich die Latenz mit 96 kHz: Die Zahlen stehen in der [Latenz-Tabelle](/de/artikel/audio-interface-latenz-puffergroesse).
+
 ## Häufige Fragen
 
 **Klingt 96 kHz besser als 48 kHz?** Im Blindtest ist der Unterschied bei fertiger Musik sehr klein oder gar nicht vorhanden. Der Vorteil liegt in manchen Bearbeitungen, nicht in der Wiedergabe.

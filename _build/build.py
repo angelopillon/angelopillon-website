@@ -8,6 +8,7 @@
 import datetime
 import html as H
 import json
+import math
 import os
 import re
 import shutil
@@ -17,7 +18,7 @@ from urllib.parse import quote
 
 import markdown
 import yaml
-from bs4 import BeautifulSoup
+from bs4 import BeautifulSoup, Comment
 from jinja2 import Environment, FileSystemLoader
 from markupsafe import Markup, escape
 from PIL import Image
@@ -127,16 +128,23 @@ TOOL_LINKS = {
     "trucco-pultec-basse-frequenze": ["tone", "tuning"], "la-2a-vs-1176-voce": ["delay", "db"], "catena-vocale-ordine-plugin": ["delay", "notes"],
     "mixare-cori-armonie-ad-lib": ["delay", "stereo"], "a-che-volume-mixare": ["db", "speakers"], "catena-mastering-ordine": ["meter", "ab"],
     "musica-ai-streaming-tidal-youtube": ["royalties"], "acon-mix-mastering-suite-2": ["meter"], "migliori-plugin-mix-mastering-2026": ["ab"],
+    "come-far-suonare-meglio-una-canzone-suno": ["meter", "ab"], "mixare-la-voce-su-un-beat": ["keybpm", "delay"], "headroom-per-il-mastering": ["meter", "db"],
+    "latenza-scheda-audio-buffer": ["metronome"], "tabella-bpm-millisecondi-delay": ["delay", "keybpm"], "cassa-e-basso-nel-mix": ["tuning", "stereo"],
+    "perche-il-mix-suona-impastato": ["ab", "speakers"], "mix-suona-diverso-dopo-esportazione": ["ab", "meter"], "perche-la-voce-registrata-suona-diversa": ["speakers"],
+    "perche-spotify-suona-piu-forte-di-apple-music": ["streaming", "meter"], "perche-la-musica-suona-male-su-tiktok-e-instagram": ["stereo", "meter"],
+    "soundcloud-formato-lufs-qualita-audio": ["meter", "filesize"], "registrare-la-chitarra-elettrica-senza-ampli": ["metronome", "delay"],
+    "cuffie-aperte-o-chiuse-per-mixare": ["speakers", "ab"], "posizionare-le-casse-monitor": ["tone", "speakers"], "codice-isrc": ["royalties"],
+    "riverbero-sulla-voce-impostazioni": ["delay", "keybpm"], "mastering-per-vinile": ["stereo", "meter"],
 }
 # Articles suggested under each tool, on top of the ones that already send readers to it (most relevant first)
 TOOL_GUIDES = {
     "meter": ["lufs-explained", "how-loud-should-your-master-be", "true-peak-1-dbtp"], "keybpm": ["camelot-wheel-harmonic-mixing", "accordare-kick-808", "traccia-dj-friendly"],
-    "stereo": ["fase-compatibilita-mono", "allargare-stereo-senza-problemi-fase", "eq-mid-side-mastering"], "ab": ["tracce-di-riferimento", "mixare-in-cuffia", "come-rendere-un-mix-piu-forte"],
-    "delay": ["riverbero-delay-spazio-mix", "attack-release-compressore", "sidechain-compression-edm"], "streaming": ["lufs-streaming-2026", "perche-il-volume-cambia-tra-le-canzoni", "beatport-vs-spotify-mastering"],
+    "stereo": ["fase-compatibilita-mono", "allargare-stereo-senza-problemi-fase", "cassa-e-basso-nel-mix"], "ab": ["tracce-di-riferimento", "mixare-in-cuffia", "come-rendere-un-mix-piu-forte"],
+    "delay": ["tabella-bpm-millisecondi-delay", "riverbero-sulla-voce-impostazioni", "riverbero-delay-spazio-mix"], "streaming": ["lufs-streaming-2026", "perche-spotify-suona-piu-forte-di-apple-music", "perche-il-volume-cambia-tra-le-canzoni"],
     "camelot": ["camelot-wheel-harmonic-mixing", "traccia-dj-friendly", "come-mandare-una-demo-a-un-etichetta"], "royalties": ["quanto-paga-spotify-per-stream", "come-pubblicare-la-prima-canzone-su-spotify", "spotify-wrapped-2026-artisti"],
     "tuning": ["accordare-kick-808", "low-end-melodic-techno-mixing", "frequenze-degli-strumenti-eq"], "filesize": ["formati-consegna-master", "frequenza-campionamento-44-48-96", "esportare-tracce-mix-mastering"],
-    "tone": ["frequenze-degli-strumenti-eq", "trattamento-acustico-home-studio", "saturazione-mix-master"], "speakers": ["mixare-in-cuffia", "fase-compatibilita-mono", "perche-una-canzone-suona-diversa-in-macchina"],
-    "metronome": ["come-registrare-la-voce-a-casa", "come-nasce-una-canzone-dalla-demo-al-master", "riverbero-delay-spazio-mix"], "db": ["gain-staging-daw", "lufs-explained", "compressione-bus-mix"],
+    "tone": ["frequenze-degli-strumenti-eq", "trattamento-acustico-home-studio", "saturazione-mix-master"], "speakers": ["posizionare-le-casse-monitor", "cuffie-aperte-o-chiuse-per-mixare", "mixare-in-cuffia"],
+    "metronome": ["latenza-scheda-audio-buffer", "come-registrare-la-voce-a-casa", "registrare-la-chitarra-elettrica-senza-ampli"], "db": ["gain-staging-daw", "lufs-explained", "compressione-bus-mix"],
     "notes": ["frequenze-degli-strumenti-eq", "accordare-kick-808", "intonare-la-voce-con-melodyne"],
 }
 TOOL_BOX = {
@@ -342,8 +350,14 @@ def add_ids(soup):
 
 def stack_tables(soup):
     """Tables with four or more columns get class t-stack and a data-label on every cell:
-    on phones the CSS shows each row as a card instead of a table that scrolls sideways."""
+    on phones the CSS shows each row as a card instead of a table that scrolls sideways.
+    Reference charts full of numbers (preceded by the comment <!--grid--> in the Markdown) keep their grid and get class t-grid."""
     for tb in soup.find_all("table"):
+        prev = next((s for s in tb.previous_siblings if isinstance(s, Comment) or str(s).strip()), None)
+        if isinstance(prev, Comment) and prev.strip() == "grid":
+            prev.extract()
+            tb["class"] = list(dict.fromkeys((tb.get("class") or []) + ["t-grid"]))
+            continue
         heads = [th.get_text(" ", strip=True) for th in tb.select("thead th")] or [th.get_text(" ", strip=True) for th in tb.find_all("tr")[0].find_all(["th", "td"])]
         if len(heads) < 4:
             continue
@@ -430,6 +444,59 @@ def load_articles():
     return arts
 
 
+STOP_WORDS = set("""about after also because been before between could does doing each every from have into itself just like made make more most much need only other
+over same should some than that their them then there these they this those through very want were what when where which while will with without your
+alla alle anche ancora avere come con cosa così dalla dalle degli della delle dentro dopo dove essere fare gli hanno invece loro meno molto nella nelle nello nostro
+ogni perché però più poco poi prima puoi qualche quale quando quanto quasi quella quelle quello questa queste questi questo quindi sempre senza senti serve sono sopra
+sotto stesso sulla sulle tanto tutte tutti tutto usare viene vuoi aber alle allem allen aller alles also anders auch beim bleibt dabei damit dann dass dein deine deinen
+deiner denn dich diese diesem diesen dieser dieses doch dort durch eine einem einen einer eines einfach etwas fast gibt habe haben hast hier ihre immer jede jeden jeder
+kann kannst keine keinen können macht mehr meist muss nach nicht nichts noch nur oder ohne schon sehr sein seine sich sind soll sonst über unter viel vier vom von wann
+warum weil wenig weniger wenn werden wie wird wirklich wirst zwei zwischen""".split())
+
+
+def related_articles(L):
+    """The three articles closest in subject to each one (tf-idf on title, headings and text), instead of simply the newest ones.
+    A small penalty spreads the links over the whole archive and every article gets at least two of them. Returns {path: [articles]}."""
+    def words(s):
+        return [w for w in re.findall(r"[^\W\d_][\w'’-]{3,}", s.lower()) if w not in STOP_WORDS]
+    tf, df = [], {}
+    for a in L:
+        c = {}
+        for weight, text in ((6, a["title"]), (2, " ".join(h.get_text(" ") for h in a["soup"].find_all("h2"))), (1, a["text"])):
+            for w in words(text):
+                c[w] = c.get(w, 0) + weight
+        tf.append(c)
+        for w in c:
+            df[w] = df.get(w, 0) + 1
+    vecs = []
+    for c in tf:
+        v = {w: (1 + math.log(n)) * math.log(len(L) / df[w]) for w, n in c.items() if 1 < df[w] < len(L) * .5}
+        norm = math.sqrt(sum(x * x for x in v.values())) or 1
+        vecs.append({w: x / norm for w, x in v.items()})
+    def sim(i, j):
+        a, b = (vecs[i], vecs[j]) if len(vecs[i]) < len(vecs[j]) else (vecs[j], vecs[i])
+        return sum(x * b.get(w, 0) for w, x in a.items()) + (.02 if L[i]["cat"] == L[j]["cat"] else 0)
+    n = len(L)
+    score = [[sim(i, j) if i != j else -1 for j in range(n)] for i in range(n)]
+    picks, into = {}, [0] * n
+    for i in sorted(range(n), key=lambda i: L[i]["path"]):
+        picks[i] = []
+        for _ in range(min(3, n - 1)):
+            j = max((j for j in range(n) if j != i and j not in picks[i]), key=lambda j: (score[i][j] - .012 * into[j], L[j]["path"]))
+            picks[i].append(j)
+            into[j] += 1
+    for j in range(n):  # articles that nobody picked replace the most linked choice of their closest neighbours
+        for i in sorted((i for i in range(n) if i != j and j not in picks[i]), key=lambda i: -score[i][j]):
+            if into[j] >= 2:
+                break
+            worst = max(picks[i], key=lambda k: into[k])
+            if into[worst] > 3:
+                picks[i][picks[i].index(worst)] = j
+                into[worst] -= 1
+                into[j] += 1
+    return {L[i]["path"]: [L[j] for j in sorted(js, key=lambda j: -score[i][j])] for i, js in picks.items()}
+
+
 def article_pages(arts):
     by_group = {}
     for x in arts:
@@ -438,10 +505,9 @@ def article_pages(arts):
         L = sorted([a for a in arts if a["lang"] == lang], key=lambda a: (a["date"], -a["order"]), reverse=True)
         ui = ui_for(lang)
         hub_path, hub_label = HUBS[lang]
+        close = related_articles(L)
         for i, a in enumerate(L):
-            same = [x for x in L if x is not a and x["cat"] == a["cat"]]
-            rest = [x for x in L if x is not a and x["cat"] != a["cat"]]
-            related = (same + rest)[:3]
+            related = close[a["path"]]
             for r in related:
                 r.setdefault("href", r["path"])
             prev = L[i - 1] if i > 0 else None

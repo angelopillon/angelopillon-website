@@ -81,6 +81,8 @@ The details of bit depth, sample rate and dither are in the article on [master d
 
 For albums and EPs I prepare a custom quote. If the mixes are not finished yet, check the most common [premaster mistakes](/premaster-mistakes) first: every problem solved early is time saved on the whole record.
 
+If the record also comes out on vinyl, side lengths and track order change: I cover it in [mastering for vinyl](/mastering-for-vinyl).
+
 ## Frequently asked questions
 
 **Should every track on an album have the same LUFS?** No. They should have consistent levels when you listen: a more intimate track can, and should, stay quieter than an energetic one.

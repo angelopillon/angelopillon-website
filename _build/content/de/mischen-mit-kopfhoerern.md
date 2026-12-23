@@ -70,4 +70,6 @@ Kennst du die Tendenz deines Kopfhörers, kannst du sie im Voraus ausgleichen. D
 
 Willst du dagegen deinen Lautsprechern vertrauen können, ist der erste Schritt der Raum: [Raumakustik im Homestudio](/de/artikel/akustik-im-homestudio).
 
+Suchst du noch das passende Modell, fang bei [offene oder geschlossene Kopfhörer](/de/artikel/offene-oder-geschlossene-kopfhoerer-mixing) an.
+
 <div class="callout"><p><strong>Du mischst auf Kopfhörern und willst eine zweite Meinung?</strong> Mit dem Mix-Feedback für $45 schicke ich dir einen Bericht, was ich vor dem Mastering ändern würde, Punkt für Punkt.</p><a class="cta" href="/de/#contact">Projekt starten</a></div>

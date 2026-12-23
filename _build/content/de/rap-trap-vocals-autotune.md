@@ -63,4 +63,6 @@ Stimme und 808 teilen weniger Frequenzen, als man denkt: Der Grundton der 808 li
 
 Braucht es eine unsichtbare Korrektur statt des Effekts, arbeite ich Note für Note: die Methode aus [Gesang stimmen mit Melodyne](/de/artikel/gesang-stimmen-mit-melodyne). Und alles beginnt mit einer guten Aufnahme: [Gesang zu Hause aufnehmen](/de/artikel/gesang-zuhause-aufnehmen).
 
+Ist der Beat schon fertig und du hast nur die Stereodatei, steht die Methode in [Vocals auf fertigen Beat mischen](/de/artikel/vocals-auf-fertigen-beat-mischen).
+
 <div class="callout"><p><strong>Muss deine Stimme vor dem Mix in Form gebracht werden?</strong> Tuning, Timing und De-Essing der Stimme sind in Mix und Master enthalten, ab $125.</p><a class="cta" href="/de/#contact">Projekt starten</a></div>

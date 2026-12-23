@@ -60,4 +60,6 @@ Un equalizzatore digitale pulito o un compressore senza modellazione analogica n
 
 Quando il mix è pronto, prepara le tracce o il premaster seguendo [il tutorial sull’esportazione per mix e mastering](/it/articoli/esportare-tracce-mix-mastering), e dai un’occhiata agli [errori più comuni nel premaster](/it/articoli/errori-premaster).
 
+Per l’ultimo anello della catena, cioè il file da mandare al mastering, c’è la guida all’[headroom](/it/articoli/headroom-per-il-mastering).
+
 <div class="callout"><p><strong>Preferisci che i livelli li sistemi io?</strong> Mix e master da $125: mi mandi le tracce, ti restituisco un master pronto per ogni piattaforma.</p><a class="cta" href="/it/#contact">Inizia un progetto</a></div>

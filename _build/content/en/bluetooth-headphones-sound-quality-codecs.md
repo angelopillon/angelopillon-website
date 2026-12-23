@@ -88,6 +88,8 @@ Before the codec, the headphones matter: their frequency response, how they sit 
 
 I check every master on the most common wireless earbuds too, because that is where a large share of the audience will hear it. If you make music, read the guide to [mixing on headphones](/mixing-on-headphones).
 
+If you want headphones for working and not only for listening, read [open-back or closed-back headphones for mixing](/open-back-vs-closed-back-headphones-for-mixing).
+
 ## Frequently asked questions
 
 **How do I see which codec I am using?** On Android, in developer options, under the Bluetooth audio codec setting. On iPhone it is always AAC.

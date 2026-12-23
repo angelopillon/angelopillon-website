@@ -50,4 +50,6 @@ Bei sehr lauten Tracks nutze ich manchmal zwei Stufen: einen Clipper oder sanfte
 
 Ein Limiter arbeitet am besten mit einem dichten, kontrollierten Mix: So kannst du [einen Mix lauter machen](/de/artikel/mix-lauter-machen), noch bevor er ins Mastering geht.
 
+Noch vor dem Limiter zählt die Datei, die du ihm gibst: Wie viel Platz du lässt, steht in [Headroom fürs Mastering](/de/artikel/headroom-fuers-mastering).
+
 <div class="callout"><p><strong>Lauter, aber anstrengender Master?</strong> Analoges Mastering bringt den Pegel dahin, wo er hingehört, ohne den Track zu quetschen. Ab $60.</p><a class="cta" href="/de/#contact">Mastering anfragen</a></div>

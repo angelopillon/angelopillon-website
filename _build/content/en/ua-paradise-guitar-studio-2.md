@@ -81,6 +81,8 @@ A note from the mixing side: an amp sim does not ruin a mix, a sound chosen with
 
 <div class="callout">Tracked guitars with an amp sim and want a mix that makes them sound big without burying the vocal? <a class="cta" href="/#contact">Get in touch</a></div>
 
+To go into the plugin with the right signal, level and impedance included, there is the guide to [recording guitar without an amp](/how-to-record-electric-guitar-without-an-amp).
+
 ## Frequently asked questions
 
 **Do I need an Apollo or a UAD-2 card?** No. Paradise Guitar Studio 2 is a native plugin and runs on Mac and PC with any interface.

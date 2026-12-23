@@ -101,6 +101,8 @@ Die Reihenfolge, die ich empfehle: Lautsprecheraufstellung (kostenlos), Absorber
 
 Das kommt vor: Mietwohnung, geteilter Raum, keine freie Ecke. Dann werden Kopfhörer deine Hauptreferenz und die Lautsprecher die Kontrolle. Wie das gut funktioniert, liest du in [Mischen mit Kopfhörern](/de/artikel/mischen-mit-kopfhoerern). Und arbeite immer mit [Referenztracks](/de/artikel/referenztracks) aus deinem Genre, in derselben Lautstärke wie dein Mix.
 
+Kümmere dich vor den Absorbern aber um die Boxen: [Studiomonitore im kleinen Raum richtig aufzustellen](/de/artikel/studiomonitore-richtig-aufstellen) kostet nichts und verändert den Bass sofort.
+
 ## Häufige Fragen
 
 **Reicht Akustikschaumstoff für ein Homestudio?** Nein. Dünner Schaumstoff schluckt nur die Höhen und lässt die Probleme unter 300 Hz unberührt, und genau die sind beim Mischen die schlimmsten.

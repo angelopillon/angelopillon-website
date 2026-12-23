@@ -45,4 +45,6 @@ More reverb and fewer highs push a track back; less reverb and more attack bring
 
 In club music the low end must stay mono and dry: no reverb below 150 to 200 Hz. On leads and pads, long reverbs with a sidechain from the kick work well, so the tail breathes with the groove instead of covering it.
 
+Starting values for every genre are in [vocal reverb settings](/vocal-reverb-settings), and the times of every subdivision in the [BPM to milliseconds chart](/bpm-to-ms-delay-chart).
+
 <div class="callout"><p><strong>Is your mix flat or too distant?</strong> Mix and master from $125: depth, space and definition built around your track.</p><a class="cta" href="/#contact">Start a project</a></div>

@@ -78,6 +78,8 @@ More than people think. Whoever listens to demos compares your track with the on
 
 <blockquote class="pull">Whoever listens to demos has thirty seconds and a hundred tracks in the queue. Yours has to introduce itself straight away, and sound finished.</blockquote>
 
+If you send a private link, first check [which format to upload to SoundCloud](/soundcloud-upload-format-lufs-audio-quality): the loss from an MP3 is audible.
+
 ## Frequently asked questions
 
 **How many tracks should I send to a label?** One to three, the strongest and the most consistent with the label’s catalogue. One excellent track beats three good ones.

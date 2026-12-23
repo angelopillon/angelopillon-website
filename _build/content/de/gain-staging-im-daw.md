@@ -61,4 +61,6 @@ Ein sauberer digitaler EQ oder ein Kompressor ohne analoge Modellierung ändert 
 
 Wenn der Mix fertig ist, bereite die Spuren oder das Premaster nach [dem Tutorial zum Export für Mixing und Mastering](/de/artikel/spuren-exportieren-fuer-mixing-und-mastering) vor und wirf einen Blick auf die [häufigsten Fehler im Premaster](/de/artikel/fehler-im-premaster).
 
+Für das letzte Glied der Kette, die Datei fürs Mastering, gibt es den Leitfaden zum [Headroom](/de/artikel/headroom-fuers-mastering).
+
 <div class="callout"><p><strong>Soll ich die Pegel für dich ordnen?</strong> Mix und Master ab $125: Du schickst mir die Spuren, ich schicke dir einen Master, der für jede Plattform bereit ist.</p><a class="cta" href="/de/#contact">Projekt starten</a></div>

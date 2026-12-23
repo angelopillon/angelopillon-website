@@ -48,6 +48,8 @@ Con il La di riferimento a 440 Hz. Uso la notazione scientifica, in cui il Do ce
 
 <p class="warn">Gli strumenti di accordatura usano sinusoidi pure nelle frequenze più basse: parti sempre con il volume basso, soprattutto in cuffia, e alzalo con calma.</p>
 
+Una volta accordata la cassa, il passo dopo è farla convivere con il basso: [cassa e basso nel mix](/it/articoli/cassa-e-basso-nel-mix).
+
 ## Domande frequenti
 
 ### Devo accordare la cassa anche nella house?

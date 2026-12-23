@@ -43,6 +43,8 @@ That said, the converter is not the bottleneck in most home studios. The room an
 
 <div class="callout">Want hybrid mastering with an analogue chain and digital control? <a class="cta" href="/#contact">Get in touch</a></div>
 
+On choosing the right buffer for recording and for mixing, there is the guide to [audio interface latency](/audio-interface-latency-buffer-size-chart).
+
 ## Sources
 
 - [Audient, Horizon](https://audient.com/)

@@ -59,4 +59,6 @@ Ascolta il master dall'inizio alla fine, controlla loudness e true peak con il [
 
 Se stai finendo un disco, c’è anche la guida al [mastering di un album o di un EP](/it/articoli/mastering-album-ep), con sequenza, pause e formati per CD e vinile.
 
+Per i codici c’è la guida all’[ISRC](/it/articoli/codice-isrc), e se stampi un disco quella al [mastering per vinile](/it/articoli/mastering-per-vinile).
+
 <div class="callout"><p><strong>Vuoi il master pronto per ogni piattaforma?</strong> Mastering analogico da $60: ricevi i file nei formati richiesti dal tuo distributore.</p><a class="cta" href="/it/#contact">Richiedi il mastering</a></div>

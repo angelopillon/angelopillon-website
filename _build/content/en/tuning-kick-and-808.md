@@ -49,6 +49,8 @@ With the reference A at 440 Hz. I use scientific pitch notation, where middle C 
 
 <p class="warn">Tuning tools use pure sine waves at the lowest frequencies: always start with the volume low, especially on headphones, and raise it slowly.</p>
 
+Once the kick is in tune, the next step is making it live with the bass: [how to mix kick and bass](/how-to-mix-kick-and-bass).
+
 ## Frequently asked questions
 
 ### Should I tune the kick in house too?

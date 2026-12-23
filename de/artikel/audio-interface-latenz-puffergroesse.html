@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="de" data-ads="1" data-ga="G-P6VWVPE565" data-sw="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Audio-Interface-Latenz: Puffer-Tabelle in ms | Angelo Pillon</title>
+<meta name="description" content="Wie viele Millisekunden sind 64, 128 oder 512 Samples Puffer? Tabelle für 44,1, 48 und 96 kHz, ab wann Latenz beim Spielen stört und wie du sie senkst.">
+<link rel="canonical" href="https://angelopillon.com/de/artikel/audio-interface-latenz-puffergroesse">
+<link rel="alternate" hreflang="it" href="https://angelopillon.com/it/articoli/latenza-scheda-audio-buffer">
+<link rel="alternate" hreflang="en" href="https://angelopillon.com/audio-interface-latency-buffer-size-chart">
+<link rel="alternate" hreflang="de" href="https://angelopillon.com/de/artikel/audio-interface-latenz-puffergroesse">
+<link rel="alternate" hreflang="x-default" href="https://angelopillon.com/audio-interface-latency-buffer-size-chart">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Angelo Pillon">
+<meta property="og:locale" content="de_DE">
+<meta property="og:title" content="Latenz beim Audio-Interface: Puffer-Tabelle in ms, was man hört und wie du sie senkst">
+<meta property="og:description" content="Wie viele Millisekunden sind 64, 128 oder 512 Samples Puffer? Tabelle für 44,1, 48 und 96 kHz, ab wann Latenz beim Spielen stört und wie du sie senkst.">
+<meta property="og:url" content="https://angelopillon.com/de/artikel/audio-interface-latenz-puffergroesse">
+<meta property="og:image" content="https://angelopillon.com/assets/og/de-audio-interface-latenz-puffergroesse.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Latenz beim Audio-Interface: Puffer-Tabelle in ms, was man hört und wie du sie senkst">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://angelopillon.com/assets/og/de-audio-interface-latenz-puffergroesse.png">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="google-site-verification" content="wnxrK4aFqeS4J8hFOd8uIUWCX_LBy9Z-C9fXz6y48zY">
+<meta name="theme-color" content="#000000">
+<meta name="color-scheme" content="dark">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="Angelo Pillon, Studio-Journal" href="/de/feed.xml">
+<link rel="preload" href="/assets/fonts/mona-sans-vf.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/site.css?v=202612231102">
+<meta name="google-adsense-account" content="ca-pub-1931563231268808">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1931563231268808" crossorigin="anonymous"></script>
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Latenz beim Audio-Interface: Puffer-Tabelle in ms, was man hört und wie du sie senkst","description":"Wie viele Millisekunden sind 64, 128 oder 512 Samples Puffer? Tabelle für 44,1, 48 und 96 kHz, ab wann Latenz beim Spielen stört und wie du sie senkst.","inLanguage":"de","datePublished":"2026-12-23","dateModified":"2026-12-23","author":{"@type":"Person","@id":"https://angelopillon.com/#angelo","name":"Angelo Pillon","givenName":"Angelo","familyName":"Pillon","jobTitle":"Sound engineer, mix and mastering engineer","url":"https://angelopillon.com/","sameAs":["https://www.fiverr.com/angelopillon","https://pro.fiverr.com/freelancers/angelopillon","https://soundbetter.com/profiles/618271-angelo-pillon","https://www.instagram.com/angelopillon.studio/"],"image":"https://angelopillon.com/assets/img/angelo-240.jpg","knowsAbout":["Audio mixing","Audio mastering","Stem mastering","Analog mastering","Loudness (LUFS)","Apple Digital Masters"],"alumniOf":{"@type":"CollegeOrUniversity","name":"Conservatorio di Musica Benedetto Marcello di Venezia","url":"https://www.conservatoriovenezia.net","sameAs":"https://en.wikipedia.org/wiki/Conservatorio_di_Musica_Benedetto_Marcello_di_Venezia"},"hasCredential":{"@type":"EducationalOccupationalCredential","name":"Apple Digital Masters","credentialCategory":"certification","recognizedBy":{"@type":"Organization","name":"Apple"}},"hasOccupation":[{"@type":"Occupation","name":"Sound engineer"},{"@type":"Occupation","name":"Mixing engineer"},{"@type":"Occupation","name":"Mastering engineer"}],"workLocation":[{"@type":"Place","name":"Milano","address":{"@type":"PostalAddress","addressLocality":"Milano","addressCountry":"IT"}},{"@type":"Place","name":"Friuli","address":{"@type":"PostalAddress","addressRegion":"Friuli-Venezia Giulia","addressCountry":"IT"}}],"knowsLanguage":["it","en","de","es"],"address":{"@type":"PostalAddress","addressLocality":"Milano","addressCountry":"IT"}},"publisher":{"@type":"Person","@id":"https://angelopillon.com/#angelo","name":"Angelo Pillon","givenName":"Angelo","familyName":"Pillon","jobTitle":"Sound engineer, mix and mastering engineer","url":"https://angelopillon.com/","sameAs":["https://www.fiverr.com/angelopillon","https://pro.fiverr.com/freelancers/angelopillon","https://soundbetter.com/profiles/618271-angelo-pillon","https://www.instagram.com/angelopillon.studio/"],"image":"https://angelopillon.com/assets/img/angelo-240.jpg","knowsAbout":["Audio mixing","Audio mastering","Stem mastering","Analog mastering","Loudness (LUFS)","Apple Digital Masters"],"alumniOf":{"@type":"CollegeOrUniversity","name":"Conservatorio di Musica Benedetto Marcello di Venezia","url":"https://www.conservatoriovenezia.net","sameAs":"https://en.wikipedia.org/wiki/Conservatorio_di_Musica_Benedetto_Marcello_di_Venezia"},"hasCredential":{"@type":"EducationalOccupationalCredential","name":"Apple Digital Masters","credentialCategory":"certification","recognizedBy":{"@type":"Organization","name":"Apple"}},"hasOccupation":[{"@type":"Occupation","name":"Sound engineer"},{"@type":"Occupation","name":"Mixing engineer"},{"@type":"Occupation","name":"Mastering engineer"}],"workLocation":[{"@type":"Place","name":"Milano","address":{"@type":"PostalAddress","addressLocality":"Milano","addressCountry":"IT"}},{"@type":"Place","name":"Friuli","address":{"@type":"PostalAddress","addressRegion":"Friuli-Venezia Giulia","addressCountry":"IT"}}],"knowsLanguage":["it","en","de","es"],"address":{"@type":"PostalAddress","addressLocality":"Milano","addressCountry":"IT"}},"mainEntityOfPage":"https://angelopillon.com/de/artikel/audio-interface-latenz-puffergroesse","image":"https://angelopillon.com/assets/og/de-audio-interface-latenz-puffergroesse.png","articleSection":"Tutorial","wordCount":1006}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Start","item":"https://angelopillon.com/de/"},{"@type":"ListItem","position":2,"name":"Artikel","item":"https://angelopillon.com/de/artikel/"},{"@type":"ListItem","position":3,"name":"Latenz beim Audio-Interface: Puffer-Tabelle in ms, was man hört und wie du sie senkst","item":"https://angelopillon.com/de/artikel/audio-interface-latenz-puffergroesse"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"HowTo","name":"Latenz beim Audio-Interface: Puffer-Tabelle in ms, was man hört und wie du sie senkst","description":"Wie viele Millisekunden sind 64, 128 oder 512 Samples Puffer? Tabelle für 44,1, 48 und 96 kHz, ab wann Latenz beim Spielen stört und wie du sie senkst.","inLanguage":"de","step":[{"@type":"HowToStep","name":"Den richtigen Treiber nutzen","text":"Den richtigen Treiber nutzen Unter Windows den ASIO-Treiber des Herstellers wählen, nicht den generischen. Am Mac übernimmt das Core Audio. Dieser Schritt bringt am meisten, mehr als USB oder Thunderbolt."},{"@type":"HowToStep","name":"Den Puffer nur beim Aufnehmen senken","text":"Den Puffer nur beim Aufnehmen senken Fang mit 128 Samples an. Schafft es der Rechner, geh auf 64. Knackt es, wieder hoch. Nach der Aufnahme zurück auf 512 oder 1024."},{"@type":"HowToStep","name":"Den Modus für niedrige Latenz einschalten","text":"Den Modus für niedrige Latenz einschalten Limiter mit Look-ahead, linearphasige EQs, De-Noiser und Faltungshall fügen Verzögerung hinzu, die der Puffer nicht anzeigt. Fast jede DAW hat einen Modus, der sie beim Aufnehmen aussetzt: Nutze ihn oder schalte sie von Hand aus."},{"@type":"HowToStep","name":"Auf Direct Monitoring umsteigen","text":"Auf Direct Monitoring umsteigen Viele Interfaces schicken das Mikrofon direkt in den Kopfhörer, ohne Umweg über den Rechner: fast keine Latenz. Interfaces mit DSP können das auch mit Kompressor und Hall. Ich arbeite mit einem UA Apollo, der genau das macht: Wer singt, hört sich mit fertigem Klang und ohne Verzögerung."},{"@type":"HowToStep","name":"Schwere Spuren einfrieren","text":"Schwere Spuren einfrieren Synths und lange Pluginketten belasten die CPU. Friere sie ein oder rendere sie, bevor du den Puffer senkst."},{"@type":"HowToStep","name":"Die echte Latenz messen","text":"Die echte Latenz messen Verbinde einen Ausgang per Kabel mit einem Eingang, spiel einen Klick ab und nimm ihn auf einer zweiten Spur auf. Der Abstand ist die Verzögerung, die deine DAW nicht ausgleicht. Sind es mehr als ein paar Samples, korrigiere sie in den Audioeinstellungen."}],"totalTime":"PT15M","tool":[{"@type":"HowToTool","name":"Audio-Interface mit eigenem Treiber"},{"@type":"HowToTool","name":"DAW"},{"@type":"HowToTool","name":"Kabel für den Loopback-Test"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"de","mainEntity":[{"@type":"Question","name":"Welche Puffergröße für Gesangsaufnahmen?","acceptedAnswer":{"@type":"Answer","text":"64 oder 128 Samples bei 48 kHz, oder das Direct Monitoring des Interfaces mit beliebigem Puffer. Für Sänger ist der zweite Weg am angenehmsten."}},{"@type":"Question","name":"Welche Puffergröße zum Mischen?","acceptedAnswer":{"@type":"Answer","text":"512 oder 1024 Samples. Die CPU hat Luft, und du kannst mehr Plugins nutzen. Der Export ist bei jeder Puffergröße identisch."}},{"@type":"Question","name":"Warum knackt und knistert es?","acceptedAnswer":{"@type":"Answer","text":"Der Rechner füllt den Puffer nicht rechtzeitig. Erhöhe ihn, friere schwere Spuren ein, schließ andere Programme und steck das Interface direkt an den Rechner, ohne Hub."}},{"@type":"Question","name":"Hat Thunderbolt weniger Latenz als USB?","acceptedAnswer":{"@type":"Answer","text":"Möglich, aber entscheidend ist der Treiber. Ein gutes USB-Interface schlägt ein Thunderbolt-Gerät mit mittelmäßigem Treiber."}}]}</script>
+</head>
+<body class="">
+<a class="skip" href="#main">Zum Inhalt springen</a>
+<div class="progress" aria-hidden="true"></div>
+<header class="site-header">
+  <div class="wrap hdr">
+    <a class="brand" href="/de/"><svg class="brand__mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 43 56" aria-hidden="true" focusable="false"><g fill="currentColor"><rect x="0" y="0" width="7" height="56" rx="3.5"/><rect x="12" y="9" width="7" height="38" rx="3.5"/><rect x="24" y="15.5" width="7" height="25" rx="3.5"/><rect x="36" y="20.5" width="7" height="15" rx="3.5"/></g></svg><span>Angelo Pillon</span></a>
+    <nav class="nav" aria-label="Hauptmenü">
+      <a href="/de/#services">Leistungen</a>
+      <a href="/de/musikproduktion">Produktion</a>
+      <a href="/de/ueber-mich">Über mich</a>
+      <a href="/de/tools/">Tools</a>
+      <a href="/de/artikel/" aria-current="page">Artikel</a>
+      <a href="/de/#contact">Kontakt</a>
+      
+    </nav>
+    <div class="hdr-actions">
+      <details class="lang">
+        <summary><span class="sr-only">Sprache: </span>DE <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></summary>
+        <ul>
+          <li><a href="/audio-interface-latency-buffer-size-chart" hreflang="en" lang="en">English <span>EN</span></a></li>
+          <li><a href="/it/articoli/latenza-scheda-audio-buffer" hreflang="it" lang="it">Italiano <span>IT</span></a></li>
+          <li><a href="/de/artikel/audio-interface-latenz-puffergroesse" hreflang="de" lang="de" aria-current="true">Deutsch <span>DE</span></a></li>
+          <li><a href="/es/" hreflang="es" lang="es">Español <span>ES</span></a></li>
+          
+        </ul>
+      </details>
+      <a class="btn btn--small" href="/de/#contact">Projekt starten</a>
+    </div>
+    <button class="menu-btn" type="button" aria-label="Menü" aria-expanded="false"><span></span><span></span></button>
+  </div>
+</header>
+<main id="main">
+<article>
+  <header class="article-head wrap">
+    <ol class="crumbs" aria-label="Brotkrümel">
+      <li><a href="/de/">Start</a></li><li><a href="/de/artikel/">Artikel</a></li><li><span aria-current="page">Tutorial</span></li>
+    </ol>
+    <span class="cap" data-cat="tutorial">Tutorial</span>
+    <h1 class="t-h1">Latenz beim Audio-Interface: Puffer-Tabelle in ms, was man hört und wie du sie senkst</h1>
+    <nav class="lang-seg lang-seg--small" aria-label="Lesen auf"><span>Lesen auf</span><a href="/it/articoli/latenza-scheda-audio-buffer" hreflang="it" lang="it">Italiano</a><a href="/audio-interface-latency-buffer-size-chart" hreflang="en" lang="en">English</a><a href="/de/artikel/audio-interface-latenz-puffergroesse" hreflang="de" lang="de" aria-current="page">Deutsch</a></nav>
+    <p class="t-lead dek">Du singst und hörst dich zu spät, oder die DAW knackt. Es ist derselbe Regler, nur auf der falschen Seite. Hier sind die Zahlen und was du beim Aufnehmen und beim Mischen einstellst.</p>
+    <div class="meta">
+      <span>Von Angelo Pillon</span>
+      <time datetime="2026-12-23">23. Dezember 2026</time>
+      <span>5 Min. Lesezeit</span>
+      
+      <span class="share">
+        <button type="button" data-share="copy" data-done="Link kopiert" aria-label="Link kopieren" title="Link kopieren"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M10 14a5 5 0 0 0 7.07 0l3-3a5 5 0 0 0-7.07-7.07l-1 1"/><path d="M14 10a5 5 0 0 0-7.07 0l-3 3a5 5 0 0 0 7.07 7.07l1-1"/></svg></button>
+        <a href="https://wa.me/?text=Latenz%20beim%20Audio-Interface%3A%20Puffer-Tabelle%20in%20ms%2C%20was%20man%20h%C3%B6rt%20und%20wie%20du%20sie%20senkst%20https%3A%2F%2Fangelopillon.com%2Fde%2Fartikel%2Faudio-interface-latenz-puffergroesse" rel="noopener" target="_blank" aria-label="Teilen auf WhatsApp" title="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.6.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.8-1.4a.5.5 0 0 0 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.7-1.2 2.2 2.2 0 0 0 .2-1.2c-.1-.1-.3-.2-.5-.3z"/></svg></a>
+        <a href="https://t.me/share/url?url=https%3A%2F%2Fangelopillon.com%2Fde%2Fartikel%2Faudio-interface-latenz-puffergroesse&amp;text=Latenz%20beim%20Audio-Interface%3A%20Puffer-Tabelle%20in%20ms%2C%20was%20man%20h%C3%B6rt%20und%20wie%20du%20sie%20senkst" rel="noopener" target="_blank" aria-label="Teilen auf Telegram" title="Telegram"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.9 4.3 18.7 19.4c-.2 1-.9 1.3-1.7.8l-4.8-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.9 9-8.1c.4-.3-.1-.5-.6-.2L6.4 13.2l-4.7-1.5c-1-.3-1-1 .2-1.5l18.4-7.1c.9-.3 1.6.2 1.6 1.2z"/></svg></a>
+        <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fangelopillon.com%2Fde%2Fartikel%2Faudio-interface-latenz-puffergroesse" rel="noopener" target="_blank" aria-label="Teilen auf LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.3c0-1.3 0-2.9-1.8-2.9s-2 1.4-2 2.8V21h-4z"/></svg></a>
+        <button type="button" data-share="native" aria-label="Teilen" title="Teilen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3v13M7 8l5-5 5 5"/><path d="M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/></svg></button>
+      </span>
+    </div>
+  </header>
+  <div class="wrap">
+    <div class="article-grid">
+      <nav class="toc" aria-label="Auf dieser Seite">
+        <details open><summary>Auf dieser Seite</summary>
+        <h2 aria-hidden="true">Auf dieser Seite</h2>
+        <ol><li><a href="#die-tabelle-so-viele-millisekunden-hat-dein-puffer">Die Tabelle: So viele Millisekunden hat dein Puffer</a></li><li><a href="#wie-viel-latenz-ist-zu-viel">Wie viel Latenz ist zu viel?</a></li><li><a href="#so-senkst-du-sie-schritt-fur-schritt">So senkst du sie, Schritt für Schritt</a></li><li><a href="#ruiniert-latenz-die-aufnahme">Ruiniert Latenz die Aufnahme?</a></li><li><a href="#lohnen-sich-96-khz-fur-weniger-latenz">Lohnen sich 96 kHz für weniger Latenz?</a></li><li><a href="#haufige-fragen">Häufige Fragen</a></li><li><a href="#quellen">Quellen</a></li></ol>
+        </details>
+      </nav>
+      <div class="prose">
+        <div class="howto-meta"><span><b>Zeit</b>15 Minuten</span><span><b>Niveau</b>Einsteiger</span><span><b>Du brauchst</b>Dein Audio-Interface, deine DAW, ein aktueller Treiber</span></div>
+<div class="tldr"><span class="box__title">Kurz gesagt</span>
+<ul>
+<li>Latenz eines Puffers = Samples ÷ Samplerate. 128 Samples bei 48 kHz sind 2,7 ms, hin und zurück also mindestens 5,3.</li>
+<li>Zum Aufnehmen 64 oder 128 Samples. Zum Mischen 512 oder 1024: Dort brauchst du keine niedrige Latenz.</li>
+<li>Am empfindlichsten sind Sänger mit Kopfhörer. Hörst du eine Verzögerung, schalte das Direct Monitoring des Interfaces ein.</li>
+<li>Knackser und Aussetzer bedeuten: Der Puffer ist zu klein für das, was die CPU gerade leistet.</li>
+</ul></div>
+<figure class="fig-web"><img alt="USB-Audio-Interface Focusrite Forte neben einer Tastatur" decoding="async" height="933" loading="lazy" sizes="(max-width: 760px) 100vw, 760px" src="/.netlify/images?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F5%2F58%2FFocusrite_Forte_2x4_USB_audio_interface_-_2014_NAMM_Show_%2528by_Matt_Vanacoro%2529.jpg%2F1920px-Focusrite_Forte_2x4_USB_audio_interface_-_2014_NAMM_Show_%2528by_Matt_Vanacoro%2529.jpg&amp;w=1400&amp;q=80" srcset="/.netlify/images?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F5%2F58%2FFocusrite_Forte_2x4_USB_audio_interface_-_2014_NAMM_Show_%2528by_Matt_Vanacoro%2529.jpg%2F1920px-Focusrite_Forte_2x4_USB_audio_interface_-_2014_NAMM_Show_%2528by_Matt_Vanacoro%2529.jpg&amp;w=800&amp;q=80 800w, /.netlify/images?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F5%2F58%2FFocusrite_Forte_2x4_USB_audio_interface_-_2014_NAMM_Show_%2528by_Matt_Vanacoro%2529.jpg%2F1920px-Focusrite_Forte_2x4_USB_audio_interface_-_2014_NAMM_Show_%2528by_Matt_Vanacoro%2529.jpg&amp;w=1400&amp;q=80 1400w" width="1400"/><figcaption>Alles, was du beim Aufnehmen im Kopfhörer hörst, läuft zweimal hier durch: einmal hinein, einmal hinaus. <span class="credit">Foto: <a href="https://commons.wikimedia.org/wiki/File:Focusrite_Forte_2x4_USB_audio_interface_-_2014_NAMM_Show_(by_Matt_Vanacoro).jpg" rel="noopener" target="_blank">Matt Vanacoro</a>, <a href="https://creativecommons.org/licenses/by/2.0/" rel="noopener" target="_blank">CC BY 2.0</a>, via Wikimedia Commons</span></figcaption></figure>
+<p>Latenz ist die Zeit zwischen dem gesungenen oder gespielten Ton und dem Moment, in dem du ihn im Kopfhörer hörst. Der Rechner arbeitet nicht Sample für Sample: Er sammelt sie in Gruppen, dem Puffer, verarbeitet sie und gibt sie wieder aus. Je größer die Gruppe, desto entspannter der Rechner und desto länger wartest du.</p>
+<h2 id="die-tabelle-so-viele-millisekunden-hat-dein-puffer">Die Tabelle: So viele Millisekunden hat dein Puffer</h2>
+
+<table class="t-grid" tabindex="0">
+<thead>
+<tr>
+<th>Puffer</th>
+<th>44,1 kHz</th>
+<th>48 kHz</th>
+<th>96 kHz</th>
+<th>Hin und zurück bei 48 kHz</th>
+<th>Wie im Abstand von</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>32</strong></td>
+<td>0,7 ms</td>
+<td>0,7 ms</td>
+<td>0,3 ms</td>
+<td>1,3 ms</td>
+<td>0,5 m</td>
+</tr>
+<tr>
+<td><strong>64</strong></td>
+<td>1,5 ms</td>
+<td>1,3 ms</td>
+<td>0,7 ms</td>
+<td>2,7 ms</td>
+<td>0,9 m</td>
+</tr>
+<tr>
+<td><strong>128</strong></td>
+<td>2,9 ms</td>
+<td>2,7 ms</td>
+<td>1,3 ms</td>
+<td>5,3 ms</td>
+<td>1,8 m</td>
+</tr>
+<tr>
+<td><strong>256</strong></td>
+<td>5,8 ms</td>
+<td>5,3 ms</td>
+<td>2,7 ms</td>
+<td>10,7 ms</td>
+<td>3,7 m</td>
+</tr>
+<tr>
+<td><strong>512</strong></td>
+<td>11,6 ms</td>
+<td>10,7 ms</td>
+<td>5,3 ms</td>
+<td>21,3 ms</td>
+<td>7,3 m</td>
+</tr>
+<tr>
+<td><strong>1024</strong></td>
+<td>23,2 ms</td>
+<td>21,3 ms</td>
+<td>10,7 ms</td>
+<td>42,7 ms</td>
+<td>14,6 m</td>
+</tr>
+<tr>
+<td><strong>2048</strong></td>
+<td>46,4 ms</td>
+<td>42,7 ms</td>
+<td>21,3 ms</td>
+<td>85,3 ms</td>
+<td>29,3 m</td>
+</tr>
+</tbody>
+</table>
+<p>Die ersten drei Spalten zeigen die Verzögerung eines einzelnen Puffers. In der Praxis durchläufst du mindestens zwei, einen am Eingang und einen am Ausgang: Das ist die Spalte „hin und zurück“. Dazu kommen die Wandler und eine Sicherheitsreserve des Treibers, meist zwischen 1 und 3 ms.</p>
+<p>Die letzte Spalte übersetzt die Zahl in etwas Vertrautes: Schall legt in der Luft etwa 34 Zentimeter pro Millisekunde zurück. Mit 10,7 ms Latenz Gitarre zu spielen ist, als stündest du knapp vier Meter vor dem Verstärker. Auf der Bühne nennt das niemand Verzögerung.</p>
+<aside class="art-tool" aria-label="Kostenloses Tool"><span class="art-tool__kicker">Kostenloses Tool</span><a class="art-tool__card" href="/de/tools/metronom-online"><span class="art-tool__face" aria-hidden="true"><svg class="tface" viewBox="0 0 360 200" role="img" aria-label="Metronome" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', sans-serif"><path d="M74 26 L118 26 L146 172 L46 172 Z" fill="#0E0E10" stroke="rgba(255,255,255,.16)" stroke-linejoin="round"/><line x1="52" y1="150" x2="140" y2="150" stroke="rgba(255,255,255,.08)"/><line x1="91" y1="42" x2="101" y2="42" stroke="rgba(255,255,255,.16)"/><line x1="93" y1="54" x2="99" y2="54" stroke="rgba(255,255,255,.16)"/><line x1="91" y1="66" x2="101" y2="66" stroke="rgba(255,255,255,.16)"/><line x1="93" y1="78" x2="99" y2="78" stroke="rgba(255,255,255,.16)"/><line x1="91" y1="90" x2="101" y2="90" stroke="rgba(255,255,255,.16)"/><line x1="93" y1="102" x2="99" y2="102" stroke="rgba(255,255,255,.16)"/><line x1="91" y1="114" x2="101" y2="114" stroke="rgba(255,255,255,.16)"/><line x1="93" y1="126" x2="99" y2="126" stroke="rgba(255,255,255,.16)"/><line x1="91" y1="138" x2="101" y2="138" stroke="rgba(255,255,255,.16)"/><g class="tf-pend" style="transform-origin:96px 150px"><line x1="96" y1="150" x2="96" y2="30" stroke="#F5F5F7" stroke-width="1.8" stroke-linecap="round"/><rect x="88" y="60" width="16" height="13" rx="3" fill="#D4B26A"/></g><circle cx="96" cy="150" r="3" fill="#F5F5F7"/><text x="196" y="88" font-size="46" font-weight="300" letter-spacing="-1" fill="#F5F5F7">120</text><text x="198" y="108" font-size="9.5" letter-spacing="1.6" fill="#A1A1A6">BPM · 4/4</text><rect class="" x="198" y="130" width="8" height="30" rx="4" fill="#D4B26A" fill-opacity="1"/><rect class="tf-glow" x="228" y="142" width="8" height="18" rx="4" fill="#F5F5F7" fill-opacity="0.5"/><rect class="tf-glow" x="258" y="142" width="8" height="18" rx="4" fill="#F5F5F7" fill-opacity="0.5"/><rect class="tf-glow" x="288" y="142" width="8" height="18" rx="4" fill="#F5F5F7" fill-opacity="0.5"/><line x1="196" y1="166" x2="300" y2="166" stroke="rgba(255,255,255,.16)"/></svg></span><span class="art-tool__body"><span class="art-tool__name">Metronom</span><span class="art-tool__text">Ein stabiler Klick von 30 bis 300 BPM, mit Tap Tempo, Akzenten und Unterteilungen.</span><span class="art-tool__go">Tool öffnen<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span></a></aside><h2 id="wie-viel-latenz-ist-zu-viel">Wie viel Latenz ist zu viel?</h2>
+<p>Das hängt davon ab, was du tust und wie du dich hörst. Eine Studie von Lester und Boley, vorgestellt bei der Audio Engineering Society, fand akzeptable Werte von 42 ms bis unter 1,4 ms, je nach Instrument und Monitoring. Über Bühnenmonitore verträgt man mehr Verzögerung als über In-Ears. Das sind die Grenzwerte, die ich empfehle:</p>
+<table tabindex="0">
+<thead>
+<tr>
+<th>Was du tust</th>
+<th>Bleib unter</th>
+<th>Warum</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Mit Kopfhörer singen</td>
+<td>5 ms, oder Direct Monitoring</td>
+<td>deine Stimme kommt sofort über den Schädelknochen und mischt sich mit der verspäteten</td>
+</tr>
+<tr>
+<td>Schlagzeug, Percussion, Finger Drumming</td>
+<td>6-8 ms</td>
+<td>der Anschlag ist alles</td>
+</tr>
+<tr>
+<td>Gitarre oder Bass mit Amp-Simulation</td>
+<td>10 ms</td>
+<td>wie drei Meter vor dem Verstärker</td>
+</tr>
+<tr>
+<td>MIDI-Keyboards und Synths</td>
+<td>10-12 ms</td>
+<td>weiche Anschläge verzeihen mehr</td>
+</tr>
+<tr>
+<td>Mischen und Editieren</td>
+<td>egal</td>
+<td>du hörst zu, du spielst nicht</td>
+</tr>
+</tbody>
+</table>
+<aside class="adbox" aria-label="Anzeige"><span class="adbox__label">Anzeige</span><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-1931563231268808" data-ad-slot="8662380533" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({});</script></aside><h2 id="so-senkst-du-sie-schritt-fur-schritt">So senkst du sie, Schritt für Schritt</h2>
+<ol class="steps-list">
+<li><div><h3 id="den-richtigen-treiber-nutzen">Den richtigen Treiber nutzen</h3><p>Unter Windows den ASIO-Treiber des Herstellers wählen, nicht den generischen. Am Mac übernimmt das Core Audio. Dieser Schritt bringt am meisten, mehr als USB oder Thunderbolt.</p></div></li>
+<li><div><h3 id="den-puffer-nur-beim-aufnehmen-senken">Den Puffer nur beim Aufnehmen senken</h3><p>Fang mit 128 Samples an. Schafft es der Rechner, geh auf 64. Knackt es, wieder hoch. Nach der Aufnahme zurück auf 512 oder 1024.</p></div></li>
+<li><div><h3 id="den-modus-fur-niedrige-latenz-einschalten">Den Modus für niedrige Latenz einschalten</h3><p>Limiter mit Look-ahead, linearphasige EQs, De-Noiser und Faltungshall fügen Verzögerung hinzu, die der Puffer nicht anzeigt. Fast jede DAW hat einen Modus, der sie beim Aufnehmen aussetzt: Nutze ihn oder schalte sie von Hand aus.</p></div></li>
+<li><div><h3 id="auf-direct-monitoring-umsteigen">Auf Direct Monitoring umsteigen</h3><p>Viele Interfaces schicken das Mikrofon direkt in den Kopfhörer, ohne Umweg über den Rechner: fast keine Latenz. Interfaces mit DSP können das auch mit Kompressor und Hall. Ich arbeite mit einem UA Apollo, der genau das macht: Wer singt, hört sich mit fertigem Klang und ohne Verzögerung.</p></div></li>
+<li><div><h3 id="schwere-spuren-einfrieren">Schwere Spuren einfrieren</h3><p>Synths und lange Pluginketten belasten die CPU. Friere sie ein oder rendere sie, bevor du den Puffer senkst.</p></div></li>
+<li><div><h3 id="die-echte-latenz-messen">Die echte Latenz messen</h3><p>Verbinde einen Ausgang per Kabel mit einem Eingang, spiel einen Klick ab und nimm ihn auf einer zweiten Spur auf. Der Abstand ist die Verzögerung, die deine DAW nicht ausgleicht. Sind es mehr als ein paar Samples, korrigiere sie in den Audioeinstellungen.</p></div></li>
+</ol>
+<blockquote class="pull">Kleiner Puffer beim Spielen, großer Puffer beim Mischen. Mehr musst du dir nicht merken.</blockquote>
+<h2 id="ruiniert-latenz-die-aufnahme">Ruiniert Latenz die Aufnahme?</h2>
+<p>Normalerweise nicht. Die DAW kennt die Verzögerung des Interfaces und schiebt die aufgenommene Spur zurück, sie bleibt also im Timing. Das Problem ist nur, was du beim Spielen hörst, und das verändert dein Spiel: Wer sich verspätet hört, wird langsamer.</p>
+<p>Liegen deine Spuren immer hinter dem Klick, meldet der Treiber einen falschen Wert. Der Kabeltest verrät es dir in einer Minute.</p>
+<h2 id="lohnen-sich-96-khz-fur-weniger-latenz">Lohnen sich 96 kHz für weniger Latenz?</h2>
+<p>Bei gleichem Puffer halbiert sich die Verzögerung, aber der Rechner muss doppelt so viele Samples verarbeiten und zwingt dich oft zu einem größeren Puffer. Der Gewinn ist klein, die Dateien werden doppelt so groß. Wähl die Samplerate aus anderen Gründen: Sie stehen in <a href="/de/artikel/samplerate-44-1-48-oder-96-khz">44,1, 48 oder 96 kHz</a>.</p>
+<h2 id="haufige-fragen">Häufige Fragen</h2>
+<p><strong>Welche Puffergröße für Gesangsaufnahmen?</strong> 64 oder 128 Samples bei 48 kHz, oder das Direct Monitoring des Interfaces mit beliebigem Puffer. Für Sänger ist der zweite Weg am angenehmsten.</p>
+<p><strong>Welche Puffergröße zum Mischen?</strong> 512 oder 1024 Samples. Die CPU hat Luft, und du kannst mehr Plugins nutzen. Der Export ist bei jeder Puffergröße identisch.</p>
+<p><strong>Warum knackt und knistert es?</strong> Der Rechner füllt den Puffer nicht rechtzeitig. Erhöhe ihn, friere schwere Spuren ein, schließ andere Programme und steck das Interface direkt an den Rechner, ohne Hub.</p>
+<p><strong>Hat Thunderbolt weniger Latenz als USB?</strong> Möglich, aber entscheidend ist der Treiber. Ein gutes USB-Interface schlägt ein Thunderbolt-Gerät mit mittelmäßigem Treiber.</p>
+<div class="callout"><p><strong>Zu Hause aufgenommen, aber es soll wie eine Platte klingen?</strong> Schick mir die Spuren: Ich bereinige sie, richte sie aus und mache daraus Mix und Master.</p><a class="cta" href="/de/mixing-engineer">Mix und Master</a></div>
+<h2 id="quellen">Quellen</h2>
+<ul>
+<li><a href="https://aes2.org/publications/elibrary-page/?id=14256">Lester und Boley, The Effects of Latency on Live Sound Monitoring, AES 123</a></li>
+<li><a href="https://www.prosoundweb.com/a-matter-of-timing-clarifying-latency-and-putting-it-into-context/">ProSoundWeb, Latenz im Zusammenhang erklärt</a></li>
+</ul>
+        <aside class="adbox" aria-label="Anzeige"><span class="adbox__label">Anzeige</span><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-1931563231268808" data-ad-slot="5167269919" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({});</script></aside>
+        <aside class="author-box" aria-label="Über den Autor">
+          <img src="/assets/img/angelo-240.jpg" alt="Angelo Pillon" width="88" height="88" loading="lazy">
+          <div>
+            <b>Angelo Pillon</b>
+            <p>Mixing- und Mastering-Engineer in Mailand. Über 15 Jahre am Pult, eine hybride analoge und digitale Kette, Apple-Digital-Masters-Zertifizierung und 4,9/5 aus mehr als 700 Bewertungen.</p>
+            <div class="btn-row"><a class="btn btn--small" href="/de/#contact">Mit Angelo arbeiten</a><a class="btn btn--ghost btn--small" href="/de/tools/lufs-meter">Kostenloses LUFS-Meter testen</a></div>
+            <p class="author-box__svc"><a href="/de/mixing-engineer">Mix und Master</a><a href="/de/mastering-engineer">Mastering</a><a href="/de/stem-mastering">Stem-Mastering</a><a href="/de/mix-feedback">Mix-Feedback</a></p>
+          </div>
+        </aside>
+        <section class="related" aria-labelledby="h-rel">
+          <h2 id="h-rel">Weiterlesen</h2>
+          <div class="rule-list">
+            <a class="post-row" href="/de/artikel/e-gitarre-aufnehmen-ohne-verstaerker"><span class="cap" data-cat="tutorial">Tutorial</span><h3>E-Gitarre aufnehmen ohne Verstärker: DI, Amp-Simulation und IRs, Schritt für Schritt</h3><span class="post-row__meta">4 Min.</span></a>
+            <a class="post-row" href="/de/artikel/gesang-zuhause-aufnehmen"><span class="cap" data-cat="tutorial">Tutorial</span><h3>Gesang zu Hause aufnehmen, Schritt für Schritt</h3><span class="post-row__meta">5 Min.</span></a>
+            <a class="post-row" href="/de/artikel/samplerate-44-1-48-oder-96-khz"><span class="cap" data-cat="mixing">Mixing</span><h3>44,1, 48 oder 96 kHz: Mit welcher Samplerate aufnehmen und mischen?</h3><span class="post-row__meta">3 Min.</span></a>
+            
+          </div>
+        </section>
+        <nav class="prevnext" aria-label="Weitere Artikel">
+          <a href="/de/artikel/e-gitarre-aufnehmen-ohne-verstaerker"><span>Neuer</span><b>E-Gitarre aufnehmen ohne Verstärker: DI, Amp-Simulation und IRs, Schritt für Schritt</b></a>
+          <a href="/de/artikel/bpm-in-ms-tabelle-delay"><span>Älter</span><b>BPM in ms: die Tabelle der Delay-Zeiten von 60 bis 180 BPM</b></a>
+        </nav>
+        
+      </div>
+    </div>
+  </div>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="ft-cols">
+      <div class="ft-brand">
+        <b><svg class="brand__mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 43 56" aria-hidden="true" focusable="false"><g fill="currentColor"><rect x="0" y="0" width="7" height="56" rx="3.5"/><rect x="12" y="9" width="7" height="38" rx="3.5"/><rect x="24" y="15.5" width="7" height="25" rx="3.5"/><rect x="36" y="20.5" width="7" height="15" rx="3.5"/></g></svg>Angelo Pillon</b>
+        <p>Mixing- und Mastering-Engineer. Hybrides analoges und digitales Studio in Mailand, Apple Digital Masters zertifiziert.</p>
+      </div>
+      <div class="ft-col">
+        <h2>Leistungen</h2>
+        <ul><li><a href="/de/mastering-engineer">Mastering</a></li><li><a href="/de/mixing-engineer">Mix und Master</a></li><li><a href="/de/stem-mastering">Stem-Mastering</a></li><li><a href="/de/mix-feedback">Mix-Feedback</a></li><li><a href="/de/musikproduktion">Produktion und Arrangement</a></li></ul>
+      </div>
+      <div class="ft-col">
+        <h2>Seite</h2>
+        <ul><li><a href="/de/ueber-mich">Über mich</a></li><li><a href="/de/tools/">Kostenlose Tools</a></li><li><a href="/de/artikel/">Artikel</a></li><li><a href="/articles">Articles in English</a></li><li><a href="/it/articoli/">Articoli in italiano</a></li><li><a href="/de/feed.xml">RSS-Feed</a></li></ul>
+      </div>
+      <div class="ft-col">
+        <h2>Anderswo</h2>
+        <ul><li><a href="https://www.instagram.com/angelopillon.studio/" rel="noopener" target="_blank">Instagram</a></li><li><a href="https://www.fiverr.com/angelopillon" rel="noopener" target="_blank">Fiverr</a></li><li><a href="https://soundbetter.com/profiles/618271-angelo-pillon" rel="noopener" target="_blank">SoundBetter</a></li></ul>
+      </div>
+      
+    </div>
+    <div class="ft-bottom">
+      <span>© <span data-year>2026</span> Angelo Pillon, Mailand, Italien · P.IVA 01981550930</span>
+      <nav aria-label="Rechtliches"><a href="/privacy-policy">Datenschutz</a><button type="button" data-consent-open data-consent-none="In deiner Region ist keine Cookie-Auswahl nötig: Statistiken laufen ohne Werbe-IDs.">Cookie-Einstellungen</button></nav>
+    </div>
+  </div>
+</footer>
+
+<script src="/assets/js/site.js?v=202612231102" defer></script>
+<script src="/assets/js/motion.js?v=202612231102" defer></script>
+
+</body>
+</html>

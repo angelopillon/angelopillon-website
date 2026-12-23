@@ -42,6 +42,8 @@ Detto questo, il convertitore non è il collo di bottiglia della maggior parte d
 
 <div class="callout">Vuoi un mastering ibrido con catena analogica e controllo digitale? <a class="cta" href="/it/#contact">Scrivimi</a></div>
 
+Su come scegliere il buffer giusto per registrare e per mixare c’è la guida alla [latenza della scheda audio](/it/articoli/latenza-scheda-audio-buffer).
+
 ## Fonti
 
 - [Audient, Horizon](https://audient.com/)

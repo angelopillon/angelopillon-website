@@ -49,6 +49,8 @@ Misura il tuo master con il [misuratore LUFS](/it/strumenti/misuratore-lufs) e g
 
 <div class="callout">Promuovi un’uscita con i video brevi? Masterizzo per lo streaming e per gli altoparlanti del telefono nello stesso momento. <a class="cta" href="/it/#contact">Scrivimi</a></div>
 
+Se il problema non è il volume ma la qualità, parti da [perché la musica suona male su TikTok e Instagram](/it/articoli/perche-la-musica-suona-male-su-tiktok-e-instagram): c’è l’export passo per passo.
+
 ## Domande frequenti
 
 **Quanti LUFS per TikTok?** TikTok non pubblica un valore. Usa il master per lo streaming; una loudness estrema non porta vantaggi dopo la ricodifica.

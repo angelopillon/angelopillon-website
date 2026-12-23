@@ -78,6 +78,8 @@ Mehr als man denkt. Wer Demos hört, vergleicht deinen Track mit denen, die gera
 
 <blockquote class="pull">Wer Demos hört, hat dreißig Sekunden und hundert Tracks in der Warteschlange. Deiner muss sofort da sein, und fertig klingen.</blockquote>
 
+Schickst du einen privaten Link, prüf vorher, [welches Format du auf SoundCloud hochlädst](/de/artikel/soundcloud-upload-format-lufs-klangqualitaet): Den Verlust durch ein MP3 hört man.
+
 ## Häufige Fragen
 
 **Wie viele Tracks schickt man an ein Label?** Einen bis drei, die stärksten und die, die am besten zum Katalog des Labels passen. Ein hervorragender Track schlägt drei gute.
