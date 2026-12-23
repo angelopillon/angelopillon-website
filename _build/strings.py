@@ -505,3 +505,15 @@ COSMOS = {
 }
 SPOTIFY_PLAYLIST = "6ILH2EWbFZyvDN2NTLtP4N"
 CLIENT_CODES = "AL,AR,AU,AT,BD,BE,BA,BR,BG,KH,CA,CL,CO,CR,HR,CU,CZ,DK,DO,EE,FI,FR,GE,DE,GR,GT,HU,IS,IN,ID,IE,IL,IT,LV,LT,LU,MK,MY,ME,MM,NL,NZ,OM,PG,PL,PT,RS,RO,SA,SK,SI,ZA,KR,ES,SE,CH,TW,TH,TR,AE,GB,US,UY,VE,VN"
+
+
+# "Preferred sources" in Google Search: readers who add the site see its new articles more often in Top Stories
+PREF_SRC_URL = "https://www.google.com/preferences/favorites?q=angelopillon.com"
+PREF_SRC = {
+    "en": dict(pref_title="Follow the studio journal on Google", pref_text="Add angelopillon.com to your preferred sources: when you search a topic in the news, new articles from here will show up more often in Top Stories.",
+               pref_btn="Add as a preferred source on Google", pref_url=PREF_SRC_URL),
+    "it": dict(pref_title="Segui gli articoli su Google", pref_text="Aggiungi angelopillon.com alle tue fonti preferite: quando cerchi un argomento di attualità, i nuovi articoli di questo sito ti compariranno più spesso nelle Notizie principali.",
+               pref_btn="Aggiungi alle fonti preferite di Google", pref_url=PREF_SRC_URL),
+    "de": dict(pref_title="Folge dem Studio-Journal auf Google", pref_text="Füge angelopillon.com zu deinen bevorzugten Quellen hinzu: Wenn du nach einem aktuellen Thema suchst, erscheinen neue Artikel von hier öfter in den Top-Meldungen.",
+               pref_btn="Bei Google als bevorzugte Quelle hinzufügen", pref_url=PREF_SRC_URL),
+}

@@ -1,5 +1,7 @@
 User-agent: *
 Allow: /
 Disallow: /_build/
+Disallow: /netlify/
 
 Sitemap: https://angelopillon.com/sitemap.xml
+Sitemap: https://angelopillon.com/news-sitemap.xml
