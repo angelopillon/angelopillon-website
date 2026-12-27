@@ -1070,14 +1070,15 @@ def home_pages(arts):
                  body_class="is-home", contact_here=True)
 
 
-# Photographs of the first screens (assets/img/cine: crops of the studio pictures). fx and fy say which part stays in the frame.
+# Photographs of the first screens (assets/img/cine: crops of the studio pictures). Each sits in one frame close to square, the same file on every screen.
+# m = file without the extension, mw and mh = its size, jpg = fallback; fx and fy say which point stays in view when the frame is cut.
 PHOTO = {
-    "portrait": dict(src="about/ritratto", ws=(900, 1600), jpg="about/ritratto-1600.jpg", w=1600, h=964, m="cine/ritratto-wide-1360", fx="12%", fy="30%"),
-    "guitar": dict(src="cine/chitarra-wide", ws=(900, 1600), jpg="cine/chitarra-1600.jpg", w=1600, h=1066, m="cine/chitarra-m-920", fx="34%", fy="40%"),
-    "mix": dict(src="cine/regia", ws=(900, 1473), jpg="cine/regia-1473.jpg", w=1473, h=884, m="cine/regia-m-953", fx="70%", fy="30%"),
-    "master": dict(src="cine/vu", ws=(1000,), jpg="cine/console-1400.jpg", w=1400, h=839, m="cine/vu-1000", fx="30%", fy="60%", mx="22%"),
-    "stem": dict(src="cine/console", ws=(900, 1400, 1536), jpg="cine/console-1400.jpg", w=1400, h=839, m="cine/console-m-1040", fx="50%", fy="40%"),
-    "feedback": dict(src="cine/desk", ws=(920,), jpg="cine/regia-1473.jpg", w=1473, h=884, m="cine/desk-920", fx="40%", fy="50%"),
+    "portrait": dict(m="cine/ritratto-q-1090", mw=1090, mh=964, jpg="about/ritratto-1600.jpg", fx="50%", fy="28%"),
+    "guitar": dict(m="cine/chitarra-m-920", mw=920, mh=766, jpg="cine/chitarra-1600.jpg", fx="50%", fy="46%"),
+    "mix": dict(m="cine/regia-m-953", mw=953, mh=884, jpg="cine/regia-1473.jpg", fx="56%", fy="26%"),
+    "master": dict(m="cine/vu-m-780", mw=780, mh=690, jpg="cine/console-1400.jpg", fx="50%", fy="62%"),
+    "stem": dict(m="cine/console-m-1040", mw=1040, mh=920, jpg="cine/console-1400.jpg", fx="62%", fy="30%"),
+    "feedback": dict(m="cine/desk-m-760", mw=760, mh=672, jpg="cine/regia-1473.jpg", fx="50%", fy="58%"),
 }
 
 
@@ -1222,7 +1223,7 @@ def reviews_pages():
            "aggregateRating": {"@type": "AggregateRating", "ratingValue": "4.98", "bestRating": "5", "ratingCount": "791"}, "review": rv},
           crumbs_ld([(ui["home_label"], S.HOMES[lang]), (p["crumb"], p["path"])])]
     add_page(path=p["path"], lang=lang, title=p["title"], description=p["description"], main=main, alt_key="reviews", jsonld=jl,
-             og_image=f"/assets/og/{lang}-home.png", og_title=p["h1"])
+             og_image=f"/assets/og/{lang}-home.png", og_title=p["h1"], body_class="is-bands")
 
 
 # ---------------------------------------------------------------- render

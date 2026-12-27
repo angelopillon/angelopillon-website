@@ -1,12 +1,12 @@
 {% import "_photo.html" as ph %}{# Chi sono / About: the portrait first, then the reasons, the sound and the path. Native scroll, nothing moves. #}
-<section class="cine cine--page" style="--fx:{{ photo.fx }};--fy:{{ photo.fy }}{% if photo.mx %};--mx:{{ photo.mx }}{% endif %}">
-  {{ ph.cine(photo, a.photo_alt) }}
+<section class="cine cine--page" style="--fx:{{ photo.fx }};--fy:{{ photo.fy }}">
   <div class="wrap cine__in">
     <div class="cine__text">
       <p class="cine__role">{{ a.eyebrow }}</p>
       <h1 class="cine__title"><span>{{ a.h1 }}</span> <span class="cine__sub">{{ a.h1b }}</span></h1>
       <p class="cine__lead">{{ a.lead }}</p>
     </div>
+    {{ ph.cine(photo, a.photo_alt) }}
     {{ ph.facts(a.nums) }}
   </div>
 </section>
@@ -20,15 +20,16 @@
       {% endfor %}
     </div>
   </div>
+  <div class="wrap">
+    <figure class="shot">
+      <picture>
+        <source media="(max-width:760px)" type="image/webp" srcset="/assets/img/cine/chitarra-m-920.webp">
+        <source type="image/webp" srcset="/assets/img/cine/chitarra-wide-900.webp 900w, /assets/img/cine/chitarra-wide-1600.webp 1600w" sizes="(max-width:1320px) 92vw, 1192px">
+        <img src="/assets/img/cine/chitarra-1600.jpg" alt="{{ a.guitar_alt }}" width="1600" height="1066" loading="lazy" decoding="async">
+      </picture>
+    </figure>
+  </div>
 </section>
-
-<figure class="band">
-  <picture>
-    <source media="(max-width:760px)" type="image/webp" srcset="/assets/img/cine/chitarra-m-920.webp">
-    <source type="image/webp" srcset="/assets/img/cine/chitarra-wide-900.webp 900w, /assets/img/cine/chitarra-wide-1600.webp 1600w" sizes="100vw">
-    <img src="/assets/img/cine/chitarra-1600.jpg" alt="{{ a.guitar_alt }}" width="1600" height="1066" loading="lazy" decoding="async">
-  </picture>
-</figure>
 
 <section class="sec" aria-labelledby="h-sound">
   <div class="wrap essay">
