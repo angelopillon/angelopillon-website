@@ -55,8 +55,9 @@
           {% endfor %}
         </ul>
       </details>
-      <a class="btn btn--small" href="{{ ui.contact_href }}">{{ ui.cta }}</a>
+      <a class="btn btn--small" href="{{ '#contact' if contact_here else ui.contact_href }}">{{ ui.cta }}</a>
     </div>
+    <a class="hdr-cta" href="{{ '#contact' if contact_here else ui.contact_href }}">{{ ui.cta_short }}</a>
     <button class="menu-btn" type="button" aria-label="{{ ui.menu }}" aria-expanded="false"><span></span><span></span></button>
   </div>
 </header>

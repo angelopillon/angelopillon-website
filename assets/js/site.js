@@ -186,20 +186,44 @@
 
   /* ---------- contact form (Netlify Forms) ---------- */
   var form = $("#contact-form");
+  /* a price with its own start button: the form opens with that service already chosen */
+  $$("[data-svc]").forEach(function (a) {
+    a.addEventListener("click", function () {
+      var svc = form && $("select[name=service]", form), want = a.getAttribute("data-svc");
+      if (!svc) return;
+      for (var i = 0; i < svc.options.length; i++) if (svc.options[i].value === want) svc.selectedIndex = i;
+    });
+  });
   if (form) {
     var status = $(".form-status", form);
+    /* a link pasted without https:// is still a link */
+    var link = $("input[name=files]", form);
+    var fixLink = function () {
+      if (!link) return;
+      var v = link.value.trim();
+      if (v && !/^[a-z][a-z0-9+.-]*:\/\//i.test(v)) v = "https://" + v.replace(/^\/+/, "");
+      link.value = v;
+    };
+    if (link) link.addEventListener("blur", fixLink);
     /* coming from a page that asks for one service (?s=prod), preselect it */
     var want = (location.search.match(/[?&]s=([a-z]+)/) || [])[1];
     if (want) { var pick = $('select[name=service] option[data-k="' + want + '"]', form); if (pick) pick.selected = true; }
     form.addEventListener("submit", function (ev) {
       ev.preventDefault();
+      fixLink();
       if (!form.checkValidity()) { form.reportValidity(); return; }
       var btn = $("button[type=submit]", form);
       btn.disabled = true;
       status.className = "form-status"; status.textContent = form.getAttribute("data-busy") || "Sending…";
       var data = new URLSearchParams(new FormData(form)).toString();
+      var asked = ($("select[name=service]", form) || {}).value || "";
       fetch(form.getAttribute("action") || "/", { method: "POST", headers: { "Content-Type": "application/x-www-form-urlencoded" }, body: data })
-        .then(function (r) { if (!r.ok) throw new Error(r.status); status.textContent = form.getAttribute("data-ok"); status.className = "form-status is-ok"; form.reset(); })
+        .then(function (r) {
+          if (!r.ok) throw new Error(r.status);
+          status.textContent = form.getAttribute("data-ok"); status.className = "form-status is-ok"; form.reset();
+          /* a sent request counts as a lead in Analytics (only when the visitor accepted statistics): which service, from which page */
+          try { window.gtag("event", "generate_lead", { form_name: "contact", service: asked, page_path: location.pathname }); } catch (e) {}
+        })
         .catch(function () { status.innerHTML = form.getAttribute("data-err"); status.className = "form-status is-err"; })
         .finally(function () { btn.disabled = false; });
     });
