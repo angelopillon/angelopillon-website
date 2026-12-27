@@ -1,113 +1,114 @@
 {% from "_tool_card.html" import card %}
-{% import "_units.html" as u %}{# Home, November 2026: Apple-style. Native scroll, nothing pinned or scrubbed.
-   Champagne gold for actions and links. What moves does so inside its own box and only on screen:
+{% import "_units.html" as u %}{# Home, December 2026: the control room after dark. Real photographs coming out of black, ruled lines instead of boxes,
+   a different layout for every section. Native scroll. What moves does so inside its own box and only on screen:
    the VU needles and tape reels of the analog units, and the client globe (three.js, loaded lazily). #}
-<section class="ah-hero" id="top">
-  <div class="ah-wrap ah-center">
-    <p class="ah-eyebrow">{{ v.kicker }}</p>
-    <h1 class="ah-hero__title">{{ v.h1a }} <span>{{ v.h1b }}</span></h1>
-    <p class="ah-hero__lead">{{ v.lead }}</p>
-    <div class="ah-actions">
-      <a class="ah-btn" href="#contact">{{ v.cta1 }}</a>
-      <a class="ah-more" href="#listen">{{ c.listen_cta }}</a>
+<section class="cine cine--home" id="top">
+  <figure class="cine__photo">
+    <picture>
+      <source media="(max-width:900px)" type="image/webp" srcset="/assets/img/cine/console-m-1040.webp">
+      <source type="image/webp" srcset="/assets/img/cine/console-900.webp 900w, /assets/img/cine/console-1400.webp 1400w, /assets/img/cine/console-1536.webp 1536w" sizes="100vw">
+      <img src="/assets/img/cine/console-1400.jpg" alt="{{ s.e_alt }}" width="1400" height="839" fetchpriority="high" decoding="async">
+    </picture>
+  </figure>
+  <div class="wrap cine__in">
+    <div class="cine__text">
+      <p class="cine__role">{{ v.kicker }}</p>
+      <h1 class="cine__title"><span>{{ v.h1a }}</span> <span>{{ v.h1b }}</span></h1>
+      <p class="cine__lead">{{ v.lead }}</p>
+      <div class="cine__cta">
+        <a class="ah-btn" href="#contact">{{ v.cta1 }}</a>
+        <a class="ah-more" href="#listen">{{ c.listen_cta }}</a>
+      </div>
     </div>
-  </div>
-  <div class="ah-wrap ah-wrap--wide">
-    <figure class="ah-hero__photo">
-      <picture>
-        <source type="image/webp" srcset="/assets/img/studio-1-900.webp 900w, /assets/img/studio-1-1400.webp 1400w, /assets/img/studio-1-full.webp 1536w" sizes="(max-width:1260px) 100vw, 1200px">
-        <img src="/assets/img/studio-1-1400.jpg" alt="{{ s.e_alt }}" width="1400" height="839" fetchpriority="high" decoding="async">
-      </picture>
-    </figure>
-    <dl class="ah-proof">
-      {% for val, label in proof %}<div><dt>{{ label }}</dt><dd>{{ val }}</dd></div>
-      {% endfor %}
-    </dl>
-  </div>
-</section>
-
-<section class="ah-platforms" aria-label="{{ v.pf_label }}">
-  <div class="ah-wrap ah-wrap--wide ah-center">
-    {% if adm_href %}<a class="ah-adm" href="{{ adm_href }}">{% else %}<div class="ah-adm">{% endif %}
-      <span class="ah-adm__label">{{ v.adm_label }}</span>
-      <img class="ah-adm__badge" src="/assets/img/badges/apple-digital-master.webp" width="300" height="94" alt="Apple Digital Master" loading="lazy" decoding="async">
-      {% if adm_href %}<span class="ah-adm__more">{{ v.adm_more }}</span>{% endif %}
-    {% if adm_href %}</a>{% else %}</div>{% endif %}
-    <div class="ah-platforms__strip">
-      <p class="ah-platforms__label">{{ v.pf_label }}</p>
-      <ul class="ah-platforms__list{% if platforms|selectattr("logo")|list %} ah-platforms__list--logos{% endif %}{% if platforms|selectattr("icon")|list %} ah-platforms__list--marks{% endif %}">{% for p in platforms %}<li>{% if p.logo %}<img src="{{ p.logo }}?v={{ asset_v }}" alt="{{ p.name }}"{% if p.w %} width="{{ p.w }}" height="{{ p.h }}"{% endif %} style="--lh:{{ p.lh }}" loading="lazy" decoding="async">{% else %}{% if p.icon %}<svg class="dsp-ic" aria-hidden="true" focusable="false"><use href="/assets/img/platforms/icons.svg?v={{ asset_v }}#{{ p.slug }}"></use></svg>{% endif %}{{ p.name }}{% endif %}</li>{% endfor %}</ul>
+    <div class="facts">
+      <dl>
+        {% for val, label in proof %}<div><dt>{{ label }}</dt><dd>{{ val }}</dd></div>
+        {% endfor %}
+      </dl>
+      {% if adm_href %}<a class="adm" href="{{ adm_href }}">{% else %}<div class="adm">{% endif %}
+        <img src="/assets/img/badges/apple-digital-master.webp" width="300" height="94" alt="Apple Digital Master" decoding="async">
+        <span class="adm__text"><b>{{ v.adm_label }}</b>{% if adm_href %}<i>{{ v.adm_more }}</i>{% endif %}</span>
+      {% if adm_href %}</a>{% else %}</div>{% endif %}
     </div>
   </div>
 </section>
 
-<section class="ah-sec" id="listen" aria-labelledby="h-listen">
-  {% if ab %}<div class="ah-wrap ah-center ah-head">
-    <h2 class="ah-h2" id="h-listen">{{ abt.h2 }}</h2>
-    <p class="ah-lead">{{ abt.lead }}</p>
+<section class="platforms" aria-label="{{ v.pf_label }}">
+  <div class="wrap platforms__in">
+    <p>{{ v.pf_label }}</p>
+    <ul>{% for p in platforms %}<li>{% if p.logo %}<img src="{{ p.logo }}?v={{ asset_v }}" alt="{{ p.name }}"{% if p.w %} width="{{ p.w }}" height="{{ p.h }}"{% endif %} style="--lh:{{ p.lh }}" loading="lazy" decoding="async">{% else %}{% if p.icon %}<svg class="dsp-ic" aria-hidden="true" focusable="false"><use href="/assets/img/platforms/icons.svg?v={{ asset_v }}#{{ p.slug }}"></use></svg>{% endif %}{{ p.name }}{% endif %}</li>{% endfor %}</ul>
   </div>
-  <div class="ah-wrap ah-player">
+</section>
+
+<section class="sec sec--listen" id="listen" aria-labelledby="h-listen">
+  {% if ab %}<div class="wrap">
+    <header class="hd">
+      <h2 class="t-h2" id="h-listen">{{ abt.h2 }}</h2>
+      <p class="t-lead">{{ abt.lead }}</p>
+    </header>
     <div class="ab" data-ab data-play="{{ abt.play }}" data-pause="{{ abt.pause }}" data-loading="{{ abt.loading }}" data-error="{{ abt.error }}" data-version="before">
-      <div class="ab__screen">
-        <div class="ab__top">
-          <div class="ab__now"><span class="ab__now-svc">{{ abt.service[ab[0].service] }}</span><b class="ab__now-title">{{ ab[0].title }}</b></div>
+      <div class="ab__main">
+        <div class="ab__screen">
+          <div class="ab__top">
+            <div class="ab__now"><b class="ab__now-title">{{ ab[0].title }}</b><span class="ab__now-svc">{{ abt.service[ab[0].service] }}</span></div>
+            <span class="ab__time" aria-hidden="true">0:00 / {{ ab[0].dur_txt }}</span>
+          </div>
+          <div class="ab__wave">
+            <canvas class="ab__canvas" aria-hidden="true"></canvas>
+            <input class="ab__seek" type="range" min="0" max="1000" value="0" step="1" aria-label="{{ abt.seek }}">
+          </div>
         </div>
-        <div class="ab__wave">
-          <canvas class="ab__canvas" aria-hidden="true"></canvas>
-          <input class="ab__seek" type="range" min="0" max="1000" value="0" step="1" aria-label="{{ abt.seek }}">
+        <div class="ab__deck">
+          <button class="ab__play" type="button" aria-label="{{ abt.play }}"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="ab__ico-play" d="M8 5.2v13.6L19 12z"/><path class="ab__ico-pause" d="M7 5h3.6v14H7zM13.4 5H17v14h-3.6z"/></svg></button>
+          <div class="ab__switch" role="group" aria-label="{{ abt.version }}">
+            <button type="button" data-v="before" aria-pressed="true">{{ abt.before }}</button>
+            <button type="button" data-v="after" aria-pressed="false">{{ abt.after }}</button>
+          </div>
         </div>
-        <div class="ab__foot">
-          <span class="ab__time" aria-hidden="true">0:00 / {{ ab[0].dur_txt }}</span>
-          <span class="ab__legend" aria-hidden="true"><i data-l="before"></i>{{ abt.before }}<i data-l="after"></i>{{ abt.after }}</span>
-        </div>
+        <p class="ab__status" role="status" aria-live="polite"></p>
       </div>
-      <div class="ab__deck">
-        <button class="ab__play" type="button" aria-label="{{ abt.play }}"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="ab__ico-play" d="M8 5.2v13.6L19 12z"/><path class="ab__ico-pause" d="M7 5h3.6v14H7zM13.4 5H17v14h-3.6z"/></svg></button>
-        <div class="ab__switch" role="group" aria-label="{{ abt.version }}">
-          <button type="button" data-v="before" aria-pressed="true">{{ abt.before }}</button>
-          <button type="button" data-v="after" aria-pressed="false">{{ abt.after }}</button>
-        </div>
-      </div>
-      <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><linearGradient id="abgrad" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="100" y2="0"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#A1A1A6"/></linearGradient></defs></svg>
+      <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><linearGradient id="abgrad" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="100" y2="0"><stop offset="0" stop-color="#E9D5A3"/><stop offset="1" stop-color="#D4B26A"/></linearGradient></defs></svg>
       <ol class="ab__list" aria-label="{{ abt.tracks }}">
         {% for t in ab %}<li><button class="ab__track" type="button" data-before="{{ t.before }}" data-after="{{ t.after }}" data-eb="{{ t.env_b }}" data-ea="{{ t.env_a }}" data-dur="{{ t.dur }}" data-title="{{ t.title }}" data-svc="{{ abt.service[t.service] }}" aria-pressed="{{ 'true' if loop.first else 'false' }}">
           <svg class="ab__mini" viewBox="0 0 100 32" preserveAspectRatio="none" aria-hidden="true"><g class="ab__mini-b">{{ t.svg_b }}</g><g class="ab__mini-a">{{ t.svg_a }}</g></svg>
-          <span class="ab__meta"><b>{{ t.title }}</b><span>{% if t.artist %}{{ t.artist }} · {% endif %}{{ abt.service[t.service] }} · {{ t.dur_txt }}</span></span>
+          <span class="ab__meta"><b>{{ t.title }}</b><span>{% if t.artist %}{{ t.artist }}, {% endif %}{{ abt.service[t.service] }}</span></span>
+          <span class="ab__dur">{{ t.dur_txt }}</span>
         </button></li>
         {% endfor %}
       </ol>
-      <p class="ab__status" role="status" aria-live="polite"></p>
     </div>
-    <p class="ah-note">{{ abt.spotify }} <a class="ah-more" href="https://open.spotify.com/playlist/{{ playlist }}" rel="noopener" target="_blank">{{ c.ls_open }}</a></p>
+    <p class="note-line">{{ abt.spotify }} <a class="ah-more" href="https://open.spotify.com/playlist/{{ playlist }}" rel="noopener" target="_blank">{{ c.ls_open }}</a></p>
   </div>
-  {% else %}<div class="ah-wrap ah-center ah-head">
-    <h2 class="ah-h2" id="h-listen">{{ c.ls_h2 }}</h2>
-    <p class="ah-lead">{{ c.ls_p }}</p>
-  </div>
-  <div class="ah-wrap ah-player">
+  {% else %}<div class="wrap">
+    <header class="hd">
+      <h2 class="t-h2" id="h-listen">{{ c.ls_h2 }}</h2>
+      <p class="t-lead">{{ c.ls_p }}</p>
+    </header>
     {% if preview %}<div class="ah-tile ah-tile--center"><b>Mixed and Mastered</b></div>
     {% else %}<iframe class="ah-spotify" title="Spotify: Mixed and Mastered" src="https://open.spotify.com/embed/playlist/{{ playlist }}?utm_source=generator&amp;theme=0" width="100%" height="452" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>{% endif %}
   </div>{% endif %}
 </section>
 
-<section class="ah-sec" id="services" aria-labelledby="h-svc">
-  <div class="ah-wrap ah-center ah-head">
-    <h2 class="ah-h2" id="h-svc">{{ s.sv_h2 }}.</h2>
-    <p class="ah-lead">{{ s.sv_intro }}</p>
-  </div>
-  <div class="ah-wrap">
-    <div class="ah-grid ah-grid--2">
-      {% for it in s.services %}<article class="ah-tile ah-svc">
-        <h3>{{ it.name }}</h3>
-        <p>{{ it.desc }}</p>
-        {% if it.tiers %}<ul class="ah-svc__tiers">{% for label, pr in it.tiers %}<li><span>{{ label }}</span><b>{{ pr }}</b></li>{% endfor %}</ul>{% endif %}
-        <div class="ah-svc__foot"><b>{{ it.price }}</b><span>{{ it.time }}</span></div>
-        <a class="ah-more" href="{{ it.href }}">{{ s.sv_more }}<span class="sr-only">: {{ it.name }}</span></a>
-      </article>
+<section class="sec" id="services" aria-labelledby="h-svc">
+  <div class="wrap">
+    <header class="hd">
+      <h2 class="t-h2" id="h-svc">{{ s.sv_h2 }}.</h2>
+      <p class="t-lead">{{ s.sv_intro }}</p>
+    </header>
+    <ul class="prices">
+      {% for it in s.services %}<li class="price">
+        <div class="price__what">
+          <h3><a href="{{ it.href }}">{{ it.name }}</a></h3>
+          <p>{{ it.desc }}</p>
+        </div>
+        {% if it.tiers %}<ul class="price__tiers">{% for label, pr in it.tiers %}<li><span>{{ label }}</span><b>{{ pr }}</b></li>{% endfor %}</ul>{% endif %}
+        <div class="price__sum"><b>{{ it.price }}</b><span>{{ it.time }}</span><a class="ah-more" href="{{ it.href }}">{{ s.sv_more }}<span class="sr-only">: {{ it.name }}</span></a></div>
+      </li>
       {% endfor %}
-    </div>
-    <div class="ah-tile estimate" data-estimate data-fmt="{{ s.est_fmt }}" data-msg="{{ s.est_msg }}">
-      <span class="estimate__title">{{ s.est_title }}</span>
+    </ul>
+    <div class="estimate" data-estimate data-fmt="{{ s.est_fmt }}" data-msg="{{ s.est_msg }}">
       <div class="estimate__row">
+        <span class="estimate__title">{{ s.est_title }}</span>
         <label class="field"><span class="sr-only">{{ s.est_service }}</span>
           <select aria-label="{{ s.est_service }}">{% for it in s.services %}<option value="{{ it.name }}" data-price="{{ it.p }}"{% if it.pack %} data-pack="{{ it.pack }}"{% endif %}>{{ it.name }}</option>{% endfor %}</select>
         </label>
@@ -118,27 +119,35 @@
       </div>
       <p class="estimate__note">{{ s.est_note }}</p>
     </div>
-    {% if prod %}<a class="ah-tile ah-prodline" href="{{ prod.path }}">
-      <span class="ah-prodline__kicker">Les Paul · Stratocaster · Thinline</span>
-      <span><span class="ah-prodline__title">{{ prod.tz_h }}</span><span class="ah-prodline__text">{{ prod.tz_p }}</span></span>
+  </div>
+</section>
+
+{% if prod %}<a class="cine cine--strip" href="{{ prod.path }}">
+  <span class="cine__photo" aria-hidden="true">
+    <picture>
+      <source media="(max-width:900px)" type="image/webp" srcset="/assets/img/cine/chitarra-m-920.webp">
+      <source type="image/webp" srcset="/assets/img/cine/chitarra-wide-900.webp 900w, /assets/img/cine/chitarra-wide-1600.webp 1600w" sizes="80vw">
+      <img src="/assets/img/cine/chitarra-1600.jpg" alt="" width="1600" height="1066" loading="lazy" decoding="async">
+    </picture>
+  </span>
+  <span class="wrap cine__in">
+    <span class="cine__text">
+      <span class="cine__role">Les Paul, Stratocaster, Thinline</span>
+      <span class="strip__title">{{ prod.tz_h }}</span>
+      <span class="cine__lead">{{ prod.tz_p }}</span>
       <span class="ah-more">{{ prod.tz_more }}</span>
-    </a>{% endif %}
-  </div>
-</section>
+    </span>
+  </span>
+</a>{% endif %}
 
-<section class="ah-sec ah-statement" aria-label="{{ v.manifesto_label }}">
-  <div class="ah-wrap">
-    <p class="ah-statement__text">{{ v.manifesto }}</p>
-  </div>
-</section>
-
-<section class="ah-sec ah-chain" id="chain" aria-labelledby="h-chain" data-live>
+<section class="sec sec--chain ah-chain" id="chain" aria-labelledby="h-chain" data-live>
   {{ u.defs() }}
-  <div class="ah-wrap ah-center ah-head">
-    <h2 class="ah-h2" id="h-chain">{{ s.ch_h2 }}.</h2>
-    <p class="ah-lead">{{ s.ch_intro }}</p>
-  </div>
-  <div class="ah-wrap ah-wrap--wide">
+  <div class="wrap">
+    <p class="manifesto">{{ v.manifesto }}</p>
+    <header class="hd">
+      <h2 class="t-h2" id="h-chain">{{ s.ch_h2 }}.</h2>
+      <p class="t-lead">{{ s.ch_intro }}</p>
+    </header>
     <ul class="ah-units" tabindex="0" aria-label="{{ s.ch_h2 }}">
       {% for name, role, kind in s.units %}<li class="unit" data-kind="{{ kind }}">
         <div class="unit__face" aria-hidden="true">{{ u.face(name, kind, loop.index0) }}</div>
@@ -147,8 +156,6 @@
       </li>
       {% endfor %}
     </ul>
-  </div>
-  <div class="ah-wrap">
     <div class="ah-cols">
       <p>{{ s.ch_p1 }}</p>
       <p>{{ s.ch_p2 }}</p>
@@ -156,132 +163,143 @@
   </div>
 </section>
 
-<section class="ah-sec" id="labels" aria-labelledby="h-labels">
-  <div class="ah-wrap ah-center ah-head">
-    <h2 class="ah-h2" id="h-labels">{{ v.lb_h2 }}</h2>
-    <p class="ah-lead">{{ v.lb_intro }}</p>
-  </div>
-  <div class="ah-wrap">
-    <dl class="ah-facts">
+<section class="sec" id="labels" aria-labelledby="h-labels">
+  <div class="wrap duo">
+    <div class="duo__head">
+      <h2 class="t-h2" id="h-labels">{{ v.lb_h2 }}</h2>
+      <p class="t-lead">{{ v.lb_intro }}</p>
+      <p><a class="ah-btn" href="#contact">{{ v.lb_cta }}</a></p>
+    </div>
+    <dl class="ledger">
       {% for big, label in v.lb_facts %}<div><dt>{{ label }}</dt><dd>{{ big }}</dd></div>
       {% endfor %}
     </dl>
-    <p class="ah-center"><a class="ah-btn" href="#contact">{{ v.lb_cta }}</a></p>
   </div>
 </section>
 
-<section class="ah-sec ah-world" id="worldwide" aria-labelledby="h-world">
-  <div class="ah-wrap ah-center ah-head">
-    <p class="ah-big">66</p>
-    <h2 class="ah-h2" id="h-world">{{ c.gl_h2 }}</h2>
-    <p class="ah-lead">{{ c.gl_p }}</p>
-  </div>
-  <div class="ah-wrap">
-    <div class="ah-globe" data-globe="/assets/js/globe.js?v={{ asset_v }}">
-      <img class="ah-globe__poster" src="/assets/img/globe-poster.webp" alt="" width="840" height="840" loading="lazy" decoding="async">
-      <canvas class="ah-globe__canvas" aria-hidden="true"></canvas>
+<section class="sec world" id="worldwide" aria-labelledby="h-world">
+  <div class="wrap world__in">
+    <div class="world__text">
+      <p class="giant">66</p>
+      <h2 class="t-h2" id="h-world">{{ c.gl_h2 }}</h2>
+      <p class="t-lead">{{ c.gl_p }}</p>
+      <p class="world__list"><span class="sr-only">{{ v.countries_label }}: </span>{% for row in country_rows %}{% set last_row = loop.last %}{% for name in row %}<span>{{ name }}{% if not (last_row and loop.last) %},{% endif %}</span> {% endfor %}{% endfor %}</p>
     </div>
-    <p class="ah-globe__hint">{{ v.drag_hint }}</p>
-    <p class="ah-countries" aria-label="{{ v.countries_label }}">{% for row in country_rows %}{% for name in row %}<span>{{ name }}</span>{% endfor %}{% endfor %}</p>
-  </div>
-</section>
-
-<section class="ah-sec" id="engineer" aria-labelledby="h-eng">
-  <div class="ah-wrap ah-about">
-    <figure class="ah-about__photo">
-      <picture>
-        <source type="image/webp" srcset="/assets/img/studio-2-900.webp 900w, /assets/img/studio-2-1400.webp 1400w" sizes="(max-width:900px) 100vw, 560px">
-        <img src="/assets/img/studio-2-1400.jpg" alt="{{ s.e_alt2 }}" width="1400" height="840" loading="lazy" decoding="async">
-      </picture>
-    </figure>
-    <div class="ah-about__text">
-      <h2 class="ah-h2" id="h-eng">{{ s.e_h2 }}</h2>
-      <p>{{ s.e_p1 }}</p>
-      <p>{{ s.e_p2 }}</p>
-      <dl class="ah-spec">
-        {% for k, val in s.spec %}<div><dt>{{ k }}</dt><dd>{{ val }}</dd></div>
-        {% endfor %}
-      </dl>
-      <p class="ah-about__more"><a class="ah-more" href="{{ about.path }}">{{ about.home_more }}</a></p>
+    <div class="world__globe">
+      <div class="ah-globe" data-globe="/assets/js/globe.js?v={{ asset_v }}">
+        <img class="ah-globe__poster" src="/assets/img/globe-poster.webp" alt="" width="840" height="840" loading="lazy" decoding="async">
+        <canvas class="ah-globe__canvas" aria-hidden="true"></canvas>
+      </div>
+      <p class="ah-globe__hint">{{ v.drag_hint }}</p>
     </div>
   </div>
 </section>
 
-<section class="ah-sec" id="reviews" aria-labelledby="h-rev">
-  <div class="ah-wrap ah-center ah-head">
-    <p class="ah-big">{{ proof[0][0] }}<span>/5</span></p>
-    <h2 class="ah-h2" id="h-rev">{{ s.rv_h2 }}.</h2>
-    <p class="ah-lead">{{ s.rv_intro }}{% if lang == 'it' and reviews_live %} <a class="ah-more" href="/it/recensioni">{{ s.rv_link }}</a>{% endif %}</p>
+<section class="sec me" id="engineer" aria-labelledby="h-eng">
+  <figure class="me__photo">
+    <picture>
+      <source media="(max-width:900px)" type="image/webp" srcset="/assets/img/cine/ritratto-wide-900.webp 900w, /assets/img/cine/ritratto-wide-1360.webp 1360w" sizes="100vw">
+      <source type="image/webp" srcset="/assets/img/about/ritratto-m-1000.webp">
+      <img src="/assets/img/about/ritratto-1600.jpg" alt="{{ s.e_alt2 }}" width="1600" height="964" loading="lazy" decoding="async">
+    </picture>
+  </figure>
+  <div class="me__text">
+    <h2 class="t-h2" id="h-eng">{{ s.e_h2 }}</h2>
+    <p>{{ s.e_p1 }}</p>
+    <p>{{ s.e_p2 }}</p>
+    <dl class="ah-spec">
+      {% for k, val in s.spec %}<div><dt>{{ k }}</dt><dd>{{ val }}</dd></div>
+      {% endfor %}
+    </dl>
+    <p class="me__more"><a class="ah-more" href="{{ about.path }}">{{ about.home_more }}</a></p>
   </div>
-  <div class="ah-wrap">
-    <figure class="ah-quote">
-      <blockquote><p>“{{ reviews[0].text }}”</p></blockquote>
-      <figcaption><b>{{ reviews[0].who }}</b> · {{ reviews[0].where[lang] }}, {{ reviews[0].badge[lang] }}</figcaption>
-    </figure>
-    <div class="ah-grid ah-grid--3">
-      {% for q in reviews[1:7] %}<figure class="ah-tile ah-review">
-        <blockquote><p>“{{ q.text }}”</p></blockquote>
-        <figcaption><b>{{ q.who }}</b><span>{{ q.where[lang] }} · {{ q.badge[lang] }}</span></figcaption>
+</section>
+
+<section class="sec" id="reviews" aria-labelledby="h-rev">
+  <div class="wrap">
+    <div class="voices">
+      <div class="voices__score">
+        <p class="giant">{{ proof[0][0] }}<span>/5</span></p>
+        <h2 class="t-h2" id="h-rev">{{ s.rv_h2 }}.</h2>
+        <p class="t-lead">{{ s.rv_intro }}</p>
+        {% if lang == 'it' and reviews_live %}<p><a class="ah-more" href="/it/recensioni">{{ s.rv_link }}</a></p>{% endif %}
+      </div>
+      <figure class="voices__lead">
+        <blockquote lang="en"><p>“{{ reviews[0].text }}”</p></blockquote>
+        <figcaption><b>{{ reviews[0].who }}</b><span>{{ reviews[0].where[lang] }}, {{ reviews[0].badge[lang] }}</span></figcaption>
+      </figure>
+    </div>
+    <div class="voices__all" tabindex="0" role="group" aria-label="{{ s.rv_h2 }}">
+      {% for q in reviews[1:7] %}<figure class="voice">
+        <blockquote lang="en"><p>“{{ q.text }}”</p></blockquote>
+        <figcaption><b>{{ q.who }}</b><span>{{ q.where[lang] }}, {{ q.badge[lang] }}</span></figcaption>
       </figure>
       {% endfor %}
     </div>
   </div>
 </section>
 
-<section class="ah-sec" id="process" aria-labelledby="h-proc">
-  <div class="ah-wrap ah-center ah-head">
-    <h2 class="ah-h2" id="h-proc">{{ s.pr_h2 }}.</h2>
-  </div>
-  <div class="ah-wrap">
-    <ol class="ah-grid ah-grid--4 ah-steps">
-      {% for t, dsc in s.steps %}<li class="ah-tile"><span class="ah-steps__n">{{ loop.index }}</span><h3>{{ t }}</h3><p>{{ dsc }}</p></li>
+<section class="sec" id="process" aria-labelledby="h-proc">
+  <div class="wrap">
+    <h2 class="t-h2" id="h-proc">{{ s.pr_h2 }}.</h2>
+    <ol class="path">
+      {% for t, dsc in s.steps %}<li><h3>{{ t }}</h3><p>{{ dsc }}</p></li>
       {% endfor %}
     </ol>
   </div>
 </section>
 
-<section class="ah-sec" id="faq" aria-labelledby="h-faq">
-  <div class="ah-wrap ah-narrow">
-    <h2 class="ah-h2 ah-center" id="h-faq">{{ s.fq_h2 }}.</h2>
-    <div class="ah-faq faq">
+<section class="sec" id="faq" aria-labelledby="h-faq">
+  <div class="wrap duo duo--faq">
+    <div class="duo__head">
+      <h2 class="t-h2" id="h-faq">{{ s.fq_h2 }}.</h2>
+      <p class="t-lead">{{ s.fq_intro }}</p>
+    </div>
+    <div class="faq">
       {% for q, a in s.faqs %}<details><summary>{{ q }}</summary><div><p>{{ a }}</p></div></details>
       {% endfor %}
     </div>
   </div>
 </section>
 
-<section class="ah-sec" id="articles" aria-labelledby="h-art">
-  <div class="ah-wrap ah-center ah-head">
-    <h2 class="ah-h2" id="h-art">{{ s.ar_h2 }}.</h2>
-    <p class="ah-lead">{% for l in s.ar_links %}<a class="ah-more" href="{{ l.href }}">{{ l.label }}</a>{% if not loop.last %}<span class="ah-sep"></span>{% endif %}{% endfor %}</p>
-  </div>
-  <div class="ah-wrap">
-    <div class="ah-grid ah-grid--4">
-      {% for p in posts %}<a class="ah-tile ah-post" href="{{ p.href }}">
-        <span class="ah-post__cover" aria-hidden="true">{{ p.cover }}</span>
-        <span class="ah-post__cat">{{ p.cat_label }}</span>
-        <h3>{{ p.title }}</h3>
-        <time datetime="{{ p.date }}">{{ p.date_label }}</time>
+<section class="sec" id="articles" aria-labelledby="h-art">
+  <div class="wrap">
+    <header class="hd hd--links">
+      <h2 class="t-h2" id="h-art">{{ s.ar_h2 }}.</h2>
+      <p class="hd__links">{% for l in s.ar_links %}<a class="ah-more" href="{{ l.href }}">{{ l.label }}</a>{% endfor %}</p>
+    </header>
+    <div class="front">
+      {% for p in posts %}<a class="front__post{% if loop.first %} front__post--lead{% endif %}" href="{{ p.href }}">
+        <span class="front__img{% if p.img and p.img.contain %} front__img--ui{% endif %}" aria-hidden="true">{% if p.img %}<img src="{{ p.img.src }}" alt="" loading="lazy" decoding="async">{% else %}{{ p.cover }}{% endif %}</span>
+        <span class="front__body">
+          <span class="front__meta">{{ p.cat_label }}<time datetime="{{ p.date }}">{{ p.date_label }}</time></span>
+          <h3>{{ p.title }}</h3>
+          {% if loop.first and p.dek %}<span class="front__dek">{{ p.dek }}</span>{% endif %}
+        </span>
       </a>
       {% endfor %}
-    </div>
-    <div class="ah-tools" id="tools">
-      <h3>{{ s.tl_h2 }}</h3>
-      <p>{{ s.tl_intro }}</p>
-      <div class="tgrid tgrid--4">{% for t in tools if t.id in ("meter", "stereo", "streaming", "camelot") %}{{ card(t, s.open, "tcard--compact", "h4") }}{% endfor %}</div>
-      <p class="ah-tools__all"><a class="ah-more" href="{{ tools_href }}">{{ s.tl_all }}</a></p>
     </div>
   </div>
 </section>
 
-<section class="ah-sec ah-contact" id="contact" aria-labelledby="h-ct">
-  <div class="ah-wrap ah-center ah-head">
-    <h2 class="ah-h2" id="h-ct">{{ c.ct_big }}</h2>
-    <p class="ah-lead">{{ s.ct_intro }}</p>
-    <div class="ah-channels channels">{{ channels }}</div>
+<section class="sec sec--tools" id="tools" aria-labelledby="h-tools">
+  <div class="wrap">
+    <header class="hd">
+      <h2 class="t-h2" id="h-tools">{{ s.tl_h2 }}.</h2>
+      <p class="t-lead">{{ s.tl_intro }} <a class="ah-more" href="{{ tools_href }}">{{ s.tl_all }}</a></p>
+    </header>
+    <div class="tgrid tgrid--4">{% for t in tools if t.id in ("meter", "stereo", "streaming", "camelot") %}{{ card(t, s.open, "tcard--compact", "h3") }}{% endfor %}</div>
   </div>
-  <div class="ah-wrap ah-narrow">
-    <form class="ah-tile form contact__form" id="contact-form" name="contact" method="POST" action="{{ form_action }}" data-netlify="true" netlify-honeypot="bot-field" data-ok="{{ s.f_ok }}" data-err="{{ s.f_err }}" data-busy="{{ s.f_busy }}">
+</section>
+
+<section class="sec sec--contact" id="contact" aria-labelledby="h-ct">
+  <div class="wrap duo duo--contact">
+    <div class="duo__head">
+      <h2 class="t-h1" id="h-ct">{{ c.ct_big }}</h2>
+      <p class="t-lead">{{ s.ct_intro }}</p>
+      <div class="channels">{{ channels }}</div>
+    </div>
+    <form class="form form--desk" id="contact-form" name="contact" method="POST" action="{{ form_action }}" data-netlify="true" netlify-honeypot="bot-field" data-ok="{{ s.f_ok }}" data-err="{{ s.f_err }}" data-busy="{{ s.f_busy }}">
       <input type="hidden" name="form-name" value="contact">
       <input type="hidden" name="language" value="{{ lang }}">
       <p class="hp"><label>Leave empty <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
@@ -294,24 +312,23 @@
       </label>
       <label class="field"><span>{{ s.f_files }}</span><input name="files" type="url" inputmode="url" placeholder="https://"></label>
       <label class="field"><span>{{ s.f_msg }}</span><textarea name="message" required placeholder="{{ s.f_msg_ph }}"></textarea></label>
-      <div class="ah-form__foot"><button class="ah-btn" type="submit">{{ s.f_send }}</button><span class="form-note">{{ s.f_note }} <a class="ah-more" href="{{ privacy_href }}">{{ s.f_privacy }}</a>.</span></div>
+      <div class="ah-form__foot"><button class="ah-btn" type="submit">{{ s.f_send }}</button><span class="form-note">{{ s.f_note }} <a class="ah-more" href="{{ privacy_href }}">{{ s.f_privacy }}</a></span></div>
       <p class="form-status" role="status" aria-live="polite"></p>
     </form>
   </div>
 </section>
 
 {# The band that closes the home: every service a master goes to, then Instagram. A service shows its logo once the official file is in assets/img/platforms/. #}
-<section class="ah-end" aria-label="{{ v.end_label }}">
-  <div class="ah-wrap ah-wrap--wide ah-center">
-    <div class="ah-dsp">
-      <p class="ah-platforms__label">{{ v.dsp_label }}</p>
+<section class="endband" aria-label="{{ v.end_label }}">
+  <div class="wrap">
+    <div class="endband__dsp">
+      <h2>{{ v.dsp_label }}</h2>
       <ul class="ah-dsp__list{% if dsps|selectattr("logo")|list %} ah-dsp__list--logos{% endif %}{% if dsps|selectattr("icon")|list %} ah-dsp__list--marks{% endif %}">{% for p in dsps %}<li>{% if p.logo %}<img src="{{ p.logo }}?v={{ asset_v }}" alt="{{ p.name }}"{% if p.w %} width="{{ p.w }}" height="{{ p.h }}"{% endif %} style="--lh:{{ p.lh }}" loading="lazy" decoding="async">{% else %}{% if p.icon %}<svg class="dsp-ic" aria-hidden="true" focusable="false"><use href="/assets/img/platforms/icons.svg?v={{ asset_v }}#{{ p.slug }}"></use></svg>{% endif %}{{ p.name }}{% endif %}</li>{% endfor %}</ul>
     </div>
-    {% if instagram %}<a class="ah-ig" href="{{ instagram }}" rel="me noopener" target="_blank">
-      <span class="ah-ig__kicker">Instagram</span>
-      <span class="ah-ig__handle">@{{ ig_handle }}</span>
-      <span class="ah-ig__text">{{ v.ig_text }}</span>
-      <span class="ah-ig__go">{{ v.ig_cta }}</span>
+    {% if instagram %}<a class="insta" href="{{ instagram }}" rel="me noopener" target="_blank">
+      <span class="insta__handle"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg>@{{ ig_handle }}</span>
+      <span class="insta__text">{{ v.ig_text }}</span>
+      <span class="ah-btn">{{ v.ig_cta }}</span>
     </a>{% endif %}
   </div>
 </section>

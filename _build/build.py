@@ -521,7 +521,7 @@ def article_pages(arts):
             vers = by_group[a["group"]]
             translations = [dict(code=l, name=S.LANG_NAMES[l], href=vers[l]["path"], current=(l == lang)) for l in ART_LANGS if l in vers]
             main = tpl.render(translations=translations, tr_label=S.ART_TR_LABEL[lang], a=dict(a, updated_label=S.date_label(a["updated"], lang) if a.get("updated") else None), ui=ui, crumbs=crumbs, toc=a["toc"], body=Markup(article_body_with_ad(a["soup"], ui["ad_label"], tool_box(a["group"], lang))), ad_end=ad_unit("slot_end", ui["ad_label"]),
-                              related=[dict(href=r["path"], title=r["title"], cat=r["cat"], cat_label=r["cat_label"], minutes=r["minutes"]) for r in related],
+                              related=[read_card(r) for r in related],
                               prev=dict(href=prev["path"], title=prev["title"]) if prev else None, next=dict(href=nxt["path"], title=nxt["title"]) if nxt else None,
                               share_text=quote(a["title"] + " " + SITE + a["path"], safe=""), share_url=quote(SITE + a["path"], safe=""), share_title=quote(a["title"], safe=""),
                               lang_note=lang_note)
@@ -637,7 +637,7 @@ def tool_guides(tool_id, lang, arts_by_group):
         a = arts_by_group.get(g, {}).get(lang if lang in ART_LANGS else "en")
         if a and g not in seen:
             seen.add(g)
-            out.append(dict(href=a["path"], title=a["title"], cat=a["cat"], cat_label=a["cat_label"], minutes=a["minutes"]))
+            out.append(read_card(a))
     return out[:3]
 
 
@@ -734,6 +734,12 @@ def hub_img(a):
     cls = fig.get("class", []) if fig else []
     photo = "fig-web" in cls or "fig-plugin--wide" in cls or "fig-plugin--strip" in cls
     return dict(src=src, alt=im.get("alt", ""), contain=not photo)
+
+
+def read_card(a):
+    """An article as a small card with its own picture: keep reading, service pages, guides of a tool."""
+    img = hub_img(a)
+    return dict(href=a["path"], title=a["title"], cat=a["cat"], cat_label=a["cat_label"], minutes=a["minutes"], img=img, cover=None if img else post_cover(a))
 
 
 def post_cover(a):
@@ -979,7 +985,7 @@ def home_pages(arts):
         pool = sorted([a for a in arts if a["lang"] == S.ARTICLE_LANG[lang]], key=lambda a: (a["date"], -a["order"]), reverse=True)
         posts = [a for a in pool if a["cat"] == "news"][:2] + [a for a in pool if a["cat"] != "news"][:2]
         proof = [(v, S.COSMOS[lang].get(k, k)) for v, k in HOME_PROOF[lang]]
-        posts = [dict(href=a["path"], title=a["title"], cat=a["cat"], cover=post_cover(a), cat_label=S.CATS[a["cat"]][lang] if lang in S.CATS[a["cat"]] else a["cat_label"], date=a["date"], date_label=S.date_label(a["date"], lang)) for a in posts]
+        posts = [dict(href=a["path"], title=a["title"], cat=a["cat"], img=hub_img(a), cover=post_cover(a), dek=a["dek"], cat_label=S.CATS[a["cat"]][lang] if lang in S.CATS[a["cat"]] else a["cat_label"], date=a["date"], date_label=S.date_label(a["date"], lang)) for a in posts]
         by_index = {SV.SVC_INDEX[x["key"]]: x["href"] for x in service_links(lang)}
         s["services"] = [dict(sv, href=by_index[i]) for i, sv in enumerate(s["services"])]
         s["sv_more"] = SV.UI[lang]["details"]
@@ -1004,11 +1010,22 @@ def home_pages(arts):
                  body_class="is-home")
 
 
+# Photographs of the first screens (assets/img/cine: crops of the studio pictures). fx and fy say which part stays in the frame.
+PHOTO = {
+    "portrait": dict(src="about/ritratto", ws=(900, 1600), jpg="about/ritratto-1600.jpg", w=1600, h=964, m="cine/ritratto-wide-1360", fx="12%", fy="30%"),
+    "guitar": dict(src="cine/chitarra-wide", ws=(900, 1600), jpg="cine/chitarra-1600.jpg", w=1600, h=1066, m="cine/chitarra-m-920", fx="34%", fy="40%"),
+    "mix": dict(src="cine/regia", ws=(900, 1473), jpg="cine/regia-1473.jpg", w=1473, h=884, m="cine/regia-m-953", fx="70%", fy="30%"),
+    "master": dict(src="cine/vu", ws=(1000,), jpg="cine/console-1400.jpg", w=1400, h=839, m="cine/vu-1000", fx="30%", fy="60%", mx="22%"),
+    "stem": dict(src="cine/console", ws=(900, 1400, 1536), jpg="cine/console-1400.jpg", w=1400, h=839, m="cine/console-m-1040", fx="50%", fy="40%"),
+    "feedback": dict(src="cine/desk", ws=(920,), jpg="cine/regia-1473.jpg", w=1473, h=884, m="cine/desk-920", fx="40%", fy="50%"),
+}
+
+
 def about_pages():
     """Chi sono / About: the path from the conservatory to the studio in Milan."""
     for lang in S.LANGS:
         a = AB.ABOUT[lang]
-        main = env.get_template("about.html").render(a=a, lang=lang, contact_href=S.HOMES[lang] + "#contact", services_href=S.HOMES[lang] + "#services")
+        main = env.get_template("about.html").render(a=a, lang=lang, photo=PHOTO["portrait"], contact_href=S.HOMES[lang] + "#contact", services_href=S.HOMES[lang] + "#services")
         person = dict(PERSON, description=a["faqs"][0][1], image=SITE + "/assets/img/angelo-ritratto-800.jpg",
                       knowsAbout=PERSON["knowsAbout"] + ["Phase and mono compatibility", "Stereo imaging", "Piano", "Rock guitar", "Blues guitar", "Live performance",
                                                          "Music production", "Hip hop production", "Techno production", "Sound engineering", "Session guitar recording"])
@@ -1018,14 +1035,14 @@ def about_pages():
                "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": ans}} for q, ans in a["faqs"]]}
         jl = [page, faq, crumbs_ld([(a["home"], S.HOMES[lang]), (a["crumb"], a["path"])])]
         add_page(path=a["path"], lang=lang, title=a["title"] + " | Angelo Pillon" if "Angelo Pillon" not in a["title"] else a["title"], description=a["description"], main=Markup(main),
-                 alt_key="about", nav_current="about", jsonld=jl, og_image="/assets/og/about-ritratto.jpg", og_title=a["h1"] + " " + a["h1b"], body_class="is-about")
+                 alt_key="about", nav_current="about", jsonld=jl, og_image="/assets/og/about-ritratto.jpg", og_title=a["h1"] + " " + a["h1b"], body_class="is-about is-cine")
 
 
 def production_pages():
     """Produzione e arrangiamento: production built around real guitars, with the instruments and the tech specs."""
     for lang in S.LANGS:
         p = PD.PRODUCTION[lang]
-        main = env.get_template("production.html").render(p=p, lang=lang, contact_href=S.HOMES[lang] + "?s=prod#contact", services_href=S.HOMES[lang] + "#services")
+        main = env.get_template("production.html").render(p=p, lang=lang, photo=PHOTO["guitar"], contact_href=S.HOMES[lang] + "?s=prod#contact", services_href=S.HOMES[lang] + "#services")
         svc = {"@context": "https://schema.org", "@type": "Service", "name": p["crumb"], "serviceType": "Music production and arrangement", "description": p["description"],
                "url": SITE + p["path"], "inLanguage": lang, "areaServed": "Worldwide",
                "provider": {"@type": "ProfessionalService", "@id": SITE + "/#service", "name": "Angelo Pillon, mixing and mastering", "url": SITE + "/",
@@ -1034,7 +1051,7 @@ def production_pages():
                                    "itemListElement": [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": t, "description": d}} for t, d in p["sv"]]}}
         jl = [svc, crumbs_ld([(p["home"], S.HOMES[lang]), (p["crumb"], p["path"])])]
         add_page(path=p["path"], lang=lang, title=p["title"], description=p["description"], main=Markup(main), alt_key="production", nav_current="production",
-                 jsonld=jl, og_image="/assets/og/produzione-chitarra.jpg", og_title=p["h1"] + " " + p["h1b"], body_class="is-production")
+                 jsonld=jl, og_image="/assets/og/produzione-chitarra.jpg", og_title=p["h1"] + " " + p["h1b"], body_class="is-production is-cine")
 
 
 def production_og():
@@ -1063,8 +1080,8 @@ def service_pages(arts):
             card = home["services"][SV.SVC_INDEX[k]]
             wanted = SV.RELATED[k]
             related = sorted([a for a in pool if a["group"] in wanted or a["slug"] in wanted], key=lambda a: min(wanted.index(x) for x in (a["group"], a["slug"]) if x in wanted))[:4]
-            related = [dict(href=a["path"], title=a["title"], cat=a["cat"], cat_label=a["cat_label"], minutes=a["minutes"]) for a in related]
-            main = env.get_template("service.html").render(ui=ui, u=u, p=p, card=card, proof=proof, steps=home["steps"], others=[o for o in links if o["key"] != k],
+            related = [read_card(a) for a in related]
+            main = env.get_template("service.html").render(ui=ui, u=u, p=p, card=card, photo=PHOTO[k], photo_alt=home["e_alt2" if k in ("mix", "feedback") else "e_alt"], proof=proof, steps=home["steps"], others=[o for o in links if o["key"] != k],
                                                           related=related, ct_h2=home["ct_h2"], ct_intro=home["ct_intro"])
             prices = [card["p"]] + [int(re.sub(r"[^0-9]", "", pr)) for _, pr in card["tiers"]]
             svc = {"@context": "https://schema.org", "@type": "Service", "name": p["h1"], "serviceType": p["name"], "description": p["description"], "url": SITE + p["path"],
@@ -1073,7 +1090,7 @@ def service_pages(arts):
                                                                                "aggregateRating": {"@type": "AggregateRating", "ratingValue": "4.9", "bestRating": "5", "ratingCount": "789"}},
                    "offers": {"@type": "AggregateOffer", "priceCurrency": "USD", "lowPrice": str(min(prices)), "highPrice": str(max(prices)), "offerCount": str(max(1, len(card["tiers"])))}}
             faq = {"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": lang, "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in p["faqs"]]}
-            add_page(path=p["path"], lang=lang, title=p["title"], description=p["description"], main=main, alt_key="svc-" + k, nav_current="services",
+            add_page(path=p["path"], lang=lang, title=p["title"], description=p["description"], main=main, alt_key="svc-" + k, nav_current="services", body_class="is-service is-cine",
                      jsonld=[svc, faq, crumbs_ld([(ui["home_label"], S.HOMES[lang]), (p["name"], p["path"])])],
                      og_image=f"/assets/og/{lang}-svc-{k}.png", og_title=p["h1"], og_args=dict(title=p["h1"], kicker=u["label"], readout=f"{card['price']}  {card['time']}"))
 
