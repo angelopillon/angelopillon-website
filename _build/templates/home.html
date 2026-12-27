@@ -1,15 +1,8 @@
 {% from "_tool_card.html" import card %}
-{% import "_units.html" as u %}{% import "_sell.html" as sell_ui %}{# Home, December 2026: the control room after dark. Real photographs coming out of black, ruled lines instead of boxes,
-   a different layout for every section. The order follows a buyer: listen, prices, reviews, how it works; then the studio and the engineer; questions; the form. Native scroll. What moves does so inside its own box and only on screen:
+{% import "_units.html" as u %}{% import "_sell.html" as sell_ui %}{# Home, December 2026: the control room after dark. Every section is a band of its own, black and a lifted dark in turn (site.css does that by position),
+   photographs sit in their own frames with nothing written over them, and each object (player, service, review, form) has its own tile. The order follows a buyer: listen, prices, reviews, how it works; then the studio and the engineer; questions; the form. Native scroll. What moves does so inside its own box and only on screen:
    the VU needles and tape reels of the analog units, and the client globe (three.js, loaded lazily). #}
-<section class="cine cine--home" id="top">
-  <figure class="cine__photo">
-    <picture>
-      <source media="(max-width:900px)" type="image/webp" srcset="/assets/img/cine/console-m-1040.webp">
-      <source type="image/webp" srcset="/assets/img/cine/console-900.webp 900w, /assets/img/cine/console-1400.webp 1400w, /assets/img/cine/console-1536.webp 1536w" sizes="100vw">
-      <img src="/assets/img/cine/console-1400.jpg" alt="{{ s.e_alt }}" width="1400" height="839" fetchpriority="high" decoding="async">
-    </picture>
-  </figure>
+<section class="cine cine--home" id="top" style="--fx:62%;--fy:30%">
   <div class="wrap cine__in">
     <div class="cine__text">
       <p class="cine__role">{{ v.kicker }}</p>
@@ -20,6 +13,12 @@
         <a class="ah-more ah-more--play" href="#listen"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="11.2" fill="none" stroke="currentColor" stroke-width="1.2"/><path d="M9.9 7.9v8.2l6.5-4.1z" fill="currentColor"/></svg>{{ c.listen_cta }}</a>
       </div>
     </div>
+    <figure class="cine__photo">
+      <picture>
+        <source type="image/webp" srcset="/assets/img/cine/console-m-1040.webp">
+        <img src="/assets/img/cine/console-1400.jpg" alt="{{ s.e_alt }}" width="1040" height="920" fetchpriority="high" decoding="async">
+      </picture>
+    </figure>
     <div class="facts">
       <dl>
         {% for val, label in proof %}<div><dt>{{ label }}</dt><dd>{{ val }}</dd></div>
@@ -89,6 +88,21 @@
       </div>
       <p class="estimate__note">{{ s.est_note }}</p>
     </div>
+    {% if prod %}<a class="teaser" href="{{ prod.path }}">
+      <span class="teaser__text">
+        <span class="teaser__role">Les Paul, Stratocaster, Thinline</span>
+        <span class="teaser__title">{{ prod.tz_h }}</span>
+        <span class="teaser__lead">{{ prod.tz_p }}</span>
+        <span class="ah-more">{{ prod.tz_more }}</span>
+      </span>
+      <span class="teaser__photo" aria-hidden="true">
+        <picture>
+          <source media="(max-width:760px)" type="image/webp" srcset="/assets/img/cine/chitarra-m-920.webp">
+          <source type="image/webp" srcset="/assets/img/cine/chitarra-wide-900.webp 900w, /assets/img/cine/chitarra-wide-1600.webp 1600w" sizes="(max-width:1320px) 54vw, 700px">
+          <img src="/assets/img/cine/chitarra-1600.jpg" alt="" width="1600" height="1066" loading="lazy" decoding="async">
+        </picture>
+      </span>
+    </a>{% endif %}
   </div>
 </section>
 
@@ -127,28 +141,13 @@
   </div>
 </section>
 
-{% if prod %}<a class="cine cine--strip" href="{{ prod.path }}">
-  <span class="cine__photo" aria-hidden="true">
-    <picture>
-      <source media="(max-width:900px)" type="image/webp" srcset="/assets/img/cine/chitarra-m-920.webp">
-      <source type="image/webp" srcset="/assets/img/cine/chitarra-wide-900.webp 900w, /assets/img/cine/chitarra-wide-1600.webp 1600w" sizes="80vw">
-      <img src="/assets/img/cine/chitarra-1600.jpg" alt="" width="1600" height="1066" loading="lazy" decoding="async">
-    </picture>
-  </span>
-  <span class="wrap cine__in">
-    <span class="cine__text">
-      <span class="cine__role">Les Paul, Stratocaster, Thinline</span>
-      <span class="strip__title">{{ prod.tz_h }}</span>
-      <span class="cine__lead">{{ prod.tz_p }}</span>
-      <span class="ah-more">{{ prod.tz_more }}</span>
-    </span>
-  </span>
-</a>{% endif %}
+{% set say = v.manifesto.split('. ', 1) %}<section class="sec say" aria-label="{{ v.manifesto_label }}">
+  <div class="wrap"><p class="say__text"><span>{{ say[0] }}{% if say|length > 1 %}.</span> {{ say[1] }}{% else %}</span>{% endif %}</p></div>
+</section>
 
 <section class="sec sec--chain ah-chain" id="chain" aria-labelledby="h-chain" data-live>
   {{ u.defs() }}
   <div class="wrap">
-    <p class="manifesto">{{ v.manifesto }}</p>
     <header class="hd">
       <h2 class="t-h2" id="h-chain">{{ s.ch_h2 }}.</h2>
       <p class="t-lead">{{ s.ch_intro }}</p>
@@ -186,10 +185,11 @@
   </div>
 </section>
 
-<section class="sec me" id="engineer" aria-labelledby="h-eng">
+<section class="sec" id="engineer" aria-labelledby="h-eng">
+  <div class="wrap me">
   <figure class="me__photo">
     <picture>
-      <source media="(max-width:900px)" type="image/webp" srcset="/assets/img/cine/ritratto-wide-900.webp 900w, /assets/img/cine/ritratto-wide-1360.webp 1360w" sizes="100vw">
+      <source media="(max-width:900px)" type="image/webp" srcset="/assets/img/cine/ritratto-wide-900.webp 900w, /assets/img/cine/ritratto-wide-1360.webp 1360w" sizes="94vw">
       <source type="image/webp" srcset="/assets/img/about/ritratto-m-1000.webp">
       <img src="/assets/img/about/ritratto-1600.jpg" alt="{{ s.e_alt2 }}" width="1600" height="964" loading="lazy" decoding="async">
     </picture>
@@ -203,6 +203,7 @@
       {% endfor %}
     </dl>
     <p class="me__more"><a class="ah-more" href="{{ about.path }}">{{ about.home_more }}</a></p>
+  </div>
   </div>
 </section>
 

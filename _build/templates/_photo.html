@@ -1,11 +1,10 @@
-{# A photograph coming out of the dark, used by the first screen of the home and of the inner pages.
-   ph: name of the file in assets/img/cine, widths, size of the jpg, phone crop. #}
-{% macro cine(ph, alt, eager=True, sizes="100vw") -%}
+{# The photograph of a first screen, in its own frame beside the words (above them on phones). One file close to square for every screen.
+   ph: m = file in assets/img without the extension, mw and mh = its size, jpg = fallback. #}
+{% macro cine(ph, alt, eager=True) -%}
 <figure class="cine__photo">
   <picture>
-    {% if ph.m %}<source media="(max-width:900px)" type="image/webp" srcset="/assets/img/{{ ph.m }}.webp">{% endif %}
-    <source type="image/webp" srcset="{% for w in ph.ws %}/assets/img/{{ ph.src }}-{{ w }}.webp {{ w }}w{% if not loop.last %}, {% endif %}{% endfor %}" sizes="{{ sizes }}">
-    <img src="/assets/img/{{ ph.jpg }}" alt="{{ alt }}" width="{{ ph.w }}" height="{{ ph.h }}"{% if eager %} fetchpriority="high"{% else %} loading="lazy"{% endif %} decoding="async">
+    <source type="image/webp" srcset="/assets/img/{{ ph.m }}.webp">
+    <img src="/assets/img/{{ ph.jpg }}" alt="{{ alt }}" width="{{ ph.mw }}" height="{{ ph.mh }}"{% if eager %} fetchpriority="high"{% else %} loading="lazy"{% endif %} decoding="async">
   </picture>
 </figure>
 {%- endmacro %}

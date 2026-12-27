@@ -1,7 +1,6 @@
 {% import "_gear.html" as g %}{% import "_photo.html" as ph %}{# Produzione e arrangiamento: the guitar-first production page. Native scroll, nothing moves.
    Rows of the tech specs with no items are skipped. #}
-<section class="cine cine--page" style="--fx:{{ photo.fx }};--fy:{{ photo.fy }}{% if photo.mx %};--mx:{{ photo.mx }}{% endif %}">
-  {{ ph.cine(photo, p.photo_alt) }}
+<section class="cine cine--page" style="--fx:{{ photo.fx }};--fy:{{ photo.fy }}">
   <div class="wrap cine__in">
     <div class="cine__text">
       <p class="cine__role">{{ p.eyebrow }}</p>
@@ -12,12 +11,13 @@
         <a class="ah-more" href="#{{ p.gt_id }}">{{ p.gt_more }}</a>
       </div>
     </div>
+    {{ ph.cine(photo, p.photo_alt) }}
     {{ ph.facts(p.nums) }}
   </div>
 </section>
 
-<section class="sec sec--say" aria-label="{{ p.statement_label }}">
-  <div class="wrap"><p class="manifesto">{{ p.statement }}</p></div>
+{% set say = p.statement.split('. ', 1) %}<section class="sec say" aria-label="{{ p.statement_label }}">
+  <div class="wrap"><p class="say__text"><span>{{ say[0] }}{% if say|length > 1 %}.</span> {{ say[1] }}{% else %}</span>{% endif %}</p></div>
 </section>
 
 <section class="sec sec--first" aria-labelledby="h-sv">
