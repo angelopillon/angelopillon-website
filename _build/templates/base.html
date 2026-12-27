@@ -44,7 +44,7 @@
   <div class="wrap hdr">
     <a class="brand" href="{{ ui.home }}">{{ brand_mark }}<span>Angelo Pillon</span></a>
     <nav class="nav" aria-label="{{ ui.nav_label }}">
-      {% for item in ui.nav %}<a href="{{ item.href }}"{% if item.key == nav_current %} aria-current="page"{% endif %}>{{ item.label }}</a>
+      {% for item in ui.nav %}<a href="{{ '#contact' if contact_here and item.href.endswith('#contact') else item.href }}"{% if item.key == nav_current %} aria-current="page"{% endif %}>{{ item.label }}</a>
       {% endfor %}
     </nav>
     <div class="hdr-actions">
