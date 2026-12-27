@@ -283,6 +283,26 @@ NEXT_FEEDBACK = {
     "es": ["Te respondo con precio y plazos para tu tema.", "Me envías tu mezcla con un enlace: WeTransfer, Google Drive o Dropbox.", "Recibes el informe en PDF, con las correcciones por orden de prioridad."],
 }
 
+# A mix feedback is a written report, not a mix: its four steps say what happens to the file that is sent, in the words of that page.
+FEEDBACK_STEPS = {
+    "en": [("Send your mix", "Your stereo mix in WAV, one or two reference tracks and the points you are unsure about."),
+           ("Listening", "On a calibrated analog system: low end, mids, vocal, stereo image, phase and dynamics, from studio monitors to a phone."),
+           ("Report", "A PDF with the verdict first, then the fixes in order of priority and notes with timestamps."),
+           ("The next step", "If the mix is ready, it goes to mastering. If it is not, you know what to fix and why.")],
+    "it": [("Mandami il mix", "Il mix stereo in WAV, uno o due brani di riferimento e i punti su cui hai dubbi."),
+           ("Ascolto", "Su un sistema analogico calibrato: basse, medie, voce, immagine stereo, fase e dinamica, dai monitor da studio al telefono."),
+           ("Report", "Un PDF che parte dal verdetto, con le correzioni in ordine di priorità e le note con i minutaggi."),
+           ("Il passo successivo", "Se il mix è pronto si va al mastering. Se non lo è, sai cosa sistemare e perché.")],
+    "de": [("Schick mir deinen Mix", "Dein Stereomix als WAV, ein oder zwei Referenztracks und die Punkte, bei denen du unsicher bist."),
+           ("Hören", "Auf einem kalibrierten analogen System: Bass, Mitten, Stimme, Stereobild, Phase und Dynamik, von den Studiomonitoren bis zum Handy."),
+           ("Report", "Ein PDF, das mit dem Urteil beginnt, mit den Korrekturen nach Priorität und Notizen mit Zeitstempeln."),
+           ("Der nächste Schritt", "Ist der Mix bereit, geht er ins Mastering. Wenn nicht, weißt du, was du änderst und warum.")],
+    "es": [("Envíame tu mezcla", "Tu mezcla estéreo en WAV, una o dos canciones de referencia y los puntos en los que tienes dudas."),
+           ("Escucha", "En un sistema analógico calibrado: graves, medios, voz, imagen estéreo, fase y dinámica, de los monitores de estudio al móvil."),
+           ("Informe", "Un PDF que empieza por el veredicto, con las correcciones por prioridad y notas con minuto y segundo."),
+           ("El siguiente paso", "Si la mezcla está lista, pasa al mastering. Si no, sabes qué corregir y por qué.")],
+}
+
 # Three reviews for each service page, picked by what they talk about (positions in S.REVIEWS).
 SVC_REVIEWS = {"master": (3, 6, 2), "mix": (0, 5, 8), "stem": (1, 7, 4), "feedback": (7, 9, 10)}
 
@@ -1124,7 +1144,7 @@ def service_pages(arts):
             related = [read_card(a) for a in related]
             # the before/after pairs are mixes and masters: they are not shown on the page that sells a written report
             player = ab if k != "feedback" else None
-            main = env.get_template("service.html").render(ui=ui, u=u, p=p, card=card, photo=PHOTO[k], photo_alt=home["e_alt2" if k in ("mix", "feedback") else "e_alt"], proof=proof, steps=home["steps"], others=[o for o in links if o["key"] != k],
+            main = env.get_template("service.html").render(ui=ui, u=u, p=p, card=card, photo=PHOTO[k], photo_alt=home["e_alt2" if k in ("mix", "feedback") else "e_alt"], proof=proof, steps=FEEDBACK_STEPS[lang] if k == "feedback" else home["steps"], others=[o for o in links if o["key"] != k],
                                                           related=related, ct_h2=home["ct_h2"], ct_intro=home["ct_intro"], lang=lang, ab=player, abt=AB_TEXT[lang], quotes=[S.REVIEWS[i] for i in SVC_REVIEWS[k]],
                                                           rv_h2=home["rv_h2"], rv_intro=home["rv_intro"], sell=dict(SELL[lang], next=NEXT_FEEDBACK[lang]) if k == "feedback" else SELL[lang], fs=form_strings(lang), form_action=form_action(lang), channels=channels_html(lang))
             prices = [card["p"]] + [int(re.sub(r"[^0-9]", "", pr)) for _, pr in card["tiers"]]
