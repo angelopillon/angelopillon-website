@@ -86,14 +86,21 @@ def ads_on():
     return bool(ADS.get("client")) and not PREVIEW
 
 
+def ads_paused():
+    """Ads switched off for a while: "paused": true under "adsense" in config.json. Only the ad spaces and the ad script
+    leave the pages. The publisher id, ads.txt and Google's consent message stay, because analytics waits for that
+    message, so setting it back to false brings the ads back as they were."""
+    return bool(ADS.get("paused"))
+
+
 def ads_live():
-    """Ad units on the pages: needs the publisher id and at least one ad unit."""
-    return ads_on() and bool(ADS.get("slot_after_tool") or ADS.get("slot_end"))
+    """Ad units on the pages: needs the publisher id and at least one ad unit, and ads not paused."""
+    return ads_on() and not ads_paused() and bool(ADS.get("slot_after_tool") or ADS.get("slot_end"))
 
 
 def ad_unit(slot_key, label):
     """One labelled ad space for the tool pages and the articles. Empty unless AdSense is configured (or AP_ADS_DEMO=1 for screenshots)."""
-    if ads_on() and ADS.get(slot_key):
+    if ads_live() and ADS.get(slot_key):
         ins = (f'<ins class="adsbygoogle" style="display:block" data-ad-client="{H.escape(ADS["client"])}" data-ad-slot="{H.escape(ADS[slot_key])}" '
                f'data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({{}});</script>')
     elif ADS_DEMO:

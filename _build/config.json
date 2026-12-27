@@ -11,7 +11,8 @@
   "adsense": {
     "client": "ca-pub-1931563231268808",
     "slot_after_tool": "8662380533",
-    "slot_end": "5167269919"
+    "slot_end": "5167269919",
+    "paused": true
   },
   "search_console": "wnxrK4aFqeS4J8hFOd8uIUWCX_LBy9Z-C9fXz6y48zY",
   "bing_verify": "92AABD4F814E0E8068E35E56A876E44E",
