@@ -58,7 +58,7 @@ PAGES["en"] = {
                 "The master is part of the job. True peak is limited at −0.3 or −0.2 dBTP and loudness is set for where the track is going: streaming, club or radio."]),
             ("Genres I mix every week", [
                 "Techno, melodic techno, house, afro house and EDM, where the low end and the space around it carry the track. Pop, R&B and rap, where the vocal has to sit on top without fighting the beat. Rock, when the drums need room and the guitars need width.",
-                "I only mix and master. Production, arrangement and edits such as radio versions come from you, ready to mix."]),
+                "This service is mix and master only: arrangement and edits such as radio versions come from you, ready to mix. Production and arrangement are a separate service."]),
         ],
         includes=["Full mix from your stems, with the master included", "Vocal tuning as part of the mix", "A first version with notes on what I changed and why",
                   "Revisions until it is right, unlimited on the 60 stem analog package", "Final WAV master for streaming, club and download"],
@@ -157,7 +157,7 @@ PAGES["it"] = {
                 "Il master fa parte del lavoro. Il true peak è limitato a −0,3 o −0,2 dBTP e la loudness è impostata per la destinazione del brano: streaming, club o radio."]),
             ("I generi che mixo ogni settimana", [
                 "Techno, melodic techno, house, afro house ed EDM, dove le basse e lo spazio attorno reggono il brano. Pop, R&B e rap, dove la voce deve stare davanti senza litigare con la base. Rock, quando la batteria ha bisogno di aria e le chitarre di larghezza.",
-                "Faccio solo mix e mastering. Produzione, arrangiamento ed edit come le radio edit li prepari tu, pronti per il mix."]),
+                "Questo servizio è solo mix e mastering: arrangiamento ed edit come le radio edit li prepari tu, pronti per il mix. Produzione e arrangiamento sono un servizio a parte."]),
         ],
         includes=["Mix completo dalle tue tracce, con il master compreso", "Intonazione della voce dentro il mix", "Una prima versione con le note su cosa ho cambiato e perché",
                   "Revisioni finché è giusto, illimitate nel pacchetto analogico da 60 stem", "Master finale in WAV per streaming, club e download"],
@@ -256,7 +256,7 @@ PAGES["de"] = {
                 "Das Master gehört dazu. Der True Peak wird bei −0,3 oder −0,2 dBTP begrenzt, die Lautheit richtet sich nach dem Ziel des Tracks: Streaming, Club oder Radio."]),
             ("Genres, die ich jede Woche mische", [
                 "Techno, Melodic Techno, House, Afro House und EDM, wo der Bass und der Raum darum den Track tragen. Pop, R&B und Rap, wo die Stimme vorne sitzen muss, ohne mit dem Beat zu kämpfen. Rock, wenn die Drums Raum und die Gitarren Breite brauchen.",
-                "Ich mache nur Mixing und Mastering. Produktion, Arrangement und Edits wie Radio-Versionen kommen von dir, fertig für den Mix."]),
+                "Diese Leistung ist nur Mixing und Mastering: Arrangement und Edits wie Radio-Versionen kommen von dir, fertig für den Mix. Produktion und Arrangement sind eine eigene Leistung."]),
         ],
         includes=["Kompletter Mix aus deinen Spuren, Master inklusive", "Vocal-Tuning als Teil des Mixes", "Eine erste Version mit Notizen, was ich geändert habe und warum",
                   "Revisionen, bis es passt, unbegrenzt im analogen Paket mit 60 Stems", "Finales WAV-Master für Streaming, Club und Download"],
@@ -355,7 +355,7 @@ PAGES["es"] = {
                 "El master forma parte del trabajo. El true peak se limita a −0,3 o −0,2 dBTP y la sonoridad se ajusta al destino del tema: streaming, club o radio."]),
             ("Géneros que mezclo cada semana", [
                 "Techno, melodic techno, house, afro house y EDM, donde los graves y el espacio a su alrededor sostienen el tema. Pop, R&B y rap, donde la voz tiene que estar delante sin pelear con la base. Rock, cuando la batería necesita aire y las guitarras anchura.",
-                "Solo hago mezcla y mastering. Producción, arreglos y ediciones como las versiones de radio los preparas tú, listos para mezclar."]),
+                "Este servicio es solo mezcla y mastering: los arreglos y las ediciones como las versiones de radio los preparas tú, listos para mezclar. Producción y arreglos son un servicio aparte."]),
         ],
         includes=["Mezcla completa a partir de tus pistas, con el master incluido", "Afinación de voz dentro de la mezcla", "Una primera versión con notas sobre qué cambié y por qué",
                   "Revisiones hasta que esté bien, ilimitadas en el paquete analógico de 60 stems", "Master final en WAV para streaming, club y descarga"],
