@@ -1440,6 +1440,17 @@ def write_ads_txt():
         f.unlink()
 
 
+def write_verify():
+    """Files the other search engines ask for at the site root: Bing Webmaster Tools ownership (BingSiteAuth.xml)
+    and the IndexNow key (Bing, DuckDuckGo, Yandex and the others that read IndexNow). Both are public by design."""
+    if PREVIEW:
+        return
+    if CFG.get("bing_verify"):
+        (OUT / "BingSiteAuth.xml").write_text(f'<?xml version="1.0"?>\n<users>\n\t<user>{CFG["bing_verify"]}</user>\n</users>\n')
+    if CFG.get("indexnow_key"):
+        (OUT / (CFG["indexnow_key"] + ".txt")).write_text(CFG["indexnow_key"])
+
+
 def write_netlify():
     if PREVIEW:
         return
@@ -1478,6 +1489,15 @@ def write_netlify():
   for = "/manifest.webmanifest"
   [headers.values]
     Content-Type = "application/manifest+json"
+
+# The technical address angelopillon-website.netlify.app serves a full copy of the site. Everything that lands
+# there goes to the real domain, so search engines see one site only. Deploy previews live on other host names
+# (deploy-preview-N--angelopillon-website.netlify.app) and are not touched.
+[[redirects]]
+  from = "https://angelopillon-website.netlify.app/*"
+  to = "https://angelopillon.com/:splat"
+  status = 301
+  force = true
 
 [[redirects]]
   from = "/_build/*"
@@ -1639,6 +1659,7 @@ def main():
     write_llms()
     write_manifest_sw()
     write_netlify()
+    write_verify()
     write_ads_txt()
     print(f"{len(PAGES)} pages -> {OUT}")
 
