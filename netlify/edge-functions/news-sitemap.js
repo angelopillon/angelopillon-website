@@ -3,268 +3,16 @@
 const SITE_NAME = "Angelo Pillon";
 const ARTICLES = [
  {
-  "loc": "https://angelopillon.com/it/articoli/abbonamenti-plugin-confronto",
-  "lang": "it",
-  "title": "Abbonamenti plugin a confronto: UAD Spark, Slate Digital, Waves e Plugin Alliance",
-  "date": "2026-12-23"
- },
- {
-  "loc": "https://angelopillon.com/best-plugin-subscriptions-compared",
-  "lang": "en",
-  "title": "Best plugin subscriptions compared: UAD Spark, Slate Digital, Waves, Plugin Alliance",
-  "date": "2026-12-23"
- },
- {
-  "loc": "https://angelopillon.com/de/artikel/plugin-abos-im-vergleich",
-  "lang": "de",
-  "title": "Plugin-Abos im Vergleich: UAD Spark, Slate Digital, Waves und Plugin Alliance",
-  "date": "2026-12-23"
- },
- {
-  "loc": "https://angelopillon.com/it/articoli/migliori-plugin-mix-mastering-2026",
-  "lang": "it",
-  "title": "I migliori plugin di mix e mastering del 2026: la mia selezione",
-  "date": "2026-12-16"
- },
- {
-  "loc": "https://angelopillon.com/it/articoli/acon-mix-mastering-suite-2",
-  "lang": "it",
-  "title": "Acon Mix & Mastering Suite 2: Saturate, Equalize 3 e Analogue Precision al posto dell’oversampling",
-  "date": "2026-12-16"
- },
- {
-  "loc": "https://angelopillon.com/best-mixing-mastering-plugins-2026",
-  "lang": "en",
-  "title": "The best mixing and mastering plugins of 2026: my picks",
-  "date": "2026-12-16"
- },
- {
-  "loc": "https://angelopillon.com/acon-mix-mastering-suite-2",
-  "lang": "en",
-  "title": "Acon Mix & Mastering Suite 2: Saturate, Equalize 3 and Analogue Precision instead of oversampling",
-  "date": "2026-12-16"
- },
- {
-  "loc": "https://angelopillon.com/de/artikel/beste-mixing-mastering-plugins-2026",
-  "lang": "de",
-  "title": "Die besten Mixing- und Mastering-Plugins 2026: meine Auswahl",
-  "date": "2026-12-16"
- },
- {
-  "loc": "https://angelopillon.com/de/artikel/acon-mix-mastering-suite-2",
-  "lang": "de",
-  "title": "Acon Mix & Mastering Suite 2: Saturate, Equalize 3 und Analogue Precision statt Oversampling",
-  "date": "2026-12-16"
- },
- {
-  "loc": "https://angelopillon.com/it/articoli/musica-ai-streaming-tidal-youtube",
-  "lang": "it",
-  "title": "Musica fatta con l’AI: Tidal la cancella, YouTube smette di pagarla. Cosa cambia per chi fa musica vera",
-  "date": "2026-12-15"
- },
- {
-  "loc": "https://angelopillon.com/ai-music-streaming-tidal-youtube",
-  "lang": "en",
-  "title": "AI-generated music: Tidal deletes it, YouTube stops paying for it. What changes for people making real music",
-  "date": "2026-12-15"
- },
- {
-  "loc": "https://angelopillon.com/de/artikel/ki-musik-streaming-tidal-youtube",
-  "lang": "de",
-  "title": "KI-generierte Musik: Tidal löscht sie, YouTube bezahlt sie nicht mehr. Was sich für echte Musiker ändert",
-  "date": "2026-12-15"
- },
- {
-  "loc": "https://angelopillon.com/it/articoli/ua-universe-luna-builder",
-  "lang": "it",
-  "title": "UA Universe: Universal Audio apre LUNA agli strumenti creati con l’AI",
-  "date": "2026-12-12"
- },
- {
-  "loc": "https://angelopillon.com/ua-universe-luna-builder",
-  "lang": "en",
-  "title": "UA Universe: Universal Audio opens LUNA to tools built with AI",
-  "date": "2026-12-12"
- },
- {
-  "loc": "https://angelopillon.com/de/artikel/ua-universe-luna-builder",
-  "lang": "de",
-  "title": "UA Universe: Universal Audio öffnet LUNA für Werkzeuge, die mit KI gebaut werden",
-  "date": "2026-12-12"
- },
- {
-  "loc": "https://angelopillon.com/it/articoli/spotify-wrapped-2026-artisti",
-  "lang": "it",
-  "title": "Spotify Wrapped 2026 per artisti: super ascoltatori, città e cosa farne dei dati",
-  "date": "2026-12-11"
- },
- {
-  "loc": "https://angelopillon.com/it/articoli/grammy-2027-fonici-produttori",
-  "lang": "it",
-  "title": "Grammy 2027: i fonici e i produttori dietro le nomination",
-  "date": "2026-12-11"
- },
- {
-  "loc": "https://angelopillon.com/it/articoli/plugin-gratis-dicembre-2026",
-  "lang": "it",
-  "title": "Quattro plugin gratis da installare questo mese: riverberi e un soppressore di risonanze",
-  "date": "2026-12-11"
- },
- {
-  "loc": "https://angelopillon.com/spotify-wrapped-2026-for-artists",
-  "lang": "en",
-  "title": "Spotify Wrapped 2026 for artists: super listeners, cities and what to do with the data",
-  "date": "2026-12-11"
- },
- {
-  "loc": "https://angelopillon.com/grammy-2027-engineers-producers",
-  "lang": "en",
-  "title": "Grammy 2027: the engineers and producers behind the nominations",
-  "date": "2026-12-11"
- },
- {
-  "loc": "https://angelopillon.com/free-plugins-december-2026",
-  "lang": "en",
-  "title": "Four free plugins worth installing this month: reverbs and a resonance suppressor",
-  "date": "2026-12-11"
- },
- {
-  "loc": "https://angelopillon.com/de/artikel/spotify-wrapped-2026-fuer-artists",
-  "lang": "de",
-  "title": "Spotify Wrapped 2026 für Artists: Super-Listener, Städte und was man mit den Daten macht",
-  "date": "2026-12-11"
- },
- {
-  "loc": "https://angelopillon.com/de/artikel/grammy-2027-toningenieure-produzenten",
-  "lang": "de",
-  "title": "Grammy 2027: die Toningenieure und Produzenten hinter den Nominierungen",
-  "date": "2026-12-11"
- },
- {
-  "loc": "https://angelopillon.com/de/artikel/kostenlose-plugins-dezember-2026",
-  "lang": "de",
-  "title": "Vier kostenlose Plugins, die sich diesen Monat lohnen: Hall und ein Resonanzunterdrücker",
-  "date": "2026-12-11"
- },
- {
-  "loc": "https://angelopillon.com/it/articoli/rawl-mixsphere",
-  "lang": "it",
-  "title": "RAWL Mixsphere: il tuo mix come sfere nello spazio 3D, e dove si coprono",
-  "date": "2026-12-10"
- },
- {
-  "loc": "https://angelopillon.com/it/articoli/swivel-audio-hitstrip-2",
-  "lang": "it",
-  "title": "Swivel Audio HitStrip 2: un channel strip con dieci moduli e catena riordinabile",
-  "date": "2026-12-10"
- },
- {
-  "loc": "https://angelopillon.com/rawl-mixsphere",
-  "lang": "en",
-  "title": "RAWL Mixsphere: your mix as spheres in 3D space, and where they mask",
-  "date": "2026-12-10"
- },
- {
-  "loc": "https://angelopillon.com/swivel-audio-hitstrip-2",
-  "lang": "en",
-  "title": "Swivel Audio HitStrip 2: a channel strip with ten modules and a reorderable chain",
-  "date": "2026-12-10"
- },
- {
-  "loc": "https://angelopillon.com/de/artikel/rawl-mixsphere",
-  "lang": "de",
-  "title": "RAWL Mixsphere: dein Mix als Kugeln im 3D-Raum, und wo sie sich verdecken",
-  "date": "2026-12-10"
- },
- {
-  "loc": "https://angelopillon.com/de/artikel/swivel-audio-hitstrip-2",
-  "lang": "de",
-  "title": "Swivel Audio HitStrip 2: ein Channel Strip mit zehn Modulen und umstellbarer Kette",
-  "date": "2026-12-10"
- },
- {
-  "loc": "https://angelopillon.com/it/articoli/meldaproduction-18",
-  "lang": "it",
-  "title": "MeldaProduction 18: il riverbero lo disegni tu, e le risonanze si cacciano",
-  "date": "2026-12-09"
- },
- {
-  "loc": "https://angelopillon.com/it/articoli/psp-stereoenhancer2",
-  "lang": "it",
-  "title": "PSP stereoEnhancer2: stereo dal mono, con il controllo mono incorporato",
-  "date": "2026-12-09"
- },
- {
   "loc": "https://angelopillon.com/meldaproduction-18",
   "lang": "en",
   "title": "MeldaProduction 18: draw your own reverb and hunt resonances",
   "date": "2026-12-09"
  },
  {
-  "loc": "https://angelopillon.com/psp-stereoenhancer2",
-  "lang": "en",
-  "title": "PSP stereoEnhancer2: stereo from mono, with a mono check built in",
-  "date": "2026-12-09"
- },
- {
-  "loc": "https://angelopillon.com/de/artikel/meldaproduction-18",
-  "lang": "de",
-  "title": "MeldaProduction 18: Hall selbst zeichnen und Resonanzen jagen",
-  "date": "2026-12-09"
- },
- {
-  "loc": "https://angelopillon.com/de/artikel/psp-stereoenhancer2",
-  "lang": "de",
-  "title": "PSP stereoEnhancer2: Stereo aus Mono, mit eingebautem Mono-Check",
-  "date": "2026-12-09"
- },
- {
-  "loc": "https://angelopillon.com/it/articoli/ableton-live-13-novita",
-  "lang": "it",
-  "title": "Ableton Live 13: ARA 2, un clipper nativo e cosa cambia per il mix",
-  "date": "2026-12-08"
- },
- {
-  "loc": "https://angelopillon.com/it/articoli/izotope-photon-separazione-stem",
-  "lang": "it",
-  "title": "iZotope Photon: separazione delle stem con l’AI, sulla tua scheda video",
-  "date": "2026-12-08"
- },
- {
   "loc": "https://angelopillon.com/ableton-live-13-whats-new",
   "lang": "en",
   "title": "Ableton Live 13: ARA 2, a native clipper and what changes for mixing",
   "date": "2026-12-08"
- },
- {
-  "loc": "https://angelopillon.com/izotope-photon-ai-stem-separation",
-  "lang": "en",
-  "title": "iZotope Photon: AI stem separation that runs on your own GPU",
-  "date": "2026-12-08"
- },
- {
-  "loc": "https://angelopillon.com/de/artikel/ableton-live-13-neuerungen",
-  "lang": "de",
-  "title": "Ableton Live 13: ARA 2, ein nativer Clipper und was sich für den Mix ändert",
-  "date": "2026-12-08"
- },
- {
-  "loc": "https://angelopillon.com/de/artikel/izotope-photon-stem-separation",
-  "lang": "de",
-  "title": "iZotope Photon: KI-Stem-Separation auf der eigenen GPU",
-  "date": "2026-12-08"
- },
- {
-  "loc": "https://angelopillon.com/it/articoli/ua-paradise-guitar-studio-2",
-  "lang": "it",
-  "title": "UA Paradise Guitar Studio 2: arrivano gli ampli high-gain",
-  "date": "2026-12-07"
- },
- {
-  "loc": "https://angelopillon.com/it/articoli/gibson-pearly-gates-les-paul",
-  "lang": "it",
-  "title": "Gibson Pearly Gates Les Paul: prezzo, versioni e differenze",
-  "date": "2026-12-07"
  },
  {
   "loc": "https://angelopillon.com/ua-paradise-guitar-studio-2",
@@ -279,33 +27,9 @@ const ARTICLES = [
   "date": "2026-12-07"
  },
  {
-  "loc": "https://angelopillon.com/de/artikel/ua-paradise-guitar-studio-2",
-  "lang": "de",
-  "title": "UA Paradise Guitar Studio 2: jetzt mit High-Gain-Amps",
-  "date": "2026-12-07"
- },
- {
-  "loc": "https://angelopillon.com/de/artikel/gibson-pearly-gates-les-paul",
-  "lang": "de",
-  "title": "Gibson Pearly Gates Les Paul: Preis, Versionen und Unterschiede",
-  "date": "2026-12-07"
- },
- {
-  "loc": "https://angelopillon.com/it/articoli/waves-rogue-pre-focus",
-  "lang": "it",
-  "title": "Waves Rogue Pre-Focus: sei preamp in un plugin, il regalo del Black Friday",
-  "date": "2026-11-28"
- },
- {
   "loc": "https://angelopillon.com/waves-rogue-pre-focus",
   "lang": "en",
   "title": "Waves Rogue Pre-Focus: six preamps in one plug-in, the Black Friday gift",
-  "date": "2026-11-28"
- },
- {
-  "loc": "https://angelopillon.com/de/artikel/waves-rogue-pre-focus",
-  "lang": "de",
-  "title": "Waves Rogue Pre-Focus: sechs Preamps in einem Plug-in, das Black-Friday-Geschenk",
   "date": "2026-11-28"
  },
  {
@@ -441,18 +165,6 @@ const ARTICLES = [
   "date": "2026-10-30"
  },
  {
-  "loc": "https://angelopillon.com/quance-vs-soothe3",
-  "lang": "en",
-  "title": "CodWaves Quance vs soothe3: two resonance suppressors compared",
-  "date": "2026-10-30"
- },
- {
-  "loc": "https://angelopillon.com/de/artikel/quance-vs-soothe3",
-  "lang": "de",
-  "title": "CodWaves Quance gegen soothe3: zwei Resonanz-Unterdrücker im Vergleich",
-  "date": "2026-10-30"
- },
- {
   "loc": "https://angelopillon.com/it/articoli/fender-american-professional-2026",
   "lang": "it",
   "title": "Fender presenta la nuova American Professional: addio ai numeri II e III",
@@ -489,24 +201,6 @@ const ARTICLES = [
   "date": "2026-10-15"
  },
  {
-  "loc": "https://angelopillon.com/it/articoli/ua-volt-gen-2-volt-max",
-  "lang": "it",
-  "title": "UA Volt Gen 2 e Volt Max: le nuove interfacce USB con compressori a bordo",
-  "date": "2026-10-03"
- },
- {
-  "loc": "https://angelopillon.com/ua-volt-gen-2-volt-max",
-  "lang": "en",
-  "title": "UA Volt Gen 2 and Volt Max: new USB interfaces with compressors on board",
-  "date": "2026-10-03"
- },
- {
-  "loc": "https://angelopillon.com/de/artikel/ua-volt-gen-2-volt-max",
-  "lang": "de",
-  "title": "UA Volt Gen 2 und Volt Max: neue USB-Interfaces mit Kompressoren an Bord",
-  "date": "2026-10-03"
- },
- {
   "loc": "https://angelopillon.com/it/articoli/autotune-advanced",
   "lang": "it",
   "title": "Antares lancia AutoTune Advanced: intonazione forte, vibrato intatto",
@@ -525,21 +219,9 @@ const ARTICLES = [
   "date": "2026-10-01"
  },
  {
-  "loc": "https://angelopillon.com/it/articoli/audient-horizon",
-  "lang": "it",
-  "title": "Audient Horizon: tre interfacce Thunderbolt per studi professionali, senza DSP",
-  "date": "2026-09-16"
- },
- {
   "loc": "https://angelopillon.com/audient-horizon",
   "lang": "en",
   "title": "Audient Horizon: three Thunderbolt interfaces for pro studios, no DSP",
-  "date": "2026-09-16"
- },
- {
-  "loc": "https://angelopillon.com/de/artikel/audient-horizon",
-  "lang": "de",
-  "title": "Audient Horizon: drei Thunderbolt-Interfaces für Profistudios, ohne DSP",
   "date": "2026-09-16"
  },
  {
@@ -573,12 +255,6 @@ const ARTICLES = [
   "date": "2026-05-07"
  },
  {
-  "loc": "https://angelopillon.com/de/artikel/ableton-live-12-4-link-audio",
-  "lang": "de",
-  "title": "Ableton Live 12.4: Link Audio, flexiblere Stem-Trennung und ein neu gebautes Erosion",
-  "date": "2026-05-07"
- },
- {
   "loc": "https://angelopillon.com/it/articoli/fabfilter-pro-c-3",
   "lang": "it",
   "title": "FabFilter Pro-C 3: 14 stili di compressione, Character e Auto Threshold",
@@ -588,12 +264,6 @@ const ARTICLES = [
   "loc": "https://angelopillon.com/fabfilter-pro-c-3",
   "lang": "en",
   "title": "FabFilter Pro-C 3: 14 compression styles, Character and Auto Threshold",
-  "date": "2026-01-17"
- },
- {
-  "loc": "https://angelopillon.com/de/artikel/fabfilter-pro-c-3",
-  "lang": "de",
-  "title": "FabFilter Pro-C 3: 14 Kompressionsstile, Character und Auto Threshold",
   "date": "2026-01-17"
  }
 ];

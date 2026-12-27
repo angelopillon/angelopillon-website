@@ -21,6 +21,7 @@
 <meta name="twitter:image" content="{{ og_image }}">
 {% if noindex %}<meta name="robots" content="noindex">
 {% else %}<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+{% endif %}{% if google_hidden %}<meta name="googlebot" content="noindex">
 {% endif %}{% if gsc %}<meta name="google-site-verification" content="{{ gsc }}">
 {% endif %}<meta name="theme-color" content="#000000">
 <meta name="color-scheme" content="dark">
