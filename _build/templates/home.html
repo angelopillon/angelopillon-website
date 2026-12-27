@@ -270,7 +270,7 @@
     </header>
     <div class="front">
       {% for p in posts %}<a class="front__post{% if loop.first %} front__post--lead{% endif %}" href="{{ p.href }}">
-        <span class="front__img{% if p.img and p.img.contain %} front__img--ui{% endif %}" aria-hidden="true">{% if p.img %}<img src="{{ p.img.src }}" alt="" loading="lazy" decoding="async">{% else %}{{ p.cover }}{% endif %}</span>
+        <span class="front__img{% if p.img and p.img.contain %} front__img--ui{% endif %}" aria-hidden="true">{% if p.img %}<img src="{{ p.img.src }}"{% if loop.first and "w=720" in p.img.src %} srcset="{{ p.img.src }} 720w, {{ p.img.src|replace("w=720", "w=1400") }} 1400w" sizes="(max-width:900px) 100vw, 660px"{% endif %} alt="" loading="lazy" decoding="async">{% else %}{{ p.cover }}{% endif %}</span>
         <span class="front__body">
           <span class="front__meta">{{ p.cat_label }}<time datetime="{{ p.date }}">{{ p.date_label }}</time></span>
           <h3>{{ p.title }}</h3>

@@ -16,7 +16,7 @@
   </div>
   <div class="journal">
     {% for p in posts %}<a class="jcard" href="{{ p.href }}" data-row data-cat="{{ p.cats }}" data-text="{{ p.search }}">
-      <span class="jcard__media{% if not p.img %} jcard__media--trace{% elif p.img.contain %} jcard__media--ui{% endif %}">{% if p.img %}<img src="{{ p.img.src }}" alt="" loading="{{ 'eager' if loop.index < 4 else 'lazy' }}" decoding="async">{% else %}{{ p.cover }}{% endif %}</span>
+      <span class="jcard__media{% if not p.img %} jcard__media--trace{% elif p.img.contain %} jcard__media--ui{% endif %}">{% if p.img %}<img src="{{ p.img.src }}"{% if loop.first and "w=720" in p.img.src %} srcset="{{ p.img.src }} 720w, {{ p.img.src|replace("w=720", "w=1400") }} 1400w" sizes="(max-width:720px) 100vw, 660px"{% endif %} alt="" loading="{{ 'eager' if loop.index < 4 else 'lazy' }}" decoding="async">{% else %}{{ p.cover }}{% endif %}</span>
       <span class="jcard__body">
         <span class="jcard__meta"><span>{{ p.cat_label }}</span><time datetime="{{ p.date }}">{{ p.date_label }}</time></span>
         <h2 class="jcard__title">{{ p.title }}</h2>
