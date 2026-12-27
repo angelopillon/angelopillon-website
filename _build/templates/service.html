@@ -1,17 +1,27 @@
-{% import "_photo.html" as ph %}<section class="cine cine--page" style="--fx:{{ photo.fx }};--fy:{{ photo.fy }}{% if photo.mx %};--mx:{{ photo.mx }}{% endif %}">
+{% import "_photo.html" as ph %}{% import "_sell.html" as sell_ui %}{# A service page is a complete landing page: price in the first screen, the before/after player, the details, reviews, how it works, questions and the form, without leaving the page. #}
+<section class="cine cine--page" style="--fx:{{ photo.fx }};--fy:{{ photo.fy }}{% if photo.mx %};--mx:{{ photo.mx }}{% endif %}">
   {{ ph.cine(photo, photo_alt) }}
   <div class="wrap cine__in">
     <ol class="crumbs" aria-label="{{ ui.crumbs_label }}"><li><a href="{{ ui.home }}">{{ ui.home_label }}</a></li><li><a href="{{ ui.home }}#services">{{ u.label }}</a></li><li><span aria-current="page">{{ p.name }}</span></li></ol>
     <div class="cine__text">
       <h1 class="cine__title">{{ p.h1 }}</h1>
       <p class="cine__lead">{{ p.lead }}</p>
-      <div class="cine__cta"><a class="ah-btn" href="{{ ui.contact_href }}">{{ u.cta }}</a><a class="ah-more" href="{{ ui.home }}#listen">{{ u.cta2 }}</a></div>
+      <p class="cine__offer"><b>{{ card.price }}</b><span>{{ card.time }}</span></p>
+      <div class="cine__cta"><a class="ah-btn" href="#contact">{{ u.cta }}</a><a class="ah-more ah-more--play" href="{% if ab %}#listen{% else %}{{ ui.home }}#listen{% endif %}"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="11.2" fill="none" stroke="currentColor" stroke-width="1.2"/><path d="M9.9 7.9v8.2l6.5-4.1z" fill="currentColor"/></svg>{{ u.cta2 }}</a></div>
     </div>
     {{ ph.facts(proof) }}
   </div>
 </section>
 
-<div class="wrap sv-grid">
+{% if ab %}<section class="wrap sv-block sv-listen" id="listen" aria-labelledby="h-listen">
+  <header class="hd">
+    <h2 class="t-h2" id="h-listen">{{ abt.h2.rstrip(".") }}</h2>
+    <p class="t-lead">{{ abt.lead }}</p>
+  </header>
+  {{ sell_ui.player(ab, abt) }}
+</section>
+
+{% endif %}<div class="wrap sv-grid">
   <div class="prose sv-body">
     {% for h, paras in p.sections %}<h2>{{ h }}</h2>
     {% for t in paras %}<p>{{ t }}</p>
@@ -27,11 +37,19 @@
       <p>{{ card.desc }}</p>
       {% if card.tiers %}<ul class="price__tiers">{% for label, pr in card.tiers %}<li><span>{{ label }}</span><b>{{ pr }}</b></li>{% endfor %}</ul>{% endif %}
       <div class="sv-price__sum"><b>{{ card.price }}</b><span>{{ card.time }}</span></div>
-      <a class="ah-btn sv-price__cta" href="{{ ui.contact_href }}">{{ u.cta }}</a>
+      <a class="ah-btn sv-price__cta" href="#contact">{{ u.cta }}</a>
       <p class="sv-price__note">{{ u.price_note }}</p>
     </div>
   </aside>
 </div>
+
+<section class="wrap sv-block" aria-labelledby="h-rev">
+  <header class="hd">
+    <h2 class="t-h2" id="h-rev">{{ rv_h2 }}</h2>
+    <p class="t-lead">{{ rv_intro }}</p>
+  </header>
+  {{ sell_ui.voices(quotes, lang, rv_h2) }}
+</section>
 
 <section class="wrap sv-block" aria-labelledby="h-how">
   <h2 class="t-h2" id="h-how">{{ u.how_h }}</h2>
@@ -51,6 +69,18 @@
   </div>
 </section>
 
+<section class="wrap sv-block sv-contact" id="contact" aria-labelledby="h-cta">
+  <div class="duo duo--contact">
+    <div class="duo__head">
+      <h2 class="t-h1" id="h-cta">{{ ct_h2 }}</h2>
+      <p class="t-lead">{{ ct_intro }}</p>
+      {{ sell_ui.nextsteps(sell) }}
+      <div class="channels">{{ channels }}</div>
+    </div>
+    {{ sell_ui.contact(fs, lang, form_action, ui.privacy_href, card.name) }}
+  </div>
+</section>
+
 <section class="wrap sv-block" aria-labelledby="h-other">
   <h2 class="t-h2" id="h-other">{{ u.other_h }}</h2>
   <div class="others">
@@ -63,11 +93,3 @@
   <h2 class="t-h2" id="h-read">{{ u.read_h }}</h2>
   {{ ph.reads(related, ui.min) }}
 </section>{% endif %}
-
-<section class="wrap sv-block closing" aria-labelledby="h-cta">
-  <h2 class="t-h1" id="h-cta">{{ ct_h2 }}</h2>
-  <div>
-    <p class="t-lead">{{ ct_intro }}</p>
-    <div class="cine__cta"><a class="ah-btn" href="{{ ui.contact_href }}">{{ u.cta }}</a></div>
-  </div>
-</section>

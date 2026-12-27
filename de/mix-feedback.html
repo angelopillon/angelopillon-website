@@ -33,7 +33,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="alternate" type="application/rss+xml" title="Angelo Pillon, Studio-Journal" href="/de/feed.xml">
 <link rel="preload" href="/assets/fonts/mona-sans-vf.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/site.css?v=202612270948">
+<link rel="stylesheet" href="/assets/css/site.css?v=202612271033">
 <meta name="google-adsense-account" content="ca-pub-1931563231268808">
 <script async src="https://fundingchoicesmessages.google.com/i/pub-1931563231268808?ers=1"></script><script>(function(){function s(){if(!window.frames.googlefcPresent){if(document.body){var i=document.createElement("iframe");i.style.cssText="width:0;height:0;border:none;z-index:-1000;left:-1000px;top:-1000px;display:none";i.name="googlefcPresent";document.body.appendChild(i);}else{setTimeout(s,0);}}}s();})();</script>
 
@@ -53,7 +53,7 @@
       <a href="/de/ueber-mich">Über mich</a>
       <a href="/de/tools/">Tools</a>
       <a href="/de/artikel/">Artikel</a>
-      <a href="/de/#contact">Kontakt</a>
+      <a href="#contact">Kontakt</a>
       
     </nav>
     <div class="hdr-actions">
@@ -67,12 +67,14 @@
           
         </ul>
       </details>
-      <a class="btn btn--small" href="/de/#contact">Projekt starten</a>
+      <a class="btn btn--small" href="#contact">Projekt starten</a>
     </div>
+    <a class="hdr-cta" href="#contact">Track senden</a>
     <button class="menu-btn" type="button" aria-label="Menü" aria-expanded="false"><span></span><span></span></button>
   </div>
 </header>
 <main id="main">
+
 <section class="cine cine--page" style="--fx:40%;--fy:50%">
   <figure class="cine__photo">
   <picture>
@@ -86,7 +88,8 @@
     <div class="cine__text">
       <h1 class="cine__title">Mix-Feedback von einem Mixing Engineer</h1>
       <p class="cine__lead">Du mischst deine Musik selbst und willst wissen, was sie zurückhält. Ich höre auf einem kalibrierten analogen System und schicke dir einen Report, mit dem du am selben Tag arbeiten kannst.</p>
-      <div class="cine__cta"><a class="ah-btn" href="/de/#contact">Projekt starten</a><a class="ah-more" href="/de/#listen">Arbeiten anhören</a></div>
+      <p class="cine__offer"><b>Ab $45</b><span>48 Stunden</span></p>
+      <div class="cine__cta"><a class="ah-btn" href="#contact">Projekt starten</a><a class="ah-more ah-more--play" href="/de/#listen"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="11.2" fill="none" stroke="currentColor" stroke-width="1.2"/><path d="M9.9 7.9v8.2l6.5-4.1z" fill="currentColor"/></svg>Arbeiten anhören</a></div>
     </div>
     <div class="facts"><dl>
   <div><dt>Bewertung aus über 700 Reviews</dt><dd>4,9</dd></div>
@@ -118,11 +121,33 @@
       <p>Ich höre auf einem kalibrierten analogen System und schicke dir einen PDF-Bericht: Stärken, Probleme und Lösungen nach Priorität, mit Spektrum- und LUFS-Analyse und Notizen mit Zeitmarken.</p>
       <ul class="price__tiers"><li><span>Ein Song, PDF-Report</span><b>$45</b></li><li><span>Report, A/B, zweites Anhören</span><b>$75</b></li><li><span>EP mit bis zu 4 Songs</span><b>$140</b></li></ul>
       <div class="sv-price__sum"><b>Ab $45</b><span>48 Stunden</span></div>
-      <a class="ah-btn sv-price__cta" href="/de/#contact">Projekt starten</a>
+      <a class="ah-btn sv-price__cta" href="#contact">Projekt starten</a>
       <p class="sv-price__note">Preise in US-Dollar. Für Alben und Kataloge gibt es ein individuelles Angebot.</p>
     </div>
   </aside>
 </div>
+
+<section class="wrap sv-block" aria-labelledby="h-rev">
+  <header class="hd">
+    <h2 class="t-h2" id="h-rev">Was Kunden sagen</h2>
+    <p class="t-lead">Aus über 700 verifizierten Bewertungen, von Künstlern, Produzenten, Labels und Studios in 66 Ländern.</p>
+  </header>
+  <div class="voices__all voices__all--3" tabindex="0" role="group" aria-label="Was Kunden sagen">
+  <figure class="voice">
+    <blockquote lang="en"><p>“His technical expertise really stands out, and I especially appreciated how thoroughly he explained the decisions behind his mixing and mastering process.”</p></blockquote>
+    <figcaption><b>isabelsantoro</b><span>Italien, EP</span></figcaption>
+  </figure>
+  <figure class="voice">
+    <blockquote lang="en"><p>“Angelo is professional, skilled and has a deep understanding of music and sound design.”</p></blockquote>
+    <figcaption><b>crucialvalor</b><span>USA, Stammkunde</span></figcaption>
+  </figure>
+  <figure class="voice">
+    <blockquote lang="en"><p>“Angelo is such a pleasure to work with. He is very knowledgeable about production and understands his craft.”</p></blockquote>
+    <figcaption><b>tailcloudstudio</b><span>Vereinigtes Königreich, Stammkunde</span></figcaption>
+  </figure>
+  
+</div>
+</section>
 
 <section class="wrap sv-block" aria-labelledby="h-how">
   <h2 class="t-h2" id="h-how">So läuft ein Projekt ab</h2>
@@ -144,6 +169,37 @@
       <details><summary>Korrigierst du den Mix für mich?</summary><div><p>Nein, diese Leistung ist ein Report. Wenn ich die Arbeit machen soll, ist das Mix und Master oder Stem-Mastering.</p></div></details>
       
     </div>
+  </div>
+</section>
+
+<section class="wrap sv-block sv-contact" id="contact" aria-labelledby="h-cta">
+  <div class="duo duo--contact">
+    <div class="duo__head">
+      <h2 class="t-h1" id="h-cta">Projekt starten</h2>
+      <p class="t-lead">Erzähl mir vom Track und wo er erscheinen soll. Ich antworte meist innerhalb weniger Stunden.</p>
+      <div class="next">
+  <h3>So geht es weiter</h3>
+  <ol><li>Ich antworte mit Preis und Zeitplan für deinen Track.</li><li>Du schickst mir Spuren oder Mix per Link: WeTransfer, Google Drive oder Dropbox.</li><li>Du bekommst die erste Version und sagst mir, was du noch ändern möchtest.</li></ol>
+</div>
+      <div class="channels"><a href="https://www.fiverr.com/angelopillon" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M13.5 8.2h-1.1c-.9 0-1.4.5-1.4 1.4v.6H9.6v1.6H11V17h1.8v-5.2h2.1V17h1.8v-6.8h-3.9v-.4c0-.3.2-.5.5-.5h.2z" fill="currentColor"/></svg><span>Auch auf Fiverr</span></a><a href="https://soundbetter.com/profiles/618271-angelo-pillon" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M7 13v-2M10 16V8M13 14v-4M16 17V7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg><span>Auch auf SoundBetter</span></a></div>
+    </div>
+    <form class="form form--desk" id="contact-form" name="contact" method="POST" action="/de/" data-netlify="true" netlify-honeypot="bot-field" data-ok="Nachricht gesendet. Ich melde mich bald, meist innerhalb weniger Stunden." data-err="Nicht gesendet. Versuch es noch einmal oder schreib an &lt;a href=&#34;mailto:angelopillon@gmail.com&#34;&gt;angelopillon@gmail.com&lt;/a&gt;." data-busy="Wird gesendet…">
+  <input type="hidden" name="form-name" value="contact">
+  <input type="hidden" name="language" value="de">
+  <p class="hp"><label>Leave empty <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+  <div class="form__two">
+    <label class="field"><span>Name</span><input name="name" required autocomplete="name"></label>
+    <label class="field"><span>E-Mail</span><input name="email" type="email" required autocomplete="email"></label>
+  </div>
+  <label class="field"><span>Was brauchst du?</span>
+    <select name="service"><option>Mastering</option><option>Mix und Master</option><option>Stem-Mastering</option><option selected>Mix-Feedback</option><option data-k="prod">Produktion / Arrangement</option><option>Noch unsicher</option></select>
+  </label>
+  <label class="field"><span>Link zu deinen Dateien (optional)</span><input name="files" type="url" inputmode="url" placeholder="https://"></label>
+  <label class="field"><span>Zum Track</span><textarea name="message" required placeholder="Genre, Referenzen, Release-Datum, alles was hilft"></textarea></label>
+  <div class="ah-form__foot"><button class="ah-btn" type="submit">Nachricht senden</button><span class="form-note">Wird nur für die Antwort verwendet. <a class="ah-more" href="/privacy-policy">Datenschutz</a></span></div>
+  <p class="form-status" role="status" aria-live="polite"></p>
+</form>
+
   </div>
 </section>
 
@@ -183,14 +239,6 @@
   
 </div>
 </section>
-
-<section class="wrap sv-block closing" aria-labelledby="h-cta">
-  <h2 class="t-h1" id="h-cta">Projekt starten</h2>
-  <div>
-    <p class="t-lead">Erzähl mir vom Track und wo er erscheinen soll. Ich antworte meist innerhalb weniger Stunden.</p>
-    <div class="cine__cta"><a class="ah-btn" href="/de/#contact">Projekt starten</a></div>
-  </div>
-</section>
 </main>
 <footer class="site-footer">
   <div class="wrap">
@@ -220,8 +268,8 @@
   </div>
 </footer>
 
-<script src="/assets/js/site.js?v=202612270948" defer></script>
-<script src="/assets/js/motion.js?v=202612270948" defer></script>
+<script src="/assets/js/site.js?v=202612271033" defer></script>
+<script src="/assets/js/motion.js?v=202612271033" defer></script>
 
 </body>
 </html>

@@ -1,6 +1,6 @@
 {% from "_tool_card.html" import card %}
-{% import "_units.html" as u %}{# Home, December 2026: the control room after dark. Real photographs coming out of black, ruled lines instead of boxes,
-   a different layout for every section. Native scroll. What moves does so inside its own box and only on screen:
+{% import "_units.html" as u %}{% import "_sell.html" as sell_ui %}{# Home, December 2026: the control room after dark. Real photographs coming out of black, ruled lines instead of boxes,
+   a different layout for every section. The order follows a buyer: listen, prices, reviews, how it works; then the studio and the engineer; questions; the form. Native scroll. What moves does so inside its own box and only on screen:
    the VU needles and tape reels of the analog units, and the client globe (three.js, loaded lazily). #}
 <section class="cine cine--home" id="top">
   <figure class="cine__photo">
@@ -17,7 +17,7 @@
       <p class="cine__lead">{{ v.lead }}</p>
       <div class="cine__cta">
         <a class="ah-btn" href="#contact">{{ v.cta1 }}</a>
-        <a class="ah-more" href="#listen">{{ c.listen_cta }}</a>
+        <a class="ah-more ah-more--play" href="#listen"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="11.2" fill="none" stroke="currentColor" stroke-width="1.2"/><path d="M9.9 7.9v8.2l6.5-4.1z" fill="currentColor"/></svg>{{ c.listen_cta }}</a>
       </div>
     </div>
     <div class="facts">
@@ -46,37 +46,7 @@
       <h2 class="t-h2" id="h-listen">{{ abt.h2 }}</h2>
       <p class="t-lead">{{ abt.lead }}</p>
     </header>
-    <div class="ab" data-ab data-play="{{ abt.play }}" data-pause="{{ abt.pause }}" data-loading="{{ abt.loading }}" data-error="{{ abt.error }}" data-version="before">
-      <div class="ab__main">
-        <div class="ab__screen">
-          <div class="ab__top">
-            <div class="ab__now"><b class="ab__now-title">{{ ab[0].title }}</b><span class="ab__now-svc">{{ abt.service[ab[0].service] }}</span></div>
-            <span class="ab__time" aria-hidden="true">0:00 / {{ ab[0].dur_txt }}</span>
-          </div>
-          <div class="ab__wave">
-            <canvas class="ab__canvas" aria-hidden="true"></canvas>
-            <input class="ab__seek" type="range" min="0" max="1000" value="0" step="1" aria-label="{{ abt.seek }}">
-          </div>
-        </div>
-        <div class="ab__deck">
-          <button class="ab__play" type="button" aria-label="{{ abt.play }}"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="ab__ico-play" d="M8 5.2v13.6L19 12z"/><path class="ab__ico-pause" d="M7 5h3.6v14H7zM13.4 5H17v14h-3.6z"/></svg></button>
-          <div class="ab__switch" role="group" aria-label="{{ abt.version }}">
-            <button type="button" data-v="before" aria-pressed="true">{{ abt.before }}</button>
-            <button type="button" data-v="after" aria-pressed="false">{{ abt.after }}</button>
-          </div>
-        </div>
-        <p class="ab__status" role="status" aria-live="polite"></p>
-      </div>
-      <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><linearGradient id="abgrad" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="100" y2="0"><stop offset="0" stop-color="#E9D5A3"/><stop offset="1" stop-color="#D4B26A"/></linearGradient></defs></svg>
-      <ol class="ab__list" aria-label="{{ abt.tracks }}">
-        {% for t in ab %}<li><button class="ab__track" type="button" data-before="{{ t.before }}" data-after="{{ t.after }}" data-eb="{{ t.env_b }}" data-ea="{{ t.env_a }}" data-dur="{{ t.dur }}" data-title="{{ t.title }}" data-svc="{{ abt.service[t.service] }}" aria-pressed="{{ 'true' if loop.first else 'false' }}">
-          <svg class="ab__mini" viewBox="0 0 100 32" preserveAspectRatio="none" aria-hidden="true"><g class="ab__mini-b">{{ t.svg_b }}</g><g class="ab__mini-a">{{ t.svg_a }}</g></svg>
-          <span class="ab__meta"><b>{{ t.title }}</b><span>{% if t.artist %}{{ t.artist }}, {% endif %}{{ abt.service[t.service] }}</span></span>
-          <span class="ab__dur">{{ t.dur_txt }}</span>
-        </button></li>
-        {% endfor %}
-      </ol>
-    </div>
+    {{ sell_ui.player(ab, abt) }}
     <p class="note-line">{{ abt.spotify }} <a class="ah-more" href="https://open.spotify.com/playlist/{{ playlist }}" rel="noopener" target="_blank">{{ c.ls_open }}</a></p>
   </div>
   {% else %}<div class="wrap">
@@ -102,7 +72,7 @@
           <p>{{ it.desc }}</p>
         </div>
         {% if it.tiers %}<ul class="price__tiers">{% for label, pr in it.tiers %}<li><span>{{ label }}</span><b>{{ pr }}</b></li>{% endfor %}</ul>{% endif %}
-        <div class="price__sum"><b>{{ it.price }}</b><span>{{ it.time }}</span><a class="ah-more" href="{{ it.href }}">{{ s.sv_more }}<span class="sr-only">: {{ it.name }}</span></a></div>
+        <div class="price__sum"><b>{{ it.price }}</b><span>{{ it.time }}</span><div class="price__go"><a class="ah-btn ah-btn--small ah-btn--line" href="#contact" data-svc="{{ it.name }}">{{ sell.start }}<span class="sr-only">: {{ it.name }}</span></a><a class="ah-more" href="{{ it.href }}">{{ s.sv_more }}<span class="sr-only">: {{ it.name }}</span></a></div></div>
       </li>
       {% endfor %}
     </ul>
@@ -119,6 +89,41 @@
       </div>
       <p class="estimate__note">{{ s.est_note }}</p>
     </div>
+  </div>
+</section>
+
+<section class="sec" id="reviews" aria-labelledby="h-rev">
+  <div class="wrap">
+    <div class="voices">
+      <div class="voices__score">
+        <p class="giant">{{ proof[0][0] }}<span>/5</span></p>
+        <h2 class="t-h2" id="h-rev">{{ s.rv_h2 }}.</h2>
+        <p class="t-lead">{{ s.rv_intro }}</p>
+        {% if lang == 'it' and reviews_live %}<p><a class="ah-more" href="/it/recensioni">{{ s.rv_link }}</a></p>{% endif %}
+      </div>
+      <figure class="voices__lead">
+        <blockquote lang="en"><p>“{{ reviews[0].text }}”</p></blockquote>
+        <figcaption><b>{{ reviews[0].who }}</b><span>{{ reviews[0].where[lang] }}, {{ reviews[0].badge[lang] }}</span></figcaption>
+      </figure>
+    </div>
+    <div class="voices__all" tabindex="0" role="group" aria-label="{{ s.rv_h2 }}">
+      {% for q in reviews[1:7] %}<figure class="voice">
+        <blockquote lang="en"><p>“{{ q.text }}”</p></blockquote>
+        <figcaption><b>{{ q.who }}</b><span>{{ q.where[lang] }}, {{ q.badge[lang] }}</span></figcaption>
+      </figure>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="process" aria-labelledby="h-proc">
+  <div class="wrap">
+    <h2 class="t-h2" id="h-proc">{{ s.pr_h2 }}.</h2>
+    <ol class="path">
+      {% for t, dsc in s.steps %}<li><h3>{{ t }}</h3><p>{{ dsc }}</p></li>
+      {% endfor %}
+    </ol>
+    <p class="path-cta"><a class="ah-btn" href="#contact">{{ v.cta1 }}</a><span>{{ sell.reply }}</span></p>
   </div>
 </section>
 
@@ -163,20 +168,6 @@
   </div>
 </section>
 
-<section class="sec" id="labels" aria-labelledby="h-labels">
-  <div class="wrap duo">
-    <div class="duo__head">
-      <h2 class="t-h2" id="h-labels">{{ v.lb_h2 }}</h2>
-      <p class="t-lead">{{ v.lb_intro }}</p>
-      <p><a class="ah-btn" href="#contact">{{ v.lb_cta }}</a></p>
-    </div>
-    <dl class="ledger">
-      {% for big, label in v.lb_facts %}<div><dt>{{ label }}</dt><dd>{{ big }}</dd></div>
-      {% endfor %}
-    </dl>
-  </div>
-</section>
-
 <section class="sec world" id="worldwide" aria-labelledby="h-world">
   <div class="wrap world__in">
     <div class="world__text">
@@ -215,37 +206,17 @@
   </div>
 </section>
 
-<section class="sec" id="reviews" aria-labelledby="h-rev">
-  <div class="wrap">
-    <div class="voices">
-      <div class="voices__score">
-        <p class="giant">{{ proof[0][0] }}<span>/5</span></p>
-        <h2 class="t-h2" id="h-rev">{{ s.rv_h2 }}.</h2>
-        <p class="t-lead">{{ s.rv_intro }}</p>
-        {% if lang == 'it' and reviews_live %}<p><a class="ah-more" href="/it/recensioni">{{ s.rv_link }}</a></p>{% endif %}
-      </div>
-      <figure class="voices__lead">
-        <blockquote lang="en"><p>“{{ reviews[0].text }}”</p></blockquote>
-        <figcaption><b>{{ reviews[0].who }}</b><span>{{ reviews[0].where[lang] }}, {{ reviews[0].badge[lang] }}</span></figcaption>
-      </figure>
+<section class="sec" id="labels" aria-labelledby="h-labels">
+  <div class="wrap duo">
+    <div class="duo__head">
+      <h2 class="t-h2" id="h-labels">{{ v.lb_h2 }}</h2>
+      <p class="t-lead">{{ v.lb_intro }}</p>
+      <p><a class="ah-btn" href="#contact">{{ v.lb_cta }}</a></p>
     </div>
-    <div class="voices__all" tabindex="0" role="group" aria-label="{{ s.rv_h2 }}">
-      {% for q in reviews[1:7] %}<figure class="voice">
-        <blockquote lang="en"><p>“{{ q.text }}”</p></blockquote>
-        <figcaption><b>{{ q.who }}</b><span>{{ q.where[lang] }}, {{ q.badge[lang] }}</span></figcaption>
-      </figure>
+    <dl class="ledger">
+      {% for big, label in v.lb_facts %}<div><dt>{{ label }}</dt><dd>{{ big }}</dd></div>
       {% endfor %}
-    </div>
-  </div>
-</section>
-
-<section class="sec" id="process" aria-labelledby="h-proc">
-  <div class="wrap">
-    <h2 class="t-h2" id="h-proc">{{ s.pr_h2 }}.</h2>
-    <ol class="path">
-      {% for t, dsc in s.steps %}<li><h3>{{ t }}</h3><p>{{ dsc }}</p></li>
-      {% endfor %}
-    </ol>
+    </dl>
   </div>
 </section>
 
@@ -259,6 +230,18 @@
       {% for q, a in s.faqs %}<details><summary>{{ q }}</summary><div><p>{{ a }}</p></div></details>
       {% endfor %}
     </div>
+  </div>
+</section>
+
+<section class="sec sec--contact" id="contact" aria-labelledby="h-ct">
+  <div class="wrap duo duo--contact">
+    <div class="duo__head">
+      <h2 class="t-h1" id="h-ct">{{ c.ct_big }}</h2>
+      <p class="t-lead">{{ s.ct_intro }}</p>
+      {{ sell_ui.nextsteps(sell) }}
+      <div class="channels">{{ channels }}</div>
+    </div>
+    {{ sell_ui.contact(s, lang, form_action, privacy_href) }}
   </div>
 </section>
 
@@ -289,32 +272,6 @@
       <p class="t-lead">{{ s.tl_intro }} <a class="ah-more" href="{{ tools_href }}">{{ s.tl_all }}</a></p>
     </header>
     <div class="tgrid tgrid--4">{% for t in tools if t.id in ("meter", "stereo", "streaming", "camelot") %}{{ card(t, s.open, "tcard--compact", "h3") }}{% endfor %}</div>
-  </div>
-</section>
-
-<section class="sec sec--contact" id="contact" aria-labelledby="h-ct">
-  <div class="wrap duo duo--contact">
-    <div class="duo__head">
-      <h2 class="t-h1" id="h-ct">{{ c.ct_big }}</h2>
-      <p class="t-lead">{{ s.ct_intro }}</p>
-      <div class="channels">{{ channels }}</div>
-    </div>
-    <form class="form form--desk" id="contact-form" name="contact" method="POST" action="{{ form_action }}" data-netlify="true" netlify-honeypot="bot-field" data-ok="{{ s.f_ok }}" data-err="{{ s.f_err }}" data-busy="{{ s.f_busy }}">
-      <input type="hidden" name="form-name" value="contact">
-      <input type="hidden" name="language" value="{{ lang }}">
-      <p class="hp"><label>Leave empty <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
-      <div class="form__two">
-        <label class="field"><span>{{ s.f_name }}</span><input name="name" required autocomplete="name"></label>
-        <label class="field"><span>{{ s.f_email }}</span><input name="email" type="email" required autocomplete="email"></label>
-      </div>
-      <label class="field"><span>{{ s.f_need }}</span>
-        <select name="service">{% for o in s.f_options %}<option{% if o == s.f_prod %} data-k="prod"{% endif %}>{{ o }}</option>{% endfor %}</select>
-      </label>
-      <label class="field"><span>{{ s.f_files }}</span><input name="files" type="url" inputmode="url" placeholder="https://"></label>
-      <label class="field"><span>{{ s.f_msg }}</span><textarea name="message" required placeholder="{{ s.f_msg_ph }}"></textarea></label>
-      <div class="ah-form__foot"><button class="ah-btn" type="submit">{{ s.f_send }}</button><span class="form-note">{{ s.f_note }} <a class="ah-more" href="{{ privacy_href }}">{{ s.f_privacy }}</a></span></div>
-      <p class="form-status" role="status" aria-live="polite"></p>
-    </form>
   </div>
 </section>
 

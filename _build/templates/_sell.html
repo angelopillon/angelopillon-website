@@ -1,0 +1,65 @@
+{# What sells, shared by the home and the service pages: the before/after player, what happens after the form, short reviews, the contact form.
+   The form has the same name and fields everywhere, so Netlify keeps treating it as one form. #}
+{% macro player(ab, abt) %}<div class="ab" data-ab data-play="{{ abt.play }}" data-pause="{{ abt.pause }}" data-loading="{{ abt.loading }}" data-error="{{ abt.error }}" data-version="before">
+  <div class="ab__main">
+    <div class="ab__screen">
+      <div class="ab__top">
+        <div class="ab__now"><b class="ab__now-title">{{ ab[0].title }}</b><span class="ab__now-svc">{{ abt.service[ab[0].service] }}</span></div>
+        <span class="ab__time" aria-hidden="true">0:00 / {{ ab[0].dur_txt }}</span>
+      </div>
+      <div class="ab__wave">
+        <canvas class="ab__canvas" aria-hidden="true"></canvas>
+        <input class="ab__seek" type="range" min="0" max="1000" value="0" step="1" aria-label="{{ abt.seek }}">
+      </div>
+    </div>
+    <div class="ab__deck">
+      <button class="ab__play" type="button" aria-label="{{ abt.play }}"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="ab__ico-play" d="M8 5.2v13.6L19 12z"/><path class="ab__ico-pause" d="M7 5h3.6v14H7zM13.4 5H17v14h-3.6z"/></svg></button>
+      <div class="ab__switch" role="group" aria-label="{{ abt.version }}">
+        <button type="button" data-v="before" aria-pressed="true">{{ abt.before }}</button>
+        <button type="button" data-v="after" aria-pressed="false">{{ abt.after }}</button>
+      </div>
+    </div>
+    <p class="ab__status" role="status" aria-live="polite"></p>
+  </div>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><linearGradient id="abgrad" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="100" y2="0"><stop offset="0" stop-color="#E9D5A3"/><stop offset="1" stop-color="#D4B26A"/></linearGradient></defs></svg>
+  <ol class="ab__list" aria-label="{{ abt.tracks }}">
+    {% for t in ab %}<li><button class="ab__track" type="button" data-before="{{ t.before }}" data-after="{{ t.after }}" data-eb="{{ t.env_b }}" data-ea="{{ t.env_a }}" data-dur="{{ t.dur }}" data-title="{{ t.title }}" data-svc="{{ abt.service[t.service] }}" aria-pressed="{{ 'true' if loop.first else 'false' }}">
+      <svg class="ab__mini" viewBox="0 0 100 32" preserveAspectRatio="none" aria-hidden="true"><g class="ab__mini-b">{{ t.svg_b }}</g><g class="ab__mini-a">{{ t.svg_a }}</g></svg>
+      <span class="ab__meta"><b>{{ t.title }}</b><span>{% if t.artist %}{{ t.artist }}, {% endif %}{{ abt.service[t.service] }}</span></span>
+      <span class="ab__dur">{{ t.dur_txt }}</span>
+    </button></li>
+    {% endfor %}
+  </ol>
+</div>
+{% endmacro %}
+
+{% macro nextsteps(sell) %}<div class="next">
+  <h3>{{ sell.next_h }}</h3>
+  <ol>{% for t in sell.next %}<li>{{ t }}</li>{% endfor %}</ol>
+</div>{% endmacro %}
+
+{% macro voices(quotes, lang, label) %}<div class="voices__all voices__all--3" tabindex="0" role="group" aria-label="{{ label }}">
+  {% for q in quotes %}<figure class="voice">
+    <blockquote lang="en"><p>“{{ q.text }}”</p></blockquote>
+    <figcaption><b>{{ q.who }}</b><span>{{ q.where[lang] }}, {{ q.badge[lang] }}</span></figcaption>
+  </figure>
+  {% endfor %}
+</div>{% endmacro %}
+
+{% macro contact(s, lang, form_action, privacy_href, pick=None) %}<form class="form form--desk" id="contact-form" name="contact" method="POST" action="{{ form_action }}" data-netlify="true" netlify-honeypot="bot-field" data-ok="{{ s.f_ok }}" data-err="{{ s.f_err }}" data-busy="{{ s.f_busy }}">
+  <input type="hidden" name="form-name" value="contact">
+  <input type="hidden" name="language" value="{{ lang }}">
+  <p class="hp"><label>Leave empty <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+  <div class="form__two">
+    <label class="field"><span>{{ s.f_name }}</span><input name="name" required autocomplete="name"></label>
+    <label class="field"><span>{{ s.f_email }}</span><input name="email" type="email" required autocomplete="email"></label>
+  </div>
+  <label class="field"><span>{{ s.f_need }}</span>
+    <select name="service">{% for o in s.f_options %}<option{% if o == s.f_prod %} data-k="prod"{% endif %}{% if o == pick %} selected{% endif %}>{{ o }}</option>{% endfor %}</select>
+  </label>
+  <label class="field"><span>{{ s.f_files }}</span><input name="files" type="url" inputmode="url" placeholder="https://"></label>
+  <label class="field"><span>{{ s.f_msg }}</span><textarea name="message" required placeholder="{{ s.f_msg_ph }}"></textarea></label>
+  <div class="ah-form__foot"><button class="ah-btn" type="submit">{{ s.f_send }}</button><span class="form-note">{{ s.f_note }} <a class="ah-more" href="{{ privacy_href }}">{{ s.f_privacy }}</a></span></div>
+  <p class="form-status" role="status" aria-live="polite"></p>
+</form>
+{% endmacro %}

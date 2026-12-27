@@ -260,6 +260,39 @@ def article_body_with_ad(soup, label, box=""):
     return html
 
 
+# The button that stays in the header of a phone once the page has moved: short enough to sit between the name and the menu.
+CTA_SHORT = {"en": "Send a track", "it": "Invia un brano", "de": "Track senden", "es": "Envía un tema", "pt": "Enviar faixa"}
+
+# What moves a visitor towards an order, on the home and on the service pages.
+SELL = {
+    "en": dict(start="Start", reply="I usually reply within a few hours.", next_h="What happens next",
+               next=["I reply with the price and timing for your track.", "You send your stems or mix with a link: WeTransfer, Google Drive or Dropbox.", "You get the first version and ask for the changes you need."]),
+    "it": dict(start="Inizia", reply="Di solito rispondo entro poche ore.", next_h="Cosa succede dopo",
+               next=["Ti rispondo con prezzo e tempi per il tuo brano.", "Mi mandi tracce o mix con un link: WeTransfer, Google Drive o Dropbox.", "Ricevi la prima versione e chiedi le modifiche che servono."]),
+    "de": dict(start="Starten", reply="Meist antworte ich innerhalb weniger Stunden.", next_h="So geht es weiter",
+               next=["Ich antworte mit Preis und Zeitplan für deinen Track.", "Du schickst mir Spuren oder Mix per Link: WeTransfer, Google Drive oder Dropbox.", "Du bekommst die erste Version und sagst mir, was du noch ändern möchtest."]),
+    "es": dict(start="Empezar", reply="Normalmente respondo en pocas horas.", next_h="Qué pasa después",
+               next=["Te respondo con precio y plazos para tu tema.", "Me envías las pistas o la mezcla con un enlace: WeTransfer, Google Drive o Dropbox.", "Recibes la primera versión y pides los cambios que necesites."]),
+}
+
+# Three reviews for each service page, picked by what they talk about (positions in S.REVIEWS).
+SVC_REVIEWS = {"master": (3, 6, 2), "mix": (0, 5, 8), "stem": (1, 7, 4), "feedback": (7, 9, 10)}
+
+
+def form_strings(lang):
+    """The texts of the contact form, with the production option before the last one. The same on the home and on the service pages."""
+    s = dict(S.HOME[lang])
+    pd = PD.PRODUCTION[lang]
+    s["f_options"] = s["f_options"][:-1] + [pd["form_option"]] + s["f_options"][-1:]
+    s["f_prod"] = pd["form_option"]
+    return s
+
+
+def form_action(lang):
+    # the English home answers "/" with a language redirect, so its form posts to a page that never redirects
+    return S.HOMES[lang] if S.HOMES[lang] != "/" else "/about.html"
+
+
 def ui_for(lang):
     # a language that exists only for the tools borrows the home, service and production pages of another one
     site = S.SITE_LANG.get(lang, lang)
@@ -270,6 +303,7 @@ def ui_for(lang):
     pd_nav, pd_footer = S.PROD_LABEL.get(lang, (pd["nav"], pd["footer"]))
     u["nav"].insert(1, dict(key="production", label=pd_nav, href=pd["path"]))
     u["contact_href"] = S.HOMES[lang] + "#contact"
+    u["cta_short"] = CTA_SHORT.get(lang) or u["cta"]
     u["about_href"] = AB.ABOUT.get(site, AB.ABOUT["en"])["path"]
     u.update(S.PREF_SRC.get(lang, S.PREF_SRC["en"]))
     u["privacy_href"] = S.PRIVACY_HREF[lang]
@@ -976,10 +1010,8 @@ def country_rows(lang):
 def home_pages(arts):
     ab = ab_tracks()
     for lang in S.LANGS:
-        s = dict(S.HOME[lang]); s["units"] = S.UNITS[lang]
+        s = form_strings(lang); s["units"] = S.UNITS[lang]
         pd = PD.PRODUCTION[lang]
-        s["f_options"] = s["f_options"][:-1] + [pd["form_option"]] + s["f_options"][-1:]
-        s["f_prod"] = pd["form_option"]
         ui = ui_for(lang)
         cl = S.CONTENT_LANG[lang]
         pool = sorted([a for a in arts if a["lang"] == S.ARTICLE_LANG[lang]], key=lambda a: (a["date"], -a["order"]), reverse=True)
@@ -993,7 +1025,7 @@ def home_pages(arts):
         main = env.get_template("home.html").render(platforms=dsp_list()[:8], dsps=dsp_list(), instagram=CFG.get("instagram"), ig_handle=(CFG.get("instagram") or "").rstrip("/").rsplit("/", 1)[-1],
                                                      adm_href=adm["path"] if adm else None, asset_v=V,
                                                      s=s, c=S.COSMOS[lang], lang=lang, reviews=S.REVIEWS, tools=tool_list(lang if lang in TL.LANGS else cl), posts=posts, channels=channels_html(lang),
-                                                     meter_href=ui["meter_href"], tools_href=ui["tools_href"], privacy_href=ui["privacy_href"], form_action=(S.HOMES[lang] if S.HOMES[lang] != "/" else "/about.html"),
+                                                     meter_href=ui["meter_href"], tools_href=ui["tools_href"], privacy_href=ui["privacy_href"], form_action=form_action(lang), sell=SELL[lang],
                                                      codes=S.CLIENT_CODES, reviews_live=reviews_live(), playlist=S.SPOTIFY_PLAYLIST, proof=proof, ab=ab, abt=AB_TEXT[lang], v=HOME_V3[lang], country_rows=country_rows(lang), about=AB.ABOUT[lang],
                                                      prod=pd)
         org = {"@context": "https://schema.org", "@type": "ProfessionalService", "@id": SITE + "/#service", "name": "Angelo Pillon, mixing and mastering",
@@ -1007,7 +1039,7 @@ def home_pages(arts):
         add_page(path=S.HOMES[lang], lang=lang, title=s["title"], description=s["description"], main=Markup(main), alt_key="home", jsonld=[org, faq, site],
                  scripts=(["/assets/js/ab-home.js"] if ab else []), og_image=f"/assets/og/{lang}-home.png", og_title=s["title"],
                  og_args=dict(title=s["h1"], kicker={"en": "Mixing and mastering", "it": "Mix e mastering", "de": "Mixing und Mastering", "es": "Mezcla y mastering"}[lang], readout="−8.9 LUFS  −0.3 dBTP"),
-                 body_class="is-home")
+                 body_class="is-home", contact_here=True)
 
 
 # Photographs of the first screens (assets/img/cine: crops of the studio pictures). fx and fy say which part stays in the frame.
@@ -1068,6 +1100,7 @@ def production_og():
 
 # ---------------------------------------------------------------- service pages
 def service_pages(arts):
+    ab = ab_tracks()
     for lang in S.LANGS:
         ui = ui_for(lang)
         u = SV.UI[lang]
@@ -1081,8 +1114,11 @@ def service_pages(arts):
             wanted = SV.RELATED[k]
             related = sorted([a for a in pool if a["group"] in wanted or a["slug"] in wanted], key=lambda a: min(wanted.index(x) for x in (a["group"], a["slug"]) if x in wanted))[:4]
             related = [read_card(a) for a in related]
+            # the before/after pairs are mixes and masters: they are not shown on the page that sells a written report
+            player = ab if k != "feedback" else None
             main = env.get_template("service.html").render(ui=ui, u=u, p=p, card=card, photo=PHOTO[k], photo_alt=home["e_alt2" if k in ("mix", "feedback") else "e_alt"], proof=proof, steps=home["steps"], others=[o for o in links if o["key"] != k],
-                                                          related=related, ct_h2=home["ct_h2"], ct_intro=home["ct_intro"])
+                                                          related=related, ct_h2=home["ct_h2"], ct_intro=home["ct_intro"], lang=lang, ab=player, abt=AB_TEXT[lang], quotes=[S.REVIEWS[i] for i in SVC_REVIEWS[k]],
+                                                          rv_h2=home["rv_h2"], rv_intro=home["rv_intro"], sell=SELL[lang], fs=form_strings(lang), form_action=form_action(lang), channels=channels_html(lang))
             prices = [card["p"]] + [int(re.sub(r"[^0-9]", "", pr)) for _, pr in card["tiers"]]
             svc = {"@context": "https://schema.org", "@type": "Service", "name": p["h1"], "serviceType": p["name"], "description": p["description"], "url": SITE + p["path"],
                    "inLanguage": lang, "areaServed": "Worldwide", "provider": {"@type": "ProfessionalService", "@id": SITE + "/#service", "name": "Angelo Pillon, mixing and mastering", "url": SITE + "/",
@@ -1091,6 +1127,7 @@ def service_pages(arts):
                    "offers": {"@type": "AggregateOffer", "priceCurrency": "USD", "lowPrice": str(min(prices)), "highPrice": str(max(prices)), "offerCount": str(max(1, len(card["tiers"])))}}
             faq = {"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": lang, "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in p["faqs"]]}
             add_page(path=p["path"], lang=lang, title=p["title"], description=p["description"], main=main, alt_key="svc-" + k, nav_current="services", body_class="is-service is-cine",
+                     scripts=(["/assets/js/ab-home.js"] if player else []), contact_here=True,
                      jsonld=[svc, faq, crumbs_ld([(ui["home_label"], S.HOMES[lang]), (p["name"], p["path"])])],
                      og_image=f"/assets/og/{lang}-svc-{k}.png", og_title=p["h1"], og_args=dict(title=p["h1"], kicker=u["label"], readout=f"{card['price']}  {card['time']}"))
 
@@ -1226,7 +1263,7 @@ def render_all():
         html = base.render(lang=p["lang"], ui=ui, title=p["title"], description=p["description"], canonical=canonical, alternates=alts, og_type=p["og_type"],
                            og_title=p["og_title"], og_image=SITE + p["og_image"], main=Markup(p["main"]), jsonld=[ld(j) for j in p["jsonld"]], body_class=p["body_class"],
                            nav_current=p["nav_current"], lang_links=lang_links(p, groups), progress=p["progress"], v=V, year=TODAY[:4], piva=CFG.get("piva"),
-                           ga=None if PREVIEW else CFG.get("ga4"), sw=not PREVIEW, gsc=None if PREVIEW else CFG.get("search_console"), adsense=ADS.get("client") if ads_on() else None, page_ads=p["ads"] and ads_live(), scripts=scripts, contact_float=float_html(), noindex=p["noindex"])
+                           ga=None if PREVIEW else CFG.get("ga4"), sw=not PREVIEW, gsc=None if PREVIEW else CFG.get("search_console"), adsense=ADS.get("client") if ads_on() else None, page_ads=p["ads"] and ads_live(), scripts=scripts, contact_float=float_html(), noindex=p["noindex"], contact_here=p.get("contact_here", False))
         f = file_for(p["path"])
         dest = OUT / f
         dest.parent.mkdir(parents=True, exist_ok=True)
