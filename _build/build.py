@@ -275,6 +275,14 @@ SELL = {
                next=["Te respondo con precio y plazos para tu tema.", "Me envías las pistas o la mezcla con un enlace: WeTransfer, Google Drive o Dropbox.", "Recibes la primera versión y pides los cambios que necesites."]),
 }
 
+# On the page that sells a written report the three lines after the form talk about the report, not about a first version.
+NEXT_FEEDBACK = {
+    "en": ["I reply with the price and timing for your track.", "You send your mix with a link: WeTransfer, Google Drive or Dropbox.", "You get the PDF report, with the fixes in order of priority."],
+    "it": ["Ti rispondo con prezzo e tempi per il tuo brano.", "Mi mandi il mix con un link: WeTransfer, Google Drive o Dropbox.", "Ricevi il report in PDF, con le correzioni in ordine di priorità."],
+    "de": ["Ich antworte mit Preis und Zeitplan für deinen Track.", "Du schickst mir deinen Mix per Link: WeTransfer, Google Drive oder Dropbox.", "Du bekommst den PDF-Report mit den Korrekturen nach Priorität."],
+    "es": ["Te respondo con precio y plazos para tu tema.", "Me envías tu mezcla con un enlace: WeTransfer, Google Drive o Dropbox.", "Recibes el informe en PDF, con las correcciones por orden de prioridad."],
+}
+
 # Three reviews for each service page, picked by what they talk about (positions in S.REVIEWS).
 SVC_REVIEWS = {"master": (3, 6, 2), "mix": (0, 5, 8), "stem": (1, 7, 4), "feedback": (7, 9, 10)}
 
@@ -1118,7 +1126,7 @@ def service_pages(arts):
             player = ab if k != "feedback" else None
             main = env.get_template("service.html").render(ui=ui, u=u, p=p, card=card, photo=PHOTO[k], photo_alt=home["e_alt2" if k in ("mix", "feedback") else "e_alt"], proof=proof, steps=home["steps"], others=[o for o in links if o["key"] != k],
                                                           related=related, ct_h2=home["ct_h2"], ct_intro=home["ct_intro"], lang=lang, ab=player, abt=AB_TEXT[lang], quotes=[S.REVIEWS[i] for i in SVC_REVIEWS[k]],
-                                                          rv_h2=home["rv_h2"], rv_intro=home["rv_intro"], sell=SELL[lang], fs=form_strings(lang), form_action=form_action(lang), channels=channels_html(lang))
+                                                          rv_h2=home["rv_h2"], rv_intro=home["rv_intro"], sell=dict(SELL[lang], next=NEXT_FEEDBACK[lang]) if k == "feedback" else SELL[lang], fs=form_strings(lang), form_action=form_action(lang), channels=channels_html(lang))
             prices = [card["p"]] + [int(re.sub(r"[^0-9]", "", pr)) for _, pr in card["tiers"]]
             svc = {"@context": "https://schema.org", "@type": "Service", "name": p["h1"], "serviceType": p["name"], "description": p["description"], "url": SITE + p["path"],
                    "inLanguage": lang, "areaServed": "Worldwide", "provider": {"@type": "ProfessionalService", "@id": SITE + "/#service", "name": "Angelo Pillon, mixing and mastering", "url": SITE + "/",
