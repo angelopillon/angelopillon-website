@@ -1,7 +1,8 @@
 /* angelopillon.com — before/after player on the home.
    Both versions are decoded and started together, so switching is instant and stays in time.
    Both play at their own level, as they were delivered: nothing is normalised.
-   The waveform shows the loudness envelope of the version you hear and morphs when you switch. */
+   The waveform shows the loudness envelope of the version you hear and morphs when you switch:
+   the track as it arrived is silver, the track as it left the studio is gold. */
 (function () {
   "use strict";
   var el = document.querySelector("[data-ab]");
@@ -42,11 +43,13 @@
   function decode(b64) { var s = atob(b64 || ""), a = new Float32Array(s.length); for (var i = 0; i < s.length; i++) a[i] = s.charCodeAt(i) / 255; return a; }
   var envs = tracks.map(function (t) { return { b: decode(t.getAttribute("data-eb")), a: decode(t.getAttribute("data-ea")) }; });
   var shown = null, from = null, to = null, morphT = 1, morphStart = 0;
+  var tint = 0, tintFrom = 0; // 0 = before (silver), 1 = after (gold)
+  function rgb(alpha) { var m = [[246, 212], [244, 178], [240, 106]].map(function (c) { return Math.round(c[0] + (c[1] - c[0]) * tint); }); return "rgba(" + m.join(",") + "," + alpha + ")"; }
   function target() { var e = envs[cur]; return version === "after" ? e.a : e.b; }
   function startMorph() {
     var next = target();
-    if (!shown || reduced) { shown = new Float32Array(next); morphT = 1; paint(); return; }
-    from = new Float32Array(shown); to = next; morphT = 0; morphStart = performance.now();
+    if (!shown || reduced) { shown = new Float32Array(next); morphT = 1; tint = version === "after" ? 1 : 0; paint(); return; }
+    from = new Float32Array(shown); to = next; morphT = 0; morphStart = performance.now(); tintFrom = tint;
     if (!playing) requestAnimationFrame(tick);
   }
   function stepMorph(now) {
@@ -55,20 +58,19 @@
     var k = 1 - Math.pow(1 - morphT, 3), n = Math.min(from.length, to.length);
     if (shown.length !== n) shown = new Float32Array(n);
     for (var i = 0; i < n; i++) shown[i] = from[i] + (to[i] - from[i]) * k;
+    tint = tintFrom + ((version === "after" ? 1 : 0) - tintFrom) * k;
     return true;
   }
   function tick(now) { var more = stepMorph(now); paint(); if (more && !playing) requestAnimationFrame(tick); }
 
   /* ---------- drawing ---------- */
-  var W = 0, H = 0, DPR = 1, grad = null;
+  var W = 0, H = 0, DPR = 1;
   function size() {
     var r = canvas.getBoundingClientRect();
     DPR = Math.min(2, window.devicePixelRatio || 1);
     W = Math.max(1, Math.round(r.width)); H = Math.max(1, Math.round(r.height));
     canvas.width = W * DPR; canvas.height = H * DPR;
     g.setTransform(DPR, 0, 0, DPR, 0, 0);
-    grad = g.createLinearGradient(0, 0, W, 0);
-    [["0", "#FFFFFF"], ["1", "#A1A1A6"]].forEach(function (s) { grad.addColorStop(+s[0], s[1]); });
     paint();
   }
   function paint() {
@@ -78,21 +80,21 @@
     var mid = H / 2, d = duration() || +tracks[cur].getAttribute("data-dur") || 1, prog = Math.max(0, Math.min(1, position() / d));
     var ghost = version === "after" ? envs[cur].b : envs[cur].a;
     var px = prog * W;
+    var on = rgb(1), off = rgb(version === "after" ? .5 : .4), behind = "rgba(255,244,224,.08)";
     for (var i = 0; i < n; i++) {
       var a = Math.floor((i / n) * shown.length), b = Math.max(a + 1, Math.floor(((i + 1) / n) * shown.length)), v = 0, gv = 0;
       for (var k = a; k < b; k++) { if (shown[k] > v) v = shown[k]; if (ghost[k] > gv) gv = ghost[k]; }
       var x = i * step, h = Math.max(2, v * (H - 6)), gh = Math.max(2, gv * (H - 6));
       // the other version, as a faint outline behind
-      g.fillStyle = "rgba(255,255,255,.07)";
+      g.fillStyle = behind;
       g.fillRect(x, mid - gh / 2, bw, gh);
       var played = x + bw <= px;
-      g.fillStyle = played ? grad : (version === "after" ? "rgba(255,255,255,.5)" : "rgba(255,255,255,.42)");
+      g.fillStyle = played ? on : off;
       g.fillRect(x, mid - h / 2, bw, h);
     }
     // playhead
     if (prog > 0) {
-      g.fillStyle = "#fff"; g.fillRect(Math.min(W - 2, px), 4, 2, H - 8);
-      g.shadowColor = "rgba(255,255,255,.8)"; g.shadowBlur = 12; g.fillRect(Math.min(W - 2, px), 4, 2, H - 8); g.shadowBlur = 0;
+      g.fillStyle = "#fff"; g.fillRect(Math.min(W - 2, px), 0, 2, H);
     }
     if (hover >= 0) { g.fillStyle = "rgba(255,255,255,.35)"; g.fillRect(hover, 0, 1, H); }
   }

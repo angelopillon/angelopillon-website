@@ -1,0 +1,28 @@
+{# A photograph coming out of the dark, used by the first screen of the home and of the inner pages.
+   ph: name of the file in assets/img/cine, widths, size of the jpg, phone crop. #}
+{% macro cine(ph, alt, eager=True, sizes="100vw") -%}
+<figure class="cine__photo">
+  <picture>
+    {% if ph.m %}<source media="(max-width:900px)" type="image/webp" srcset="/assets/img/{{ ph.m }}.webp">{% endif %}
+    <source type="image/webp" srcset="{% for w in ph.ws %}/assets/img/{{ ph.src }}-{{ w }}.webp {{ w }}w{% if not loop.last %}, {% endif %}{% endfor %}" sizes="{{ sizes }}">
+    <img src="/assets/img/{{ ph.jpg }}" alt="{{ alt }}" width="{{ ph.w }}" height="{{ ph.h }}"{% if eager %} fetchpriority="high"{% else %} loading="lazy"{% endif %} decoding="async">
+  </picture>
+</figure>
+{%- endmacro %}
+{% macro facts(rows) -%}
+<div class="facts"><dl>
+  {% for val, label in rows %}<div><dt>{{ label }}</dt><dd>{{ val }}</dd></div>
+  {% endfor %}
+</dl></div>
+{%- endmacro %}
+{# Articles with their own picture: "keep reading", the journal on service pages, the guides of a tool #}
+{% macro reads(items, min_label, tag="h3") -%}
+<div class="reads">
+  {% for r in items %}<a class="read" href="{{ r.href }}">
+    <span class="read__img{% if r.img and r.img.contain %} read__img--ui{% endif %}" aria-hidden="true">{% if r.img %}<img src="{{ r.img.src }}" alt="" loading="lazy" decoding="async">{% else %}{{ r.cover }}{% endif %}</span>
+    <span class="front__meta">{{ r.cat_label }}<span>{{ r.minutes }} {{ min_label }}</span></span>
+    <{{ tag }}>{{ r.title }}</{{ tag }}>
+  </a>
+  {% endfor %}
+</div>
+{%- endmacro %}
