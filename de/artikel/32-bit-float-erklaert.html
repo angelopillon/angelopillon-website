@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="de" data-ads="1" data-ga="G-P6VWVPE565" data-sw="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>32 Bit Float erklärt: Brauchst du das? | Angelo Pillon</title>
+<meta name="description" content="24 Bit oder 32 Bit Float: warum es nicht clippt, wann du es für Aufnahme, Export und Abgabe nimmst und welches Problem es niemals beheben kann.">
+<link rel="canonical" href="https://angelopillon.com/de/artikel/32-bit-float-erklaert">
+<link rel="alternate" hreflang="it" href="https://angelopillon.com/it/articoli/32-bit-float-spiegato">
+<link rel="alternate" hreflang="en" href="https://angelopillon.com/32-bit-float-explained">
+<link rel="alternate" hreflang="de" href="https://angelopillon.com/de/artikel/32-bit-float-erklaert">
+<link rel="alternate" hreflang="x-default" href="https://angelopillon.com/32-bit-float-explained">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Angelo Pillon">
+<meta property="og:locale" content="de_DE">
+<meta property="og:title" content="32 Bit Float erklärt: wann es wirklich hilft und wann nicht">
+<meta property="og:description" content="24 Bit oder 32 Bit Float: warum es nicht clippt, wann du es für Aufnahme, Export und Abgabe nimmst und welches Problem es niemals beheben kann.">
+<meta property="og:url" content="https://angelopillon.com/de/artikel/32-bit-float-erklaert">
+<meta property="og:image" content="https://angelopillon.com/assets/og/de-32-bit-float-erklaert.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="32 Bit Float erklärt: wann es wirklich hilft und wann nicht">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://angelopillon.com/assets/og/de-32-bit-float-erklaert.png">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="google-site-verification" content="wnxrK4aFqeS4J8hFOd8uIUWCX_LBy9Z-C9fXz6y48zY">
+<meta name="theme-color" content="#000000">
+<meta name="color-scheme" content="dark">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="Angelo Pillon, Studio-Journal" href="/de/feed.xml">
+<link rel="preload" href="/assets/fonts/mona-sans-vf.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/site.css?v=202612270222">
+<meta name="google-adsense-account" content="ca-pub-1931563231268808">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1931563231268808" crossorigin="anonymous"></script>
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"32 Bit Float erklärt: wann es wirklich hilft und wann nicht","description":"24 Bit oder 32 Bit Float: warum es nicht clippt, wann du es für Aufnahme, Export und Abgabe nimmst und welches Problem es niemals beheben kann.","inLanguage":"de","datePublished":"2026-12-27","dateModified":"2026-12-27","author":{"@type":"Person","@id":"https://angelopillon.com/#angelo","name":"Angelo Pillon","givenName":"Angelo","familyName":"Pillon","jobTitle":"Sound engineer, mix and mastering engineer","url":"https://angelopillon.com/de/ueber-mich","sameAs":["https://www.fiverr.com/angelopillon","https://pro.fiverr.com/freelancers/angelopillon","https://soundbetter.com/profiles/618271-angelo-pillon","https://www.instagram.com/angelopillon.studio/"],"image":"https://angelopillon.com/assets/img/angelo-240.jpg","knowsAbout":["Audio mixing","Audio mastering","Stem mastering","Analog mastering","Loudness (LUFS)","Apple Digital Masters"],"alumniOf":{"@type":"CollegeOrUniversity","name":"Conservatorio di Musica Benedetto Marcello di Venezia","url":"https://www.conservatoriovenezia.net","sameAs":"https://en.wikipedia.org/wiki/Conservatorio_di_Musica_Benedetto_Marcello_di_Venezia"},"hasCredential":{"@type":"EducationalOccupationalCredential","name":"Apple Digital Masters","credentialCategory":"certification","recognizedBy":{"@type":"Organization","name":"Apple"}},"hasOccupation":[{"@type":"Occupation","name":"Sound engineer"},{"@type":"Occupation","name":"Mixing engineer"},{"@type":"Occupation","name":"Mastering engineer"}],"workLocation":[{"@type":"Place","name":"Milano","address":{"@type":"PostalAddress","addressLocality":"Milano","addressCountry":"IT"}},{"@type":"Place","name":"Friuli","address":{"@type":"PostalAddress","addressRegion":"Friuli-Venezia Giulia","addressCountry":"IT"}}],"knowsLanguage":["it","en","de","es"],"address":{"@type":"PostalAddress","addressLocality":"Milano","addressCountry":"IT"}},"publisher":{"@type":"Person","@id":"https://angelopillon.com/#angelo","name":"Angelo Pillon","givenName":"Angelo","familyName":"Pillon","jobTitle":"Sound engineer, mix and mastering engineer","url":"https://angelopillon.com/","sameAs":["https://www.fiverr.com/angelopillon","https://pro.fiverr.com/freelancers/angelopillon","https://soundbetter.com/profiles/618271-angelo-pillon","https://www.instagram.com/angelopillon.studio/"],"image":"https://angelopillon.com/assets/img/angelo-240.jpg","knowsAbout":["Audio mixing","Audio mastering","Stem mastering","Analog mastering","Loudness (LUFS)","Apple Digital Masters"],"alumniOf":{"@type":"CollegeOrUniversity","name":"Conservatorio di Musica Benedetto Marcello di Venezia","url":"https://www.conservatoriovenezia.net","sameAs":"https://en.wikipedia.org/wiki/Conservatorio_di_Musica_Benedetto_Marcello_di_Venezia"},"hasCredential":{"@type":"EducationalOccupationalCredential","name":"Apple Digital Masters","credentialCategory":"certification","recognizedBy":{"@type":"Organization","name":"Apple"}},"hasOccupation":[{"@type":"Occupation","name":"Sound engineer"},{"@type":"Occupation","name":"Mixing engineer"},{"@type":"Occupation","name":"Mastering engineer"}],"workLocation":[{"@type":"Place","name":"Milano","address":{"@type":"PostalAddress","addressLocality":"Milano","addressCountry":"IT"}},{"@type":"Place","name":"Friuli","address":{"@type":"PostalAddress","addressRegion":"Friuli-Venezia Giulia","addressCountry":"IT"}}],"knowsLanguage":["it","en","de","es"],"address":{"@type":"PostalAddress","addressLocality":"Milano","addressCountry":"IT"}},"mainEntityOfPage":"https://angelopillon.com/de/artikel/32-bit-float-erklaert","image":"https://angelopillon.com/assets/og/de-32-bit-float-erklaert.png","articleSection":"Mixing","wordCount":478}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Start","item":"https://angelopillon.com/de/"},{"@type":"ListItem","position":2,"name":"Artikel","item":"https://angelopillon.com/de/artikel/"},{"@type":"ListItem","position":3,"name":"32 Bit Float erklärt: wann es wirklich hilft und wann nicht","item":"https://angelopillon.com/de/artikel/32-bit-float-erklaert"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"de","mainEntity":[{"@type":"Question","name":"Nehme ich mit 24 Bit oder 32 Bit Float auf?","acceptedAnswer":{"@type":"Answer","text":"Mit einem klassischen Interface reichen 24 Bit: Halte die Spitzen um −12 dBFS. 32 Float lohnt sich bei Recordern, die dafür gebaut sind."}},{"@type":"Question","name":"Klingt 32 Bit Float besser als 24 Bit?","acceptedAnswer":{"@type":"Answer","text":"Nein, es klingt gleich. Es lässt sich bequemer bearbeiten und verzeiht Pegelfehler."}},{"@type":"Question","name":"Muss ich mir Sorgen machen, wenn der Mix in 32 Float rot wird?","acceptedAnswer":{"@type":"Answer","text":"Die Datei ist sicher. Senke den Master trotzdem, denn wer sie in 24 Bit umwandelt, würde das Clipping hören."}}]}</script>
+</head>
+<body class="">
+<a class="skip" href="#main">Zum Inhalt springen</a>
+<div class="progress" aria-hidden="true"></div>
+<header class="site-header">
+  <div class="wrap hdr">
+    <a class="brand" href="/de/"><svg class="brand__mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 43 56" aria-hidden="true" focusable="false"><g fill="currentColor"><rect x="0" y="0" width="7" height="56" rx="3.5"/><rect x="12" y="9" width="7" height="38" rx="3.5"/><rect x="24" y="15.5" width="7" height="25" rx="3.5"/><rect x="36" y="20.5" width="7" height="15" rx="3.5"/></g></svg><span>Angelo Pillon</span></a>
+    <nav class="nav" aria-label="Hauptmenü">
+      <a href="/de/#services">Leistungen</a>
+      <a href="/de/musikproduktion">Produktion</a>
+      <a href="/de/ueber-mich">Über mich</a>
+      <a href="/de/tools/">Tools</a>
+      <a href="/de/artikel/" aria-current="page">Artikel</a>
+      <a href="/de/#contact">Kontakt</a>
+      
+    </nav>
+    <div class="hdr-actions">
+      <details class="lang">
+        <summary><span class="sr-only">Sprache: </span>DE <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></summary>
+        <ul>
+          <li><a href="/32-bit-float-explained" hreflang="en" lang="en">English <span>EN</span></a></li>
+          <li><a href="/it/articoli/32-bit-float-spiegato" hreflang="it" lang="it">Italiano <span>IT</span></a></li>
+          <li><a href="/de/artikel/32-bit-float-erklaert" hreflang="de" lang="de" aria-current="true">Deutsch <span>DE</span></a></li>
+          <li><a href="/es/" hreflang="es" lang="es">Español <span>ES</span></a></li>
+          
+        </ul>
+      </details>
+      <a class="btn btn--small" href="/de/#contact">Projekt starten</a>
+    </div>
+    <button class="menu-btn" type="button" aria-label="Menü" aria-expanded="false"><span></span><span></span></button>
+  </div>
+</header>
+<main id="main">
+<article>
+  <header class="article-head wrap">
+    <ol class="crumbs" aria-label="Brotkrümel">
+      <li><a href="/de/">Start</a></li><li><a href="/de/artikel/">Artikel</a></li><li><span aria-current="page">Mixing</span></li>
+    </ol>
+    <span class="cap" data-cat="mixing">Mixing</span>
+    <h1 class="t-h1">32 Bit Float erklärt: wann es wirklich hilft und wann nicht</h1>
+    <nav class="lang-seg lang-seg--small" aria-label="Lesen auf"><span>Lesen auf</span><a href="/it/articoli/32-bit-float-spiegato" hreflang="it" lang="it">Italiano</a><a href="/32-bit-float-explained" hreflang="en" lang="en">English</a><a href="/de/artikel/32-bit-float-erklaert" hreflang="de" lang="de" aria-current="page">Deutsch</a></nav>
+    <p class="t-lead dek">Das Format, das „nie verzerrt“, verzerrt sehr wohl, wenn der Schaden vorher passiert ist. Das macht es wirklich.</p>
+    <div class="meta">
+      <span>Von <a href="/de/ueber-mich" rel="author">Angelo Pillon</a></span>
+      <time datetime="2026-12-27">27. Dezember 2026</time>
+      <span>3 Min. Lesezeit</span>
+      
+      <span class="share">
+        <button type="button" data-share="copy" data-done="Link kopiert" aria-label="Link kopieren" title="Link kopieren"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M10 14a5 5 0 0 0 7.07 0l3-3a5 5 0 0 0-7.07-7.07l-1 1"/><path d="M14 10a5 5 0 0 0-7.07 0l-3 3a5 5 0 0 0 7.07 7.07l1-1"/></svg></button>
+        <a href="https://wa.me/?text=32%20Bit%20Float%20erkl%C3%A4rt%3A%20wann%20es%20wirklich%20hilft%20und%20wann%20nicht%20https%3A%2F%2Fangelopillon.com%2Fde%2Fartikel%2F32-bit-float-erklaert" rel="noopener" target="_blank" aria-label="Teilen auf WhatsApp" title="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.6.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.8-1.4a.5.5 0 0 0 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.7-1.2 2.2 2.2 0 0 0 .2-1.2c-.1-.1-.3-.2-.5-.3z"/></svg></a>
+        <a href="https://t.me/share/url?url=https%3A%2F%2Fangelopillon.com%2Fde%2Fartikel%2F32-bit-float-erklaert&amp;text=32%20Bit%20Float%20erkl%C3%A4rt%3A%20wann%20es%20wirklich%20hilft%20und%20wann%20nicht" rel="noopener" target="_blank" aria-label="Teilen auf Telegram" title="Telegram"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.9 4.3 18.7 19.4c-.2 1-.9 1.3-1.7.8l-4.8-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.9 9-8.1c.4-.3-.1-.5-.6-.2L6.4 13.2l-4.7-1.5c-1-.3-1-1 .2-1.5l18.4-7.1c.9-.3 1.6.2 1.6 1.2z"/></svg></a>
+        <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fangelopillon.com%2Fde%2Fartikel%2F32-bit-float-erklaert" rel="noopener" target="_blank" aria-label="Teilen auf LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.3c0-1.3 0-2.9-1.8-2.9s-2 1.4-2 2.8V21h-4z"/></svg></a>
+        <button type="button" data-share="native" aria-label="Teilen" title="Teilen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3v13M7 8l5-5 5 5"/><path d="M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/></svg></button>
+      </span>
+    </div>
+  </header>
+  <div class="wrap">
+    <div class="article-grid">
+      <nav class="toc" aria-label="Auf dieser Seite">
+        <details open><summary>Auf dieser Seite</summary>
+        <h2 aria-hidden="true">Auf dieser Seite</h2>
+        <ol><li><a href="#16-24-32-float">16, 24, 32 Float</a></li><li><a href="#wo-es-einen-unterschied-macht">Wo es einen Unterschied macht</a></li><li><a href="#wo-sich-nichts-andert">Wo sich nichts ändert</a></li><li><a href="#was-du-schickst-und-was-du-veroffentlichst">Was du schickst und was du veröffentlichst</a></li><li><a href="#haufige-fragen">Häufige Fragen</a></li></ol>
+        </details>
+      </nav>
+      <div class="prose">
+        <div class="tldr"><span class="box__title">Kurz gesagt</span>
+<ul>
+<li>In 32 Bit Float bleiben Werte über null erhalten. Du senkst den Pegel, und sie sind wieder sauber.</li>
+<li>Am nützlichsten ist es in der DAW und beim Austausch zwischen Mix und Mastering.</li>
+<li>Einen übersteuerten Preamp oder ein übersteuertes Mikrofon rettet es nicht.</li>
+</ul></div>
+<p>Eine 24-Bit-Datei hat eine feste Skala: Ganz oben liegt 0 dBFS, und alles darüber wird abgeschnitten. Eine 32-Bit-Float-Datei nutzt eine bewegliche Skala, ähnlich der wissenschaftlichen Schreibweise: Die Genauigkeit bleibt bei 24 Bit, aber der Nullpunkt kann wandern. Das ergibt theoretisch über 1500 dB Dynamik, mehr als jeder existierende Klang.</p>
+<figure class="fig-web"><img alt="Tragbarer Recorder Sound Devices MixPre-3 mit seinen Reglern" decoding="async" height="933" loading="lazy" sizes="(max-width: 760px) 100vw, 760px" src="/.netlify/images?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F0%2F00%2FMix_Pre_3_Sound_Device.jpg%2F1920px-Mix_Pre_3_Sound_Device.jpg&amp;w=1400&amp;q=80" srcset="/.netlify/images?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F0%2F00%2FMix_Pre_3_Sound_Device.jpg%2F1920px-Mix_Pre_3_Sound_Device.jpg&amp;w=800&amp;q=80 800w, /.netlify/images?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F0%2F00%2FMix_Pre_3_Sound_Device.jpg%2F1920px-Mix_Pre_3_Sound_Device.jpg&amp;w=1400&amp;q=80 1400w" width="1400"/><figcaption>Bei Fieldrecordern kam 32 Bit Float früh, denn draußen gibt es keinen zweiten Versuch. In der MixPre-Reihe brachte es die Version II. <span class="credit">Foto: <a href="https://commons.wikimedia.org/wiki/File:Mix_Pre_3_Sound_Device.jpg" rel="noopener" target="_blank">Jenkuh</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/" rel="noopener" target="_blank">CC0</a>, via Wikimedia Commons</span></figcaption></figure>
+<h2 id="16-24-32-float">16, 24, 32 Float</h2>
+<table class="t-stack" tabindex="0">
+<thead>
+<tr>
+<th>Format</th>
+<th>Theoretische Dynamik</th>
+<th>Über 0 dBFS</th>
+<th>Typischer Einsatz</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Format">16 Bit</td>
+<td data-label="Theoretische Dynamik">96 dB</td>
+<td data-label="Über 0 dBFS">schneidet ab</td>
+<td data-label="Typischer Einsatz">CD, Hören</td>
+</tr>
+<tr>
+<td data-label="Format">24 Bit</td>
+<td data-label="Theoretische Dynamik">144 dB</td>
+<td data-label="Über 0 dBFS">schneidet ab</td>
+<td data-label="Typischer Einsatz">Aufnahme, Vertrieb</td>
+</tr>
+<tr>
+<td data-label="Format">32 Bit Float</td>
+<td data-label="Theoretische Dynamik">über 1500 dB</td>
+<td data-label="Über 0 dBFS">bleibt erhalten</td>
+<td data-label="Typischer Einsatz">Bearbeitung, Austausch, Fieldrecording</td>
+</tr>
+</tbody>
+</table>
+<aside class="art-tool" aria-label="Kostenlose Tools"><span class="art-tool__kicker">Kostenlose Tools</span><a class="art-tool__card" href="/de/tools/audio-dateigroesse-rechner"><span class="art-tool__face" aria-hidden="true"><svg class="tface" viewBox="0 0 360 200" role="img" aria-label="Audio file size calculator" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', sans-serif"><text x="30" y="36" font-size="10.5" fill="#A1A1A6">WAV 32f/48</text><rect class="tf-glow" x="126" y="27.5" width="158.9" height="9" rx="4.5" fill="#F5F5F7" fill-opacity="0.45"/><text x="292.9" y="35.5" font-size="9.5" fill="#6E6E73">69,1 MB</text><text x="30" y="59" font-size="10.5" fill="#F5F5F7">WAV 24/48</text><rect class="" x="126" y="50.5" width="119.1" height="9" rx="4.5" fill="#D4B26A" fill-opacity="1"/><text x="253.1" y="58.5" font-size="9.5" fill="#D4B26A">51,8 MB</text><text x="30" y="82" font-size="10.5" fill="#A1A1A6">WAV 16/44,1</text><rect class="tf-glow" x="126" y="73.5" width="73.1" height="9" rx="4.5" fill="#F5F5F7" fill-opacity="0.45"/><text x="207.1" y="81.5" font-size="9.5" fill="#6E6E73">31,8 MB</text><text x="30" y="105" font-size="10.5" fill="#A1A1A6">FLAC 24/48</text><rect class="tf-glow" x="126" y="96.5" width="71.3" height="9" rx="4.5" fill="#F5F5F7" fill-opacity="0.45"/><text x="205.3" y="104.5" font-size="9.5" fill="#6E6E73">31,0 MB</text><text x="30" y="128" font-size="10.5" fill="#A1A1A6">MP3 320</text><rect class="tf-glow" x="126" y="119.5" width="16.6" height="9" rx="4.5" fill="#F5F5F7" fill-opacity="0.45"/><text x="150.6" y="127.5" font-size="9.5" fill="#6E6E73">7,2 MB</text><text x="30" y="151" font-size="10.5" fill="#A1A1A6">AAC 256</text><rect class="tf-glow" x="126" y="142.5" width="13.3" height="9" rx="4.5" fill="#F5F5F7" fill-opacity="0.45"/><text x="147.3" y="150.5" font-size="9.5" fill="#6E6E73">5,8 MB</text><text x="30" y="184" font-size="9" letter-spacing="1.4" fill="#6E6E73">STEREO · 3:00</text></svg></span><span class="art-tool__body"><span class="art-tool__name">Audio-Dateigrößen-Rechner</span><span class="art-tool__text">Größe und Bitrate von WAV-, FLAC-, MP3- und AAC-Dateien, aus Format und Länge.</span><span class="art-tool__go">Tool öffnen<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span></a><a class="art-tool__card" href="/de/tools/dezibel-rechner"><span class="art-tool__face" aria-hidden="true"><svg class="tface" viewBox="0 0 360 200" role="img" aria-label="dB calculator" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', sans-serif"><text x="34" y="44" font-size="30" font-weight="300" letter-spacing="-.5" fill="#F5F5F7">−6,0 dB</text><text x="326" y="44" text-anchor="end" font-size="13" fill="#A1A1A6">× 0,50</text><text x="326" y="60" text-anchor="end" font-size="9" letter-spacing="1.4" fill="#6E6E73">AMPLITUDE</text><rect class="tf-glow" x="34" y="78" width="292" height="10" rx="5" fill="#F5F5F7" fill-opacity=".42"/><rect x="34" y="98" width="146.0" height="10" rx="5" fill="#D4B26A"/><line x1="34" y1="150" x2="326" y2="150" stroke="rgba(255,255,255,.16)"/><line x1="34.0" y1="143" x2="34.0" y2="150" stroke="rgba(255,255,255,.34)"/><text x="34.0" y="166" text-anchor="middle" font-size="9" fill="#6E6E73">−60</text><line x1="48.6" y1="147" x2="48.6" y2="150" stroke="rgba(255,255,255,.16)"/><line x1="63.2" y1="147" x2="63.2" y2="150" stroke="rgba(255,255,255,.16)"/><line x1="77.8" y1="147" x2="77.8" y2="150" stroke="rgba(255,255,255,.16)"/><line x1="92.4" y1="143" x2="92.4" y2="150" stroke="rgba(255,255,255,.34)"/><text x="92.4" y="166" text-anchor="middle" font-size="9" fill="#6E6E73">−48</text><line x1="107.0" y1="147" x2="107.0" y2="150" stroke="rgba(255,255,255,.16)"/><line x1="121.6" y1="147" x2="121.6" y2="150" stroke="rgba(255,255,255,.16)"/><line x1="136.2" y1="147" x2="136.2" y2="150" stroke="rgba(255,255,255,.16)"/><line x1="150.8" y1="143" x2="150.8" y2="150" stroke="rgba(255,255,255,.34)"/><text x="150.8" y="166" text-anchor="middle" font-size="9" fill="#6E6E73">−36</text><line x1="165.4" y1="147" x2="165.4" y2="150" stroke="rgba(255,255,255,.16)"/><line x1="180.0" y1="147" x2="180.0" y2="150" stroke="rgba(255,255,255,.16)"/><line x1="194.6" y1="147" x2="194.6" y2="150" stroke="rgba(255,255,255,.16)"/><line x1="209.2" y1="143" x2="209.2" y2="150" stroke="rgba(255,255,255,.34)"/><text x="209.2" y="166" text-anchor="middle" font-size="9" fill="#6E6E73">−24</text><line x1="223.8" y1="147" x2="223.8" y2="150" stroke="rgba(255,255,255,.16)"/><line x1="238.4" y1="147" x2="238.4" y2="150" stroke="rgba(255,255,255,.16)"/><line x1="253.0" y1="147" x2="253.0" y2="150" stroke="rgba(255,255,255,.16)"/><line x1="267.6" y1="143" x2="267.6" y2="150" stroke="rgba(255,255,255,.34)"/><text x="267.6" y="166" text-anchor="middle" font-size="9" fill="#6E6E73">−12</text><line x1="282.2" y1="147" x2="282.2" y2="150" stroke="rgba(255,255,255,.16)"/><line x1="296.8" y1="147" x2="296.8" y2="150" stroke="rgba(255,255,255,.16)"/><line x1="311.4" y1="147" x2="311.4" y2="150" stroke="rgba(255,255,255,.16)"/><line x1="326.0" y1="143" x2="326.0" y2="150" stroke="rgba(255,255,255,.34)"/><text x="326.0" y="166" text-anchor="middle" font-size="9" fill="#6E6E73">0</text><path d="M296.8 140 l-4.5 -8 h9 Z" fill="#D4B26A"/></svg></span><span class="art-tool__body"><span class="art-tool__name">Dezibel-Rechner</span><span class="art-tool__text">Dezibel und Faktoren, Pegel addieren, dBu, dBV und Volt sowie Pegel über Entfernung.</span><span class="art-tool__go">Tool öffnen<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span></a></aside><h2 id="wo-es-einen-unterschied-macht">Wo es einen Unterschied macht</h2>
+<ol>
+<li><strong>In der DAW.</strong> Fast alle rechnen schon mit Gleitkomma. Deshalb darf ein Kanal in den roten Bereich, solange du den Master absenkst. Anders ist es bei Plugins, die analoge Geräte nachbilden und auf Pegel reagieren: siehe <a href="/de/artikel/gain-staging-im-daw">Gain Staging</a>.</li>
+<li><strong>Zwischen Mix und Mastering.</strong> Liegt ein Mix versehentlich 2 dB über null, hole ich ihn in 32 Bit Float vollständig zurück. Bei 24 Bit gibt es diese Spitzen nicht mehr.</li>
+<li><strong>Zwischen zwei Programmen.</strong> Exportieren, bearbeiten, importieren, ohne jedes Mal zu dithern.</li>
+<li><strong>Unterwegs.</strong> Recorder mit doppeltem Wandler nehmen Flüstern und Schreien auf, ohne dass du den Gain anfasst.</li>
+</ol>
+<aside class="adbox" aria-label="Anzeige"><span class="adbox__label">Anzeige</span><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-1931563231268808" data-ad-slot="8662380533" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({});</script></aside><h2 id="wo-sich-nichts-andert">Wo sich nichts ändert</h2>
+<ul>
+<li><strong>Beim Hören.</strong> Niemand hört einen Unterschied zwischen einem Master mit 24 Bit und demselben mit 32.</li>
+<li><strong>Mit einem normalen Audiointerface.</strong> Ist der Wandler ein 24-Bit-Modell, macht 32 Float nur die Dateien größer: Das Clipping passiert vorher, im Wandler.</li>
+<li><strong>Bei schon aufgenommener Verzerrung.</strong> Ein übersteuertes Mikrofon bleibt übersteuert.</li>
+</ul>
+<h2 id="was-du-schickst-und-was-du-veroffentlichst">Was du schickst und was du veröffentlichst</h2>
+<p>Zum Mastering schickst du 32 Bit Float, ohne Limiter und ohne Normalisieren. Der Vertrieb braucht fast immer 16 oder 24 Bit, und diese Umwandlung übernimmt das Mastering mit passendem Dither. Warum, steht in <a href="/de/artikel/dither-erklaert">Dither erklärt</a>.</p>
+<blockquote class="pull">32 Bit Float ist ein Sicherheitsnetz. Seiltanzen lernst du damit nicht.</blockquote>
+<h2 id="haufige-fragen">Häufige Fragen</h2>
+<p><strong>Nehme ich mit 24 Bit oder 32 Bit Float auf?</strong> Mit einem klassischen Interface reichen 24 Bit: Halte die Spitzen um −12 dBFS. 32 Float lohnt sich bei Recordern, die dafür gebaut sind.</p>
+<p><strong>Klingt 32 Bit Float besser als 24 Bit?</strong> Nein, es klingt gleich. Es lässt sich bequemer bearbeiten und verzeiht Pegelfehler.</p>
+<p><strong>Muss ich mir Sorgen machen, wenn der Mix in 32 Float rot wird?</strong> Die Datei ist sicher. Senke den Master trotzdem, denn wer sie in 24 Bit umwandelt, würde das Clipping hören.</p>
+<div class="callout"><p><strong>Du willst mir deinen Mix ohne Risiko schicken?</strong> WAV mit 32 Bit Float, Abtastrate des Projekts, kein Limiter. Den Rest übernehme ich.</p><a class="cta" href="/de/mastering-engineer">Online-Mastering</a></div>
+        <aside class="adbox" aria-label="Anzeige"><span class="adbox__label">Anzeige</span><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-1931563231268808" data-ad-slot="5167269919" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({});</script></aside>
+        <aside class="author-box" aria-label="Über den Autor">
+          <img src="/assets/img/angelo-240.jpg" alt="Angelo Pillon" width="88" height="88" loading="lazy">
+          <div>
+            <b><a href="/de/ueber-mich" rel="author">Angelo Pillon</a></b>
+            <p>Mixing- und Mastering-Engineer in Mailand. Über 15 Jahre am Pult, eine hybride analoge und digitale Kette, Apple-Digital-Masters-Zertifizierung und 4,9/5 aus mehr als 700 Bewertungen.</p>
+            <div class="btn-row"><a class="btn btn--small" href="/de/#contact">Mit Angelo arbeiten</a><a class="btn btn--ghost btn--small" href="/de/tools/lufs-meter">Kostenloses LUFS-Meter testen</a></div>
+            <p class="author-box__svc"><a href="/de/mixing-engineer">Mix und Master</a><a href="/de/mastering-engineer">Mastering</a><a href="/de/stem-mastering">Stem-Mastering</a><a href="/de/mix-feedback">Mix-Feedback</a></p>
+          </div>
+        </aside>
+        <aside class="pref-src" aria-label="Folge dem Studio-Journal auf Google">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8-4.3-4.1 5.9-.9z"/></svg>
+          <div>
+            <b>Folge dem Studio-Journal auf Google</b>
+            <p>Füge angelopillon.com zu deinen bevorzugten Quellen hinzu: Wenn du nach einem aktuellen Thema suchst, erscheinen neue Artikel von hier öfter in den Top-Meldungen.</p>
+            <a class="btn btn--ghost btn--small" href="https://www.google.com/preferences/favorites?q=angelopillon.com" rel="noopener" target="_blank">Bei Google als bevorzugte Quelle hinzufügen</a>
+          </div>
+        </aside>
+        <section class="related" aria-labelledby="h-rel">
+          <h2 id="h-rel">Weiterlesen</h2>
+          <div class="rule-list">
+            <a class="post-row" href="/de/artikel/headroom-fuers-mastering"><span class="cap" data-cat="mastering">Mastering</span><h3>Headroom fürs Mastering: wie viel wirklich nötig ist und warum −6 dB ein Mythos ist</h3><span class="post-row__meta">4 Min.</span></a>
+            <a class="post-row" href="/de/artikel/dither-erklaert"><span class="cap" data-cat="mastering">Mastering</span><h3>Dither erklärt: was es ist, wann man es nutzt und wann man es weglässt</h3><span class="post-row__meta">3 Min.</span></a>
+            <a class="post-row" href="/de/artikel/gain-staging-im-daw"><span class="cap" data-cat="tutorial">Tutorial</span><h3>Gain Staging in der DAW: Schritt-für-Schritt-Tutorial für einen sauberen Mix</h3><span class="post-row__meta">5 Min.</span></a>
+            
+          </div>
+        </section>
+        <nav class="prevnext" aria-label="Weitere Artikel">
+          <a href="/de/artikel/wav-aiff-flac-mp3-unterschiede"><span>Neuer</span><b>WAV, AIFF, FLAC oder MP3: die Unterschiede und was du wofür nimmst</b></a>
+          <a href="/de/artikel/dynamisches-oder-kondensatormikrofon"><span>Älter</span><b>Dynamisches oder Kondensatormikrofon für Gesang? So entscheidest du</b></a>
+        </nav>
+        
+      </div>
+    </div>
+  </div>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="ft-cols">
+      <div class="ft-brand">
+        <b><svg class="brand__mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 43 56" aria-hidden="true" focusable="false"><g fill="currentColor"><rect x="0" y="0" width="7" height="56" rx="3.5"/><rect x="12" y="9" width="7" height="38" rx="3.5"/><rect x="24" y="15.5" width="7" height="25" rx="3.5"/><rect x="36" y="20.5" width="7" height="15" rx="3.5"/></g></svg>Angelo Pillon</b>
+        <p>Mixing- und Mastering-Engineer. Hybrides analoges und digitales Studio in Mailand, Apple Digital Masters zertifiziert.</p>
+      </div>
+      <div class="ft-col">
+        <h2>Leistungen</h2>
+        <ul><li><a href="/de/mastering-engineer">Mastering</a></li><li><a href="/de/mixing-engineer">Mix und Master</a></li><li><a href="/de/stem-mastering">Stem-Mastering</a></li><li><a href="/de/mix-feedback">Mix-Feedback</a></li><li><a href="/de/musikproduktion">Produktion und Arrangement</a></li></ul>
+      </div>
+      <div class="ft-col">
+        <h2>Seite</h2>
+        <ul><li><a href="/de/ueber-mich">Über mich</a></li><li><a href="/de/tools/">Kostenlose Tools</a></li><li><a href="/de/artikel/">Artikel</a></li><li><a href="/articles">Articles in English</a></li><li><a href="/it/articoli/">Articoli in italiano</a></li><li><a href="/de/feed.xml">RSS-Feed</a></li></ul>
+      </div>
+      <div class="ft-col">
+        <h2>Anderswo</h2>
+        <ul><li><a href="https://www.instagram.com/angelopillon.studio/" rel="noopener" target="_blank">Instagram</a></li><li><a href="https://www.fiverr.com/angelopillon" rel="noopener" target="_blank">Fiverr</a></li><li><a href="https://soundbetter.com/profiles/618271-angelo-pillon" rel="noopener" target="_blank">SoundBetter</a></li></ul>
+      </div>
+      
+    </div>
+    <div class="ft-bottom">
+      <span>© <span data-year>2026</span> Angelo Pillon, Mailand, Italien · P.IVA 01981550930</span>
+      <nav aria-label="Rechtliches"><a href="/privacy-policy">Datenschutz</a><button type="button" data-consent-open data-consent-none="In deiner Region ist keine Cookie-Auswahl nötig: Statistiken laufen ohne Werbe-IDs.">Cookie-Einstellungen</button></nav>
+    </div>
+  </div>
+</footer>
+
+<script src="/assets/js/site.js?v=202612270222" defer></script>
+<script src="/assets/js/motion.js?v=202612270222" defer></script>
+
+</body>
+</html>
