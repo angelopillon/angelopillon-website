@@ -129,7 +129,7 @@ if (l < .5) s -= normalize(q)*.30*exp(-max(0.,l)*26.);
 return vec4(normalize(vec3(-s.x,1.,-s.y)), gl);
 }
 vec3 back(vec3 d){
-float x = d.x*D, y = d.y*D;
+float x = d.x*D + V.x, y = d.y*D;
 float g = exp(-(x*x)/8.-(y*y)/1.5)*L.z;
 return vec3(1.,.66,.30)*g;
 }

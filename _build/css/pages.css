@@ -25,7 +25,7 @@
 
 /* ---------- the opening ---------- */
 .hero{ --mh:clamp(300px, min(53svh, 41vw), 620px); position:relative; isolation:isolate; background:#000; overflow:clip; }
-.hero__canvas{ position:absolute; top:0; right:0; width:min(68%, 1180px); height:100%; opacity:0; transition:opacity .6s ease; }
+.hero__canvas{ position:absolute; top:0; right:max(0px, calc((100vw - var(--max)) / 2 - 200px)); width:min(68%, 1180px); height:100%; opacity:0; transition:opacity .6s ease; }
 .is-live .hero__canvas{ opacity:1; }
 .hero__in{ position:relative; display:grid; grid-template-columns:minmax(0, 1.28fr) minmax(0, 1fr); gap:clamp(24px, 3vw, 48px); align-items:center; min-height:calc(100svh - 150px); padding-top:calc(var(--head) + 22px); padding-bottom:26px; }
 .hero__text{ position:relative; z-index:2; display:grid; align-items:center; }
@@ -95,7 +95,7 @@ a.adm:hover img{ box-shadow:0 0 0 1px rgba(255,255,255,.6); }
 
 /* ---------- before and after ---------- */
 .listen{ padding-bottom:clamp(64px, 7.4vw, 112px); }
-.genres{ display:flex; flex-wrap:wrap; gap:.02em .34em; font-size:clamp(1.75rem, 4.35vw, 4.125rem); font-weight:480; font-stretch:118%; line-height:1.17; letter-spacing:-.046em; }
+.genres{ display:flex; flex-wrap:wrap; gap:.02em .34em; font-size:clamp(1.75rem, 4.35vw, 5.125rem); font-weight:480; font-stretch:118%; line-height:1.17; letter-spacing:-.046em; }
 .genre{ padding:0; border:0; background:none; color:#7F796E; font:inherit; letter-spacing:inherit; text-align:left; cursor:pointer; transition:color .2s ease; }
 .genre::after{ content:","; }
 .genre:last-child::after{ content:"."; }

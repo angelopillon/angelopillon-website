@@ -36,6 +36,8 @@
   --ease:cubic-bezier(.22,.8,.2,1);
   color-scheme:dark;
 }
+/* large screens: the page grows with them instead of leaving two empty sides */
+@media (min-width:1545px){ html{ font-size:clamp(100%, calc(100% + (100vw - 1545px) * .0055), 118.75%); } :root{ --max:min(1680px, 88vw); --t1:clamp(6rem, 6.2vw, 7.5rem); --t2:clamp(4.375rem, 4.55vw, 5.5rem); --t3:clamp(1.875rem, 1.95vw, 2.25rem); --t4:clamp(1.25rem, 1.2vw, 1.4375rem); --lead:clamp(1.3125rem, 1.3vw, 1.5625rem); } }
 *,*::before,*::after{ box-sizing:border-box; }
 html{ -webkit-text-size-adjust:100%; text-size-adjust:100%; scroll-padding-top:calc(var(--head) + 20px); background:var(--black); scroll-behavior:smooth; }
 body{

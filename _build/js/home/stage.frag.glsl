@@ -142,7 +142,7 @@ vec4 ripple(vec2 p){
 }
 vec3 back(vec3 d){
   // a faint warm glow at the horizon behind the bars
-  float x = d.x*D, y = d.y*D;
+  float x = d.x*D + V.x, y = d.y*D;
   float g = exp(-(x*x)/8.-(y*y)/1.5)*L.z;
   return vec3(1.,.66,.30)*g;
 }
