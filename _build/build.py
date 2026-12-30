@@ -6,6 +6,7 @@
     python3 _build/build.py --preview --out DIR   # self-contained preview (relative links, no analytics)
 """
 import datetime
+import hashlib
 import html as H
 import unicodedata
 import json
@@ -51,7 +52,24 @@ SITE = CFG["site"]
 PREVIEW = "--preview" in sys.argv
 OUT = Path(sys.argv[sys.argv.index("--out") + 1]).resolve() if "--out" in sys.argv else ROOT
 TODAY = datetime.date.today().isoformat()
-V = datetime.datetime.now().strftime("%Y%m%d%H%M")
+
+
+def stamp():
+    """The ?v= on styles, scripts and shared pictures. It follows their contents: when none of them changes, the
+    pages stay byte for byte the same and visitors keep the copies they already have. Files written by the build
+    itself (home.js, motion.js, globe.js, assets/css) are left out, because their sources are counted here."""
+    made = {"home.js", "motion.js", "globe.js"}
+    files = [p for p in (B / "css").rglob("*.css")]
+    files += [p for p in (B / "js").rglob("*") if p.is_file() and "node_modules" not in p.parts]
+    files += [p for p in (ROOT / "assets/js").rglob("*.js") if p.name not in made]
+    files += [ROOT / "assets/img/globe-poster.webp", ROOT / "assets/img/platforms/icons.svg"]
+    h = hashlib.sha256()
+    for p in sorted(files):
+        h.update(p.relative_to(ROOT).as_posix().encode() + b"\0" + p.read_bytes() + b"\0")
+    return h.hexdigest()[:10]
+
+
+V = stamp()
 SKIP_OG = "--no-og" in sys.argv
 
 env = Environment(loader=FileSystemLoader(str(B / "templates")), autoescape=True, trim_blocks=False, lstrip_blocks=False)

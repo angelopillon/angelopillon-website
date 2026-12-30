@@ -117,7 +117,7 @@ PAGES["it"] = {
               ("Lavori con le etichette?", "Sì, anche su più uscite: lo stesso suono da un brano all’altro e tempi chiari prima di iniziare. Per EP e cataloghi preparo un’offerta su misura.")]),
     "techno": dict(
         path="/it/mix-mastering-techno-edm", name="Techno ed EDM", line="La cassa davanti, il rumble sotto controllo.",
-        title="Mix e mastering techno ed EDM online | Angelo Pillon",
+        title="Mix e mastering techno, melodic techno, EDM | Angelo Pillon",
         description="Mix e mastering techno, melodic techno ed EDM: una cassa che arriva, un rumble sotto controllo, alti che non feriscono. Mastering analogico da $60 in 48 ore.",
         h1="Mix e mastering per techno, melodic techno ed EDM",
         lead="Una cassa che si sente nel petto, un rumble che riempie senza coprirla, alti che brillano senza ferire. Mandami le tracce o il mix: il brano torna pronto per il club, Beatport e lo streaming.",
@@ -127,6 +127,9 @@ PAGES["it"] = {
             ("La cassa e il rumble", [
                 "Nella techno il rapporto tra cassa e rumble è tutto. Se il rumble si muove poco la cassa si impasta, se si muove troppo il brano pompa. Regolo il rilascio sui BPM, lascio passare il colpo e tengo in mono e pulito tutto quello che sta sotto i 100-120 Hz.",
                 "Su un mix stereo già chiuso posso ancora correggere qualcosa tra 40 e 80 Hz con un EQ dinamico. Se il rapporto è proprio sbagliato te lo dico, e ti chiedo gli stem."]),
+            ("Melodic techno: il lead, gli arpeggi, i break lunghi", [
+                "Qui la melodia porta il brano, ma tutto si regge sulle basse: in ogni momento il sub è della cassa o del basso, mai di tutti e due, e sono accordati alla tonalità. Sopra, il lead sta al centro e davanti, mentre arpeggi e pad si aprono ai lati senza sparire in mono.",
+                "Nei break lunghi lascio aria e profondità. Così, quando rientra la cassa, il brano sale perché c’è contrasto, non perché il limiter spinge."]),
             ("EDM: il drop, il pompaggio, lo spazio", [
                 "Il sidechain fa due lavori. Uno si deve sentire: pad e lead che scendono e risalgono a tempo. L’altro no: 3-5 dB tolti al basso quando suona la cassa, e le code di riverbero che si spostano quando arriva il lead. Li tengo separati, così il drop è pieno e ogni parte si capisce."]),
             ("Sette minuti allo stesso livello", [
@@ -246,7 +249,7 @@ PAGES["en"] = {
               ("Do you work with labels?", "Yes, over several releases too: the same sound from one track to the next, and clear timing before we start. For EPs and catalogues I prepare a custom quote.")]),
     "techno": dict(
         path="/techno-edm-mixing-mastering", name="Techno and EDM", line="The kick in front, the rumble under control.",
-        title="Techno & EDM Mixing and Mastering Online | Angelo Pillon",
+        title="Melodic Techno & Techno Mixing and Mastering | Angelo Pillon",
         description="Techno, melodic techno and EDM mixed and mastered online: a kick that lands, a rumble under control, highs that never hurt. Analog mastering from $60, 48 hours.",
         h1="Techno, melodic techno and EDM mixing and mastering",
         lead="A kick you feel in your chest, a rumble that fills without covering it, highs that shine without hurting. Send me the stems or the mix and the track comes back ready for the club, Beatport and streaming.",
@@ -256,6 +259,9 @@ PAGES["en"] = {
             ("The kick and the rumble", [
                 "In techno the balance between kick and rumble is everything. If the rumble moves too little the kick gets muddy, if it moves too much the track pumps. I set the release to the BPM, let the hit through and keep everything below 100-120 Hz mono and clean.",
                 "On a finished stereo mix I can still correct something between 40 and 80 Hz with a dynamic EQ. When the balance is really off I tell you, and ask for the stems."]),
+            ("Melodic techno: the lead, the arps, the long breaks", [
+                "Here the melody carries the track, but everything rests on the low end: at any moment the sub belongs to the kick or to the bass, never to both, and they are tuned to the key. On top, the lead sits in the centre and in front, while arps and pads open up to the sides without disappearing in mono.",
+                "In the long breaks I leave air and depth. So when the kick comes back the track lifts because of the contrast, not because the limiter is pushing."]),
             ("EDM: the drop, the pump, the space", [
                 "Sidechain does two jobs. One you should hear: pads and leads that duck and come back in time. The other you shouldn’t: 3-5 dB taken off the bass when the kick plays, and reverb tails that move aside when the lead comes in. I keep the two apart, so the drop is full and you still understand every part."]),
             ("Seven minutes at the same level", [
@@ -375,7 +381,7 @@ PAGES["de"] = {
               ("Arbeitest du mit Labels?", "Ja, auch über mehrere Releases: derselbe Sound von Track zu Track und klare Termine, bevor wir anfangen. Für EPs und Kataloge mache ich dir ein individuelles Angebot.")]),
     "techno": dict(
         path="/de/techno-edm-mixing-mastering", name="Techno und EDM", line="Die Kick vorne, der Rumble unter Kontrolle.",
-        title="Techno Mastering und Mixing online, auch EDM | Angelo Pillon",
+        title="Techno Mastering und Mixing, Melodic Techno | Angelo Pillon",
         description="Techno, Melodic Techno und EDM online mischen und mastern lassen: eine Kick, die trifft, ein Rumble unter Kontrolle. Analoges Mastering ab $60 in 48 Stunden.",
         h1="Mixing und Mastering für Techno, Melodic Techno und EDM",
         lead="Eine Kick, die du in der Brust spürst, ein Rumble, der füllt, ohne sie zuzudecken, Höhen, die glänzen, ohne wehzutun. Schick mir die Spuren oder den Mix, und der Track kommt fertig für Club, Beatport und Streaming zurück.",
@@ -385,6 +391,9 @@ PAGES["de"] = {
             ("Kick und Rumble", [
                 "Im Techno ist das Verhältnis von Kick und Rumble alles. Bewegt sich der Rumble zu wenig, verschwimmt die Kick, bewegt er sich zu viel, pumpt der Track. Ich stelle das Release auf die BPM ein, lasse den Schlag durch und halte alles unter 100-120 Hz in Mono und sauber.",
                 "An einem fertigen Stereomix kann ich zwischen 40 und 80 Hz mit einem dynamischen EQ noch etwas korrigieren. Wenn das Verhältnis wirklich nicht stimmt, sage ich es dir und bitte um die Stems."]),
+            ("Melodic Techno: Lead, Arps, lange Breaks", [
+                "Hier trägt die Melodie den Track, aber alles steht auf dem Bass: In jedem Moment gehört der Sub der Kick oder dem Bass, nie beiden, und beide sind auf die Tonart gestimmt. Darüber sitzt das Lead vorne in der Mitte, Arps und Pads öffnen sich zu den Seiten, ohne in Mono zu verschwinden.",
+                "In den langen Breaks lasse ich Luft und Tiefe. Wenn die Kick zurückkommt, hebt der Track ab, weil der Kontrast da ist, und nicht, weil der Limiter drückt."]),
             ("EDM: Drop, Pumpen, Raum", [
                 "Sidechain macht zwei Jobs. Den einen soll man hören: Pads und Leads, die abtauchen und im Takt zurückkommen. Den anderen nicht: 3-5 dB weniger Bass, wenn die Kick spielt, und Hallfahnen, die Platz machen, wenn das Lead kommt. Ich halte beides getrennt, so ist der Drop voll und man versteht trotzdem jeden Part."]),
             ("Sieben Minuten auf einem Level", [
@@ -504,7 +513,7 @@ PAGES["es"] = {
               ("¿Trabajas con sellos?", "Sí, también en varios lanzamientos: el mismo sonido de un tema a otro y plazos claros antes de empezar. Para EP y catálogos preparo una oferta a medida.")]),
     "techno": dict(
         path="/es/mezcla-mastering-techno-edm", name="Techno y EDM", line="El bombo delante, el rumble bajo control.",
-        title="Mezcla y mastering techno y EDM online | Angelo Pillon",
+        title="Mezcla y mastering techno y melodic techno | Angelo Pillon",
         description="Mezcla y mastering de techno, melodic techno y EDM: un bombo que llega, un rumble bajo control, agudos que no hieren. Mastering analógico desde $60 en 48 horas.",
         h1="Mezcla y mastering para techno, melodic techno y EDM",
         lead="Un bombo que se siente en el pecho, un rumble que llena sin taparlo, agudos que brillan sin herir. Envíame las pistas o la mezcla y el tema vuelve listo para el club, Beatport y streaming.",
@@ -514,6 +523,9 @@ PAGES["es"] = {
             ("El bombo y el rumble", [
                 "En el techno la relación entre bombo y rumble lo es todo. Si el rumble se mueve poco, el bombo se empasta; si se mueve demasiado, el tema bombea. Ajusto el release a los BPM, dejo pasar el golpe y mantengo en mono y limpio todo lo que queda por debajo de 100-120 Hz.",
                 "En una mezcla estéreo ya cerrada todavía puedo corregir algo entre 40 y 80 Hz con un EQ dinámico. Si la relación está mal de verdad te lo digo, y te pido los stems."]),
+            ("Melodic techno: el lead, los arpegios, los breaks largos", [
+                "Aquí la melodía lleva el tema, pero todo se apoya en los graves: en cada momento el sub es del bombo o del bajo, nunca de los dos, y están afinados en la tonalidad del tema. Encima, el lead va en el centro y delante, mientras arpegios y pads se abren a los lados sin desaparecer en mono.",
+                "En los breaks largos dejo aire y profundidad. Así, cuando vuelve el bombo, el tema sube porque hay contraste, no porque el limitador empuja."]),
             ("EDM: el drop, el bombeo, el espacio", [
                 "El sidechain hace dos trabajos. Uno se tiene que oír: pads y leads que bajan y vuelven a tempo. El otro no: 3-5 dB que le quito al bajo cuando suena el bombo, y las colas de reverb que se apartan cuando llega el lead. Los mantengo separados, así el drop es lleno y se entiende cada parte."]),
             ("Siete minutos al mismo nivel", [
