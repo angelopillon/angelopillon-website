@@ -16,6 +16,23 @@
   }
   window.APtoast = toast;
 
+  /* ---------- pictures ----------
+     Article pictures pass through the image service of the host. Right after a new version goes online the first request
+     can fail: the picture is asked again, twice at most. Until it arrives its tile stays plain, never a broken icon. */
+  function again(i) {
+    var n = +(i.getAttribute("data-try") || 0);
+    i.style.visibility = "hidden";
+    if (n > 1) return;
+    setTimeout(function () {
+      var c = i.cloneNode(false);
+      c.setAttribute("data-try", n + 1); c.style.visibility = "";
+      if (i.parentNode) i.parentNode.replaceChild(c, i);
+    }, 700 + 1800 * n);
+  }
+  function mine(i) { return i.tagName === "IMG" && (i.getAttribute("src") || "").indexOf("/.netlify/images") === 0; }
+  d.addEventListener("error", function (e) { if (mine(e.target)) again(e.target); }, true);
+  $$("img").forEach(function (i) { if (mine(i) && i.complete && !i.naturalWidth && i.loading !== "lazy") again(i); });
+
   /* ---------- mobile menu ---------- */
   var menuBtn = $(".menu-btn");
   function closeMenu() { body.classList.remove("menu-open"); if (menuBtn) menuBtn.setAttribute("aria-expanded", "false"); if (window.APLenis) window.APLenis.start(); }

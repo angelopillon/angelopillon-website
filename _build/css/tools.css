@@ -123,3 +123,8 @@ b.readout{ padding:0 0 .55em; border:0; font-stretch:110%; letter-spacing:-.03em
 .trel__all{ margin-top:34px; }
 .proof{ display:flex; flex-wrap:wrap; gap:24px 40px; padding-block:26px clamp(44px, 5vw, 76px); } .proof dl{ display:flex; flex-wrap:wrap; gap:20px clamp(30px, 4.4vw, 76px); width:100%; padding-top:26px; border-top:1px solid var(--line); } .proof dl > div{ display:flex; flex-direction:column-reverse; justify-content:flex-end; gap:6px; } .proof dd{ font-size:clamp(1.75rem, 2.6vw, 2.5rem); font-weight:330; font-stretch:116%; line-height:1; letter-spacing:-.055em; font-variant-numeric:lining-nums; } .proof dt{ font-size:.9375rem; color:var(--ink-3); }
 .lang-note{ margin-top:34px; font-size:1rem; line-height:1.9; color:var(--ink-3); }
+/* phones: the tempo has its own row, the four nudges share the next one, the subdivisions two by two */
+@media (max-width:560px){
+  #metronome .gfield > .controls{ display:grid; grid-template-columns:repeat(4, minmax(0, 1fr)); gap:10px; } #metronome [data-bpm]{ grid-column:1 / -1; width:100% !important; } #metronome [data-nudge]{ padding-inline:0; }
+  #metronome .two-col > div > .controls{ display:grid; } #metronome .seg--wrap{ display:grid; grid-template-columns:1fr 1fr; width:100%; }
+}

@@ -3,7 +3,7 @@
    The headline steps aside and tells what is happening. Every bar is also a switch. */
 import { createStage } from "./stage.js";
 import { createFlat } from "./flat.js";
-import { clock } from "./player.js";
+import { clock, digits } from "./player.js";
 const $ = (s, c) => c.querySelector(s), $$ = (s, c) => Array.from(c.querySelectorAll(s));
 const ALL = [1, 1, 1, 1], NONE = [0, 0, 0, 0];
 
@@ -11,14 +11,14 @@ export function createOpening(el, engine, reduced) {
   const cfg = JSON.parse($("[data-open]", el).textContent), track = Object.assign({ parts: true }, cfg.track);
   const canvas = $("canvas", el), mark = $("[data-mark]", el), parts = $$("[data-part]", el), play = $("[data-play]", el), info = $("[data-info]", el), infoB = $("b", info), infoS = $("span", info), sw = $$("[data-v]", el);
   const deck = $(".stage__deck", el), live = $("[data-live-words]", el), word = $("[data-word]", live), note = $("[data-note]", live);
-  let stage = null, visible = true, restore = 0, played = false, loadingT = 0;
+  let stage = null, visible = true, restore = 0, played = false, loadingT = 0, told = "";
 
   const mine = () => engine.track === track, on = () => mine() && engine.playing;
   const say = (lines, sub, gold, hold) => {
     clearTimeout(restore);
     word.innerHTML = ""; lines.forEach((l, i) => { const s = document.createElement("span"); s.textContent = l; if (gold === true || gold === i) s.className = "is-gold"; word.appendChild(s); if (i < lines.length - 1) word.appendChild(document.createTextNode(" ")); });
-    note.textContent = sub || ""; live.hidden = false; el.classList.add("is-telling");
-    word.classList.remove("is-in"); void word.offsetWidth; word.classList.add("is-in");
+    note.textContent = sub || ""; live.hidden = false; live.classList.toggle("is-first", !el.classList.contains("is-telling")); el.classList.add("is-telling");
+    live.classList.remove("is-in"); void live.offsetWidth; live.classList.add("is-in");
     if (hold) restore = setTimeout(rest, hold);
   };
   const rest = () => { clearTimeout(restore); el.classList.remove("is-telling"); restore = setTimeout(() => { live.hidden = true; }, 420); };
@@ -70,13 +70,13 @@ export function createOpening(el, engine, reduced) {
   engine.on("play", (v) => {
     const m = v && mine(); el.classList.toggle("is-playing", m); play.setAttribute("aria-label", m ? cfg.pause : cfg.playLabel);
     infoB.textContent = m ? track.title : played ? cfg.again : cfg.play;
-    if (!m) infoS.textContent = cfg.note;
+    if (!m) { infoS.textContent = cfg.note; told = ""; }
     if (stage) stage.playing(m || (v && visible));
     if (!v && mine()) { rest(); if (stage) stage.light(1); }
   });
   engine.on("end", (t) => { if (t === track) show(ALL, 0.05); });
   engine.on("level", (l) => {
-    if (mine()) { const s = clock(l.position) + " / " + clock(l.duration); if (infoS.textContent !== s) infoS.textContent = s; el.style.setProperty("--p", (l.position / l.duration).toFixed(4)); }
+    if (mine()) { const s = clock(l.position) + " / " + clock(l.duration); if (told !== s) { told = s; infoS.innerHTML = digits(s); } el.style.setProperty("--p", (l.position / l.duration).toFixed(4)); }
     if (stage && visible && !reduced) stage.energy(l.bands);
   });
   engine.on("hit", (h) => { if (stage && visible && !reduced && !(mine() && engine.guided && h.i > 1)) stage.ring(h.i, (h.i === 0 ? 0.085 : 0.035) * h.v * (engine.mask[h.i] ? 1 : 0.55)); });

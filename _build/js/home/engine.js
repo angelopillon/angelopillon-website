@@ -38,6 +38,8 @@ export function createEngine() {
   const boot = () => {
     if (ctx) return;
     ctx = new AC({ latencyHint: "interactive" });
+    // a call or another app takes the sound away: the player shows it
+    ctx.onstatechange = () => { if (playing && ctx.state !== "running") pause(); };
     out = ctx.createGain(); out.gain.value = TRIM; out.connect(ctx.destination);
     an = ctx.createAnalyser(); an.fftSize = 2048; an.smoothingTimeConstant = 0; out.connect(an);
     // side signal, for the width of what is playing
@@ -162,7 +164,8 @@ export function createEngine() {
     if (o.guided !== undefined) guided = o.guided;
     if (o.mask) mask = o.mask.slice();
     emit("track", { track, changed, mask: guided ? [0, 0, 0, 0] : mask });
-    const wake = ctx.state !== "running" ? ctx.resume().catch(() => {}) : Promise.resolve();
+    // some phones never answer: after a moment it starts anyway, and the sound comes as soon as the system lets it through
+    const wake = ctx.state !== "running" ? Promise.race([ctx.resume().catch(() => {}), new Promise((r) => setTimeout(r, 1500))]) : Promise.resolve();
     if (graph && graph.tr === tr) return wake.then(() => { if (my !== token) return false; startSources(); setPlaying(true); return true; });
     loading = true; emit("load", true);
     return Promise.all([load(tr.before), load(tr.after), wake]).then(([b, a]) => {

@@ -3,6 +3,7 @@
    silver is the track as it arrived, gold is the finished one. */
 const $ = (s, c) => c.querySelector(s), $$ = (s, c) => Array.from(c.querySelectorAll(s));
 export const clock = (t) => { t = Math.max(0, Math.floor(t)); return Math.floor(t / 60) + ":" + ("0" + (t % 60)).slice(-2); };
+export const digits = (s) => s.replace(/\d/g, "<i>$&</i>");
 const decode = (b64) => { const s = atob(b64 || ""), a = new Float32Array(s.length); for (let i = 0; i < s.length; i++) a[i] = s.charCodeAt(i) / 255; return a; };
 
 export function createPlayer(el, engine, reduced) {
@@ -50,7 +51,8 @@ export function createPlayer(el, engine, reduced) {
     sw.forEach((b) => b.setAttribute("aria-pressed", b.dataset.v === version ? "true" : "false"));
     el.dataset.version = version; clockUp();
   };
-  const clockUp = () => { time.textContent = clock(pos()) + " / " + clock(dur()); if (!dragging) { seek.value = Math.round((pos() / dur()) * 1000) || 0; } };
+  let told = ""; const tell = (s) => { if (s !== told) { told = s; time.innerHTML = digits(s); } };
+  const clockUp = () => { tell(clock(pos()) + " / " + clock(dur())); if (!dragging) { seek.value = Math.round((pos() / dur()) * 1000) || 0; } };
   const start = (at) => engine.play(tracks[cur], { mask: version === "after" ? [1, 1, 1, 1] : [0, 0, 0, 0], guided: false, at });
   const setVersion = (v) => { if (v === version) return; version = v; if (mine()) engine.setMask(v === "after" ? [1, 1, 1, 1] : [0, 0, 0, 0]); labels(); startMorph(); };
   const select = (i, thenPlay) => { const same = i === cur; cur = i; if (!same) { shown = shown || new Float32Array(target()); startMorph(); } labels(); if (thenPlay) start(same && mine() ? undefined : 0); };
@@ -58,7 +60,7 @@ export function createPlayer(el, engine, reduced) {
   play.addEventListener("click", () => { if (mine() && engine.playing) engine.pause(); else start(mine() ? undefined : 0); });
   buttons.forEach((b, i) => b.addEventListener("click", () => { if (i === cur && mine() && engine.playing) engine.pause(); else select(i, true); }));
   sw.forEach((b) => b.addEventListener("click", () => { setVersion(b.dataset.v); if (!mine() || !engine.playing) start(mine() ? undefined : 0); }));
-  seek.addEventListener("input", () => { dragging = true; const t = (seek.value / 1000) * dur(); time.textContent = clock(t) + " / " + clock(dur()); });
+  seek.addEventListener("input", () => { dragging = true; const t = (seek.value / 1000) * dur(); tell(clock(t) + " / " + clock(dur())); });
   seek.addEventListener("change", () => { dragging = false; const t = (seek.value / 1000) * dur(); if (mine()) { engine.seek(t); if (!engine.playing) start(t); } else start(t); });
   seek.addEventListener("pointermove", (e) => { const r = canvas.getBoundingClientRect(); hover = Math.round(e.clientX - r.left); if (!engine.playing) paint(); });
   seek.addEventListener("pointerleave", () => { hover = -1; if (!engine.playing) paint(); });
