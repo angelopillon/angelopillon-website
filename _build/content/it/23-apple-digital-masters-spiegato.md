@@ -35,6 +35,6 @@ Sì, e forse di più. I generi forti e densi, come EDM, techno, hip hop e pop mo
 
 ## I limiti onesti
 
-Il marchio non sistema un mix debole, non spinge il tuo algoritmo e non rende dinamico un salsicciotto a −6 LUFS. È l’ultimo miglio fatto bene, da qualcuno certificato per farlo. Se la musica c’è, ADM fa in modo che niente si perda tra il mio studio e le orecchie di chi ascolta.
+Il marchio non sistema un mix debole, non spinge il tuo algoritmo e non rende dinamico un salsicciotto a −6 LUFS. È l’ultimo miglio fatto bene, da qualcuno certificato per farlo. Se la musica c’è, ADM fa in modo che niente si perda tra il mio studio e le orecchie di chi ascolta. Se vuoi un master consegnato così, parti dal [mastering online](/it/mastering-online).
 
 <div class="callout"><p><strong>Ogni master che consegno è conforme agli Apple Digital Masters:</strong> sorgente ad alta risoluzione, codifica validata, true peak sicuro. Da $60.</p><a class="cta" href="/it/#contact">Qualità certificata</a></div>

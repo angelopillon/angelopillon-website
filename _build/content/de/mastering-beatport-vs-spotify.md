@@ -38,7 +38,7 @@ Drei Fälle, in denen ich eine eigene Version empfehle: ein **sehr dynamisches A
 
 Was auch immer du lieferst, prüf es: Mein kostenloser [LUFS-Meter](/loudness-meter) zeigt die integrierte Lautheit im Vergleich zum Referenzwert jeder Plattform, den Short-Term-Verlauf deines Drops und den True Peak mit korrektem Oversampling. Zeigt der Club-Master −0,1 dBTP, korrigier das, bevor der AAC-Encoder es für dich erledigt, und zwar schlecht. Und wenn die Zahlen sagen, dass dein Track zwischen den Zielen hängt, ist genau das das Gespräch, das du vor dem Release-Tag mit deinem Mastering-Engineer führen solltest, nicht danach.
 
-Die Details zu Kick, Sub und Club-Lautheit findest du im Leitfaden zum [Techno-Mastering](/de/artikel/techno-mastering).
+Die Details zu Kick, Sub und Club-Lautheit findest du im Leitfaden zum [Techno-Mastering](/de/artikel/techno-mastering). Wie ich einen Clubtrack auf Pegel bringe, mit drei Beispielen vorher und nachher, steht auf der Seite [Mixing und Mastering für House und Tech House](/de/house-tech-house-mixing-mastering).
 
 Und für die dritte DJ-Plattform gibt es den Leitfaden zu [SoundCloud: Format, LUFS und Qualität](/de/artikel/soundcloud-upload-format-lufs-klangqualitaet).
 

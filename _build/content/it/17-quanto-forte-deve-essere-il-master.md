@@ -38,6 +38,6 @@ Ogni brano ha un punto in cui un altro dB di limitazione smette di aggiungere de
 
 Trascina il tuo master attuale e un riferimento commerciale nel mio [misuratore LUFS gratuito](/it/strumenti/misuratore-lufs) e usa il confronto: integrated, short-term della sezione più forte, LRA e true peak affiancati. Se lo short-term del tuo drop è 3 LU o più sotto quello del riferimento, quella distanza è ciò che chi ascolta sente in playlist, e si può correggere senza distruggere la dinamica.
 
-Se il tuo mix non riesce a salire senza perdere punch, il problema di solito è prima del mastering: leggi [come rendere un mix più forte senza schiacciarlo](/it/articoli/come-rendere-un-mix-piu-forte).
+Se il tuo mix non riesce a salire senza perdere punch, il problema di solito è prima del mastering: leggi [come rendere un mix più forte senza schiacciarlo](/it/articoli/come-rendere-un-mix-piu-forte). Se invece il mix è pronto e vuoi lasciare la scelta a un altro paio di orecchie, c’è il [mastering online](/it/mastering-online).
 
 <div class="callout"><p><strong>Vuoi un master forte che respiri ancora?</strong> È il mio equilibrio preferito. Mastering da $60, con versioni per club e streaming.</p><a class="cta" href="/it/#contact">Masterizza il mio brano</a></div>

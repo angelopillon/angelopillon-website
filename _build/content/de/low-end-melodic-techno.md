@@ -38,7 +38,7 @@ Ein reiner Sinus-Sub verschwindet auf kleinen Lautsprechern. Die Lösung ist nic
 
 Zuerst die Ohren, immer, aber Zahlen fangen auf, was müde Ohren übersehen. Schick den Track nach dem Bounce durch meinen kostenlosen [Stereo-Phasenanalysator](/tools/stereo-phase-analyzer): Die Tabelle pro Band zeigt, welcher Anteil deiner Energie im Sub- und Bassbereich liegt und ob er wirklich mono ist. Mach dasselbe mit einer kommerziellen Referenz aus deinem Genre. Trägt dein Bass einen deutlich größeren Anteil als die Referenz, frisst du Headroom: Der Drop schlägt dann weicher, nicht härter.
 
-Wie ich Kick und Rumble in der letzten Phase schütze, erkläre ich im Leitfaden zum [Techno-Mastering](/de/artikel/techno-mastering).
+Wie ich Kick und Rumble in der letzten Phase schütze, erkläre ich im Leitfaden zum [Techno-Mastering](/de/artikel/techno-mastering). Wenn du mir den ganzen Track geben willst: [Mixing und Mastering für Techno und EDM](/de/techno-edm-mixing-mastering).
 
 Phase, Zusammenspiel und Messwerte der beiden, für jedes Genre, stehen in [Kick und Bass mischen](/de/artikel/kick-und-bass-mischen).
 

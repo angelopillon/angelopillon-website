@@ -27,8 +27,8 @@
 
 {% if ab %}<section class="band band--coal listen" id="listen" aria-labelledby="h-listen">
   <div class="wrap split-head">
-    <h2 class="t2" id="h-listen">{{ lt.h2 }}</h2>
-    <p class="lead">{{ lt.lead }}</p>
+    <h2 class="t2" id="h-listen">{{ lt.h2|nb }}</h2>
+    {% if lt.more %}<div><p class="lead">{{ lt.lead }}</p><p class="hero__cta"><a class="link" href="{{ ui.home }}#listen">{{ lt.more }}</a></p></div>{% else %}<p class="lead">{{ lt.lead }}</p>{% endif %}
   </div>
   {{ sell_ui.player(ab, abt, lt) }}
   <div class="wrap">{{ sell_ui.want(tx.want, "", cta, card.name, tx.like) }}</div>
@@ -125,6 +125,9 @@
       {% for o in others %}<a href="{{ o.href }}"><b>{{ o.name }}</b><span>{{ o.desc }}</span><i>{{ o.price }}</i></a>
       {% endfor %}
     </div>
+    {% if genres %}<h2 class="t2 genres__h">{{ gu.others }}.</h2>
+    {{ sell_ui.genres(genres) }}
+    {% endif %}
   </div>
 </section>
 

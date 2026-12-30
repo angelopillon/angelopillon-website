@@ -37,6 +37,7 @@ import home_text as HT  # noqa: E402
 import sell_text as SX  # noqa: E402
 import reviews as RV  # noqa: E402
 import pitch_text as PT  # noqa: E402
+import genres as GN  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 B = ROOT / "_build"
@@ -390,8 +391,17 @@ def ui_for(lang):
     u["ft_cols"][1]["links"].insert(0, dict(label=next(l for k, l, h in S.NAV[lang] if k == "contact"), href=u["contact_href"], ext=False))
     if CFG.get("instagram"):
         u["ft_cols"][-1]["links"].insert(0, dict(label="Instagram", href=CFG["instagram"], ext=True))
-    u["svc_links"] = service_links(site)
+    if lang in GN.PAGES:
+        u["ft_cols"].insert(1, dict(title=GN.UI[lang]["label"], links=[dict(label=g["name"], href=g["href"], ext=False) for g in GN.tiles(lang)]))
+    u["svc_links"] = [dict(x, name=SV.LINK[site][x["key"]]) for x in service_links(site)]
     return u
+
+
+def genre_links(text, lang):
+    """[words](afro) in a text becomes a link to the page of that genre."""
+    if "](" not in text:
+        return text
+    return Markup(re.sub(r"\[([^\]]+)\]\((\w+)\)", lambda m: f'<a href="{GN.PAGES[lang][m[2]]["path"]}">{m[1]}</a>', str(escape(text))))
 
 
 def service_links(lang):
@@ -438,7 +448,12 @@ PERSON = {"@type": "Person", "@id": SITE + "/#angelo", "name": "Angelo Pillon", 
           "workLocation": [{"@type": "Place", "name": "Milano", "address": {"@type": "PostalAddress", "addressLocality": "Milano", "addressCountry": "IT"}},
                            {"@type": "Place", "name": "Friuli", "address": {"@type": "PostalAddress", "addressRegion": "Friuli-Venezia Giulia", "addressCountry": "IT"}}],
           "knowsLanguage": ["it", "en", "de", "es"],
-          "address": {"@type": "PostalAddress", "addressLocality": "Milano", "addressCountry": "IT"}}
+          "address": {"@type": "PostalAddress", "addressLocality": "Milano", "addressCountry": "IT"}, "worksFor": {"@id": SITE + "/#service"}}
+
+# The business as every page names it: same @id as the full description on the home, so search engines join the pages.
+# No aggregateRating here: Google's rules exclude ratings collected on other sites and ratings of a business on its own pages. The 4.9 stays where people read it.
+STUDIO = {"@type": "ProfessionalService", "@id": SITE + "/#service", "name": "Angelo Pillon, mixing and mastering", "url": SITE + "/", "image": SITE + "/assets/img/studio-1-1400.jpg",
+          "address": {"@type": "PostalAddress", "addressLocality": "Milano", "addressCountry": "IT"}, "founder": {"@id": SITE + "/#angelo"}}
 
 
 # ---------------------------------------------------------------- articles
@@ -1117,16 +1132,15 @@ def home_pages(arts):
                                                      ui=ui, adm_href=adm["path"] if adm else None, asset_v=V,
                                                      s=s, c=S.COSMOS[lang], lang=lang, reviews=[RV.card(x, lang) for x in RV.HOME[lang]], tools=tool_list(lang if lang in TL.LANGS else cl), posts=posts, channels=channels_html(lang),
                                                      meter_href=ui["meter_href"], tools_href=ui["tools_href"], privacy_href=ui["privacy_href"], form_action=form_action(lang), sell=SELL[lang],
-                                                     codes=S.CLIENT_CODES, label_quote=RV.card(RV.LABELS, lang), playlist=S.SPOTIFY_PLAYLIST, proof=proof, ab=ab, abt=AB_TEXT[lang], v=HOME_V3[lang], near=RV.card(RV.NEAR[lang], lang), countries=countries(lang), about=AB.ABOUT[lang],
+                                                     codes=S.CLIENT_CODES, genres=GN.tiles(lang), gu=GN.UI[lang], label_quote=RV.card(RV.LABELS, lang), playlist=S.SPOTIFY_PLAYLIST, proof=proof, ab=ab, abt=AB_TEXT[lang], v=HOME_V3[lang], near=RV.card(RV.NEAR[lang], lang), countries=countries(lang), about=AB.ABOUT[lang],
                                                      prod=pd)
         org = {"@context": "https://schema.org", "@type": "ProfessionalService", "@id": SITE + "/#service", "name": "Angelo Pillon, mixing and mastering",
                "description": s["description"], "url": SITE + S.HOMES[lang], "image": SITE + "/assets/img/studio-1-1400.jpg", "logo": SITE + "/assets/img/icon-512.png",
                "address": {"@type": "PostalAddress", "addressLocality": "Milano", "addressCountry": "IT"}, "areaServed": "Worldwide", "knowsLanguage": ["en", "it", "de", "es"],
                "founder": PERSON, "sameAs": [CFG["fiverr"], CFG["soundbetter"]] + ([CFG["instagram"]] if CFG.get("instagram") else []), **({"vatID": "IT" + CFG["piva"]} if CFG.get("piva") else {}),
-               "aggregateRating": {"@type": "AggregateRating", "ratingValue": RV.AVERAGE, "bestRating": "5", "ratingCount": RV.COUNT},
                "makesOffer": [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": sv["name"]}, "priceSpecification": {"@type": "PriceSpecification", "minPrice": sv["p"], "priceCurrency": "USD"}} for sv in s["services"]]}
         faq = {"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": lang, "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in s["faqs"]]}
-        site = {"@context": "https://schema.org", "@type": "WebSite", "name": "Angelo Pillon", "url": SITE + "/", "inLanguage": lang}
+        site = {"@context": "https://schema.org", "@type": "WebSite", "@id": SITE + "/#website", "name": "Angelo Pillon", "alternateName": "angelopillon.com", "url": SITE + "/", "inLanguage": lang, "publisher": {"@id": SITE + "/#angelo"}}
         add_page(path=S.HOMES[lang], lang=lang, title=s["title"], description=s["description"], main=Markup(main), alt_key="home", jsonld=[org, faq, site],
                  scripts=["/assets/js/home.js"], css=["core.css", "pages.css"], og_image=f"/assets/og/{lang}-home.png", og_title=s["title"],
                  og_args=dict(title=o["h1a"] + " " + o["h1b"], kicker={"en": "Mixing and mastering", "it": "Mix e mastering", "de": "Mixing und Mastering", "es": "Mezcla y mastering"}[lang], readout=""),
@@ -1157,8 +1171,7 @@ def production_pages():
         main = env.get_template("production.html").render(p=p, lang=lang, contact_href=S.HOMES[lang] + "?s=prod#contact", services_href=S.HOMES[lang] + "#services")
         svc = {"@context": "https://schema.org", "@type": "Service", "name": p["crumb"], "serviceType": "Music production and arrangement", "description": p["description"],
                "url": SITE + p["path"], "inLanguage": lang, "areaServed": "Worldwide",
-               "provider": {"@type": "ProfessionalService", "@id": SITE + "/#service", "name": "Angelo Pillon, mixing and mastering", "url": SITE + "/",
-                            "image": SITE + "/assets/img/studio-1-1400.jpg", "address": {"@type": "PostalAddress", "addressLocality": "Milano", "addressCountry": "IT"}},
+               "provider": STUDIO,
                "hasOfferCatalog": {"@type": "OfferCatalog", "name": p["crumb"],
                                    "itemListElement": [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": t, "description": d}} for t, d in p["sv"]]}}
         jl = [svc, crumbs_ld([(p["home"], S.HOMES[lang]), (p["crumb"], p["path"])])]
@@ -1197,20 +1210,54 @@ def service_pages(arts):
             related = [read_card(a) for a in related]
             # the before/after pairs are mixes and masters: they are not shown on the page that sells a written report
             player = ab if k != "feedback" else None
-            main = env.get_template("service.html").render(ui=ui, u=u, p=p, card=card, key=k, cta=HT.OPEN[lang]["cta"], lt=listen_text(lang), photo_alt=home["e_alt2" if k in ("mix", "feedback") else "e_alt"], proof=proof, steps=FEEDBACK_STEPS[lang] if k == "feedback" else tx["steps"], others=[o for o in links if o["key"] != k],
+            shown = dict(p, sections=[(h, [genre_links(t, lang) for t in ps]) for h, ps in p["sections"]])
+            main = env.get_template("service.html").render(ui=ui, u=u, p=shown, card=card, key=k, cta=HT.OPEN[lang]["cta"], lt=listen_text(lang), photo_alt=home["e_alt2" if k in ("mix", "feedback") else "e_alt"], proof=proof, steps=FEEDBACK_STEPS[lang] if k == "feedback" else tx["steps"], others=[o for o in links if o["key"] != k],
                                                           related=related, ct_h2=tx["ct_h2_mix" if k in ("master", "feedback") else "ct_h2"], ct_intro=tx["ct_intro"], tx=tx, near=RV.card((RV.NEAR_FEEDBACK if k == "feedback" else RV.NEAR)[lang], lang), lang=lang, ab=player, abt=AB_TEXT[lang], quotes=[RV.card(x, lang) for x in ([RV.SERVICE_OWN[lang][k]] if lang in RV.SERVICE_OWN else []) + RV.SERVICE[k]],
-                                                          rv_h2=home["rv_h2"], rv_intro=home["rv_intro"], sell=dict(SELL[lang], next=NEXT_FEEDBACK[lang]) if k == "feedback" else SELL[lang], fs=form_strings(lang), form_action=form_action(lang), channels=channels_html(lang))
+                                                          rv_h2=home["rv_h2"], rv_intro=home["rv_intro"], sell=dict(SELL[lang], next=NEXT_FEEDBACK[lang]) if k == "feedback" else SELL[lang], fs=form_strings(lang), form_action=form_action(lang), channels=channels_html(lang),
+                                                          genres=GN.tiles(lang) if k in ("mix", "master") else None, gu=dict(GN.UI[lang], others=GN.UI[lang]["h2"].rstrip(".")))
             prices = [card["p"]] + [int(re.sub(r"[^0-9]", "", pr)) for _, pr in card["tiers"]]
             svc = {"@context": "https://schema.org", "@type": "Service", "name": p["h1"], "serviceType": p["name"], "description": p["description"], "url": SITE + p["path"],
-                   "inLanguage": lang, "areaServed": "Worldwide", "provider": {"@type": "ProfessionalService", "@id": SITE + "/#service", "name": "Angelo Pillon, mixing and mastering", "url": SITE + "/",
-                                                                               "image": SITE + "/assets/img/studio-1-1400.jpg", "address": {"@type": "PostalAddress", "addressLocality": "Milano", "addressCountry": "IT"},
-                                                                               "aggregateRating": {"@type": "AggregateRating", "ratingValue": RV.AVERAGE, "bestRating": "5", "ratingCount": RV.COUNT}},
+                   "inLanguage": lang, "areaServed": "Worldwide", "provider": STUDIO,
                    "offers": {"@type": "AggregateOffer", "priceCurrency": "USD", "lowPrice": str(min(prices)), "highPrice": str(max(prices)), "offerCount": str(max(1, len(card["tiers"])))}}
             faq = {"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": lang, "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in p["faqs"]]}
             add_page(path=p["path"], lang=lang, title=p["title"], description=p["description"], main=main, alt_key="svc-" + k, nav_current="services", body_class="is-service", css=["core.css", "pages.css"],
                      scripts=(["/assets/js/home.js"] if player else []), contact_here=True,
                      jsonld=[svc, faq, crumbs_ld([(ui["home_label"], S.HOMES[lang]), (p["name"], p["path"])])],
                      og_image=f"/assets/og/{lang}-svc-{k}.png", og_title=p["h1"], og_args=dict(title=p["h1"], kicker=card["price"], readout=card["time"], art=f"macro/{k}-1600.webp"))
+
+
+# ---------------------------------------------------------------- genre pages
+def genre_pages(arts):
+    """One page for each genre and language: the same shop as a service page, with the tracks, the way of working and the questions of that music."""
+    ab = {t["title"]: t for t in ab_tracks()}
+    for lang in S.LANGS:
+        ui, u, tx, gu, home = ui_for(lang), SV.UI[lang], SX.TX[lang], GN.UI[lang], S.HOME[lang]
+        offers = with_offers(lang, home["services"])
+        mix, master = offers[SV.SVC_INDEX["mix"]], offers[SV.SVC_INDEX["master"]]
+        # the price list of a genre page says both things: the full mix, and the master alone for who has the mix already
+        card = dict(mix, tiers=mix["tiers"] + [(label, price) for label, (_, price) in zip(gu["solo"], master["tiers"])], pack_price=master["pack_price"], pack_was=master["pack_was"])
+        proof = [(v, S.COSMOS[lang].get(k, k)) for v, k in HOME_PROOF[lang]]
+        pool = [a for a in arts if a["lang"] == S.ARTICLE_LANG[lang]]
+        for k in GN.ORDER:
+            p = GN.PAGES[lang][k]
+            tracks = [ab[t] for t in GN.TRACKS[k]]
+            lt = dict(listen_text(lang), h2=p["listen_h"], lead=p["listen_p"], cols=len(tracks), more=gu["all"])
+            wanted = GN.RELATED[k]
+            related = sorted([a for a in pool if a["group"] in wanted or a["slug"] in wanted], key=lambda a: min(wanted.index(x) for x in (a["group"], a["slug"]) if x in wanted))[:4]
+            keys = list(GN.QUOTES[k])
+            own = GN.OWN.get(lang, {}).get(k)
+            if own:
+                keys.insert(1, own)
+            main = env.get_template("service.html").render(ui=ui, u=dict(u, other_h=gu["services"]), p=p, card=card, key=k, cta=HT.OPEN[lang]["cta"], lt=lt, photo_alt=home["e_alt"], proof=proof, steps=tx["steps"], others=service_links(lang),
+                                                          related=[read_card(a) for a in related], ct_h2=tx["ct_h2"], ct_intro=tx["ct_intro"], tx=tx, near=RV.card(RV.NEAR[lang], lang), lang=lang, ab=tracks, abt=AB_TEXT[lang], quotes=[RV.card(x, lang) for x in keys],
+                                                          rv_h2=home["rv_h2"], rv_intro=home["rv_intro"], sell=SELL[lang], fs=form_strings(lang), form_action=form_action(lang), channels=channels_html(lang), genres=GN.tiles(lang, k), gu=gu)
+            prices = [int(re.sub(r"[^0-9]", "", pr)) for _, pr in card["tiers"]]
+            svc = {"@context": "https://schema.org", "@type": "Service", "name": p["h1"], "serviceType": "Mixing and mastering", "category": GN.PAGES["en"][k]["name"], "description": p["description"], "url": SITE + p["path"], "inLanguage": lang, "areaServed": "Worldwide", "provider": STUDIO,
+                   "offers": {"@type": "AggregateOffer", "priceCurrency": "USD", "lowPrice": str(min(prices)), "highPrice": str(max(prices)), "offerCount": str(len(card["tiers"]))}}
+            faq = {"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": lang, "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in p["faqs"]]}
+            add_page(path=p["path"], lang=lang, title=p["title"], description=p["description"], main=main, alt_key="gen-" + k, nav_current="services", body_class="is-service", css=["core.css", "pages.css"], scripts=["/assets/js/home.js"], contact_here=True,
+                     jsonld=[svc, faq, crumbs_ld([(ui["home_label"], S.HOMES[lang]), (p["name"], p["path"])])],
+                     og_image=f"/assets/og/{lang}-gen-{k}.png", og_title=p["h1"], og_args=dict(title=p["h1"], kicker=card["price"], readout=card["time"], art=f"macro/{k}-1600.webp"))
 
 
 # ---------------------------------------------------------------- legal + 404
@@ -1253,7 +1300,7 @@ def pitch_offer(lang, k):
     price, time = PT.SUMS[lang][k] if lang in PT.SUMS else (card["price"], card["time"])
     title, text = PT.PITCH[lang][k]
     href = SV.PAGES[site][k]["path"]
-    return dict(k=k, title=title, text=text, price=price, time=time, href=href, go=href + "#contact", cta=PT.CTA[lang], cta_this=PT.CTA_THIS[lang], more=PT.MORE[lang])
+    return dict(k=k, title=title, text=text, price=price, time=time, href=href, go=href + "#contact", cta=PT.CTA[lang], cta_this=PT.CTA_THIS[lang], more=PT.MORE_SVC.get(lang, {}).get(k) or PT.MORE[lang])
 
 
 def offer_cards(arts):
@@ -1275,7 +1322,10 @@ def offer_cards(arts):
             else:
                 o = pitch_offer(lang, k)
             link = c.select_one("a.cta").extract()
-            if "#" not in link["href"]:
+            genre = GN.ARTICLES.get(a["group"])
+            if genre and k in ("mix", "master"):
+                o.update(href=GN.PAGES[lang][genre]["path"], more=GN.more(lang, genre), pic=genre)   # the way out of an article on a genre is the page of that genre
+            elif "#" not in link["href"]:
                 o["more"] = link.get_text(" ", strip=True)   # a link to the page of the service keeps its own words
             strong = c.find(["strong", "b"])
             if strong:
@@ -1433,6 +1483,9 @@ def write_llms():
     lines += ["", "## Services", ""]
     for l in S.LANGS:
         lines += [f"- [{SV.PAGES[l][k]['name']} ({l})]({SITE}{SV.PAGES[l][k]['path']})" for k in SV.ORDER]
+    lines += ["", "## Mixing and mastering by genre (with before and after examples)", ""]
+    for l in S.LANGS:
+        lines += [f"- [{GN.PAGES[l][k]['h1']}]({SITE}{GN.PAGES[l][k]['path']}): {GN.PAGES[l][k]['description']}" for k in GN.ORDER]
     lines += ["", "## Free audio tools (run in the browser, nothing is uploaded)", ""]
     for l in TL.LANGS:
         lines += [f"- [{t['h1'][l]}]({SITE}{t['path'][l]}): {t['short'][l]}" for t in TL.TOOLS]
@@ -1729,6 +1782,7 @@ def main():
     arts = load_articles()
     home_pages(arts)
     service_pages(arts)
+    genre_pages(arts)
     about_pages()
     production_pages()
     article_pages(arts)

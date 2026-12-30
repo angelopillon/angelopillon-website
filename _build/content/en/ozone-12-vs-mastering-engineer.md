@@ -91,7 +91,7 @@ The Master Assistant does not solve this: it analyses the file, not your listeni
 
 To work out how loud your master should be, read [how loud should your master be](/how-loud-should-your-master-be).
 
-If you want to compare the cost of an engineer with that of an algorithm, I gathered the 2026 price tiers in [how much mixing and mastering cost](/how-much-does-mixing-and-mastering-cost).
+If you want to compare the cost of an engineer with that of an algorithm, I gathered the 2026 price tiers in [how much mixing and mastering cost](/how-much-does-mixing-and-mastering-cost). My [online mastering](/mastering-engineer) starts at $60 a track.
 
 ## Frequently asked questions
 

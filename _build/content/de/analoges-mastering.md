@@ -67,6 +67,6 @@ Und es gibt einen praktischen Aspekt: Eine analoge Kette muss sorgfältig dokume
 
 ## Hybrid oder alles in der DAW?
 
-Man kann hervorragende Master komplett digital machen, und manche Tracks stelle ich so fertig. Die hybride Kette ist keine Qualitätsgarantie: Sie ist eine Reihe zusätzlicher Optionen. Entscheidend ist, sie richtig zu wählen. Wenn dich der Vergleich im Detail interessiert, habe ich darüber in [Hybrides Mastering oder alles in der DAW](/de/artikel/hybrid-vs-itb-mastering) geschrieben.
+Man kann hervorragende Master komplett digital machen, und manche Tracks stelle ich so fertig. Die hybride Kette ist keine Qualitätsgarantie: Sie ist eine Reihe zusätzlicher Optionen. Entscheidend ist, sie richtig zu wählen. Wenn dich der Vergleich im Detail interessiert, habe ich darüber in [Hybrides Mastering oder alles in der DAW](/de/artikel/hybrid-vs-itb-mastering) geschrieben. Und wenn du sie auf deinem Track hören willst: Hier geht es zum [analogen Mastering online](/de/mastering-engineer).
 
 <div class="callout"><p><strong>Willst du deinen Track durch die hybride Kette hören?</strong> Mastering ab $60, in 48 Stunden, mit den analogen Stufen, die zu deinem Track passen.</p><a class="cta" href="/de/#contact">Projekt starten</a></div>

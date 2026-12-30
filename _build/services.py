@@ -39,6 +39,14 @@ RELATED = {
                  "gain-staging-daw", "gain-staging-in-your-daw"],
 }
 
+# the words of a link to each service, wherever a link stands alone (author box of the articles)
+LINK = {
+    "it": dict(mix="Mix e mastering online", master="Mastering online", stem="Stem mastering", feedback="Feedback sul mix"),
+    "en": dict(mix="Online mixing and mastering", master="Online mastering", stem="Stem mastering", feedback="Mix feedback"),
+    "de": dict(mix="Mixing und Mastering online", master="Online-Mastering", stem="Stem-Mastering", feedback="Mix-Feedback"),
+    "es": dict(mix="Mezcla y mastering online", master="Mastering online", stem="Stem mastering", feedback="Feedback de mezcla"),
+}
+
 PAGES = {}
 
 # ------------------------------------------------------------------ English
@@ -57,7 +65,7 @@ PAGES["en"] = {
                 "Corrective work happens in the DAW with UAD, FabFilter and Waves, where every move can be recalled. Then the mix runs through analog stages chosen for the song: SSL Fusion for cohesion and depth, API 2500 for bus compression and punch, a Pultec style EQ for tone, tape for harmonics and low end density, 1176 and LA-2A on vocals and drums.",
                 "The master is part of the job. True peak is limited at −0.3 or −0.2 dBTP and loudness is set for where the track is going: streaming, club or radio."]),
             ("Genres I mix every week", [
-                "Techno, melodic techno, house, afro house and EDM, where the low end and the space around it carry the track. Pop, R&B and rap, where the vocal has to sit on top without fighting the beat. Rock, when the drums need room and the guitars need width.",
+                "[Techno and EDM](techno), [house and tech house](house), [afro house and melodic house](afro), where the low end and the space around it carry the track. [Pop and R&B](pop), [rap and hip hop](rap), where the vocal has to sit on top without fighting the beat. Rock, when the drums need room and the guitars need width.",
                 "This service is mix and master only: arrangement and edits such as radio versions come from you, ready to mix. Production and arrangement are a separate service."]),
         ],
         includes=["Full mix from your stems, with the master included", "Vocal tuning as part of the mix", "A first version with notes on what I changed and why",
@@ -81,7 +89,7 @@ PAGES["en"] = {
                 "Mastering cannot fix a vocal that is buried or a kick that fights the bass. If I hear that, I tell you before I start, and stem mastering or a mix revision is usually the better route."]),
             ("Loudness and true peak, set for where the track is going", [
                 "Streaming services normalise playback, so a master pushed to the limit gains nothing and loses punch. I choose the loudness by genre and destination: club masters run hotter, streaming masters keep more dynamics. True peak is limited at −0.3 or −0.2 dBTP, which keeps level and stays clear of codec clipping.",
-                "You can check every version yourself with the free LUFS meter on this site."]),
+                "The right level changes with the music. Here is how I work on [afro house and melodic house](afro), [house and tech house](house), [techno and EDM](techno), [pop and R&B](pop), [rap and hip hop](rap). You can check every version yourself with the free LUFS meter on this site."]),
             ("The analog chain", [
                 "After the corrective work in the box, the mix passes through SSL Fusion for cohesion and depth, API 2500 for bus compression, a Pultec style EQ for musical tone shaping and tape for harmonics and low end density. Stages are chosen track by track, not stacked out of habit.",
                 "I am an Apple Digital Masters certified engineer, so masters can be delivered to that standard when your distributor supports it."]),
@@ -121,7 +129,7 @@ PAGES["en"] = {
     "feedback": dict(
         path="/mix-feedback", name="Mix feedback",
         title="Mix Feedback: Professional Mix Review | Angelo Pillon",
-        description="Send your mix and get a PDF report from a working mix engineer: strengths, problems and fixes in order of priority, with spectrum and LUFS analysis. From $45, 48 hours.",
+        description="Send your mix and get a PDF report from a working mix engineer: what works, what doesn’t and what to fix first, with spectrum and LUFS analysis. From $45.",
         h1="Mix feedback from a working mix engineer",
         lead="You mix your own music and want to know what is holding it back. I listen on a calibrated analog system and send a written report you can act on the same day.",
         sections=[
@@ -144,8 +152,8 @@ PAGES["en"] = {
 PAGES["it"] = {
     "mix": dict(
         path="/it/mix-e-mastering-online", name="Mix e master",
-        title="Fonico di mix a Milano: mix e mastering online | Angelo Pillon",
-        description="Fonico di mix a Milano, anche online. Le tue tracce mixate e masterizzate in catena ibrida analogica, intonazione della voce compresa. Da $125, 3-5 giorni.",
+        title="Mix e mastering online, fonico di mix a Milano | Angelo Pillon",
+        description="Mix e mastering online da un fonico di mix a Milano: le tue tracce in catena ibrida analogica, intonazione della voce compresa. Da $125, in 3-5 giorni.",
         h1="Mix engineer a Milano: mix e mastering online",
         lead="Mandami le tracce. Mixo e masterizzo il brano in una catena ibrida analogica e digitale e ti torna indietro un disco bilanciato, profondo e pronto per uscire.",
         sections=[
@@ -156,7 +164,7 @@ PAGES["it"] = {
                 "Il lavoro correttivo si fa nel DAW con UAD, FabFilter e Waves, dove ogni scelta si può richiamare. Poi il mix passa negli stadi analogici scelti per quel brano: SSL Fusion per coesione e profondità, API 2500 per compressione di bus e punch, un EQ stile Pultec per il timbro, il nastro per armoniche e densità delle basse, 1176 e LA-2A su voce e batteria.",
                 "Il master fa parte del lavoro. Il true peak è limitato a −0,3 o −0,2 dBTP e la loudness è impostata per la destinazione del brano: streaming, club o radio."]),
             ("I generi che mixo ogni settimana", [
-                "Techno, melodic techno, house, afro house ed EDM, dove le basse e lo spazio attorno reggono il brano. Pop, R&B e rap, dove la voce deve stare davanti senza litigare con la base. Rock, quando la batteria ha bisogno di aria e le chitarre di larghezza.",
+                "[Techno ed EDM](techno), [house e tech house](house), [afro house e melodic house](afro), dove le basse e lo spazio attorno reggono il brano. [Pop e R&B](pop), [rap e trap](rap), dove la voce deve stare davanti senza litigare con la base. Rock, quando la batteria ha bisogno di aria e le chitarre di larghezza.",
                 "Questo servizio è solo mix e mastering: arrangiamento ed edit come le radio edit li prepari tu, pronti per il mix. Produzione e arrangiamento sono un servizio a parte."]),
         ],
         includes=["Mix completo dalle tue tracce, con il master compreso", "Intonazione della voce dentro il mix", "Una prima versione con le note su cosa ho cambiato e perché",
@@ -171,7 +179,7 @@ PAGES["it"] = {
     "master": dict(
         path="/it/mastering-online", name="Mastering",
         title="Mastering online e a Milano, in analogico | Angelo Pillon",
-        description="Mastering analogico da un fonico certificato Apple Digital Masters. Forte, pulito e sicuro su ogni piattaforma. Da $60 a brano, 48 ore, 4,9/5 su oltre 800 recensioni.",
+        description="Mastering online in analogico, da un fonico certificato Apple Digital Masters. Forte, pulito, sicuro su ogni piattaforma. Da $60 a brano, in 48 ore.",
         h1="Mastering online in catena analogica, da Milano",
         lead="Mandami il mix stereo. In circa 48 ore ricevi un master forte quanto serve, ancora dinamico e sicuro su ogni piattaforma su cui uscirà.",
         sections=[
@@ -180,7 +188,7 @@ PAGES["it"] = {
                 "Il mastering non può sistemare una voce sepolta o una cassa che litiga con il basso. Se lo sento te lo dico prima di iniziare: di solito la strada giusta è lo stem mastering o una revisione del mix."]),
             ("Loudness e true peak, impostati per la destinazione", [
                 "Le piattaforme di streaming normalizzano il volume, quindi un master spinto al limite non guadagna nulla e perde impatto. Scelgo la loudness in base a genere e destinazione: i master per il club sono più forti, quelli per lo streaming tengono più dinamica. Il true peak è limitato a −0,3 o −0,2 dBTP, così il livello resta e i codec non vanno in clipping.",
-                "Puoi controllare ogni versione con il misuratore LUFS gratuito di questo sito."]),
+                "Il livello giusto cambia con la musica. Qui racconto come lavoro su [afro house e melodic house](afro), [house e tech house](house), [techno ed EDM](techno), [pop e R&B](pop), [rap e trap](rap). Puoi controllare ogni versione con il misuratore LUFS gratuito di questo sito."]),
             ("La catena analogica", [
                 "Dopo il lavoro correttivo nel computer, il mix passa in SSL Fusion per coesione e profondità, API 2500 per la compressione di bus, un EQ stile Pultec per il timbro e nel nastro per armoniche e densità delle basse. Gli stadi si scelgono brano per brano, non si impilano per abitudine.",
                 "Sono certificato Apple Digital Masters, quindi i master possono essere consegnati secondo quello standard quando il tuo distributore lo prevede."]),
@@ -220,7 +228,7 @@ PAGES["it"] = {
     "feedback": dict(
         path="/it/feedback-mix", name="Feedback sul mix",
         title="Feedback sul mix: analisi professionale | Angelo Pillon",
-        description="Mandami il tuo mix e ricevi un report PDF da un mix engineer: punti di forza, problemi e correzioni in ordine di priorità, con analisi di spettro e LUFS. Da $45, 48 ore.",
+        description="Mandami il mix e ricevi un report PDF: cosa funziona, cosa no e cosa correggere, in ordine di priorità, con analisi di spettro e LUFS. Da $45, in 48 ore.",
         h1="Feedback sul tuo mix da un mix engineer",
         lead="Mixi da solo e vuoi capire cosa trattiene il brano. Ascolto su un sistema analogico calibrato e ti mando un report scritto su cui puoi lavorare il giorno stesso.",
         sections=[
@@ -243,8 +251,8 @@ PAGES["it"] = {
 PAGES["de"] = {
     "mix": dict(
         path="/de/mixing-engineer", name="Mix und Master",
-        title="Mixing Engineer online: Mixing & Mastering | Angelo Pillon",
-        description="Song mischen lassen vom Mixing Engineer: deine Spuren gemischt und gemastert in einer hybriden Analogkette, Vocal-Tuning inklusive. Ab $125, 3 bis 5 Tage.",
+        title="Mixing & Mastering online: Song mischen lassen | Angelo Pillon",
+        description="Song mischen und mastern lassen vom Mixing Engineer: deine Spuren in einer hybriden Analogkette, Vocal-Tuning inklusive. Ab $125, in 3 bis 5 Tagen.",
         h1="Mixing Engineer für deinen Song, online aus Mailand",
         lead="Schick mir die Spuren. Ich mische und mastere den Track in einer hybriden analogen und digitalen Kette, und du bekommst eine ausgewogene, tiefe und veröffentlichungsreife Aufnahme zurück.",
         sections=[
@@ -255,7 +263,7 @@ PAGES["de"] = {
                 "Die Korrekturen passieren in der DAW mit UAD, FabFilter und Waves, wo jede Einstellung abrufbar bleibt. Danach läuft der Mix durch analoge Stufen, die für den Song gewählt werden: SSL Fusion für Zusammenhalt und Tiefe, API 2500 für Buskompression und Punch, ein EQ im Pultec-Stil für den Klang, Band für Obertöne und Dichte im Bass, 1176 und LA-2A auf Stimme und Drums.",
                 "Das Master gehört dazu. Der True Peak wird bei −0,3 oder −0,2 dBTP begrenzt, die Lautheit richtet sich nach dem Ziel des Tracks: Streaming, Club oder Radio."]),
             ("Genres, die ich jede Woche mische", [
-                "Techno, Melodic Techno, House, Afro House und EDM, wo der Bass und der Raum darum den Track tragen. Pop, R&B und Rap, wo die Stimme vorne sitzen muss, ohne mit dem Beat zu kämpfen. Rock, wenn die Drums Raum und die Gitarren Breite brauchen.",
+                "[Techno und EDM](techno), [House und Tech House](house), [Afro House und Melodic House](afro), wo der Bass und der Raum darum den Track tragen. [Pop und R&B](pop), [Rap und Hip-Hop](rap), wo die Stimme vorne sitzen muss, ohne mit dem Beat zu kämpfen. Rock, wenn die Drums Raum und die Gitarren Breite brauchen.",
                 "Diese Leistung ist nur Mixing und Mastering: Arrangement und Edits wie Radio-Versionen kommen von dir, fertig für den Mix. Produktion und Arrangement sind eine eigene Leistung."]),
         ],
         includes=["Kompletter Mix aus deinen Spuren, Master inklusive", "Vocal-Tuning als Teil des Mixes", "Eine erste Version mit Notizen, was ich geändert habe und warum",
@@ -279,7 +287,7 @@ PAGES["de"] = {
                 "Mastering kann keine vergrabene Stimme und keine Kick retten, die mit dem Bass kämpft. Wenn ich das höre, sage ich es dir vor dem Start. Meist ist dann Stem-Mastering oder eine Mix-Revision der bessere Weg."]),
             ("Lautheit und True Peak, passend zum Ziel", [
                 "Streamingdienste normalisieren die Wiedergabe. Ein Master am Anschlag gewinnt also nichts und verliert Punch. Ich wähle die Lautheit nach Genre und Ziel: Club-Master sind lauter, Streaming-Master behalten mehr Dynamik. Der True Peak wird bei −0,3 oder −0,2 dBTP begrenzt, das hält den Pegel und bleibt vom Codec-Clipping weg.",
-                "Jede Version kannst du selbst mit dem kostenlosen LUFS-Meter dieser Seite prüfen."]),
+                "Der richtige Pegel hängt von der Musik ab. So arbeite ich an [Afro House und Melodic House](afro), [House und Tech House](house), [Techno und EDM](techno), [Pop und R&B](pop), [Rap und Hip-Hop](rap). Jede Version kannst du selbst mit dem kostenlosen LUFS-Meter dieser Seite prüfen."]),
             ("Die Analogkette", [
                 "Nach den Korrekturen im Rechner läuft der Mix durch SSL Fusion für Zusammenhalt und Tiefe, API 2500 für Buskompression, einen EQ im Pultec-Stil für musikalische Klangformung und Band für Obertöne und Dichte im Bass. Die Stufen werden pro Track gewählt, nicht aus Gewohnheit gestapelt.",
                 "Ich bin Apple Digital Masters zertifiziert. Master können also nach diesem Standard geliefert werden, wenn dein Vertrieb ihn unterstützt."]),
@@ -319,7 +327,7 @@ PAGES["de"] = {
     "feedback": dict(
         path="/de/mix-feedback", name="Mix-Feedback",
         title="Mix-Feedback vom Mixing Engineer | Angelo Pillon",
-        description="Schick deinen Mix und erhalte einen PDF-Report vom Mixing Engineer: Stärken, Probleme und Korrekturen nach Priorität, mit Spektrum- und LUFS-Analyse. Ab $45, 48 Stunden.",
+        description="Schick deinen Mix und erhalte einen PDF-Report: was funktioniert, was nicht und was du zuerst korrigierst, mit Spektrum- und LUFS-Analyse. Ab $45, 48 Stunden.",
         h1="Mix-Feedback von einem Mixing Engineer",
         lead="Du mischst deine Musik selbst und willst wissen, was sie zurückhält. Ich höre auf einem kalibrierten analogen System und schicke dir einen Report, mit dem du am selben Tag arbeiten kannst.",
         sections=[
@@ -342,8 +350,8 @@ PAGES["de"] = {
 PAGES["es"] = {
     "mix": dict(
         path="/es/ingeniero-de-mezcla", name="Mezcla y master",
-        title="Ingeniero de mezcla online: mezcla y mastering | Angelo Pillon",
-        description="Contrata a un ingeniero de mezcla online. Tus pistas mezcladas y masterizadas en una cadena híbrida analógica, afinación de voz incluida. Desde $125, de 3 a 5 días.",
+        title="Mezcla y mastering online, ingeniero de mezcla | Angelo Pillon",
+        description="Mezcla y mastering online con un ingeniero de mezcla: tus pistas en una cadena híbrida analógica, afinación de la voz incluida. Desde $125, de 3 a 5 días.",
         h1="Ingeniero de mezcla para tu canción, online desde Milán",
         lead="Envíame las pistas. Mezclo y masterizo el tema en una cadena híbrida analógica y digital, y te devuelvo un disco equilibrado, profundo y listo para publicar.",
         sections=[
@@ -354,7 +362,7 @@ PAGES["es"] = {
                 "El trabajo correctivo se hace en el DAW con UAD, FabFilter y Waves, donde cada ajuste se puede recuperar. Después la mezcla pasa por etapas analógicas elegidas para la canción: SSL Fusion para cohesión y profundidad, API 2500 para compresión de bus y pegada, un EQ estilo Pultec para el timbre, cinta para armónicos y densidad en graves, 1176 y LA-2A en voz y batería.",
                 "El master forma parte del trabajo. El true peak se limita a −0,3 o −0,2 dBTP y la sonoridad se ajusta al destino del tema: streaming, club o radio."]),
             ("Géneros que mezclo cada semana", [
-                "Techno, melodic techno, house, afro house y EDM, donde los graves y el espacio a su alrededor sostienen el tema. Pop, R&B y rap, donde la voz tiene que estar delante sin pelear con la base. Rock, cuando la batería necesita aire y las guitarras anchura.",
+                "[Techno y EDM](techno), [house y tech house](house), [afro house y melodic house](afro), donde los graves y el espacio a su alrededor sostienen el tema. [Pop, R&B y pop latino](pop), [rap, trap y reggaeton](rap), donde la voz tiene que estar delante sin pelear con la base. Rock, cuando la batería necesita aire y las guitarras anchura.",
                 "Este servicio es solo mezcla y mastering: los arreglos y las ediciones como las versiones de radio los preparas tú, listos para mezclar. Producción y arreglos son un servicio aparte."]),
         ],
         includes=["Mezcla completa a partir de tus pistas, con el master incluido", "Afinación de voz dentro de la mezcla", "Una primera versión con notas sobre qué cambié y por qué",
@@ -378,7 +386,7 @@ PAGES["es"] = {
                 "El mastering no puede arreglar una voz enterrada ni un bombo que pelea con el bajo. Si lo oigo, te lo digo antes de empezar: lo normal es que convenga el stem mastering o una revisión de la mezcla."]),
             ("Sonoridad y true peak, ajustados al destino", [
                 "Las plataformas de streaming normalizan el volumen, así que un master llevado al límite no gana nada y pierde pegada. Elijo la sonoridad según género y destino: los masters para club van más fuertes, los de streaming conservan más dinámica. El true peak se limita a −0,3 o −0,2 dBTP, lo que mantiene el nivel y evita el clipping de los códecs.",
-                "Puedes comprobar cada versión con el medidor LUFS gratuito de este sitio."]),
+                "El nivel correcto cambia con la música. Así trabajo en [afro house y melodic house](afro), [house y tech house](house), [techno y EDM](techno), [pop, R&B y pop latino](pop), [rap, trap y reggaeton](rap). Puedes comprobar cada versión con el medidor LUFS gratuito de este sitio."]),
             ("La cadena analógica", [
                 "Tras el trabajo correctivo en el ordenador, la mezcla pasa por SSL Fusion para cohesión y profundidad, API 2500 para compresión de bus, un EQ estilo Pultec para dar forma al timbre y cinta para armónicos y densidad en graves. Las etapas se eligen tema a tema, no se apilan por costumbre.",
                 "Estoy certificado en Apple Digital Masters, así que los masters pueden entregarse según ese estándar cuando tu distribuidora lo admite."]),
@@ -418,7 +426,7 @@ PAGES["es"] = {
     "feedback": dict(
         path="/es/feedback-de-mezcla", name="Feedback de mezcla",
         title="Feedback de mezcla: análisis profesional | Angelo Pillon",
-        description="Envía tu mezcla y recibe un informe PDF de un ingeniero de mezcla: puntos fuertes, problemas y correcciones por prioridad, con análisis de espectro y LUFS. Desde $45, 48 horas.",
+        description="Envía tu mezcla y recibe un informe PDF: qué funciona, qué no y qué corregir primero, con análisis de espectro y LUFS. Desde $45, en 48 horas.",
         h1="Feedback de tu mezcla por un ingeniero de mezcla",
         lead="Mezclas tu propia música y quieres saber qué la frena. Escucho en un sistema analógico calibrado y te envío un informe escrito con el que puedes trabajar el mismo día.",
         sections=[

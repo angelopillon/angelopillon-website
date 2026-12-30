@@ -80,7 +80,7 @@ Spesso un solo master funziona ovunque: lo stesso file va su Beatport, su Bandca
 <li>Se il rapporto tra cassa e rumble è delicato, anche gli stem principali.</li>
 </ul></div>
 
-Se il mix ha già un limiter che ti piace, mandami entrambe le versioni. Il perché lo spiego in [gli errori nel premaster](/it/articoli/errori-premaster). Per capire quanto spingere il volume prima di mandarlo, leggi [come rendere un mix più forte senza schiacciarlo](/it/articoli/come-rendere-un-mix-piu-forte).
+Se il mix ha già un limiter che ti piace, mandami entrambe le versioni. Il perché lo spiego in [gli errori nel premaster](/it/articoli/errori-premaster). Per capire quanto spingere il volume prima di mandarlo, leggi [come rendere un mix più forte senza schiacciarlo](/it/articoli/come-rendere-un-mix-piu-forte). Se ti serve anche il mix, la pagina è [mix e mastering techno ed EDM](/it/mix-mastering-techno-edm).
 
 ## Domande frequenti
 

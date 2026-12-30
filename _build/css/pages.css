@@ -143,6 +143,7 @@ html:not(.is-intro) .ident:not(.is-off){ display:none; }
 /* ---------- before and after ---------- */
 .listen{ padding-bottom:clamp(64px, 7.4vw, 112px); }
 .tracks{ display:grid; grid-template-columns:repeat(var(--cols, 4), minmax(0, 1fr)); gap:0 clamp(20px, 2.4vw, 40px); margin-top:clamp(40px, 4.8vw, 76px); }
+.tracks[style="--cols:1"]{ display:none; } /* one track only: the player already says its name */
 .track{ position:relative; display:grid; grid-template-columns:minmax(0, 1fr) auto; align-items:center; gap:12px; min-height:62px; padding:0; border:0; border-top:1px solid var(--line); background:none; color:var(--ink-3); font-size:1.125rem; font-weight:460; font-stretch:106%; letter-spacing:-.022em; text-align:left; cursor:pointer; transition:color .25s ease, border-color .25s ease; }
 .track:hover{ color:var(--ink); }
 .track[aria-pressed="true"]{ border-top-color:var(--ink); color:var(--ink); }

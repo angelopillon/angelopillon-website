@@ -81,7 +81,7 @@ Oft funktioniert ein einziger Master überall: Dieselbe Datei geht zu Beatport, 
 <li>Ist das Verhältnis von Kick und Rumble heikel, auch die wichtigsten Stems.</li>
 </ul></div>
 
-Hat der Mix schon einen Limiter, der dir gefällt, schick mir beide Versionen. Warum, erkläre ich in [Fehler im Premaster](/de/artikel/fehler-im-premaster). Wie weit du den Pegel vorher treiben solltest, liest du in [Einen Mix lauter machen, ohne ihn plattzudrücken](/de/artikel/mix-lauter-machen).
+Hat der Mix schon einen Limiter, der dir gefällt, schick mir beide Versionen. Warum, erkläre ich in [Fehler im Premaster](/de/artikel/fehler-im-premaster). Wie weit du den Pegel vorher treiben solltest, liest du in [Einen Mix lauter machen, ohne ihn plattzudrücken](/de/artikel/mix-lauter-machen). Wenn du auch den Mix brauchst, ist die Seite [Mixing und Mastering für Techno und EDM](/de/techno-edm-mixing-mastering) die richtige.
 
 ## Häufige Fragen
 

@@ -153,7 +153,7 @@ def og_image(path, title, kicker="", cat=None, readout="angelopillon.com", lang=
         pic = pic.resize((round(pic.width * ph / pic.height), ph), Image.LANCZOS)
         pic = pic.point([min(255, round(v * 1.08)) for v in range(256)] * 3)
         # the machine stays on the right, the words on the left: nothing is written over it
-        im.paste(pic, (590 if any(k in src for k in ("/mix-", "/master-", "/feedback-")) else W - pic.width + 40, -10))
+        im.paste(pic, (590 if any(k in src for k in ("/mix-", "/master-", "/feedback-")) else 556 if "/rap-" in src else W - pic.width + 40, -10))
     # the picture comes out of the dark
     fade = Image.new("L", (W, 1))
     x0, x1, k = (430, 640, 1.35) if src.startswith("stage/") else (600, 840, .95)
@@ -164,7 +164,7 @@ def og_image(path, title, kicker="", cat=None, readout="angelopillon.com", lang=
     mw = brand.draw_mark(im, 70, 58, 34, GOLD)
     _tracked(d, (70 + mw + 16, 85), "Angelo Pillon", ImageFont.truetype(F["name"], 30), IVORY, -.03)
     tr = 0 if cjk else -.048
-    box = 640 if src.startswith("stage/") else 600
+    box = 640 if src.startswith("stage/") else 536 if re.search(r"macro/(afro|house|techno|pop|rap)-", src) else 600   # the pictures of the genres fill their side
     def wrap(f, width):
         if cjk:
             return _wrap_cjk(d, title, f, width)
@@ -206,7 +206,8 @@ def og_image(path, title, kicker="", cat=None, readout="angelopillon.com", lang=
         ft = ImageFont.truetype(cjk[0], 25, index=cjk[1]) if wide(t) else small
         x = _tracked(d, (x, 574), t, ft, c, -.012) + 26
     path.parent.mkdir(parents=True, exist_ok=True)
-    im.quantize(256, method=Image.Quantize.MEDIANCUT, dither=Image.Dither.FLOYDSTEINBERG).save(path, optimize=True)
+    pal = im.quantize(256, method=Image.Quantize.MEDIANCUT)   # Pillow dithers only against a given palette: without it the fades show steps
+    im.quantize(palette=pal, dither=Image.Dither.FLOYDSTEINBERG).save(path, optimize=True)
 
 
 def icons(out_dir):

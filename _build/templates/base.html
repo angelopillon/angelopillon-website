@@ -69,7 +69,7 @@
 </main>
 <footer class="site-footer">
   <div class="wrap">
-    <div class="ft-cols">
+    <div class="ft-cols{% if ui.ft_cols|length > 3 %} ft-cols--4{% endif %}">
       <div class="ft-brand">
         <b>{{ brand_mark }}Angelo Pillon</b>
         <p>{{ ui.ft_tag }}</p>

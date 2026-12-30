@@ -38,6 +38,6 @@ Peil **Peaks um −6 dBFS auf jedem Stem** an: nirgends Clipping, und keine Norm
 
 Erstens: **ein Referenztrack** mit einem Satz dazu, was du daran liebst („die Stimme sitzt so“, „diese Art von Bass“). Zweitens: **deine Vision in einfachen Worten**: dunkel oder hell, intim oder riesig, roh oder poliert. Ich mische deine Platte, nicht meine; je genauer ich verstehe, wohin du zielst, desto schneller kommen wir an, meist schon bei der ersten Vorschau statt bei der dritten Revision.
 
-Sind die Stems fürs Mastering statt für den Mix gedacht, ändern sich Gruppen und Regeln etwas: Du findest sie in [Was ist Stem-Mastering](/de/artikel/was-ist-stem-mastering).
+Sind die Stems fürs Mastering statt für den Mix gedacht, ändern sich Gruppen und Regeln etwas: Du findest sie in [Was ist Stem-Mastering](/de/artikel/was-ist-stem-mastering). Ist der Ordner fertig, schickst du ihn mir über die Seite [Mixing und Mastering online](/de/mixing-engineer).
 
 <div class="callout"><p><strong>Stems fertig?</strong> Mix und Master ab $125, bis zu 60 Stems im kompletten Paket.</p><a class="cta" href="/de/#contact">Projekt starten</a></div>

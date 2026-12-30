@@ -30,7 +30,7 @@ A mix starts from the separate tracks: vocal, kick, bass, synths, guitars, effec
 - how much to compress the kick, the bass, the vocal, and with what character;
 - which reverbs and delays to use, and how to automate them over time.
 
-The result is a stereo file in which everything has a place. A good mix already sounds like a record, just a little less dense and less loud.
+The result is a stereo file in which everything has a place. A good mix already sounds like a record, just a little less dense and less loud. It is the job I do in [online mixing and mastering](/mixing-engineer), starting from your stems.
 
 ## Mastering: decisions about the whole
 
@@ -42,7 +42,7 @@ Mastering takes that stereo file. You can no longer raise the vocal without rais
 - loudness and true peak, with a limiter that catches the peaks without crushing the groove;
 - consistency across the tracks of an EP or album: perceived level, colour, gaps and fades.
 
-Then comes delivery. A master is not just a file that sounds good: it is a WAV at the right resolution, checked after streaming encoding, possibly alongside a version for the club or for live shows.
+Then comes delivery. A master is not just a file that sounds good: it is a WAV at the right resolution, checked after streaming encoding, possibly alongside a version for the club or for live shows. How I do it, with prices and timing, is on the [online mastering](/mastering-engineer) page.
 
 <blockquote class="pull">Mixing answers the question “how do these sounds sit together?”. Mastering answers “how does this track sit next to all the others?”.</blockquote>
 

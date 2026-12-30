@@ -155,16 +155,16 @@ NAV = {
 }
 
 FOOTER = {
-    "en": [("Services", [("Mastering", "/#services"), ("Mix and master", "/#services"), ("Stem mastering", "/#services"), ("Mix feedback", "/#services")]),
+    "en": [("Services", [("Online mastering", "/#services"), ("Online mixing and mastering", "/#services"), ("Stem mastering", "/#services"), ("Mix feedback", "/#services")]),
            ("Site", [("About", "/about"), ("Free tools", "/tools/"), ("Articles", "/articles"), ("Articoli in italiano", "/it/articoli/"), ("Artikel auf Deutsch", "/de/artikel/"), ("RSS feed", "/feed.xml")]),
            ("Elsewhere", [("Fiverr", "https://www.fiverr.com/angelopillon"), ("SoundBetter", "https://soundbetter.com/profiles/618271-angelo-pillon")])],
-    "it": [("Servizi", [("Mastering", "/it/#services"), ("Mix e master", "/it/#services"), ("Stem mastering", "/it/#services"), ("Feedback sul mix", "/it/#services")]),
+    "it": [("Servizi", [("Mastering online", "/it/#services"), ("Mix e mastering online", "/it/#services"), ("Stem mastering", "/it/#services"), ("Feedback sul mix", "/it/#services")]),
            ("Sito", [("Chi sono", "/it/chi-sono"), ("Strumenti gratuiti", "/it/strumenti/"), ("Articoli", "/it/articoli/"), ("Articles in English", "/articles"), ("Artikel auf Deutsch", "/de/artikel/"), ("Feed RSS", "/it/feed.xml")]),
            ("Altrove", [("Fiverr", "https://www.fiverr.com/angelopillon"), ("SoundBetter", "https://soundbetter.com/profiles/618271-angelo-pillon")])],
-    "de": [("Leistungen", [("Mastering", "/de/#services"), ("Mix und Master", "/de/#services"), ("Stem-Mastering", "/de/#services"), ("Mix-Feedback", "/de/#services")]),
+    "de": [("Leistungen", [("Online-Mastering", "/de/#services"), ("Mixing und Mastering online", "/de/#services"), ("Stem-Mastering", "/de/#services"), ("Mix-Feedback", "/de/#services")]),
            ("Seite", [("Über mich", "/de/ueber-mich"), ("Kostenlose Tools", "/de/tools/"), ("Artikel", "/de/artikel/"), ("Articles in English", "/articles"), ("Articoli in italiano", "/it/articoli/"), ("RSS-Feed", "/de/feed.xml")]),
            ("Anderswo", [("Fiverr", "https://www.fiverr.com/angelopillon"), ("SoundBetter", "https://soundbetter.com/profiles/618271-angelo-pillon")])],
-    "es": [("Servicios", [("Mastering", "/es/#services"), ("Mezcla y master", "/es/#services"), ("Stem mastering", "/es/#services"), ("Feedback de mezcla", "/es/#services")]),
+    "es": [("Servicios", [("Mastering online", "/es/#services"), ("Mezcla y mastering online", "/es/#services"), ("Stem mastering", "/es/#services"), ("Feedback de mezcla", "/es/#services")]),
            ("Sitio", [("Sobre mí", "/es/sobre-mi"), ("Herramientas gratuitas", "/es/herramientas/"), ("Artículos (inglés)", "/articles"), ("Articoli in italiano", "/it/articoli/")]),
            ("En otros sitios", [("Fiverr", "https://www.fiverr.com/angelopillon"), ("SoundBetter", "https://soundbetter.com/profiles/618271-angelo-pillon")])],
     "pt": [("Serviços", [("Masterização", "/#services"), ("Mixagem e masterização", "/#services"), ("Stem mastering", "/#services"), ("Feedback de mix", "/#services")]),
@@ -245,7 +245,7 @@ HOME["en"] = dict(
 )
 HOME["it"] = dict(
     title="Ingegnere del suono e fonico di mix e mastering a Milano | Angelo Pillon",
-    description="Ingegnere del suono e fonico di mix e mastering a Milano, anche online: mix engineer e mastering engineer con studio ibrido analogico, certificato Apple Digital Masters, 4,9/5 su oltre 800 recensioni, clienti in 66 paesi.",
+    description="Ingegnere del suono e fonico a Milano: mix e mastering anche online, in uno studio ibrido analogico certificato Apple Digital Masters. Clienti in 66 paesi.",
     h1="Mix e mastering da uno studio ibrido a Milano.",
     lead="Mandami le tracce o il mix. Ti torna indietro un disco bilanciato, forte quanto deve esserlo, e sicuro su ogni piattaforma su cui uscirà.",
     cta1="Inizia un progetto", cta2="Misura il tuo brano",

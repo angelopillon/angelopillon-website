@@ -30,7 +30,7 @@ Im Mix geht man von den getrennten Spuren aus: Stimme, Kick, Bass, Synths, Gitar
 - wie stark man Kick, Bass und Stimme komprimiert, und mit welchem Charakter;
 - welche Hallräume und Delays man verwendet und wie man sie über die Zeit automatisiert.
 
-Das Ergebnis ist eine Stereodatei, in der alles seinen Platz hat. Ein guter Mix klingt schon wie eine Platte, nur etwas weniger dicht und weniger laut.
+Das Ergebnis ist eine Stereodatei, in der alles seinen Platz hat. Ein guter Mix klingt schon wie eine Platte, nur etwas weniger dicht und weniger laut. Das ist die Arbeit, die ich beim [Mixing und Mastering online](/de/mixing-engineer) mache, ausgehend von deinen Spuren.
 
 ## Mastering: Entscheidungen über das Ganze
 
@@ -42,7 +42,7 @@ Ins Mastering geht diese Stereodatei. Man kann die Stimme nicht mehr anheben, oh
 - Lautheit und True Peak, mit einem Limiter, der die Peaks abfängt, ohne den Groove zu zerdrücken;
 - Stimmigkeit zwischen den Tracks einer EP oder eines Albums: wahrgenommene Lautstärke, Klangfarbe, Pausen und Blenden.
 
-Dann kommt die Auslieferung. Ein Master ist nicht nur eine Datei, die gut klingt: Er ist ein WAV in der richtigen Auflösung, nach der Streaming-Codierung geprüft, eventuell ergänzt durch eine Version für den Club oder für Live-Auftritte.
+Dann kommt die Auslieferung. Ein Master ist nicht nur eine Datei, die gut klingt: Er ist ein WAV in der richtigen Auflösung, nach der Streaming-Codierung geprüft, eventuell ergänzt durch eine Version für den Club oder für Live-Auftritte. Wie ich es mache, mit Preisen und Zeiten, steht auf der Seite [Online-Mastering](/de/mastering-engineer).
 
 <blockquote class="pull">Der Mix beantwortet die Frage „Wie passen diese Klänge zusammen?“. Das Mastering beantwortet „Wie steht dieser Track neben allen anderen?“.</blockquote>
 

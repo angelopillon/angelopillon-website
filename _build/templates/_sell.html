@@ -48,9 +48,9 @@
 {# One service offered where it makes sense: with its photograph, its price and the button that opens the form with that service already chosen.
    `live` is the version of the tools: hidden, filled in by the script when a track has been measured. #}
 {% macro pitch(o, live=None) %}<aside class="pitch"{% if live %} data-pitch hidden{% endif %}>
-  {% if live %}<template>{% for x in live %}<a data-k="{{ x.k }}" href="{{ x.href }}" data-price="{{ x.price }}" data-time="{{ x.time }}"></a>{% endfor %}</template>
+  {% if live %}<template>{% for x in live %}<a data-k="{{ x.k }}" href="{{ x.href }}" data-price="{{ x.price }}" data-time="{{ x.time }}" data-more="{{ x.more }}"></a>{% endfor %}</template>
   <span class="pitch__img"><img src="/assets/img/macro/{{ o.k }}-900.webp" alt="" width="900" height="656" loading="lazy" decoding="async"></span>
-  {% else %}<picture class="pitch__img"><source type="image/avif" srcset="/assets/img/macro/{{ o.k }}-900.avif"><img src="/assets/img/macro/{{ o.k }}-900.webp" alt="" width="900" height="656" loading="lazy" decoding="async"></picture>
+  {% else %}<picture class="pitch__img"><source type="image/avif" srcset="/assets/img/macro/{{ o.pic or o.k }}-900.avif"><img src="/assets/img/macro/{{ o.pic or o.k }}-900.webp" alt="" width="900" height="656" loading="lazy" decoding="async"></picture>
   {% endif %}<div class="pitch__in">
     <p class="pitch__t{% if o.title|length > 62 %} pitch__t--long{% endif %}">{{ o.title }}</p>
     <p class="pitch__d">{{ o.text }}</p>
@@ -58,6 +58,15 @@
     <p class="pitch__go"><a class="btn" href="{{ o.go }}" data-go="{{ o.k }}">{{ o.cta_this if live else o.cta }}</a><a class="link" href="{{ o.href }}">{{ o.more }}</a></p>
   </div>
 </aside>{% endmacro %}
+
+{# the genres: photograph, name, one line. The name stays below the picture, never over it. #}
+{% macro genres(items) %}<ul class="genres" style="--n:{{ items|length }}">
+  {% for g in items %}<li><a href="{{ g.href }}">
+    <picture><source type="image/avif" srcset="/assets/img/macro/{{ g.key }}-900.avif"><img src="/assets/img/macro/{{ g.key }}-900.webp" alt="" width="900" height="656" loading="lazy" decoding="async"></picture>
+    <b>{{ g.name|nb }}</b><span>{{ g.line }}</span>
+  </a></li>
+  {% endfor %}
+</ul>{% endmacro %}
 
 {# one review beside the form: the last thing read before writing #}
 {% macro near(q, lang) %}<figure class="near">

@@ -29,7 +29,7 @@ Nel mix si parte dalle tracce separate: voce, cassa, basso, synth, chitarre, eff
 - quanto comprimere la cassa, il basso, la voce, e con quale carattere;
 - quali riverberi e delay usare, e come automatizzarli nel tempo.
 
-Il risultato è un file stereo in cui tutto ha un posto. Un buon mix suona già come un disco, solo un po’ meno denso e meno forte.
+Il risultato è un file stereo in cui tutto ha un posto. Un buon mix suona già come un disco, solo un po’ meno denso e meno forte. È il lavoro che faccio nel [mix e mastering online](/it/mix-e-mastering-online), partendo dalle tue tracce.
 
 ## Il mastering: decisioni sull’insieme
 
@@ -41,7 +41,7 @@ Nel mastering entra quel file stereo. Non si può più alzare la voce senza alza
 - loudness e true peak, con un limiter che fermi i picchi senza schiacciare il groove;
 - coerenza tra i brani di un EP o di un album: volume percepito, colore, pause e dissolvenze.
 
-Poi c’è la consegna. Un master non è solo un file che suona bene: è un WAV alla risoluzione giusta, controllato dopo la codifica per lo streaming, eventualmente affiancato da una versione per il club o per le esibizioni dal vivo.
+Poi c’è la consegna. Un master non è solo un file che suona bene: è un WAV alla risoluzione giusta, controllato dopo la codifica per lo streaming, eventualmente affiancato da una versione per il club o per le esibizioni dal vivo. Come lo faccio io, con prezzi e tempi, è nella pagina del [mastering online](/it/mastering-online).
 
 <blockquote class="pull">Il mix risponde alla domanda «come stanno insieme questi suoni?». Il mastering risponde a «come sta questo brano accanto a tutti gli altri?».</blockquote>
 

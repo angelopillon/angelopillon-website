@@ -38,6 +38,6 @@ Punta a **picchi intorno a −6 dBFS su ogni stem**: nessun clipping da nessuna 
 
 La prima: **un brano di riferimento**, con una frase su cosa ti piace («la voce sta così», «questo tipo di basse»). La seconda: **la tua visione in parole semplici**: scuro o brillante, intimo o enorme, grezzo o rifinito. Sto mixando il tuo disco, non il mio; più capisco con precisione dove punti, più in fretta ci arriviamo, di solito già alla prima anteprima invece che alla terza revisione.
 
-Se gli stem servono per il mastering e non per il mix, i gruppi e le regole cambiano un po’: le trovi in [stem mastering: cos’è e quando conviene](/it/articoli/stem-mastering-cos-e).
+Se gli stem servono per il mastering e non per il mix, i gruppi e le regole cambiano un po’: le trovi in [stem mastering: cos’è e quando conviene](/it/articoli/stem-mastering-cos-e). Quando la cartella è pronta, me la mandi dalla pagina [mix e mastering online](/it/mix-e-mastering-online).
 
 <div class="callout"><p><strong>Stem pronti?</strong> Mix e master da $125, fino a 60 stem nel pacchetto completo.</p><a class="cta" href="/it/#contact">Inizia il tuo progetto</a></div>
