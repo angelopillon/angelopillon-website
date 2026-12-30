@@ -1,30 +1,55 @@
-{% import "_sell.html" as sell_ui %}{# Reviews and story. Still a draft: rendered only in preview builds. #}
-<header class="page-head wrap">
-  <ol class="crumbs" aria-label="{{ ui.crumbs_label }}"><li><a href="{{ ui.home }}">{{ ui.home_label }}</a></li><li><span aria-current="page">{{ p.crumb }}</span></li></ol>
-  <h1>{{ p.h1 }}</h1>
-  <p class="lead">{{ p.lead }}</p>
-</header>
-<div class="wrap proof"><dl>{% for v, k in p.stats %}<div><dt>{{ k }}</dt><dd>{{ v }}</dd></div>{% endfor %}</dl></div>
+{% import "_sell.html" as sell_ui %}{# The reviews page: the number, then the words, in three groups; then the form, so that whoever is convinced does not have to go looking for it. #}
+{% macro quote(q) %}<figure class="quote quote--{{ q.size }}">
+  <blockquote lang="{{ q.lang }}"><p>{{ q.text }}</p></blockquote>
+  <figcaption><b>{{ q.who }}</b>, {{ q.where }}{% if q.badge %}, {{ q.badge }}{% endif %}</figcaption>
+</figure>{% endmacro %}
+<section class="rv" id="top">
+  <div class="wrap">
+    <ol class="crumbs" aria-label="{{ ui.crumbs_label }}"><li><a href="{{ ui.home }}">{{ ui.home_label }}</a></li><li><span aria-current="page">{{ p.crumb }}</span></li></ol>
+    <div class="rv__head">
+      <h1 class="t1 t1--page">{{ p.h1|nb }}</h1>
+      <div>
+        <p class="lead">{{ p.lead }}</p>
+        <p class="hero__cta"><a class="btn" href="#contact">{{ cta }}</a><a class="link" href="{{ ui.home }}#listen">{{ hear }}</a></p>
+      </div>
+    </div>
+  </div>
+  <div class="wrap proof">
+    <dl>
+      {% for val, label in p.stats %}<div><dt>{{ label }}</dt><dd>{{ val }}</dd></div>
+      {% endfor %}
+    </dl>
+  </div>
+</section>
 
 <section class="band band--coal"><div class="wrap">
-  {% set f = feature %}<figure><blockquote lang="en"><p class="say">“{{ f.text }}”</p></blockquote><figcaption class="small" style="margin-top:26px"><b>{{ f.who }}</b>, {{ f.where }}, {{ f.badge }}</figcaption></figure>
+  <figure class="quote quote--feature">
+    <blockquote lang="{{ p.feature.lang }}"><p>{{ p.feature.text }}</p></blockquote>
+    <figcaption><b>{{ p.feature.who }}</b>, {{ p.feature.where }}, {{ p.feature.badge }}</figcaption>
+  </figure>
 </div></section>
 
-<section class="band" aria-labelledby="h-words"><div class="wrap duo">
-  <div class="duo__head"><h2 class="t2" id="h-words">{{ p.words_h2 }}</h2></div>
-  <dl class="ledger">{% for it, en in p.words %}<div><dt lang="en">“{{ en }}”</dt><dd>{{ it }}</dd></div>{% endfor %}</dl>
+{% for g in p.groups %}<section class="band{% if loop.index is even %} band--coal{% endif %}" id="{{ g.id }}" aria-labelledby="h-{{ g.id }}"><div class="wrap">
+  <div class="split-head"><h2 class="t2" id="h-{{ g.id }}">{{ g.h2 }}.</h2><p class="lead">{{ g.intro }}</p></div>
+  <div class="quotes" data-more="{{ p.more }}">
+    {% for q in g.quotes %}{{ quote(q) }}
+    {% endfor %}
+  </div>
+  {% if loop.first %}{{ sell_ui.want(p.want, "", cta) }}{% endif %}
+  {% if loop.last %}<p class="quotes__all"><a class="link" href="{{ profile }}" rel="noopener" target="_blank">{{ p.source }}</a></p>{% endif %}
 </div></section>
-
-{% for g in groups %}<section class="band{% if loop.index is odd %} band--coal{% endif %}" id="{{ g.id }}" aria-labelledby="h-{{ g.id }}"><div class="wrap">
-  <div class="split-head"><h2 class="t2" id="h-{{ g.id }}">{{ g.h2 }}</h2><p class="lead">{{ g.intro }}</p></div>
-  <ul class="points">{% for q in g.quotes if not q.feature %}<li><blockquote{% if q.lang %} lang="{{ q.lang }}"{% endif %}><p>“{{ q.text }}”</p></blockquote><p class="small"><b>{{ q.who }}</b>, {{ q.where }}, {{ q.badge }}</p></li>{% endfor %}</ul>
-</div></section>
-{% if loop.index == 1 %}<section class="band" id="storia" aria-labelledby="h-story"><div class="wrap essay">
-  <h2 class="t4" id="h-story">{{ p.story_h2 }}</h2><div class="essay__text">{{ story }}</div>
-</div></section>{% endif %}
 {% endfor %}
 
-<section class="band closing"><div class="wrap closing__in">
-  <h2 class="t1 t1--page">{{ p.cta_h2 }}</h2>
-  <div><p class="lead">{{ p.cta_p }}</p><p class="hero__cta"><a class="btn" href="{{ ui.home }}#contact">{{ p.cta_btn }}</a></p></div>
-</div></section>
+<section class="band band--coal contact" id="contact" aria-labelledby="h-ct">
+  <div class="wrap duo">
+    <div class="duo__head">
+      <h2 class="t2" id="h-ct">{{ tx.ct_h2 }}</h2>
+      <p class="lead">{{ tx.ct_intro }}</p>
+    </div>
+    {{ sell_ui.contact(fs, lang, form_action, ui.privacy_href) }}
+    <div class="contact__side">
+      {{ sell_ui.nextsteps(sell) }}
+      <p class="channels">{{ channels }}</p>
+    </div>
+  </div>
+</section>

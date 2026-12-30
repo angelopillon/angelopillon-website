@@ -45,6 +45,7 @@
     <table class="vtable" data-checks style="margin-top:12px"><tbody></tbody></table>
   </div>
 </div>
+{% import "_sell.html" as sell_ui %}{{ sell_ui.pitch(offer, live) }}
 <div class="glass panel" style="margin-top:16px">
   <h2>{{ L.h_compare }}</h2>
   <div class="drop" data-drop-ref style="margin-top:12px">

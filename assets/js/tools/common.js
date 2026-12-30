@@ -45,6 +45,21 @@
   /* silver for the traces, like the panels; the champagne accent marks targets and selections */
   var COL = { vfd: "#F6F2EA", mid: "rgba(246,242,234,0.62)", dim: "rgba(246,242,234,0.16)", ghost: "rgba(246,242,234,0.07)", over: "#FF5A40", grid: "rgba(246,242,234,0.10)", white: "#FFFFFF", accent: "#E3CB98" };
 
+  /* After a measurement: what the numbers say, and what I would do about it. The texts are in the page, the conditions in the script of each tool.
+     The button opens the form of that service with the measured numbers already in the message. */
+  function pitch(key, v, noteKey) {
+    var el = d.querySelector("[data-pitch]"), c = T.pitch && T.pitch[key];
+    if (!el) return;
+    if (!c) { el.hidden = true; return; }
+    var o = el.querySelector("template").content.querySelector('[data-k="' + c[0] + '"]'), go = el.querySelector(".pitch__go .btn"), img = el.querySelector("img");
+    var fill = function (s) { return s.replace(/\{(\w+)\}/g, function (_, k) { return v[k] == null ? "—" : v[k]; }); };
+    img.src = img.getAttribute("src").replace(/[a-z]+-900/, c[0] + "-900");
+    el.querySelector(".pitch__t").textContent = c[1]; el.querySelector(".pitch__d").textContent = fill(c[2]);
+    el.querySelector(".pitch__sum b").textContent = o.getAttribute("data-price"); el.querySelector(".pitch__sum span").textContent = o.getAttribute("data-time");
+    go.href = o.getAttribute("href") + "#contact"; go.setAttribute("data-go", c[0]); go.setAttribute("data-note", fill(T.pitch[noteKey])); el.querySelector(".pitch__go .link").href = o.getAttribute("href");
+    el.hidden = false;
+  }
+
   /* File input + drag and drop on a zone */
   function dropzone(zone, onFile) {
     var input = zone.querySelector("input[type=file]");
@@ -136,5 +151,5 @@
   var CAM_MAJ = { 0: "8B", 7: "9B", 2: "10B", 9: "11B", 4: "12B", 11: "1B", 6: "2B", 1: "3B", 8: "4B", 3: "5B", 10: "6B", 5: "7B" };
   var CAM_MIN = { 9: "8A", 4: "9A", 11: "10A", 6: "11A", 1: "12A", 8: "1A", 3: "2A", 10: "3A", 5: "4A", 0: "5A", 7: "6A", 2: "7A" };
 
-  window.APT = { t: t, num: num, tag: tag, fmt: fmt, fmtSigned: fmtSigned, fmtTime: fmtTime, canvas: canvas, COL: COL, dropzone: dropzone, isAudio: isAudio, PLATFORMS: PLATFORMS, platformGain: platformGain, dsp: dsp, copy: copy, noise: noise, keyLabel: keyLabel, KEYS: KEYS, FLAT: FLAT, CAM_MAJ: CAM_MAJ, CAM_MIN: CAM_MIN };
+  window.APT = { t: t, num: num, tag: tag, pitch: pitch, fmt: fmt, fmtSigned: fmtSigned, fmtTime: fmtTime, canvas: canvas, COL: COL, dropzone: dropzone, isAudio: isAudio, PLATFORMS: PLATFORMS, platformGain: platformGain, dsp: dsp, copy: copy, noise: noise, keyLabel: keyLabel, KEYS: KEYS, FLAT: FLAT, CAM_MAJ: CAM_MAJ, CAM_MIN: CAM_MIN };
 })();

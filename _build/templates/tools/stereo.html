@@ -32,3 +32,4 @@
     <div class="canvas-box canvas-box--square" style="margin:16px auto 0;max-width:260px"><canvas data-live-scope aria-hidden="true"></canvas></div>
   </div>
 </div>
+{% import "_sell.html" as sell_ui %}{{ sell_ui.pitch(offer, live) }}

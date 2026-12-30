@@ -71,4 +71,4 @@ Bevor du eine Datei schickst, bereite die Spuren gut vor, nach dem [Tutorial zum
 
 Eine Vorstellung von den Preisen bekommst du in [Was kostet Mixing und Mastering 2026](/de/artikel/was-kostet-mixing-und-mastering); wie ein Projekt aus der Ferne abläuft, steht in [Online-Mixing und -Mastering: so läuft es ab](/de/artikel/online-mixing-und-mastering-ablauf).
 
-<div class="callout"><p><strong>Willst du mir diese Fragen stellen?</strong> Ich antworte meist innerhalb weniger Stunden. Klare Preise, Revisionen vor dem Start festgelegt, über 700 Bewertungen auf Fiverr und SoundBetter.</p><a class="cta" href="/de/#contact">Projekt starten</a></div>
+<div class="callout"><p><strong>Willst du mir diese Fragen stellen?</strong> Ich antworte meist innerhalb weniger Stunden. Klare Preise, Revisionen vor dem Start festgelegt, über 800 Bewertungen auf Fiverr und SoundBetter.</p><a class="cta" href="/de/#contact">Projekt starten</a></div>

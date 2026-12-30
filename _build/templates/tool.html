@@ -1,4 +1,4 @@
-{% from "_tool_card.html" import card %}{% import "_reads.html" as ph %}
+{% from "_tool_card.html" import card %}{% import "_reads.html" as ph %}{% import "_sell.html" as sell_ui %}
 <header class="page-head wrap">
   <ol class="crumbs" aria-label="{{ ui.crumbs_label }}"><li><a href="{{ ui.home }}">{{ ui.home_label }}</a></li><li><a href="{{ ui.tools_href }}">{{ ui.tools_label }}</a></li><li><span aria-current="page">{{ t.name }}</span></li></ol>
   <h1>{{ t.h1_html }}</h1>
@@ -19,7 +19,7 @@
     <div class="explain prose">
       {{ explain }}
     </div>
-    <aside class="ask"><p>{{ t.cta_text or ui.tool_cta_text }}</p><a class="btn" href="{{ ui.contact_href }}">{{ ui.tool_cta }}</a></aside>
+    {{ sell_ui.pitch(pitch) }}
   </div>
 </section>
 {% if seo.faq %}<section class="band band--coal" aria-labelledby="h-faq">

@@ -36,8 +36,8 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="alternate" type="application/rss+xml" title="Angelo Pillon, diário do estúdio" href="/feed.xml">
 <link rel="preload" href="/assets/fonts/mona-sans-vf.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/core.css?v=202612301805">
-<link rel="stylesheet" href="/assets/css/tools.css?v=202612301805">
+<link rel="stylesheet" href="/assets/css/core.css?v=202612301924">
+<link rel="stylesheet" href="/assets/css/tools.css?v=202612301924">
 
 <meta name="google-adsense-account" content="ca-pub-1931563231268808">
 <script async src="https://fundingchoicesmessages.google.com/i/pub-1931563231268808?ers=1"></script><script>(function(){function s(){if(!window.frames.googlefcPresent){if(document.body){var i=document.createElement("iframe");i.style.cssText="width:0;height:0;border:none;z-index:-1000;left:-1000px;top:-1000px;display:none";i.name="googlefcPresent";document.body.appendChild(i);}else{setTimeout(s,0);}}}s();})();</script>
@@ -54,12 +54,12 @@
   <div class="wrap hdr">
     <a class="brand" href="/"><svg class="brand__mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 43 56" aria-hidden="true" focusable="false"><g fill="currentColor"><rect x="0" y="0" width="7" height="56" rx="3.5"/><rect x="12" y="9" width="7" height="38" rx="3.5"/><rect x="24" y="15.5" width="7" height="25" rx="3.5"/><rect x="36" y="20.5" width="7" height="15" rx="3.5"/></g></svg><span>Angelo Pillon</span></a>
     <nav class="nav" aria-label="Principal">
-      <a href="/#services">Serviços</a>
+      <a href="/#services">Preços</a>
+      <a href="/reviews">Avaliações</a>
       <a href="/music-production">Produção</a>
       <a href="/about">Sobre</a>
       <a href="/pt/ferramentas/" aria-current="page">Ferramentas</a>
       <a href="/articles">Artigos</a>
-      <a href="/#contact">Contato</a>
       
     </nav>
     <div class="hdr-actions">
@@ -124,6 +124,16 @@
     <div class="canvas-box canvas-box--square" style="margin:16px auto 0;max-width:260px"><canvas data-live-scope aria-hidden="true"></canvas></div>
   </div>
 </div>
+<aside class="pitch" data-pitch hidden>
+  <template><a data-k="mix" href="/mixing-engineer" data-price="A partir de $125" data-time="3 a 5 dias"></a><a data-k="master" href="/mastering-engineer" data-price="A partir de $60" data-time="48 horas"></a><a data-k="stem" href="/stem-mastering" data-price="$100" data-time="48 a 72 horas"></a><a data-k="feedback" href="/mix-feedback" data-price="A partir de $45" data-time="48 horas"></a></template>
+  <span class="pitch__img"><img src="/assets/img/macro/mix-900.webp" alt="" width="900" height="656" loading="lazy" decoding="async"></span>
+  <div class="pitch__in">
+    <p class="pitch__t">Tem os stems de uma música?</p>
+    <p class="pitch__d">Eu levo dos stems ao master final: voz na frente, graves definidos, profundidade e volume.</p>
+    <p class="pitch__sum"><b>A partir de $125</b><span>3 a 5 dias</span></p>
+    <p class="pitch__go"><a class="btn" href="/mixing-engineer#contact" data-go="mix">Enviar esta faixa</a><a class="link" href="/mixing-engineer">Como funciona</a></p>
+  </div>
+</aside>
   
 </section>
 <section class="band band--coal" aria-labelledby="h-steps">
@@ -151,7 +161,15 @@
 <p>Troque entre <strong>Estéreo</strong>, <strong>Mono</strong> e <strong>Side</strong> enquanto a faixa toca. O sinal side é exatamente o que se cancela quando a faixa é somada em mono: se você ouve ali o kick, o baixo ou a voz principal, alguma coisa está fora de fase.</p>
 <p>A análise e a reprodução acontecem no seu navegador. Nada é enviado.</p>
     </div>
-    <aside class="ask"><p>Números fora do alvo, ou não sabe o que eles significam para a sua faixa? É o trabalho que eu faço todos os dias.</p><a class="btn" href="/#contact">Pedir mixagem ou masterização</a></aside>
+    <aside class="pitch">
+  <picture class="pitch__img"><source type="image/avif" srcset="/assets/img/macro/feedback-900.avif"><img src="/assets/img/macro/feedback-900.webp" alt="" width="900" height="656" loading="lazy" decoding="async"></picture>
+  <div class="pitch__in">
+    <p class="pitch__t">Você mesmo mixa?</p>
+    <p class="pitch__d">Eu ouço a faixa e envio um relatório escrito: o que funciona, o que corrigir e em que ordem.</p>
+    <p class="pitch__sum"><b>A partir de $45</b><span>48 horas</span></p>
+    <p class="pitch__go"><a class="btn" href="/mix-feedback#contact" data-go="feedback">Enviar uma faixa</a><a class="link" href="/mix-feedback">Como funciona</a></p>
+  </div>
+</aside>
   </div>
 </section>
 <section class="band band--coal" aria-labelledby="h-faq">
@@ -166,7 +184,7 @@
     <h2 class="t2" id="h-guides">Guias sobre esta ferramenta (em inglês)</h2>
     <div class="reads">
   <a class="read" href="/phase-and-mono-compatibility">
-    <span class="post__img" aria-hidden="true"><svg viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice" role="presentation"><line x1="0" y1="31.0" x2="320" y2="31.0"/><rect x="18.0" y="77.0" width="3.4" height="26.0" rx="1.7"/><rect x="24.2" y="74.3" width="3.4" height="31.3" rx="1.7"/><rect x="30.3" y="70.5" width="3.4" height="39.0" rx="1.7"/><rect x="36.5" y="67.8" width="3.4" height="44.5" rx="1.7"/><rect x="42.7" y="69.0" width="3.4" height="41.9" rx="1.7"/><rect x="48.9" y="66.8" width="3.4" height="46.4" rx="1.7"/><rect x="55.0" y="57.4" width="3.4" height="65.3" rx="1.7"/><rect x="61.2" y="49.4" width="3.4" height="81.2" rx="1.7"/><rect x="67.4" y="52.8" width="3.4" height="74.5" rx="1.7"/><rect x="73.6" y="35.4" width="3.4" height="109.3" rx="1.7"/><rect x="79.7" y="50.6" width="3.4" height="78.8" rx="1.7"/><rect x="85.9" y="34.6" width="3.4" height="110.8" rx="1.7" class="is-hot"/><rect x="92.1" y="31.1" width="3.4" height="117.8" rx="1.7" class="is-hot"/><rect x="98.3" y="39.5" width="3.4" height="101.0" rx="1.7"/><rect x="104.4" y="35.9" width="3.4" height="108.3" rx="1.7"/><rect x="110.6" y="35.4" width="3.4" height="109.3" rx="1.7" class="is-hot"/><rect x="116.8" y="31.0" width="3.4" height="118.0" rx="1.7" class="is-hot"/><rect x="123.0" y="42.2" width="3.4" height="95.5" rx="1.7"/><rect x="129.1" y="46.1" width="3.4" height="87.8" rx="1.7"/><rect x="135.3" y="49.5" width="3.4" height="80.9" rx="1.7"/><rect x="141.5" y="52.9" width="3.4" height="74.3" rx="1.7"/><rect x="147.7" y="46.6" width="3.4" height="86.7" rx="1.7"/><rect x="153.8" y="58.8" width="3.4" height="62.5" rx="1.7"/><rect x="160.0" y="57.6" width="3.4" height="64.8" rx="1.7"/><rect x="166.2" y="41.3" width="3.4" height="97.4" rx="1.7"/><rect x="172.3" y="43.3" width="3.4" height="93.4" rx="1.7"/><rect x="178.5" y="38.1" width="3.4" height="103.8" rx="1.7"/><rect x="184.7" y="48.2" width="3.4" height="83.6" rx="1.7"/><rect x="190.9" y="42.4" width="3.4" height="95.3" rx="1.7"/><rect x="197.0" y="49.8" width="3.4" height="80.5" rx="1.7"/><rect x="203.2" y="51.0" width="3.4" height="78.1" rx="1.7"/><rect x="209.4" y="60.6" width="3.4" height="58.7" rx="1.7"/><rect x="215.6" y="53.0" width="3.4" height="74.0" rx="1.7"/><rect x="221.7" y="63.5" width="3.4" height="53.0" rx="1.7"/><rect x="227.9" y="52.4" width="3.4" height="75.2" rx="1.7"/><rect x="234.1" y="46.5" width="3.4" height="86.9" rx="1.7"/><rect x="240.3" y="58.7" width="3.4" height="62.6" rx="1.7"/><rect x="246.4" y="41.3" width="3.4" height="97.4" rx="1.7"/><rect x="252.6" y="42.0" width="3.4" height="95.9" rx="1.7"/><rect x="258.8" y="38.8" width="3.4" height="102.5" rx="1.7"/><rect x="265.0" y="37.5" width="3.4" height="105.1" rx="1.7"/><rect x="271.1" y="45.0" width="3.4" height="90.1" rx="1.7"/><rect x="277.3" y="50.5" width="3.4" height="79.0" rx="1.7"/><rect x="283.5" y="46.5" width="3.4" height="87.1" rx="1.7"/><rect x="289.7" y="53.7" width="3.4" height="72.6" rx="1.7"/><rect x="295.8" y="51.9" width="3.4" height="76.3" rx="1.7"/></svg></span>
+    <span class="post__img post__img--ui" aria-hidden="true"><img src="/assets/img/macro/mix-900.webp" alt="" loading="lazy" decoding="async"></span>
     <span class="post__meta">Tutorial <time>4 min</time></span>
     <h3>Phase and mono compatibility: a tutorial for a mix that holds up everywhere</h3>
   </a>
@@ -217,7 +235,7 @@
     <p class="trel__all"><a class="link" href="/pt/ferramentas/">Todas as ferramentas gratuitas</a></p>
   </div>
 </section>
-<script type="application/json" id="tool-i18n">{"decoding": "Decodificando…", "busy": "Analisando… {p}%", "done": "Medido: {name}", "error": "Não foi possível ler esse arquivo. Tente WAV, AIFF, FLAC ou MP3.", "notAudio": "Isso não é um arquivo de áudio.", "copied": "Copiado", "play": "Play", "pause": "Pausa", "none": "Nenhum", "no": "Não", "waiting": "Aguardando uma faixa", "drop": "Solte aqui um WAV, AIFF, FLAC ou MP3, ou escolha um arquivo. A análise roda no seu computador; nada é enviado.", "choose": "Escolher um arquivo", "privacy": "Roda localmente. Nada é enviado.", "pClub": "Sem normalização: toca como foi masterizada", "pLimiter": "Aumentada até o limiter do Spotify", "pNoUp": "Mais baixa que a referência, não é aumentada", "pCapped": "Aumentada só até onde os picos permitem", "pDown": "Abaixada", "pOn": "Na referência", "r_corr": "Correlação média", "r_cmin": "Correlação mínima", "r_neg": "Tempo abaixo de zero", "r_bal": "Balanço", "r_width": "Largura (S/M)", "r_mono": "Soma em mono", "band0": "Sub", "band1": "Graves", "band2": "Médios-graves", "band3": "Médios", "band4": "Presença", "band5": "Ar", "th_band": "Banda", "th_corr": "Correlação", "th_width": "Largura", "th_share": "Energia", "h_bands": "Por banda", "h_tl": "Correlação ao longo do tempo", "h_scope": "Vetorscópio, os 8 segundos mais altos", "h_notes": "O que significa", "h_live": "Ouvir", "nMonoFile": "O arquivo é mono ou dual mono: não há imagem estéreo para conferir.", "nLowWide": "Os graves estão abertos: abaixo de 200 Hz deveriam ser quase mono para vinil e sistemas de club.", "nNeg": "{p}% da faixa tem correlação negativa: essas partes perdem nível ou somem em mono.", "nMonoLoss": "Somada em mono, a faixa cai {d} LU: mais que os 3 LU de um material totalmente descorrelacionado.", "nBal": "O canal {s} está {d} dB mais alto.", "left": "esquerdo", "right": "direito", "nOk": "O campo estéreo está saudável: boa correlação, graves seguros em mono e balanço centralizado.", "m_stereo": "Estéreo", "m_mono": "Mono", "m_side": "Side", "live_corr": "Correlação ao vivo"}</script>
+<script type="application/json" id="tool-i18n">{"decoding": "Decodificando…", "busy": "Analisando… {p}%", "done": "Medido: {name}", "error": "Não foi possível ler esse arquivo. Tente WAV, AIFF, FLAC ou MP3.", "notAudio": "Isso não é um arquivo de áudio.", "copied": "Copiado", "play": "Play", "pause": "Pausa", "none": "Nenhum", "no": "Não", "waiting": "Aguardando uma faixa", "drop": "Solte aqui um WAV, AIFF, FLAC ou MP3, ou escolha um arquivo. A análise roda no seu computador; nada é enviado.", "choose": "Escolher um arquivo", "privacy": "Roda localmente. Nada é enviado.", "pClub": "Sem normalização: toca como foi masterizada", "pLimiter": "Aumentada até o limiter do Spotify", "pNoUp": "Mais baixa que a referência, não é aumentada", "pCapped": "Aumentada só até onde os picos permitem", "pDown": "Abaixada", "pOn": "Na referência", "r_corr": "Correlação média", "r_cmin": "Correlação mínima", "r_neg": "Tempo abaixo de zero", "r_bal": "Balanço", "r_width": "Largura (S/M)", "r_mono": "Soma em mono", "band0": "Sub", "band1": "Graves", "band2": "Médios-graves", "band3": "Médios", "band4": "Presença", "band5": "Ar", "th_band": "Banda", "th_corr": "Correlação", "th_width": "Largura", "th_share": "Energia", "h_bands": "Por banda", "h_tl": "Correlação ao longo do tempo", "h_scope": "Vetorscópio, os 8 segundos mais altos", "h_notes": "O que significa", "h_live": "Ouvir", "nMonoFile": "O arquivo é mono ou dual mono: não há imagem estéreo para conferir.", "nLowWide": "Os graves estão abertos: abaixo de 200 Hz deveriam ser quase mono para vinil e sistemas de club.", "nNeg": "{p}% da faixa tem correlação negativa: essas partes perdem nível ou somem em mono.", "nMonoLoss": "Somada em mono, a faixa cai {d} LU: mais que os 3 LU de um material totalmente descorrelacionado.", "nBal": "O canal {s} está {d} dB mais alto.", "left": "esquerdo", "right": "direito", "nOk": "O campo estéreo está saudável: boa correlação, graves seguros em mono e balanço centralizado.", "m_stereo": "Estéreo", "m_mono": "Mono", "m_side": "Side", "live_corr": "Correlação ao vivo", "pitch": {"raw": ["master", "Parece uma mix que ainda precisa de masterização.", "Está em {I} LUFS com picos em {TP} dBTP: há espaço de sobra para trabalhar. Envie como está, sem limiter."], "clip": ["master", "Aqui os picos estão distorcendo.", "True peak em {TP} dBTP. Se você ainda tem a mix sem limiter, envie essa: eu chego ao volume sem cortar os ataques."], "flat": ["master", "Alto, mas achatado.", "Entre os picos e o volume médio sobram {PLR} dB: as plataformas abaixam e o ataque não volta. A partir da mix sem limiter eu chego lá mantendo os ataques."], "phase": ["feedback", "Em mono, parte do som desaparece.", "A correlação cai para {C}: no celular ou em um clube em mono a faixa perde corpo. Isso se corrige na mix, antes da masterização. Eu digo onde."], "ok": ["feedback", "Os números batem. E o som?", "Volume e picos estão certos. O que um medidor não ouve, eu ouço: equilíbrio, voz, graves, espaço. Envio um relatório escrito."], "low": ["stem", "Os graves estão largos demais.", "Abaixo de 200 Hz os dois canais não andam juntos: no clube o bumbo perde força. Com os stems eu trago de volta ao centro sem mexer no resto."], "fine": ["master", "A fase está certa.", "O passo que falta é o master: volume, dinâmica e timbre para streaming e clube."], "ab": ["feedback", "Dá para ouvir a distância da referência?", "Envie os dois arquivos: eu digo o que os separa e por onde começar."], "n_meter": "Do medidor LUFS: {name}, {I} LUFS, {TP} dBTP, PLR {PLR}, correlação {C}.", "n_stereo": "Do analisador estéreo: {name}, correlação {C}, {D} LU em mono.", "n_ab": "Da comparação A/B: {a} e {b}."}}</script>
 </main>
 <footer class="site-footer">
   <div class="wrap">
@@ -232,7 +250,7 @@
       </div>
       <div class="ft-col">
         <h2>Site</h2>
-        <ul><li><a href="/about">Sobre</a></li><li><a href="/pt/ferramentas/">Ferramentas gratuitas</a></li><li><a href="/articles">Artigos (em inglês)</a></li></ul>
+        <ul><li><a href="/#contact">Contato</a></li><li><a href="/about">Sobre</a></li><li><a href="/reviews">Avaliações</a></li><li><a href="/pt/ferramentas/">Ferramentas gratuitas</a></li><li><a href="/articles">Artigos (em inglês)</a></li></ul>
       </div>
       <div class="ft-col">
         <h2>Em outros lugares</h2>
@@ -247,11 +265,11 @@
   </div>
 </footer>
 
-<script src="/assets/js/site.js?v=202612301805" defer></script>
-<script src="/assets/js/motion.js?v=202612301805" defer></script>
-<script src="/assets/js/tools/common.js?v=202612301805" defer></script>
-<script src="/assets/js/dsp.js?v=202612301805" defer></script>
-<script src="/assets/js/tools/stereo.js?v=202612301805" defer></script>
+<script src="/assets/js/site.js?v=202612301924" defer></script>
+<script src="/assets/js/motion.js?v=202612301924" defer></script>
+<script src="/assets/js/tools/common.js?v=202612301924" defer></script>
+<script src="/assets/js/dsp.js?v=202612301924" defer></script>
+<script src="/assets/js/tools/stereo.js?v=202612301924" defer></script>
 
 </body>
 </html>

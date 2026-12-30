@@ -21,3 +21,4 @@
     <p class="note" style="margin-top:14px">{{ L["keys"] }}</p>
   </div>
 </div>
+{% import "_sell.html" as sell_ui %}{{ sell_ui.pitch(offer, live) }}

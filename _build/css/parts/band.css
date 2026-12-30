@@ -1,5 +1,5 @@
 /* ---------- bands: every section has its own ground and a hard edge ---------- */
-.band{ position:relative; padding-block:var(--band); }
+.band{ position:relative; padding-block:var(--band); scroll-margin-top:calc(24px - var(--band)); }   /* a link lands on the title, not on the empty space above it */
 .band--coal{ background:var(--coal); }
 /* the price of a service, beside its text: a dark tile, nothing else */
 .plate{ background:#131210; box-shadow:inset 0 0 0 1px var(--line); }
@@ -19,6 +19,7 @@
 
 /* ---------- four steps ---------- */
 .steps{ display:grid; grid-template-columns:repeat(4, minmax(0, 1fr)); gap:0 clamp(24px, 3vw, 52px); margin-top:clamp(40px, 5vw, 80px); counter-reset:s; }
+.split-head + .steps{ margin-top:0; } .split-head .hero__cta{ margin-top:22px; }
 .steps li{ counter-increment:s; }
 .steps li::before{ content:counter(s); display:block; margin:0 0 clamp(16px, 2vw, 30px) -.04em; font-size:clamp(3.5rem, 6.2vw, 6rem); font-weight:240; font-stretch:112%; line-height:.86; letter-spacing:-.06em; color:var(--ink-3); font-variant-numeric:lining-nums; }
 .steps li:last-child::before{ color:var(--ink); }

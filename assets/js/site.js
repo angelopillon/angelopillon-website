@@ -180,50 +180,54 @@
     apply();
   }
 
-  /* ---------- estimate (list prices) ---------- */
-  var est = $("[data-estimate]");
-  if (est) {
-    var sel = $("select", est), out = $("output", est), nEl = $("[data-n]", est), n = 1;
-    var fmt = est.getAttribute("data-fmt") || "from EUR {p}";
-    var refresh = function () {
-      var opt = sel.options[sel.selectedIndex], p = parseInt(opt.getAttribute("data-price"), 10) || 0;
-      var total = p * n, pack = (opt.getAttribute("data-pack") || "").split(":");
-      if (pack.length === 2) { var size = parseInt(pack[0], 10), price = parseInt(pack[1], 10); if (size > 1 && price > 0) total = Math.floor(n / size) * price + (n % size) * p; }
-      nEl.textContent = n; out.textContent = fmt.replace("{p}", total.toLocaleString());
-    };
-    $("[data-minus]", est).addEventListener("click", function () { n = Math.max(1, n - 1); refresh(); });
-    $("[data-plus]", est).addEventListener("click", function () { n = Math.min(30, n + 1); refresh(); });
-    sel.addEventListener("change", refresh);
-    var go = $("[data-estimate-go]", est);
-    if (go) go.addEventListener("click", function () {
-      var form = $("#contact-form");
-      if (!form) return;
-      var opt = sel.options[sel.selectedIndex];
-      var svc = $("select[name=service]", form);
-      if (svc) { for (var i = 0; i < svc.options.length; i++) if (svc.options[i].value === opt.value) svc.selectedIndex = i; }
-      var ta = $("textarea[name=message]", form);
-      var line = (est.getAttribute("data-msg") || "{s}, {n} track(s)").replace("{s}", opt.textContent).replace("{n}", n);
-      if (ta && ta.value.indexOf(line) < 0) ta.value = line + (ta.value ? "\n" + ta.value : "\n");
-      form.scrollIntoView({ behavior: "smooth", block: "start" });
-      setTimeout(function () { if (ta) ta.focus({ preventScroll: true }); }, 450);
-    });
-    refresh();
-  }
+  /* what happens on the page, for Analytics (only when the visitor accepted statistics) */
+  var tell = function (name, data) { try { window.gtag("event", name, data || {}); } catch (e) {} };
+  var place = function (el) { var s = el.closest("section[id], header, footer, aside"); return s ? s.id || s.className.split(" ")[0] : "page"; };
 
-  /* ---------- contact form (Netlify Forms) ---------- */
+  /* ---------- the form: it shows the list price while it is filled in (Netlify Forms) ---------- */
   var form = $("#contact-form");
-  /* a price with its own start button: the form opens with that service already chosen */
-  $$("[data-svc]").forEach(function (a) {
-    a.addEventListener("click", function () {
-      var svc = form && $("select[name=service]", form), want = a.getAttribute("data-svc");
-      if (!svc) return;
-      for (var i = 0; i < svc.options.length; i++) if (svc.options[i].value === want) svc.selectedIndex = i;
-    });
-  });
   if (form) {
-    var status = $(".form-status", form);
+    var kinds = $$("input[name=service]", form), text = $("textarea[name=message]", form), link = $("input[name=files]", form), status = $(".form-status", form);
+    var nEl = $("[data-n]", form), sumEl = $("[data-sum]", form), timeEl = $("[data-time]", form), saveEl = $("[data-save]", form), n = 1, total = 0;
+    var picked = function () { return kinds.filter(function (r) { return r.checked; })[0] || kinds[0]; };
+    var money = function (v) { return "$" + v.toLocaleString("en-US"); };
+    var tally = function () {
+      var k = picked(), p = parseInt(k.getAttribute("data-price"), 10) || 0, pack = (k.getAttribute("data-pack") || "").split(":"), full = p * n, label;
+      total = full;
+      if (pack.length === 2) { var size = parseInt(pack[0], 10); total = Math.floor(n / size) * parseInt(pack[1], 10) + (n % size) * p; }
+      label = !p || n === 1 ? k.getAttribute("data-label") : form.getAttribute("data-fmt").replace("${p}", money(total));
+      nEl.textContent = n; sumEl.textContent = label;
+      saveEl.textContent = total < full ? form.getAttribute("data-save").replace("{p}", money(full - total)) : "";
+      timeEl.textContent = n === 1 || !p ? k.getAttribute("data-when") : form.getAttribute("data-multi");
+      form.elements.tracks.value = n; form.elements.estimate.value = label;
+    };
+    /* a service can be chosen by its name (the buttons of the price list) or by its key (links from other pages) */
+    var choose = function (want) {
+      var k = kinds.filter(function (r) { return r.value === want || r.getAttribute("data-k") === want; })[0];
+      if (k) { k.checked = true; tally(); }
+    };
+    /* a first line for the message: it never covers what the visitor has written */
+    var note = function (t) { if (text && t && (!text.value.trim() || text.value === text.getAttribute("data-note"))) { text.value = t; text.setAttribute("data-note", t); } };
+    kinds.forEach(function (r) { r.addEventListener("change", function () { tally(); tell("select_service", { service: r.value }); }); });
+    $("[data-minus]", form).addEventListener("click", function () { n = Math.max(1, n - 1); tally(); });
+    $("[data-plus]", form).addEventListener("click", function () { n = Math.min(30, n + 1); tally(); });
+    $$("[data-svc]").forEach(function (a) {
+      a.addEventListener("click", function () {
+        choose(a.getAttribute("data-svc"));
+        var like = a.getAttribute("data-like"), t = like && $(".ab [data-track][aria-pressed=true]");
+        if (t) note(like.replace("{t}", t.getAttribute("data-title")));
+        if (a.hasAttribute("data-msg")) note(a.getAttribute("data-msg"));
+      });
+    });
+    /* coming from a page that asks for one service (?s=prod), or from a tool or an article that has already said what is needed */
+    var want = (location.search.match(/[?&]s=([a-z]+)/) || [])[1];
+    if (want) choose(want);
+    try {
+      var go = JSON.parse(sessionStorage.getItem("ap-go") || "null"); sessionStorage.removeItem("ap-go");
+      if (go) { if (go.k) choose(go.k); if (go.m) note(go.m); }
+    } catch (e) {}
+    tally();
     /* a link pasted without https:// is still a link */
-    var link = $("input[name=files]", form);
     var fixLink = function () {
       if (!link) return;
       var v = link.value.trim();
@@ -231,9 +235,6 @@
       link.value = v;
     };
     if (link) link.addEventListener("blur", fixLink);
-    /* coming from a page that asks for one service (?s=prod), preselect it */
-    var want = (location.search.match(/[?&]s=([a-z]+)/) || [])[1];
-    if (want) { var pick = $('select[name=service] option[data-k="' + want + '"]', form); if (pick) pick.selected = true; }
     form.addEventListener("submit", function (ev) {
       ev.preventDefault();
       fixLink();
@@ -242,18 +243,53 @@
       btn.disabled = true;
       status.className = "form-status"; status.textContent = form.getAttribute("data-busy") || "Sending…";
       var data = new URLSearchParams(new FormData(form)).toString();
-      var asked = ($("select[name=service]", form) || {}).value || "";
+      var lead = { form_name: "contact", service: picked().value, tracks: n, page_path: location.pathname };
+      var mail = form.elements.email.value.trim();
+      if (total) { lead.value = total; lead.currency = "USD"; }
       fetch(form.getAttribute("action") || "/", { method: "POST", headers: { "Content-Type": "application/x-www-form-urlencoded" }, body: data })
         .then(function (r) {
           if (!r.ok) throw new Error(r.status);
-          status.textContent = form.getAttribute("data-ok"); status.className = "form-status is-ok"; form.reset();
-          /* a sent request counts as a lead in Analytics (only when the visitor accepted statistics): which service, from which page */
-          try { window.gtag("event", "generate_lead", { form_name: "contact", service: asked, page_path: location.pathname }); } catch (e) {}
+          status.textContent = form.getAttribute("data-ok").replace("{mail}", mail); status.className = "form-status is-ok"; form.reset(); n = 1; tally();
+          tell("generate_lead", lead);
         })
         .catch(function () { status.innerHTML = form.getAttribute("data-err"); status.className = "form-status is-err"; })
         .finally(function () { btn.disabled = false; });
     });
   }
+  /* every button that leads to the form: from where it was pressed, and what it carries to the form of another page */
+  d.addEventListener("click", function (e) {
+    var a = e.target.closest && e.target.closest('a[href$="#contact"]');
+    if (!a) return;
+    tell("cta_click", { place: place(a), label: a.textContent.trim().slice(0, 60), page_path: location.pathname });
+    if (a.hasAttribute("data-go") || a.hasAttribute("data-note")) { try { sessionStorage.setItem("ap-go", JSON.stringify({ k: a.getAttribute("data-go") || "", m: a.getAttribute("data-note") || "" })); } catch (x) {} }
+  });
+
+  /* ---------- the strip of reviews: two arrows for who has a mouse ---------- */
+  $$(".voices").forEach(function (v) {
+    var strip = $(".voices__strip", v), go = $$("[data-step]", v);
+    if (!strip || go.length < 2) return;
+    var ends = function () {
+      go[0].setAttribute("aria-disabled", strip.scrollLeft < 4 ? "true" : "false");
+      go[1].setAttribute("aria-disabled", strip.scrollLeft > strip.scrollWidth - strip.clientWidth - 4 ? "true" : "false");
+    };
+    go.forEach(function (b) {
+      b.addEventListener("click", function () {
+        if (b.getAttribute("aria-disabled") === "true") return;
+        strip.scrollBy({ left: strip.firstElementChild.getBoundingClientRect().width * b.getAttribute("data-step"), behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+      });
+    });
+    strip.addEventListener("scroll", ends, { passive: true }); window.addEventListener("resize", ends, { passive: true }); ends();
+  });
+
+  /* ---------- the reviews: on a phone a group starts with the first seven ---------- */
+  $$(".quotes[data-more]").forEach(function (q) {
+    var rest = $$(".quote", q).slice(7);
+    if (!rest.length) return;
+    var b = d.createElement("button");
+    b.type = "button"; b.className = "btn btn--line quotes__more"; b.textContent = q.getAttribute("data-more").replace("{n}", rest.length);
+    q.classList.add("is-short"); q.parentNode.insertBefore(b, q.nextSibling);
+    b.addEventListener("click", function () { q.classList.remove("is-short"); b.remove(); rest[0].tabIndex = -1; rest[0].focus({ preventScroll: true }); });
+  });
 
   /* ---------- year, service worker ---------- */
   $$("[data-year]").forEach(function (el) { el.textContent = new Date().getFullYear(); });

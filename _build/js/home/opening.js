@@ -10,17 +10,19 @@ const ALL = [1, 1, 1, 1], NONE = [0, 0, 0, 0];
 export function createOpening(el, engine, reduced) {
   const cfg = JSON.parse($("[data-open]", el).textContent), track = Object.assign({ parts: true }, cfg.track);
   const canvas = $("canvas", el), mark = $("[data-mark]", el), parts = $$("[data-part]", el), play = $("[data-play]", el), info = $("[data-info]", el), infoB = $("b", info), infoS = $("span", info), sw = $$("[data-v]", el);
-  const deck = $(".stage__deck", el), live = $("[data-live-words]", el), word = $("[data-word]", live), note = $("[data-note]", live);
+  const deck = $(".stage__deck", el), live = $("[data-live-words]", el), word = $("[data-word]", live), note = $("[data-note]", live), call = $("[data-live-cta]", live);
   let stage = null, visible = true, restore = 0, played = false, loadingT = 0, told = "";
 
   const mine = () => engine.track === track, on = () => mine() && engine.playing;
-  const say = (lines, sub, gold, hold) => {
-    clearTimeout(restore);
+  const say = (lines, sub, gold, hold, next) => {
+    clearTimeout(restore); call.hidden = true;
     word.innerHTML = ""; lines.forEach((l, i) => { const s = document.createElement("span"); s.textContent = l; if (gold === true || gold === i) s.className = "is-gold"; word.appendChild(s); if (i < lines.length - 1) word.appendChild(document.createTextNode(" ")); });
     note.textContent = sub || ""; live.hidden = false; live.classList.toggle("is-first", !el.classList.contains("is-telling")); el.classList.add("is-telling");
     live.classList.remove("is-in"); void live.offsetWidth; live.classList.add("is-in");
-    if (hold) restore = setTimeout(rest, hold);
+    if (hold) restore = setTimeout(next || rest, hold);
   };
+  /* the finished track has been heard: now it is about the visitor's own, with the button right there */
+  const yours = () => { if (!on()) { rest(); return; } say([cfg.now[0]], cfg.now[1], true); call.hidden = false; };
   const rest = () => { clearTimeout(restore); el.classList.remove("is-telling"); restore = setTimeout(() => { live.hidden = true; }, 420); };
 
   const show = (mask, step) => {
@@ -60,7 +62,7 @@ export function createOpening(el, engine, reduced) {
     if (stage) stage.light(1);
     if (!g || !step) return;
     const k = mask.reduce((a, b) => a + b, 0);
-    if (step.drop) { say([cfg.done[0], cfg.done[1]], cfg.done[2], 1, 6500); if (stage) { stage.flash(1); stage.ring(0, 0.2); stage.ring(1, 0.12); } }
+    if (step.drop) { say([cfg.done[0], cfg.done[1]], cfg.done[2], 1, 6500, yours); if (stage) { stage.flash(1); stage.ring(0, 0.2); stage.ring(1, 0.12); } }
     else if (k) { const i = k - 1; say([cfg.steps[i][0]], cfg.steps[i][1], true); if (stage) stage.ring(i, 0.13); }
   });
   engine.on("hush", () => { if (mine() && stage) { stage.light(0.12); stage.energy(NONE); } });

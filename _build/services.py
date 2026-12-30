@@ -46,7 +46,7 @@ PAGES["en"] = {
     "mix": dict(
         path="/mixing-engineer", name="Mix and master",
         title="Online Mix Engineer: Mixing & Mastering | Angelo Pillon",
-        description="Hire a mix engineer online. Your stems mixed and mastered in a hybrid analog chain in Milan, vocal tuning included. From $125, 3 to 5 days, 4.9/5 from 700+ reviews.",
+        description="Hire a mix engineer online. Your stems mixed and mastered in a hybrid analog chain in Milan, vocal tuning included. From $125, 3 to 5 days, 4.9/5 from 800+ reviews.",
         h1="Mix engineer for your song, online from Milan",
         lead="Send the stems. I mix and master the track in a hybrid analog and digital chain and send back a record that is balanced, deep and ready to release.",
         sections=[
@@ -66,13 +66,13 @@ PAGES["en"] = {
               "Effects you want to keep printed on the stem"],
         faqs=[("How much does it cost to hire a mix engineer?", "Mix and master starts at $125 for up to 10 stems. Up to 30 stems is $185, and up to 60 stems in the full analog chain with unlimited revisions is $240. Albums and EPs get a custom quote."),
               ("How long does a mix take?", "Usually 3 to 5 days from the moment I have all the files. For EPs and albums we agree a calendar at the start."),
-              ("Do you offer a free test mix?", "No. You can hear finished work in the playlist on the home page and read more than 700 reviews. If you want an opinion on your own mix first, the mix feedback service is made for that."),
+              ("Do you offer a free test mix?", "No. You can hear finished work in the playlist on the home page and read more than 800 reviews. If you want an opinion on your own mix first, the mix feedback service is made for that."),
               ("Can you work from a stereo file instead of stems?", "Then it is a mastering job, or stem mastering if you can export groups. A real mix needs the separate tracks.")],
     ),
     "master": dict(
         path="/mastering-engineer", name="Mastering",
         title="Online Mastering Engineer: Analog Mastering | Angelo Pillon",
-        description="Analog mastering by an Apple Digital Masters certified engineer. Loud, clean and safe on every platform. From $60 a track, 48 hours, 4.9/5 from 700+ reviews.",
+        description="Analog mastering by an Apple Digital Masters certified engineer. Loud, clean and safe on every platform. From $60 a track, 48 hours, 4.9/5 from 800+ reviews.",
         h1="Mastering engineer: analog mastering, online from Milan",
         lead="Send your stereo mix. In about 48 hours you get a master that is loud enough, still dynamic and safe on every platform it will be released on.",
         sections=[
@@ -165,13 +165,13 @@ PAGES["it"] = {
               "Gli effetti che vuoi tenere, stampati sulla traccia"],
         faqs=[("Quanto costa un mix engineer?", "Mix e master partono da $125 fino a 10 stem. Fino a 30 stem sono $185, fino a 60 stem in catena analogica completa con revisioni illimitate sono $240. Per album ed EP preparo un’offerta su misura."),
               ("Quanto tempo ci vuole per un mix?", "Di solito da 3 a 5 giorni da quando ho tutti i file. Per EP e album concordiamo un calendario all’inizio."),
-              ("Fai un test mix gratuito?", "No. Puoi ascoltare lavori finiti nella playlist in home e leggere più di 700 recensioni. Se prima vuoi un parere sul tuo mix, c’è il servizio di feedback."),
+              ("Fai un test mix gratuito?", "No. Puoi ascoltare lavori finiti nella playlist in home e leggere più di 800 recensioni. Se prima vuoi un parere sul tuo mix, c’è il servizio di feedback."),
               ("Lavori anche in studio a Milano?", "Lo studio è a Milano e lavoro online con clienti dall’Italia e dall’estero. I file viaggiano con un link e il metodo di lavoro è lo stesso.")],
     ),
     "master": dict(
         path="/it/mastering-online", name="Mastering",
         title="Mastering online e a Milano, in analogico | Angelo Pillon",
-        description="Mastering analogico da un fonico certificato Apple Digital Masters. Forte, pulito e sicuro su ogni piattaforma. Da $60 a brano, 48 ore, 4,9/5 su oltre 700 recensioni.",
+        description="Mastering analogico da un fonico certificato Apple Digital Masters. Forte, pulito e sicuro su ogni piattaforma. Da $60 a brano, 48 ore, 4,9/5 su oltre 800 recensioni.",
         h1="Mastering online in catena analogica, da Milano",
         lead="Mandami il mix stereo. In circa 48 ore ricevi un master forte quanto serve, ancora dinamico e sicuro su ogni piattaforma su cui uscirà.",
         sections=[
@@ -264,7 +264,7 @@ PAGES["de"] = {
               "Effekte, die bleiben sollen, in die Spur gerendert"],
         faqs=[("Was kostet ein Mixing Engineer?", "Mix und Master beginnen bei $125 für bis zu 10 Stems. Bis zu 30 Stems kosten $185, bis zu 60 Stems in der kompletten Analogkette mit unbegrenzten Revisionen $240. Für Alben und EPs gibt es ein individuelles Angebot."),
               ("Wie lange dauert ein Mix?", "In der Regel 3 bis 5 Tage, sobald ich alle Dateien habe. Bei EPs und Alben legen wir am Anfang einen Zeitplan fest."),
-              ("Gibt es einen kostenlosen Testmix?", "Nein. Fertige Arbeiten hörst du in der Playlist auf der Startseite, dazu gibt es mehr als 700 Bewertungen. Wenn du zuerst eine Meinung zu deinem eigenen Mix möchtest, ist das Mix-Feedback dafür gedacht."),
+              ("Gibt es einen kostenlosen Testmix?", "Nein. Fertige Arbeiten hörst du in der Playlist auf der Startseite, dazu gibt es mehr als 800 Bewertungen. Wenn du zuerst eine Meinung zu deinem eigenen Mix möchtest, ist das Mix-Feedback dafür gedacht."),
               ("Arbeitest du auf Deutsch?", "Ja. Deutsch, Englisch, Italienisch und Spanisch.")],
     ),
     "master": dict(
@@ -363,7 +363,7 @@ PAGES["es"] = {
               "Los efectos que quieras conservar, impresos en la pista"],
         faqs=[("¿Cuánto cuesta un ingeniero de mezcla?", "Mezcla y master empiezan en $125 hasta 10 stems. Hasta 30 stems son $185, y hasta 60 stems en la cadena analógica completa con revisiones ilimitadas son $240. Para álbumes y EP preparo una oferta a medida."),
               ("¿Cuánto tarda una mezcla?", "Normalmente de 3 a 5 días desde que tengo todos los archivos. Para EP y álbumes acordamos un calendario al principio."),
-              ("¿Haces una mezcla de prueba gratis?", "No. Puedes escuchar trabajos terminados en la playlist de la página principal y leer más de 700 reseñas. Si antes quieres una opinión sobre tu propia mezcla, para eso está el feedback de mezcla."),
+              ("¿Haces una mezcla de prueba gratis?", "No. Puedes escuchar trabajos terminados en la playlist de la página principal y leer más de 800 reseñas. Si antes quieres una opinión sobre tu propia mezcla, para eso está el feedback de mezcla."),
               ("¿Trabajas en español?", "Sí. Español, inglés, italiano y alemán.")],
     ),
     "master": dict(

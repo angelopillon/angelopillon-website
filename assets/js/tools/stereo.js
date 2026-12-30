@@ -33,6 +33,11 @@
     $("[data-notes]").innerHTML = notes.map(function (n) { return "<li>" + n + "</li>"; }).join("");
     var out = $("[data-results]"); if (out) out.hidden = false; var pl = $("[data-player]"); if (pl) pl.hidden = false; drawTl(); drawScope();
   }
+  /* what comes after the numbers: one suggestion, chosen from what the track says */
+  function next(name) {
+    var k = S.corr < 0 || S.corrNeg > 0.05 ? "phase" : !S.mono && (S.bands[0].corr < 0.7 || S.bands[1].corr < 0.7) ? "low" : "fine";
+    A.pitch(k, { name: name, C: A.fmtSigned(k === "phase" ? S.corrMin : S.corr, 2), D: A.fmtSigned(S.monoDelta, 1) }, "n_stereo");
+  }
   function drawTl() {
     var cv = $("[data-corrtl]"); if (!cv) return;
     var c = A.canvas(cv), ctx = c.ctx, W = c.W, H = c.H, mL = 34, mB = 22;
@@ -127,7 +132,7 @@
     root.setAttribute("data-state", "busy"); say(A.t("decoding"));
     A.dsp().then(function (D) {
       return D.decode(file, function () {}).then(function (b) { buf = b; return D.stereo(b, function (ph, p) { say(A.t("busy", { p: Math.round(p * 100) })); }); });
-    }).then(function (res) { S = res; root.removeAttribute("data-state"); say(A.t("done", { name: file.name })); render(); ui(); var pl = $("[data-player]"); if (pl) pl.hidden = false; })
+    }).then(function (res) { S = res; root.removeAttribute("data-state"); say(A.t("done", { name: file.name })); render(); next(file.name); ui(); var pl = $("[data-player]"); if (pl) pl.hidden = false; })
       .catch(function () { root.removeAttribute("data-state"); say(A.t("error"), true); });
   }
   A.dropzone(root.querySelector("[data-drop]"), run);

@@ -2,7 +2,7 @@
 """Tool pages: metadata and interface strings.
 
 English, Italian and German live in this file. Spanish, Portuguese, Chinese and Japanese each have a module of their own,
-tools_<lang>.py, with the same data: META (per tool), L (interface strings per tool), COMMON, PLAT_NOTES, HUB, HUB_OTHER, CTA_TEXT."""
+tools_<lang>.py, with the same data: META (per tool), L (interface strings per tool), COMMON, PLAT_NOTES, HUB, HUB_OTHER."""
 
 import os
 # TOOL_LANGS is a development switch: it limits the build to some of the languages kept in their own modules
@@ -256,12 +256,6 @@ for _t in TOOLS:
         _t[_k]["de"] = _v
 
 # The five tools that make or calculate rather than measure a track close with a line of their own before the contact button
-CTA_OWN = ("tone", "speakers", "metronome", "db", "notes")
-CTA_TEXT = {
-    "en": "Want a trained pair of ears on your track? Mixing and mastering is the job I do every day.",
-    "it": "Vuoi un orecchio allenato sul tuo brano? Mix e mastering sono il lavoro che faccio ogni giorno.",
-    "de": "Du willst geschulte Ohren für deinen Track? Mixing und Mastering sind meine tägliche Arbeit.",
-}
 
 # Tools shown under each tool page, closest in use first
 RELATED = {
@@ -642,7 +636,7 @@ HINT = "¦"
 import importlib
 _X = {_l: importlib.import_module("tools_" + _l) for _l in EXTRA_LANGS}
 for _l, _m in _X.items():
-    COMMON[_l], PLAT_NOTES[_l], CTA_TEXT[_l] = _m.COMMON, _m.PLAT_NOTES, _m.CTA_TEXT
+    COMMON[_l], PLAT_NOTES[_l] = _m.COMMON, _m.PLAT_NOTES
     L[_l] = {_k: dict(_v) for _k, _v in _m.L.items()}
     for _t in TOOLS:
         for _k, _v in _m.META[_t["id"]].items():

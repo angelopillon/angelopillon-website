@@ -13,7 +13,6 @@ COMMON = dict(
 )
 PLAT_NOTES = dict(pClub="Sem normalização: toca como foi masterizada", pLimiter="Aumentada até o limiter do Spotify", pNoUp="Mais baixa que a referência, não é aumentada",
                   pCapped="Aumentada só até onde os picos permitem", pDown="Abaixada", pOn="Na referência")
-CTA_TEXT = "Quer um ouvido treinado na sua faixa? Mixagem e masterização são o trabalho que eu faço todos os dias."
 
 HUB = dict(
     eyebrow="Instrumentos de estúdio, no seu navegador",

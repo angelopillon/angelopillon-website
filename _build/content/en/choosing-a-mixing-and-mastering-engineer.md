@@ -71,4 +71,4 @@ Before sending any file, prepare the tracks properly following the [export tutor
 
 For an idea of the figures involved, read [how much mixing and mastering cost in 2026](/how-much-does-mixing-and-mastering-cost); to see how a remote project runs, there is [online mixing and mastering: how it works](/online-mixing-and-mastering-how-it-works).
 
-<div class="callout"><p><strong>Want to ask me these questions?</strong> I usually reply within a few hours. Clear prices, revisions agreed before we start, over 700 reviews on Fiverr and SoundBetter.</p><a class="cta" href="/#contact">Start a project</a></div>
+<div class="callout"><p><strong>Want to ask me these questions?</strong> I usually reply within a few hours. Clear prices, revisions agreed before we start, over 800 reviews on Fiverr and SoundBetter.</p><a class="cta" href="/#contact">Start a project</a></div>

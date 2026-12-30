@@ -13,7 +13,6 @@ COMMON = dict(
 )
 PLAT_NOTES = dict(pClub="不做响度标准化：按母带原样播放", pLimiter="被提升并进入 Spotify 的限制器", pNoUp="低于参考响度，不会被提升",
                   pCapped="只提升到峰值允许的程度", pDown="被调低", pOn="正好在参考响度")
-CTA_TEXT = "想让一双受过训练的耳朵来听你的作品？混音和母带处理是我每天的工作。"
 
 HUB = dict(
     eyebrow="录音棚里的工具，就在你的浏览器里",

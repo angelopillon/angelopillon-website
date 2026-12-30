@@ -1,4 +1,5 @@
 @import "./parts/band.css";
+@import "./parts/pitch.css";
 @import "./parts/head.css";
 @import "./parts/tcard.css";
 /* =====================================================================
@@ -115,9 +116,7 @@ b.readout{ padding:0 0 .55em; border:0; font-stretch:110%; letter-spacing:-.03em
 :where(.explain) a:not([class]){ color:var(--ink); text-decoration-color:rgba(246,242,234,.42); text-underline-offset:.24em; } :where(.explain) a:not([class]):hover{ color:#fff; }
 .steps--3{ grid-template-columns:repeat(3, minmax(0, 1fr)); }
 @media (max-width:1040px){ .steps--3{ grid-template-columns:repeat(3, minmax(0, 1fr)); } } @media (max-width:760px){ .steps--3{ grid-template-columns:minmax(0, 1fr); } }
-.ask{ display:grid; grid-template-columns:minmax(0, 1fr) auto; align-items:center; gap:20px clamp(28px, 4vw, 72px); max-width:none !important; margin-top:clamp(40px, 5vw, 76px); padding:clamp(28px, 3vw, 48px) clamp(24px, 2.9vw, 46px); border-radius:18px; background:#161411; }
-.ask p{ margin:0; max-width:32ch; font-size:clamp(1.375rem, 2.1vw, 2rem); font-weight:440; font-stretch:114%; line-height:1.16; letter-spacing:-.042em; text-align:left !important; text-wrap:balance; }
-@media (max-width:760px){ .ask{ grid-template-columns:minmax(0, 1fr); } .explain{ font-size:1.0625rem; } }
+@media (max-width:760px){ .explain{ font-size:1.0625rem; } }
 .reads{ display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); gap:36px clamp(18px, 2vw, 30px); margin-top:clamp(28px, 3.4vw, 52px); }
 .read{ display:grid; align-content:start; gap:9px; color:var(--ink); text-decoration:none; } .read .post__img{ margin-bottom:6px; border-radius:6px; } .read h3{ font-size:1.1875rem; font-weight:500; font-stretch:106%; line-height:1.28; letter-spacing:-.024em; text-wrap:pretty; transition:color .2s ease; } .read:hover h3{ color:#fff; }
 @media (max-width:760px){ .reads{ grid-template-columns:minmax(0, 1fr); gap:0; } .read{ grid-template-columns:clamp(104px, 26vw, 170px) minmax(0, 1fr); gap:6px 18px; padding:18px 0; border-top:1px solid var(--line); } .read .post__img{ grid-row:1 / span 2; margin:0; } .read h3{ font-size:1.0625rem; } }

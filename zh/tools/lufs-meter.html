@@ -36,8 +36,8 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="alternate" type="application/rss+xml" title="Angelo Pillon 录音棚日志" href="/feed.xml">
 <link rel="preload" href="/assets/fonts/mona-sans-vf.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/core.css?v=202612301805">
-<link rel="stylesheet" href="/assets/css/tools.css?v=202612301805">
+<link rel="stylesheet" href="/assets/css/core.css?v=202612301924">
+<link rel="stylesheet" href="/assets/css/tools.css?v=202612301924">
 
 <meta name="google-adsense-account" content="ca-pub-1931563231268808">
 <script async src="https://fundingchoicesmessages.google.com/i/pub-1931563231268808?ers=1"></script><script>(function(){function s(){if(!window.frames.googlefcPresent){if(document.body){var i=document.createElement("iframe");i.style.cssText="width:0;height:0;border:none;z-index:-1000;left:-1000px;top:-1000px;display:none";i.name="googlefcPresent";document.body.appendChild(i);}else{setTimeout(s,0);}}}s();})();</script>
@@ -54,12 +54,12 @@
   <div class="wrap hdr">
     <a class="brand" href="/"><svg class="brand__mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 43 56" aria-hidden="true" focusable="false"><g fill="currentColor"><rect x="0" y="0" width="7" height="56" rx="3.5"/><rect x="12" y="9" width="7" height="38" rx="3.5"/><rect x="24" y="15.5" width="7" height="25" rx="3.5"/><rect x="36" y="20.5" width="7" height="15" rx="3.5"/></g></svg><span>Angelo Pillon</span></a>
     <nav class="nav" aria-label="主导航">
-      <a href="/#services">服务</a>
+      <a href="/#services">价格</a>
+      <a href="/reviews">评价</a>
       <a href="/music-production">音乐制作</a>
       <a href="/about">关于</a>
       <a href="/zh/tools/" aria-current="page">工具</a>
       <a href="/articles">文章</a>
-      <a href="/#contact">联系</a>
       
     </nav>
     <div class="hdr-actions">
@@ -137,6 +137,16 @@
     <table class="vtable" data-checks style="margin-top:12px"><tbody></tbody></table>
   </div>
 </div>
+<aside class="pitch" data-pitch hidden>
+  <template><a data-k="mix" href="/mixing-engineer" data-price="$125 起" data-time="3 至 5 天"></a><a data-k="master" href="/mastering-engineer" data-price="$60 起" data-time="48 小时"></a><a data-k="stem" href="/stem-mastering" data-price="$100" data-time="48 至 72 小时"></a><a data-k="feedback" href="/mix-feedback" data-price="$45 起" data-time="48 小时"></a></template>
+  <span class="pitch__img"><img src="/assets/img/macro/mix-900.webp" alt="" width="900" height="656" loading="lazy" decoding="async"></span>
+  <div class="pitch__in">
+    <p class="pitch__t">手上有分轨？</p>
+    <p class="pitch__d">我把它从分轨做到最终母带：人声靠前，低频清晰，有纵深，也有响度。</p>
+    <p class="pitch__sum"><b>$125 起</b><span>3 至 5 天</span></p>
+    <p class="pitch__go"><a class="btn" href="/mixing-engineer#contact" data-go="mix">把这首歌发给我</a><a class="link" href="/mixing-engineer">了解流程</a></p>
+  </div>
+</aside>
 <div class="glass panel" style="margin-top:16px">
   <h2>与参考曲目比较</h2>
   <div class="drop" data-drop-ref style="margin-top:12px">
@@ -175,7 +185,15 @@
 <h2>精度与隐私</h2>
 <p>响度表在浏览器里解码你的文件，重采样到 48 kHz，然后应用 ITU-R BS.1770-4 的 K 计权、门限和真峰值过采样。一个 −20 dBFS 的 997 Hz 立体声正弦波读数为 −20.0 LUFS，和应有的结果一致。你的音频不会离开你的电脑。</p>
     </div>
-    <aside class="ask"><p>数值没有达标，或者不确定它们对你的作品意味着什么？这正是我每天的工作。</p><a class="btn" href="/#contact">预约混音或母带</a></aside>
+    <aside class="pitch">
+  <picture class="pitch__img"><source type="image/avif" srcset="/assets/img/macro/master-900.avif"><img src="/assets/img/macro/master-900.webp" alt="" width="900" height="656" loading="lazy" decoding="async"></picture>
+  <div class="pitch__in">
+    <p class="pitch__t">混音已经做好了？</p>
+    <p class="pitch__d">我用模拟处理链做母带：响度恰到好处，仍有生命力，流媒体和俱乐部都合适。</p>
+    <p class="pitch__sum"><b>$60 起</b><span>48 小时</span></p>
+    <p class="pitch__go"><a class="btn" href="/mastering-engineer#contact" data-go="master">发送歌曲</a><a class="link" href="/mastering-engineer">了解流程</a></p>
+  </div>
+</aside>
   </div>
 </section>
 <section class="band band--coal" aria-labelledby="h-faq">
@@ -190,17 +208,17 @@
     <h2 class="t2" id="h-guides">相关指南（英文）</h2>
     <div class="reads">
   <a class="read" href="/lufs-explained">
-    <span class="post__img" aria-hidden="true"><svg viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice" role="presentation"><line x1="0" y1="31.0" x2="320" y2="31.0"/><rect x="18.0" y="87.0" width="3.4" height="5.9" rx="1.7"/><rect x="24.2" y="86.5" width="3.4" height="7.1" rx="1.7"/><rect x="30.3" y="86.5" width="3.4" height="7.0" rx="1.7"/><rect x="36.5" y="87.0" width="3.4" height="5.9" rx="1.7"/><rect x="42.7" y="86.8" width="3.4" height="6.5" rx="1.7"/><rect x="48.9" y="87.0" width="3.4" height="6.1" rx="1.7"/><rect x="55.0" y="87.0" width="3.4" height="5.9" rx="1.7"/><rect x="61.2" y="85.9" width="3.4" height="8.2" rx="1.7"/><rect x="67.4" y="85.3" width="3.4" height="9.3" rx="1.7"/><rect x="73.6" y="83.5" width="3.4" height="13.0" rx="1.7"/><rect x="79.7" y="82.2" width="3.4" height="15.6" rx="1.7"/><rect x="85.9" y="78.0" width="3.4" height="24.0" rx="1.7"/><rect x="92.1" y="74.7" width="3.4" height="30.7" rx="1.7"/><rect x="98.3" y="65.7" width="3.4" height="48.6" rx="1.7"/><rect x="104.4" y="59.1" width="3.4" height="61.7" rx="1.7"/><rect x="110.6" y="50.4" width="3.4" height="79.2" rx="1.7"/><rect x="116.8" y="54.9" width="3.4" height="70.3" rx="1.7"/><rect x="123.0" y="38.4" width="3.4" height="103.2" rx="1.7" class="is-hot"/><rect x="129.1" y="32.1" width="3.4" height="115.8" rx="1.7" class="is-hot"/><rect x="135.3" y="42.2" width="3.4" height="95.5" rx="1.7" class="is-hot"/><rect x="141.5" y="43.9" width="3.4" height="92.3" rx="1.7"/><rect x="147.7" y="44.2" width="3.4" height="91.6" rx="1.7"/><rect x="153.8" y="31.0" width="3.4" height="118.0" rx="1.7" class="is-hot"/><rect x="160.0" y="42.5" width="3.4" height="94.9" rx="1.7"/><rect x="166.2" y="52.4" width="3.4" height="75.3" rx="1.7"/><rect x="172.3" y="45.6" width="3.4" height="88.8" rx="1.7"/><rect x="178.5" y="59.0" width="3.4" height="62.1" rx="1.7"/><rect x="184.7" y="61.5" width="3.4" height="56.9" rx="1.7"/><rect x="190.9" y="65.6" width="3.4" height="48.8" rx="1.7"/><rect x="197.0" y="59.7" width="3.4" height="60.6" rx="1.7"/><rect x="203.2" y="61.3" width="3.4" height="57.4" rx="1.7"/><rect x="209.4" y="63.7" width="3.4" height="52.6" rx="1.7"/><rect x="215.6" y="71.5" width="3.4" height="36.9" rx="1.7"/><rect x="221.7" y="66.2" width="3.4" height="47.5" rx="1.7"/><rect x="227.9" y="68.0" width="3.4" height="44.1" rx="1.7"/><rect x="234.1" y="69.2" width="3.4" height="41.7" rx="1.7"/><rect x="240.3" y="71.0" width="3.4" height="37.9" rx="1.7"/><rect x="246.4" y="75.3" width="3.4" height="29.3" rx="1.7"/><rect x="252.6" y="71.3" width="3.4" height="37.3" rx="1.7"/><rect x="258.8" y="66.7" width="3.4" height="46.6" rx="1.7"/><rect x="265.0" y="69.8" width="3.4" height="40.3" rx="1.7"/><rect x="271.1" y="73.3" width="3.4" height="33.4" rx="1.7"/><rect x="277.3" y="66.3" width="3.4" height="47.3" rx="1.7"/><rect x="283.5" y="76.2" width="3.4" height="27.5" rx="1.7"/><rect x="289.7" y="74.5" width="3.4" height="30.9" rx="1.7"/><rect x="295.8" y="78.0" width="3.4" height="23.9" rx="1.7"/></svg></span>
+    <span class="post__img post__img--ui" aria-hidden="true"><img src="/assets/img/macro/master-900.webp" alt="" loading="lazy" decoding="async"></span>
     <span class="post__meta">Loudness <time>8 分钟</time></span>
     <h3>LUFS Explained: The Only Loudness Guide Producers Need</h3>
   </a>
   <a class="read" href="/how-loud-should-your-master-be">
-    <span class="post__img" aria-hidden="true"><svg viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice" role="presentation"><line x1="0" y1="31.0" x2="320" y2="31.0"/><rect x="18.0" y="74.5" width="3.4" height="30.9" rx="1.7"/><rect x="24.2" y="65.0" width="3.4" height="50.0" rx="1.7"/><rect x="30.3" y="61.0" width="3.4" height="58.1" rx="1.7"/><rect x="36.5" y="64.1" width="3.4" height="51.8" rx="1.7"/><rect x="42.7" y="50.5" width="3.4" height="79.1" rx="1.7"/><rect x="48.9" y="60.5" width="3.4" height="59.1" rx="1.7"/><rect x="55.0" y="53.9" width="3.4" height="72.3" rx="1.7"/><rect x="61.2" y="55.8" width="3.4" height="68.5" rx="1.7"/><rect x="67.4" y="52.0" width="3.4" height="76.0" rx="1.7"/><rect x="73.6" y="48.8" width="3.4" height="82.4" rx="1.7"/><rect x="79.7" y="51.3" width="3.4" height="77.4" rx="1.7"/><rect x="85.9" y="54.1" width="3.4" height="71.8" rx="1.7"/><rect x="92.1" y="49.1" width="3.4" height="81.7" rx="1.7"/><rect x="98.3" y="58.4" width="3.4" height="63.2" rx="1.7"/><rect x="104.4" y="63.9" width="3.4" height="52.3" rx="1.7"/><rect x="110.6" y="52.0" width="3.4" height="76.0" rx="1.7"/><rect x="116.8" y="58.8" width="3.4" height="62.5" rx="1.7"/><rect x="123.0" y="61.5" width="3.4" height="57.1" rx="1.7"/><rect x="129.1" y="49.8" width="3.4" height="80.5" rx="1.7"/><rect x="135.3" y="54.7" width="3.4" height="70.6" rx="1.7"/><rect x="141.5" y="48.6" width="3.4" height="82.8" rx="1.7"/><rect x="147.7" y="56.0" width="3.4" height="68.1" rx="1.7"/><rect x="153.8" y="59.4" width="3.4" height="61.2" rx="1.7"/><rect x="160.0" y="56.2" width="3.4" height="67.6" rx="1.7"/><rect x="166.2" y="60.9" width="3.4" height="58.2" rx="1.7"/><rect x="172.3" y="66.7" width="3.4" height="46.7" rx="1.7"/><rect x="178.5" y="61.1" width="3.4" height="57.8" rx="1.7"/><rect x="184.7" y="58.2" width="3.4" height="63.6" rx="1.7"/><rect x="190.9" y="51.5" width="3.4" height="77.0" rx="1.7"/><rect x="197.0" y="53.9" width="3.4" height="72.2" rx="1.7"/><rect x="203.2" y="45.6" width="3.4" height="88.8" rx="1.7"/><rect x="209.4" y="43.6" width="3.4" height="92.7" rx="1.7"/><rect x="215.6" y="36.6" width="3.4" height="106.8" rx="1.7"/><rect x="221.7" y="46.0" width="3.4" height="88.1" rx="1.7"/><rect x="227.9" y="40.0" width="3.4" height="100.1" rx="1.7"/><rect x="234.1" y="38.8" width="3.4" height="102.4" rx="1.7"/><rect x="240.3" y="31.0" width="3.4" height="118.0" rx="1.7" class="is-hot"/><rect x="246.4" y="36.5" width="3.4" height="107.0" rx="1.7" class="is-hot"/><rect x="252.6" y="40.8" width="3.4" height="98.4" rx="1.7"/><rect x="258.8" y="36.5" width="3.4" height="107.0" rx="1.7" class="is-hot"/><rect x="265.0" y="33.1" width="3.4" height="113.8" rx="1.7" class="is-hot"/><rect x="271.1" y="36.6" width="3.4" height="106.8" rx="1.7"/><rect x="277.3" y="52.6" width="3.4" height="74.8" rx="1.7"/><rect x="283.5" y="52.7" width="3.4" height="74.6" rx="1.7"/><rect x="289.7" y="59.2" width="3.4" height="61.5" rx="1.7"/><rect x="295.8" y="54.4" width="3.4" height="71.3" rx="1.7"/></svg></span>
+    <span class="post__img post__img--ui" aria-hidden="true"><img src="/assets/img/macro/master-900.webp" alt="" loading="lazy" decoding="async"></span>
     <span class="post__meta">Loudness <time>6 分钟</time></span>
     <h3>How Loud Should Your Master Be in 2026? Streaming vs Club</h3>
   </a>
   <a class="read" href="/true-peak-minus-1-dbtp">
-    <span class="post__img" aria-hidden="true"><svg viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice" role="presentation"><line x1="0" y1="31.0" x2="320" y2="31.0"/><rect x="18.0" y="64.6" width="3.4" height="50.8" rx="1.7"/><rect x="24.2" y="55.9" width="3.4" height="68.3" rx="1.7"/><rect x="30.3" y="46.0" width="3.4" height="88.1" rx="1.7" class="is-hot"/><rect x="36.5" y="52.5" width="3.4" height="75.1" rx="1.7"/><rect x="42.7" y="47.5" width="3.4" height="85.0" rx="1.7" class="is-hot"/><rect x="48.9" y="31.0" width="3.4" height="118.0" rx="1.7" class="is-hot"/><rect x="55.0" y="38.1" width="3.4" height="103.7" rx="1.7" class="is-hot"/><rect x="61.2" y="51.1" width="3.4" height="77.7" rx="1.7"/><rect x="67.4" y="58.7" width="3.4" height="62.6" rx="1.7"/><rect x="73.6" y="51.3" width="3.4" height="77.4" rx="1.7"/><rect x="79.7" y="62.1" width="3.4" height="55.8" rx="1.7"/><rect x="85.9" y="58.2" width="3.4" height="63.5" rx="1.7"/><rect x="92.1" y="48.8" width="3.4" height="82.4" rx="1.7"/><rect x="98.3" y="51.5" width="3.4" height="77.0" rx="1.7"/><rect x="104.4" y="64.7" width="3.4" height="50.7" rx="1.7"/><rect x="110.6" y="63.1" width="3.4" height="53.8" rx="1.7"/><rect x="116.8" y="71.6" width="3.4" height="36.8" rx="1.7"/><rect x="123.0" y="69.0" width="3.4" height="42.0" rx="1.7"/><rect x="129.1" y="73.5" width="3.4" height="33.1" rx="1.7"/><rect x="135.3" y="62.5" width="3.4" height="54.9" rx="1.7"/><rect x="141.5" y="69.0" width="3.4" height="42.1" rx="1.7"/><rect x="147.7" y="57.5" width="3.4" height="65.1" rx="1.7"/><rect x="153.8" y="58.8" width="3.4" height="62.4" rx="1.7"/><rect x="160.0" y="53.6" width="3.4" height="72.7" rx="1.7"/><rect x="166.2" y="54.5" width="3.4" height="71.1" rx="1.7"/><rect x="172.3" y="55.9" width="3.4" height="68.3" rx="1.7"/><rect x="178.5" y="60.4" width="3.4" height="59.3" rx="1.7"/><rect x="184.7" y="63.0" width="3.4" height="54.1" rx="1.7"/><rect x="190.9" y="65.4" width="3.4" height="49.2" rx="1.7"/><rect x="197.0" y="75.5" width="3.4" height="29.0" rx="1.7"/><rect x="203.2" y="75.2" width="3.4" height="29.6" rx="1.7"/><rect x="209.4" y="75.9" width="3.4" height="28.2" rx="1.7"/><rect x="215.6" y="80.8" width="3.4" height="18.5" rx="1.7"/><rect x="221.7" y="82.7" width="3.4" height="14.7" rx="1.7"/><rect x="227.9" y="83.8" width="3.4" height="12.5" rx="1.7"/><rect x="234.1" y="83.3" width="3.4" height="13.3" rx="1.7"/><rect x="240.3" y="85.5" width="3.4" height="9.0" rx="1.7"/><rect x="246.4" y="85.2" width="3.4" height="9.6" rx="1.7"/><rect x="252.6" y="86.3" width="3.4" height="7.4" rx="1.7"/><rect x="258.8" y="85.9" width="3.4" height="8.2" rx="1.7"/><rect x="265.0" y="87.0" width="3.4" height="6.0" rx="1.7"/><rect x="271.1" y="86.2" width="3.4" height="7.6" rx="1.7"/><rect x="277.3" y="86.1" width="3.4" height="7.8" rx="1.7"/><rect x="283.5" y="86.7" width="3.4" height="6.6" rx="1.7"/><rect x="289.7" y="86.5" width="3.4" height="7.0" rx="1.7"/><rect x="295.8" y="87.0" width="3.4" height="5.9" rx="1.7"/></svg></span>
+    <span class="post__img post__img--ui" aria-hidden="true"><img src="/assets/img/macro/master-900.webp" alt="" loading="lazy" decoding="async"></span>
     <span class="post__meta">Loudness <time>4 分钟</time></span>
     <h3>True peak: why −1 dBTP is not a rule, and what I check instead</h3>
   </a>
@@ -241,7 +259,7 @@
     <p class="trel__all"><a class="link" href="/zh/tools/">全部免费工具</a></p>
   </div>
 </section>
-<script type="application/json" id="tool-i18n">{"maj": "大调", "min": "小调", "notes_maj": ["C", "D♭", "D", "E♭", "E", "F", "F♯", "G", "A♭", "A", "B♭", "B"], "notes_min": ["C", "C♯", "D", "E♭", "E", "F", "F♯", "G", "G♯", "A", "B♭", "B"], "decoding": "正在解码…", "busy": "正在分析… {p}%", "done": "已测量：{name}", "error": "无法读取这个文件。请试试 WAV、AIFF、FLAC 或 MP3。", "notAudio": "这不是音频文件。", "copied": "已复制", "play": "播放", "pause": "暂停", "none": "无", "no": "否", "waiting": "等待载入曲目", "drop": "把 WAV、AIFF、FLAC 或 MP3 拖到这里，或选择一个文件。分析在你的电脑上完成，不会上传任何内容。", "choose": "选择文件", "privacy": "本地运行，不上传任何内容。", "pClub": "不做响度标准化：按母带原样播放", "pLimiter": "被提升并进入 Spotify 的限制器", "pNoUp": "低于参考响度，不会被提升", "pCapped": "只提升到峰值允许的程度", "pDown": "被调低", "pOn": "正好在参考响度", "target": "目标", "integrated": "综合响度", "stmax": "短期最大值", "mmax": "瞬时最大值", "tp": "真峰值", "sp": "采样峰值", "corr": "相关性", "tempo": "速度", "key": "调性", "width": "宽度 (S/M)", "duration": "时长", "loudest": "最响处位于", "plr": "PLR", "vQuiet": "信号太小，无法计算带门限的综合响度。", "vOn": "综合响度正好落在你设定的 {t} LUFS 目标上。", "vOver": "比你设定的 {t} LUFS 目标高 {d} LU。", "vUnder": "比你设定的 {t} LUFS 目标低 {d} LU。", "tpOver": "真峰值 {tp} dBTP：有损编码后会削波。", "tpEdge": "真峰值 {tp} dBTP：已经贴近 −0.3 到 −0.2 dBTP 的上限。", "tpOk": "真峰值 {tp} dBTP：安全。", "plrDense": "非常密", "plrLoud": "偏密", "plrBal": "均衡", "plrDyn": "动态充足", "cClip": "削波", "cClipYes": "有 {n} 段采样达到满刻度", "cTp": "真峰值上限", "cTpOver": "高于 −0.1 dBTP：请降低限制器的输出上限", "cTpEdge": "在 −0.35 到 −0.1 dBTP 之间", "cTpOk": "低于 −0.35 dBTP", "cPlr": "峰值响度比", "cPhase": "相位", "cPhaseBad": "相关性为负：部分内容在单声道下会抵消", "cPhaseWide": "非常宽：请在单声道下检查", "cPhaseOk": "正常", "cMono": "双单声道", "cMonoYes": "左右声道完全相同", "cDc": "直流偏移", "cFloor": "最安静的段落", "cLoud": "最响的瞬间", "cKey": "调性估计", "conf_High": "可信度高", "conf_Medium": "可信度中等", "conf_Low": "可信度低", "refDone": "参考曲目已测量：{name}", "needMain": "请先测量你自己的曲目。", "reportCopied": "报告已复制", "measuredWith": "测量工具：", "t_stream": "流媒体 −14", "t_apple": "Apple −16", "t_club": "俱乐部 −9", "t_custom": "自定义", "copy_report": "复制报告", "h_timeline": "短期响度", "h_wave": "波形", "h_platforms": "各平台的播放效果", "h_checks": "检查项", "h_compare": "与参考曲目比较", "th_platform": "平台", "th_ref": "参考响度", "th_gain": "增益", "th_peak": "处理后峰值", "th_note": "说明", "th_metric": "指标", "th_yours": "你的曲目", "th_refcol": "参考曲目", "th_diff": "差值", "drop_ref": "拖入一首参考曲目，与你的作品比较。", "tempo_unit": "BPM"}</script>
+<script type="application/json" id="tool-i18n">{"maj": "大调", "min": "小调", "notes_maj": ["C", "D♭", "D", "E♭", "E", "F", "F♯", "G", "A♭", "A", "B♭", "B"], "notes_min": ["C", "C♯", "D", "E♭", "E", "F", "F♯", "G", "G♯", "A", "B♭", "B"], "decoding": "正在解码…", "busy": "正在分析… {p}%", "done": "已测量：{name}", "error": "无法读取这个文件。请试试 WAV、AIFF、FLAC 或 MP3。", "notAudio": "这不是音频文件。", "copied": "已复制", "play": "播放", "pause": "暂停", "none": "无", "no": "否", "waiting": "等待载入曲目", "drop": "把 WAV、AIFF、FLAC 或 MP3 拖到这里，或选择一个文件。分析在你的电脑上完成，不会上传任何内容。", "choose": "选择文件", "privacy": "本地运行，不上传任何内容。", "pClub": "不做响度标准化：按母带原样播放", "pLimiter": "被提升并进入 Spotify 的限制器", "pNoUp": "低于参考响度，不会被提升", "pCapped": "只提升到峰值允许的程度", "pDown": "被调低", "pOn": "正好在参考响度", "target": "目标", "integrated": "综合响度", "stmax": "短期最大值", "mmax": "瞬时最大值", "tp": "真峰值", "sp": "采样峰值", "corr": "相关性", "tempo": "速度", "key": "调性", "width": "宽度 (S/M)", "duration": "时长", "loudest": "最响处位于", "plr": "PLR", "vQuiet": "信号太小，无法计算带门限的综合响度。", "vOn": "综合响度正好落在你设定的 {t} LUFS 目标上。", "vOver": "比你设定的 {t} LUFS 目标高 {d} LU。", "vUnder": "比你设定的 {t} LUFS 目标低 {d} LU。", "tpOver": "真峰值 {tp} dBTP：有损编码后会削波。", "tpEdge": "真峰值 {tp} dBTP：已经贴近 −0.3 到 −0.2 dBTP 的上限。", "tpOk": "真峰值 {tp} dBTP：安全。", "plrDense": "非常密", "plrLoud": "偏密", "plrBal": "均衡", "plrDyn": "动态充足", "cClip": "削波", "cClipYes": "有 {n} 段采样达到满刻度", "cTp": "真峰值上限", "cTpOver": "高于 −0.1 dBTP：请降低限制器的输出上限", "cTpEdge": "在 −0.35 到 −0.1 dBTP 之间", "cTpOk": "低于 −0.35 dBTP", "cPlr": "峰值响度比", "cPhase": "相位", "cPhaseBad": "相关性为负：部分内容在单声道下会抵消", "cPhaseWide": "非常宽：请在单声道下检查", "cPhaseOk": "正常", "cMono": "双单声道", "cMonoYes": "左右声道完全相同", "cDc": "直流偏移", "cFloor": "最安静的段落", "cLoud": "最响的瞬间", "cKey": "调性估计", "conf_High": "可信度高", "conf_Medium": "可信度中等", "conf_Low": "可信度低", "refDone": "参考曲目已测量：{name}", "needMain": "请先测量你自己的曲目。", "reportCopied": "报告已复制", "measuredWith": "测量工具：", "t_stream": "流媒体 −14", "t_apple": "Apple −16", "t_club": "俱乐部 −9", "t_custom": "自定义", "copy_report": "复制报告", "h_timeline": "短期响度", "h_wave": "波形", "h_platforms": "各平台的播放效果", "h_checks": "检查项", "h_compare": "与参考曲目比较", "th_platform": "平台", "th_ref": "参考响度", "th_gain": "增益", "th_peak": "处理后峰值", "th_note": "说明", "th_metric": "指标", "th_yours": "你的曲目", "th_refcol": "参考曲目", "th_diff": "差值", "drop_ref": "拖入一首参考曲目，与你的作品比较。", "tempo_unit": "BPM", "pitch": {"raw": ["master", "这看起来是还没做母带的混音。", "响度 {I} LUFS，峰值 {TP} dBTP，留有充足的处理空间。请原样发给我，不要加限制器。"], "clip": ["master", "这里的峰值已经失真。", "真峰值 {TP} dBTP。如果你还有没加限制器的混音，请发那一版：响度由我来做，不削掉冲击力。"], "flat": ["master", "够响，但被压扁了。", "峰值与平均响度之间只剩 {PLR} dB：平台会把它调低，冲击力却回不来。从没加限制器的混音开始，我能做到同样的响度并保住冲击力。"], "phase": ["feedback", "单声道下，一部分声音会消失。", "相关度降到 {C}：在手机上或单声道的俱乐部里，歌曲会变单薄。要在混音里解决，母带之前。我告诉你问题在哪里。"], "ok": ["feedback", "数字没问题。那声音呢？", "响度和峰值都合适。仪表听不到的，我来听：平衡、人声、低频、空间。我会给你一份书面报告。"], "low": ["stem", "低频太宽了。", "200 Hz 以下左右声道不同步：在俱乐部里底鼓会没有力量。有分组轨道，我就能把它拉回中间，不动其他部分。"], "fine": ["master", "相位没有问题。", "还差母带这一步：为流媒体和俱乐部做好响度、动态和音色。"], "ab": ["feedback", "听得出和参考曲的差距吗？", "把两个文件都发给我：我告诉你差在哪里，从哪里开始改。"], "n_meter": "LUFS 测量结果：{name}，{I} LUFS，{TP} dBTP，PLR {PLR}，相关度 {C}。", "n_stereo": "立体声分析结果：{name}，相关度 {C}，单声道 {D} LU。", "n_ab": "A/B 对比：{a} 和 {b}。"}}</script>
 </main>
 <footer class="site-footer">
   <div class="wrap">
@@ -256,7 +274,7 @@
       </div>
       <div class="ft-col">
         <h2>网站</h2>
-        <ul><li><a href="/about">关于</a></li><li><a href="/zh/tools/">免费工具</a></li><li><a href="/articles">文章（英文）</a></li></ul>
+        <ul><li><a href="/#contact">联系</a></li><li><a href="/about">关于</a></li><li><a href="/reviews">评价</a></li><li><a href="/zh/tools/">免费工具</a></li><li><a href="/articles">文章（英文）</a></li></ul>
       </div>
       <div class="ft-col">
         <h2>其他平台</h2>
@@ -271,11 +289,11 @@
   </div>
 </footer>
 
-<script src="/assets/js/site.js?v=202612301805" defer></script>
-<script src="/assets/js/motion.js?v=202612301805" defer></script>
-<script src="/assets/js/tools/common.js?v=202612301805" defer></script>
-<script src="/assets/js/dsp.js?v=202612301805" defer></script>
-<script src="/assets/js/tools/meter.js?v=202612301805" defer></script>
+<script src="/assets/js/site.js?v=202612301924" defer></script>
+<script src="/assets/js/motion.js?v=202612301924" defer></script>
+<script src="/assets/js/tools/common.js?v=202612301924" defer></script>
+<script src="/assets/js/dsp.js?v=202612301924" defer></script>
+<script src="/assets/js/tools/meter.js?v=202612301924" defer></script>
 
 </body>
 </html>

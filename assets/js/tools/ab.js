@@ -56,7 +56,7 @@
     stop(); say(A.t("decoding"));
     A.dsp().then(function (D) {
       return D.decode(file, function () {}).then(function (b) { T[k] = b; N[k] = file.name; return D.quick(b, function (ph, p) { say(A.t("busy", { p: Math.round(p * 100) })); }); });
-    }).then(function (m) { M[k] = m; info(); say(T.a && T.b ? A.t("ready") : A.t("addOther")); ui(); var pl = $("[data-player]"); if (pl && (T.a || T.b)) pl.hidden = false; })
+    }).then(function (m) { M[k] = m; info(); say(T.a && T.b ? A.t("ready") : A.t("addOther")); ui(); var pl = $("[data-player]"); if (pl && (T.a || T.b)) pl.hidden = false; if (T.a && T.b) A.pitch("ab", { a: N.a, b: N.b }, "n_ab"); })
       .catch(function () { say(A.t("error"), true); });
   }
   A.dropzone(root.querySelector("[data-drop-a]"), function (f) { load("a", f); });

@@ -92,7 +92,7 @@ ul[class], ol[class]{ list-style:none; }
 .btn--line{ background:transparent; color:var(--ink); box-shadow:inset 0 0 0 1px var(--line-2); }
 .btn--line:hover{ background:transparent; box-shadow:inset 0 0 0 1px var(--ink); }
 .btn--small{ min-height:42px; padding:0 19px; font-size:.9375rem; }
-.hdr .btn--small{ background:rgba(246,242,234,.1); color:var(--ink); } .hdr .btn--small:hover{ background:var(--ink); color:#0B0905; }
+.hdr .btn--small{ background:rgba(246,242,234,.1); color:var(--ink); } :is(.is-solid .hdr .btn--small, .hdr .btn--small:hover){ background:var(--ink); color:#0B0905; } .is-solid .hdr .btn--small:hover{ background:#fff; }
 .btn[disabled], .btn[aria-disabled="true"]{ opacity:.5; pointer-events:none; }
 .link{ color:var(--ink); font-weight:500; text-decoration:underline; text-decoration-color:rgba(246,242,234,.4); text-decoration-thickness:1px; text-underline-offset:.3em; transition:text-decoration-color .2s ease, color .2s ease; }
 .link:hover{ color:#fff; text-decoration-color:currentColor; }

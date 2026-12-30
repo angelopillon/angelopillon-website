@@ -1,4 +1,4 @@
-{% from "_tool_card.html" import card %}
+{% import "_sell.html" as sell_ui %}{% from "_tool_card.html" import card %}
 <header class="page-head wrap">
   <ol class="crumbs" aria-label="{{ ui.crumbs_label }}"><li><a href="{{ ui.home }}">{{ ui.home_label }}</a></li><li><span aria-current="page">{{ ui.tools_label }}</span></li></ol>
   <h1>{{ h.h1_html }}</h1>
@@ -14,7 +14,7 @@
 <section class="band band--coal">
   <div class="wrap">
     <div class="explain prose">{{ h.body }}</div>
-    <aside class="ask"><p>{{ ui.tool_cta_text }}</p><a class="btn" href="{{ ui.contact_href }}">{{ ui.tool_cta }}</a></aside>
+    {{ sell_ui.pitch(pitch) }}
     <p class="lang-note">{% for o in other_hubs %}<span>{{ o.name }}: <a class="link" href="{{ o.href }}" hreflang="{{ o.lang }}" lang="{{ o.lang }}">{{ o.label }}</a></span> {% endfor %}</p>
   </div>
 </section>

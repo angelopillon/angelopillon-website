@@ -1,4 +1,4 @@
-{% import "_reads.html" as ph %}<article>
+{% import "_reads.html" as ph %}{% import "_sell.html" as sell_ui %}<article>
   <header class="article-head wrap">
     <ol class="crumbs" aria-label="{{ ui.crumbs_label }}">
       {% for c in crumbs[:-1] %}<li>{% if c.href %}<a href="{{ c.href }}">{{ c.label }}</a>{% else %}<span>{{ c.label }}</span>{% endif %}</li>{% endfor %}
@@ -31,12 +31,13 @@
       <div class="prose">
         {{ body }}
         {{ ad_end }}
-        <aside class="author-box" aria-label="{{ ui.about_author }}">
+        {% if pitch %}{{ sell_ui.pitch(pitch) }}
+        {% endif %}        <aside class="author-box" aria-label="{{ ui.about_author }}">
           <img src="/assets/img/angelo-240.jpg" alt="Angelo Pillon" width="88" height="88" loading="lazy">
           <div>
             <b><a href="{{ ui.about_href }}" rel="author">Angelo Pillon</a></b>
             <p>{{ ui.author_bio }}</p>
-            <div class="btn-row"><a class="btn btn--small" href="{{ ui.contact_href }}">{{ ui.work_with }}</a><a class="btn btn--ghost btn--small" href="{{ ui.meter_href }}">{{ ui.try_meter }}</a></div>
+            <div class="btn-row"><a class="btn btn--ghost btn--small" href="{{ ui.meter_href }}">{{ ui.try_meter }}</a></div>
             <p class="author-box__svc">{% for sv in ui.svc_links %}<a href="{{ sv.href }}">{{ sv.name }}</a>{% endfor %}</p>
           </div>
         </aside>

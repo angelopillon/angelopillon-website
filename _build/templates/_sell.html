@@ -40,24 +40,63 @@
   <ol>{% for t in sell.next %}<li>{{ t }}</li>{% endfor %}</ol>
 </div>{% endmacro %}
 
-{% macro voice(q, lang) %}<figure class="voice">
-  <blockquote lang="en"><p>{{ q.text }}</p></blockquote>
-  <figcaption><b>{{ q.who }}</b><span>{{ q.where[lang] }}, {{ q.badge[lang] }}</span></figcaption>
+{# the strip of reviews: the link to all of them, and two arrows for who has a mouse #}
+{% macro steer(t, href) %}<div class="voices__go"><a class="link" href="{{ href }}">{{ t.rv_all }}</a>
+  <p><button type="button" data-step="-1" aria-label="{{ t.rv_prev }}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4.5m6.5-7-7 7 7 7"/></svg></button><button type="button" data-step="1" aria-label="{{ t.rv_next }}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15.5M13 5l7 7-7 7"/></svg></button></p>
+</div>{% endmacro %}
+
+{# One service offered where it makes sense: with its photograph, its price and the button that opens the form with that service already chosen.
+   `live` is the version of the tools: hidden, filled in by the script when a track has been measured. #}
+{% macro pitch(o, live=None) %}<aside class="pitch"{% if live %} data-pitch hidden{% endif %}>
+  {% if live %}<template>{% for x in live %}<a data-k="{{ x.k }}" href="{{ x.href }}" data-price="{{ x.price }}" data-time="{{ x.time }}"></a>{% endfor %}</template>
+  <span class="pitch__img"><img src="/assets/img/macro/{{ o.k }}-900.webp" alt="" width="900" height="656" loading="lazy" decoding="async"></span>
+  {% else %}<picture class="pitch__img"><source type="image/avif" srcset="/assets/img/macro/{{ o.k }}-900.avif"><img src="/assets/img/macro/{{ o.k }}-900.webp" alt="" width="900" height="656" loading="lazy" decoding="async"></picture>
+  {% endif %}<div class="pitch__in">
+    <p class="pitch__t{% if o.title|length > 62 %} pitch__t--long{% endif %}">{{ o.title }}</p>
+    <p class="pitch__d">{{ o.text }}</p>
+    <p class="pitch__sum"><b>{{ o.price }}</b><span>{{ o.time }}</span></p>
+    <p class="pitch__go"><a class="btn" href="{{ o.go }}" data-go="{{ o.k }}">{{ o.cta_this if live else o.cta }}</a><a class="link" href="{{ o.href }}">{{ o.more }}</a></p>
+  </div>
+</aside>{% endmacro %}
+
+{# one review beside the form: the last thing read before writing #}
+{% macro near(q, lang) %}<figure class="near">
+  <blockquote lang="{{ q.lang }}"><p>{{ q.text }}</p></blockquote>
+  <figcaption><b>{{ q.who }}</b>, {{ q.where }}</figcaption>
 </figure>{% endmacro %}
 
-{% macro contact(s, lang, form_action, privacy_href, pick=None) %}<form class="form" id="contact-form" name="contact" method="POST" action="{{ form_action }}" data-netlify="true" netlify-honeypot="bot-field" data-ok="{{ s.f_ok }}" data-err="{{ s.f_err }}" data-busy="{{ s.f_busy }}">
+{% macro voice(q, lang) %}<figure class="voice">
+  <blockquote lang="{{ q.lang }}"><p>{{ q.text }}</p></blockquote>
+  <figcaption><b>{{ q.who }}</b><span>{{ q.where }}{% if q.badge %}, {{ q.badge }}{% endif %}</span></figcaption>
+</figure>{% endmacro %}
+
+{# a call to send a track that comes right after something that made you want it: one sentence, one button #}
+{% macro want(title, text, cta, svc="", like="", msg="") %}<div class="want">
+  <p class="want__t"><b>{{ title }}</b>{% if text %} <span>{{ text }}</span>{% endif %}</p>
+  <a class="btn" href="#contact"{% if svc %} data-svc="{{ svc }}"{% endif %}{% if like %} data-like="{{ like }}"{% endif %}{% if msg %} data-msg="{{ msg }}"{% endif %}>{{ cta }}</a>
+</div>{% endmacro %}
+
+{# The form is also the quick estimate: pick a service, say how many tracks, and the list price is there before you write anything. #}
+{% macro contact(s, lang, form_action, privacy_href, pick=None) %}<form class="form" id="contact-form" name="contact" method="POST" action="{{ form_action }}" data-netlify="true" netlify-honeypot="bot-field" data-ok="{{ s.t.ok }}" data-err="{{ s.f_err }}" data-busy="{{ s.f_busy }}" data-fmt="{{ s.est_fmt[0]|upper }}{{ s.est_fmt[1:] }}" data-save="{{ s.t.save }}" data-multi="{{ s.t.multi_t }}">
   <input type="hidden" name="form-name" value="contact">
   <input type="hidden" name="language" value="{{ lang }}">
   <p class="hp"><label>Leave empty <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+  {% set now = (s.picks|selectattr("label", "equalto", pick)|list or s.picks[1:])[0] %}<fieldset class="picks">
+    <legend>{{ s.f_need }}</legend>
+    <div>{% for o in s.picks %}<label class="pick"><input type="radio" name="service" value="{{ o.label }}" data-k="{{ o.k }}"{% if o.p %} data-price="{{ o.p }}"{% endif %}{% if o.pack %} data-pack="{{ o.pack }}"{% endif %} data-when="{{ o.time }}" data-label="{{ o.price }}"{% if o.label == now.label %} checked{% endif %}><span><b>{{ o.short or o.label }}</b> <small>{{ o.price }}</small></span></label>{% endfor %}</div>
+  </fieldset>
+  <div class="tally">
+    <span id="q-tracks">{{ s.t.tracks }}</span>
+    <div class="stepper" role="group" aria-labelledby="q-tracks"><button type="button" data-minus aria-label="{{ s.t.less }}">−</button><b data-n>1</b><button type="button" data-plus aria-label="{{ s.t.more }}">+</button></div>
+    <p aria-live="polite"><b data-sum>{{ now.price }}</b><span><span data-save></span><span data-time>{{ now.time }}</span></span></p>
+    <input type="hidden" name="tracks" value="1"><input type="hidden" name="estimate" value="">
+  </div>
+  <label class="field"><span>{{ s.f_files }}</span><input name="files" type="url" inputmode="url" placeholder="https://"></label>
+  <label class="field"><span>{{ s.t.msg }}</span><textarea name="message" placeholder="{{ s.f_msg_ph }}"></textarea></label>
   <div class="form__two">
     <label class="field"><span>{{ s.f_name }}</span><input name="name" required autocomplete="name"></label>
     <label class="field"><span>{{ s.f_email }}</span><input name="email" type="email" required autocomplete="email"></label>
   </div>
-  <label class="field"><span>{{ s.f_need }}</span>
-    <select name="service">{% for o in s.f_options %}<option{% if o == s.f_prod %} data-k="prod"{% endif %}{% if o == pick %} selected{% endif %}>{{ o }}</option>{% endfor %}</select>
-  </label>
-  <label class="field"><span>{{ s.f_files }}</span><input name="files" type="url" inputmode="url" placeholder="https://"></label>
-  <label class="field"><span>{{ s.f_msg }}</span><textarea name="message" required placeholder="{{ s.f_msg_ph }}"></textarea></label>
-  <div class="form__foot"><button class="btn" type="submit">{{ s.f_send }}</button><p class="small">{{ s.f_note }} <a class="link" href="{{ privacy_href }}">{{ s.f_privacy }}</a></p></div>
+  <div class="form__foot"><button class="btn" type="submit">{{ s.t.send }}</button><p class="small">{{ s.t.free }} <a class="link nb" href="{{ privacy_href }}">{{ s.f_privacy }}</a></p></div>
   <p class="form-status" role="status" aria-live="polite"></p>
 </form>{% endmacro %}

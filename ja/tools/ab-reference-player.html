@@ -36,8 +36,8 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="alternate" type="application/rss+xml" title="Angelo Pillon スタジオジャーナル" href="/feed.xml">
 <link rel="preload" href="/assets/fonts/mona-sans-vf.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/core.css?v=202612301805">
-<link rel="stylesheet" href="/assets/css/tools.css?v=202612301805">
+<link rel="stylesheet" href="/assets/css/core.css?v=202612301924">
+<link rel="stylesheet" href="/assets/css/tools.css?v=202612301924">
 
 <meta name="google-adsense-account" content="ca-pub-1931563231268808">
 <script async src="https://fundingchoicesmessages.google.com/i/pub-1931563231268808?ers=1"></script><script>(function(){function s(){if(!window.frames.googlefcPresent){if(document.body){var i=document.createElement("iframe");i.style.cssText="width:0;height:0;border:none;z-index:-1000;left:-1000px;top:-1000px;display:none";i.name="googlefcPresent";document.body.appendChild(i);}else{setTimeout(s,0);}}}s();})();</script>
@@ -54,12 +54,12 @@
   <div class="wrap hdr">
     <a class="brand" href="/"><svg class="brand__mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 43 56" aria-hidden="true" focusable="false"><g fill="currentColor"><rect x="0" y="0" width="7" height="56" rx="3.5"/><rect x="12" y="9" width="7" height="38" rx="3.5"/><rect x="24" y="15.5" width="7" height="25" rx="3.5"/><rect x="36" y="20.5" width="7" height="15" rx="3.5"/></g></svg><span>Angelo Pillon</span></a>
     <nav class="nav" aria-label="メインメニュー">
-      <a href="/#services">サービス</a>
+      <a href="/#services">料金</a>
+      <a href="/reviews">レビュー</a>
       <a href="/music-production">楽曲制作</a>
       <a href="/about">プロフィール</a>
       <a href="/ja/tools/" aria-current="page">ツール</a>
       <a href="/articles">記事</a>
-      <a href="/#contact">お問い合わせ</a>
       
     </nav>
     <div class="hdr-actions">
@@ -113,6 +113,16 @@
     <p class="note" style="margin-top:14px">キー操作：スペースで再生と一時停止、A と B で選択、X で切り替え。</p>
   </div>
 </div>
+<aside class="pitch" data-pitch hidden>
+  <template><a data-k="mix" href="/mixing-engineer" data-price="$125 から" data-time="3〜5 日"></a><a data-k="master" href="/mastering-engineer" data-price="$60 から" data-time="48 時間"></a><a data-k="stem" href="/stem-mastering" data-price="$100" data-time="48〜72 時間"></a><a data-k="feedback" href="/mix-feedback" data-price="$45 から" data-time="48 時間"></a></template>
+  <span class="pitch__img"><img src="/assets/img/macro/mix-900.webp" alt="" width="900" height="656" loading="lazy" decoding="async"></span>
+  <div class="pitch__in">
+    <p class="pitch__t">曲のステムはありますか？</p>
+    <p class="pitch__d">ステムから完成マスターまで仕上げます。前に出るボーカル、締まった低域、奥行きと音量。</p>
+    <p class="pitch__sum"><b>$125 から</b><span>3〜5 日</span></p>
+    <p class="pitch__go"><a class="btn" href="/mixing-engineer#contact" data-go="mix">この曲を送る</a><a class="link" href="/mixing-engineer">進め方を見る</a></p>
+  </div>
+</aside>
   
 </section>
 <section class="band band--coal" aria-labelledby="h-steps">
@@ -137,7 +147,15 @@
 <p>まず低域から。同じレベルで、キックはリファレンスと同じくらいはっきりしていて、ベースは同じくらいしっかりしていますか。次にボーカル。同じように前に出ていますか。そして高域。リファレンスのほうが滑らかですか、それとも開放的ですか。ラウドネスを揃えてもまだ聴こえる違いこそ、本当の違いです。</p>
 <p>リファレンスには、自分のジャンルの最近の曲を選んでください。すべてローカルで動作し、ファイルがアップロードされることはありません。</p>
     </div>
-    <aside class="ask"><p>数値が目標から外れている、あるいはその数値が自分の曲にとって何を意味するのか分からない。それを解決するのが、私が毎日している仕事です。</p><a class="btn" href="/#contact">ミックス・マスタリングを依頼する</a></aside>
+    <aside class="pitch">
+  <picture class="pitch__img"><source type="image/avif" srcset="/assets/img/macro/feedback-900.avif"><img src="/assets/img/macro/feedback-900.webp" alt="" width="900" height="656" loading="lazy" decoding="async"></picture>
+  <div class="pitch__in">
+    <p class="pitch__t">自分でミックスしていますか？</p>
+    <p class="pitch__d">曲を聴いて、良い点、直す点、その順番を書いたレポートを送ります。</p>
+    <p class="pitch__sum"><b>$45 から</b><span>48 時間</span></p>
+    <p class="pitch__go"><a class="btn" href="/mix-feedback#contact" data-go="feedback">曲を送る</a><a class="link" href="/mix-feedback">進め方を見る</a></p>
+  </div>
+</aside>
   </div>
 </section>
 <section class="band band--coal" aria-labelledby="h-faq">
@@ -152,12 +170,12 @@
     <h2 class="t2" id="h-guides">関連ガイド（英語）</h2>
     <div class="reads">
   <a class="read" href="/reference-tracks">
-    <span class="post__img" aria-hidden="true"><svg viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice" role="presentation"><line x1="0" y1="31.0" x2="320" y2="31.0"/><rect x="18.0" y="86.8" width="3.4" height="6.5" rx="1.7"/><rect x="24.2" y="86.0" width="3.4" height="8.0" rx="1.7"/><rect x="30.3" y="85.3" width="3.4" height="9.4" rx="1.7"/><rect x="36.5" y="85.1" width="3.4" height="9.8" rx="1.7"/><rect x="42.7" y="84.1" width="3.4" height="11.8" rx="1.7"/><rect x="48.9" y="82.9" width="3.4" height="14.2" rx="1.7"/><rect x="55.0" y="81.3" width="3.4" height="17.4" rx="1.7"/><rect x="61.2" y="79.0" width="3.4" height="22.0" rx="1.7"/><rect x="67.4" y="79.7" width="3.4" height="20.7" rx="1.7"/><rect x="73.6" y="76.3" width="3.4" height="27.4" rx="1.7"/><rect x="79.7" y="73.6" width="3.4" height="32.8" rx="1.7"/><rect x="85.9" y="63.5" width="3.4" height="53.1" rx="1.7"/><rect x="92.1" y="59.3" width="3.4" height="61.4" rx="1.7"/><rect x="98.3" y="61.6" width="3.4" height="56.7" rx="1.7"/><rect x="104.4" y="53.6" width="3.4" height="72.8" rx="1.7"/><rect x="110.6" y="55.4" width="3.4" height="69.3" rx="1.7"/><rect x="116.8" y="48.0" width="3.4" height="83.9" rx="1.7"/><rect x="123.0" y="35.8" width="3.4" height="108.4" rx="1.7" class="is-hot"/><rect x="129.1" y="46.8" width="3.4" height="86.4" rx="1.7"/><rect x="135.3" y="31.0" width="3.4" height="118.0" rx="1.7" class="is-hot"/><rect x="141.5" y="38.9" width="3.4" height="102.2" rx="1.7"/><rect x="147.7" y="32.5" width="3.4" height="115.1" rx="1.7" class="is-hot"/><rect x="153.8" y="36.7" width="3.4" height="106.6" rx="1.7"/><rect x="160.0" y="43.9" width="3.4" height="92.3" rx="1.7"/><rect x="166.2" y="35.0" width="3.4" height="109.9" rx="1.7" class="is-hot"/><rect x="172.3" y="49.4" width="3.4" height="81.2" rx="1.7"/><rect x="178.5" y="55.4" width="3.4" height="69.2" rx="1.7"/><rect x="184.7" y="57.4" width="3.4" height="65.3" rx="1.7"/><rect x="190.9" y="56.7" width="3.4" height="66.6" rx="1.7"/><rect x="197.0" y="54.8" width="3.4" height="70.4" rx="1.7"/><rect x="203.2" y="50.5" width="3.4" height="79.0" rx="1.7"/><rect x="209.4" y="53.5" width="3.4" height="73.1" rx="1.7"/><rect x="215.6" y="49.4" width="3.4" height="81.3" rx="1.7"/><rect x="221.7" y="44.9" width="3.4" height="90.2" rx="1.7"/><rect x="227.9" y="55.2" width="3.4" height="69.6" rx="1.7"/><rect x="234.1" y="63.8" width="3.4" height="52.4" rx="1.7"/><rect x="240.3" y="68.2" width="3.4" height="43.7" rx="1.7"/><rect x="246.4" y="75.7" width="3.4" height="28.7" rx="1.7"/><rect x="252.6" y="79.8" width="3.4" height="20.3" rx="1.7"/><rect x="258.8" y="82.0" width="3.4" height="15.9" rx="1.7"/><rect x="265.0" y="83.8" width="3.4" height="12.3" rx="1.7"/><rect x="271.1" y="85.3" width="3.4" height="9.3" rx="1.7"/><rect x="277.3" y="85.5" width="3.4" height="9.0" rx="1.7"/><rect x="283.5" y="86.8" width="3.4" height="6.5" rx="1.7"/><rect x="289.7" y="87.0" width="3.4" height="6.0" rx="1.7"/><rect x="295.8" y="85.8" width="3.4" height="8.3" rx="1.7"/></svg></span>
+    <span class="post__img post__img--ui" aria-hidden="true"><img src="/assets/img/macro/mix-900.webp" alt="" loading="lazy" decoding="async"></span>
     <span class="post__meta">Mixing <time>3 分</time></span>
     <h3>Reference tracks: how to actually use them in mixing and mastering</h3>
   </a>
   <a class="read" href="/mixing-on-headphones">
-    <span class="post__img" aria-hidden="true"><svg viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice" role="presentation"><line x1="0" y1="31.0" x2="320" y2="31.0"/><rect x="18.0" y="85.9" width="3.4" height="8.2" rx="1.7"/><rect x="24.2" y="85.3" width="3.4" height="9.4" rx="1.7"/><rect x="30.3" y="84.0" width="3.4" height="12.1" rx="1.7"/><rect x="36.5" y="79.4" width="3.4" height="21.2" rx="1.7"/><rect x="42.7" y="74.1" width="3.4" height="31.8" rx="1.7"/><rect x="48.9" y="73.3" width="3.4" height="33.4" rx="1.7"/><rect x="55.0" y="58.5" width="3.4" height="63.0" rx="1.7"/><rect x="61.2" y="50.1" width="3.4" height="79.8" rx="1.7"/><rect x="67.4" y="46.4" width="3.4" height="87.3" rx="1.7"/><rect x="73.6" y="36.0" width="3.4" height="108.1" rx="1.7" class="is-hot"/><rect x="79.7" y="31.0" width="3.4" height="118.0" rx="1.7" class="is-hot"/><rect x="85.9" y="39.2" width="3.4" height="101.6" rx="1.7" class="is-hot"/><rect x="92.1" y="45.8" width="3.4" height="88.4" rx="1.7" class="is-hot"/><rect x="98.3" y="49.3" width="3.4" height="81.4" rx="1.7"/><rect x="104.4" y="62.0" width="3.4" height="55.9" rx="1.7"/><rect x="110.6" y="72.5" width="3.4" height="34.9" rx="1.7"/><rect x="116.8" y="75.0" width="3.4" height="30.0" rx="1.7"/><rect x="123.0" y="78.6" width="3.4" height="22.8" rx="1.7"/><rect x="129.1" y="82.7" width="3.4" height="14.7" rx="1.7"/><rect x="135.3" y="83.4" width="3.4" height="13.2" rx="1.7"/><rect x="141.5" y="84.2" width="3.4" height="11.7" rx="1.7"/><rect x="147.7" y="84.6" width="3.4" height="10.8" rx="1.7"/><rect x="153.8" y="84.7" width="3.4" height="10.6" rx="1.7"/><rect x="160.0" y="84.1" width="3.4" height="11.8" rx="1.7"/><rect x="166.2" y="82.7" width="3.4" height="14.7" rx="1.7"/><rect x="172.3" y="81.3" width="3.4" height="17.3" rx="1.7"/><rect x="178.5" y="80.2" width="3.4" height="19.5" rx="1.7"/><rect x="184.7" y="75.2" width="3.4" height="29.5" rx="1.7"/><rect x="190.9" y="76.8" width="3.4" height="26.3" rx="1.7"/><rect x="197.0" y="68.7" width="3.4" height="42.7" rx="1.7"/><rect x="203.2" y="73.9" width="3.4" height="32.2" rx="1.7"/><rect x="209.4" y="71.7" width="3.4" height="36.6" rx="1.7"/><rect x="215.6" y="68.7" width="3.4" height="42.7" rx="1.7"/><rect x="221.7" y="67.5" width="3.4" height="45.1" rx="1.7"/><rect x="227.9" y="67.5" width="3.4" height="45.1" rx="1.7"/><rect x="234.1" y="75.7" width="3.4" height="28.7" rx="1.7"/><rect x="240.3" y="76.8" width="3.4" height="26.5" rx="1.7"/><rect x="246.4" y="78.2" width="3.4" height="23.7" rx="1.7"/><rect x="252.6" y="79.7" width="3.4" height="20.6" rx="1.7"/><rect x="258.8" y="81.8" width="3.4" height="16.3" rx="1.7"/><rect x="265.0" y="84.3" width="3.4" height="11.4" rx="1.7"/><rect x="271.1" y="85.5" width="3.4" height="8.9" rx="1.7"/><rect x="277.3" y="85.2" width="3.4" height="9.5" rx="1.7"/><rect x="283.5" y="86.3" width="3.4" height="7.3" rx="1.7"/><rect x="289.7" y="86.3" width="3.4" height="7.3" rx="1.7"/><rect x="295.8" y="86.0" width="3.4" height="8.0" rx="1.7"/></svg></span>
+    <span class="post__img post__img--ui" aria-hidden="true"><img src="/assets/img/macro/feedback-900.webp" alt="" loading="lazy" decoding="async"></span>
     <span class="post__meta">Mixing <time>4 分</time></span>
     <h3>Mixing on headphones: how to get a mix that also works on speakers</h3>
   </a>
@@ -203,7 +221,7 @@
     <p class="trel__all"><a class="link" href="/ja/tools/">無料ツール一覧</a></p>
   </div>
 </section>
-<script type="application/json" id="tool-i18n">{"decoding": "デコード中…", "busy": "解析中… {p}%", "done": "測定完了：{name}", "error": "このファイルは読み込めませんでした。WAV、AIFF、FLAC、MP3 でお試しください。", "notAudio": "オーディオファイルではありません。", "copied": "コピーしました", "play": "再生", "pause": "一時停止", "none": "なし", "no": "いいえ", "waiting": "曲の読み込み待ち", "drop": "WAV、AIFF、FLAC、MP3 をここにドロップするか、ファイルを選択してください。解析はお使いのパソコン上で行われ、何もアップロードされません。", "choose": "ファイルを選択", "privacy": "ローカルで動作。何もアップロードされません。", "pClub": "ノーマライズなし：マスターのまま再生", "pLimiter": "持ち上げられ、Spotify のリミッターにかかる", "pNoUp": "基準より小さいが、持ち上げられない", "pCapped": "ピークが許す範囲までしか持ち上げられない", "pDown": "下げられる", "pOn": "基準どおり", "a": "A：自分の曲", "b": "B：リファレンス", "empty": "曲が読み込まれていません", "applied": "{g} で一致", "hidden": "ブラインド試聴のため非表示", "ready": "準備完了。再生を押して、A、B、X で切り替えます。", "addOther": "読み込みました。もう 1 曲を追加してください。", "match": "ラウドネスを揃える", "blind": "ブラインドモード", "reveal": "答えを見る", "revealed": "1 は {one}、2 は {two} でした。", "keys": "キー操作：スペースで再生と一時停止、A と B で選択、X で切り替え。"}</script>
+<script type="application/json" id="tool-i18n">{"decoding": "デコード中…", "busy": "解析中… {p}%", "done": "測定完了：{name}", "error": "このファイルは読み込めませんでした。WAV、AIFF、FLAC、MP3 でお試しください。", "notAudio": "オーディオファイルではありません。", "copied": "コピーしました", "play": "再生", "pause": "一時停止", "none": "なし", "no": "いいえ", "waiting": "曲の読み込み待ち", "drop": "WAV、AIFF、FLAC、MP3 をここにドロップするか、ファイルを選択してください。解析はお使いのパソコン上で行われ、何もアップロードされません。", "choose": "ファイルを選択", "privacy": "ローカルで動作。何もアップロードされません。", "pClub": "ノーマライズなし：マスターのまま再生", "pLimiter": "持ち上げられ、Spotify のリミッターにかかる", "pNoUp": "基準より小さいが、持ち上げられない", "pCapped": "ピークが許す範囲までしか持ち上げられない", "pDown": "下げられる", "pOn": "基準どおり", "a": "A：自分の曲", "b": "B：リファレンス", "empty": "曲が読み込まれていません", "applied": "{g} で一致", "hidden": "ブラインド試聴のため非表示", "ready": "準備完了。再生を押して、A、B、X で切り替えます。", "addOther": "読み込みました。もう 1 曲を追加してください。", "match": "ラウドネスを揃える", "blind": "ブラインドモード", "reveal": "答えを見る", "revealed": "1 は {one}、2 は {two} でした。", "keys": "キー操作：スペースで再生と一時停止、A と B で選択、X で切り替え。", "pitch": {"raw": ["master", "まだマスタリング前のミックスのようです。", "{I} LUFS、ピークは {TP} dBTP。作業の余裕は十分です。リミッターなしで、そのまま送ってください。"], "clip": ["master", "ピークが歪んでいます。", "トゥルーピークは {TP} dBTP。リミッターなしのミックスが残っていれば、そちらを送ってください。アタックを削らずに音量を上げます。"], "flat": ["master", "大きいけれど、潰れています。", "ピークと平均の差は {PLR} dB だけです。配信側で音量は下げられ、アタックは戻りません。リミッターなしのミックスからなら、アタックを残したまま仕上げられます。"], "phase": ["feedback", "モノラルでは音の一部が消えます。", "相関が {C} まで下がります。スマホやモノラルのクラブでは音がやせます。マスタリングの前に、ミックスで直す必要があります。どこを直すかお伝えします。"], "ok": ["feedback", "数字は合っています。音はどうでしょう？", "音量とピークは問題ありません。メーターには聞こえないところを私が聴きます。バランス、ボーカル、低域、空間。レポートにして送ります。"], "low": ["stem", "低域が広がりすぎています。", "200 Hz より下で左右がそろっていません。クラブではキックの力が抜けます。ステムがあれば、ほかを触らずに中央へ戻せます。"], "fine": ["master", "位相は問題ありません。", "残るのはマスターです。配信とクラブに向けて、音量、ダイナミクス、音色を整えます。"], "ab": ["feedback", "リファレンスとの差が聞こえますか？", "両方のファイルを送ってください。何が違うのか、どこから手をつけるかをお伝えします。"], "n_meter": "LUFS メーターの結果：{name}、{I} LUFS、{TP} dBTP、PLR {PLR}、相関 {C}。", "n_stereo": "ステレオアナライザーの結果：{name}、相関 {C}、モノラルで {D} LU。", "n_ab": "A/B 比較：{a} と {b}。"}}</script>
 </main>
 <footer class="site-footer">
   <div class="wrap">
@@ -218,7 +236,7 @@
       </div>
       <div class="ft-col">
         <h2>サイト</h2>
-        <ul><li><a href="/about">プロフィール</a></li><li><a href="/ja/tools/">無料ツール</a></li><li><a href="/articles">記事（英語）</a></li></ul>
+        <ul><li><a href="/#contact">お問い合わせ</a></li><li><a href="/about">プロフィール</a></li><li><a href="/reviews">レビュー</a></li><li><a href="/ja/tools/">無料ツール</a></li><li><a href="/articles">記事（英語）</a></li></ul>
       </div>
       <div class="ft-col">
         <h2>その他</h2>
@@ -233,11 +251,11 @@
   </div>
 </footer>
 
-<script src="/assets/js/site.js?v=202612301805" defer></script>
-<script src="/assets/js/motion.js?v=202612301805" defer></script>
-<script src="/assets/js/tools/common.js?v=202612301805" defer></script>
-<script src="/assets/js/dsp.js?v=202612301805" defer></script>
-<script src="/assets/js/tools/ab.js?v=202612301805" defer></script>
+<script src="/assets/js/site.js?v=202612301924" defer></script>
+<script src="/assets/js/motion.js?v=202612301924" defer></script>
+<script src="/assets/js/tools/common.js?v=202612301924" defer></script>
+<script src="/assets/js/dsp.js?v=202612301924" defer></script>
+<script src="/assets/js/tools/ab.js?v=202612301924" defer></script>
 
 </body>
 </html>

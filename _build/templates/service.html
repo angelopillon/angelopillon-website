@@ -1,6 +1,6 @@
 {% import "_sell.html" as sell_ui %}{% import "_reads.html" as rd %}{# A service page is a complete landing page: the price in the first screen, the before/after player, the details with the price plate,
    reviews, how it works, questions and the form, without leaving the page. #}
-<section class="ph ph--svc" id="top">
+{# the ground alternates: without the player everything shifts by one #}{% set a, b = ("", " band--coal") if ab else (" band--coal", "") %}<section class="ph ph--svc" id="top">
   <div class="ph__img ph__img--{{ key }}">
     <picture>
       <source type="image/avif" srcset="/assets/img/macro/{{ key }}-900.avif 900w, /assets/img/macro/{{ key }}-1600.avif 1600w" sizes="(max-width:900px) 100vw, 62vw">
@@ -14,6 +14,7 @@
       <p class="lead">{{ p.lead }}</p>
       <p class="ph__offer"><b>{{ card.price }}</b><span>{{ card.time }}</span></p>
       <p class="hero__cta"><a class="btn" href="#contact">{{ cta }}</a><a class="link" href="{% if ab %}#listen{% else %}{{ ui.home }}#listen{% endif %}">{{ u.cta2 }}</a></p>
+      <p class="hero__reply">{{ tx.reply }}</p>
     </div>
   </div>
   <div class="wrap proof">
@@ -30,9 +31,10 @@
     <p class="lead">{{ lt.lead }}</p>
   </div>
   {{ sell_ui.player(ab, abt, lt) }}
+  <div class="wrap">{{ sell_ui.want(tx.want, "", cta, card.name, tx.like) }}</div>
 </section>
 
-{% endif %}<section class="band{% if not ab %} band--coal{% endif %}">
+{% endif %}<section class="band{{ a }}">
   <div class="wrap detail">
     <div class="detail__text">
       {% for h, paras in p.sections %}<div class="detail__sec"><h2 class="t3">{{ h }}</h2>
@@ -47,19 +49,20 @@
       <h2 class="t4">{{ u.price_h }}</h2>
       <p class="plate__sum"><b>{{ card.price }}</b><span>{{ card.time }}</span></p>
       <p>{{ card.desc }}</p>
-      {% if card.tiers %}<ul class="tiers">{% for label, pr in card.tiers %}<li><span>{{ label }}</span><b>{{ pr }}</b></li>{% endfor %}</ul>{% endif %}
+      {% if card.tiers %}<ul class="tiers">{% for label, pr in card.tiers %}<li><span>{{ label }}{% if pr == card.pack_price %} <small>{{ card.pack_was }}</small>{% endif %}</span><b>{{ pr }}</b></li>{% endfor %}</ul>{% endif %}
       <a class="btn" href="#contact">{{ cta }}</a>
       <p class="small">{{ u.price_note }}</p>
     </aside>
   </div>
 </section>
 
-<section class="band band--coal voices" aria-labelledby="h-rev">
+<section class="band{{ b }} voices" aria-labelledby="h-rev">
   <div class="wrap voices__in">
     <div class="voices__head">
       <p class="figure">{{ proof[0][0] }}</p>
       <h2 class="t2" id="h-rev">{{ rv_h2 }}.</h2>
       <p class="lead">{{ rv_intro }}</p>
+      {{ sell_ui.steer(tx, ui.reviews_href) }}
     </div>
     <div class="voices__strip" tabindex="0" role="group" aria-label="{{ rv_h2 }}">
       {% for q in quotes %}{{ sell_ui.voice(q, lang) }}
@@ -68,9 +71,12 @@
   </div>
 </section>
 
-<section class="band" aria-labelledby="h-how">
+<section class="band{{ a }}" aria-labelledby="h-how">
   <div class="wrap">
-    <h2 class="t2" id="h-how">{{ u.how_h }}.</h2>
+    <div class="split-head">
+      <h2 class="t2" id="h-how">{{ u.how_h }}.</h2>
+      <div><p class="lead">{{ tx.reply }}</p><p class="hero__cta"><a class="btn" href="#contact">{{ cta }}</a></p></div>
+    </div>
     <ol class="steps">
       {% for t, dsc in steps %}<li><h3 class="t3">{{ t }}</h3><p>{{ dsc }}</p></li>
       {% endfor %}
@@ -87,7 +93,7 @@
   </picture>
 </figure>
 
-<section class="band band--coal" aria-labelledby="h-faq">
+<section class="band{{ b }}" aria-labelledby="h-faq">
   <div class="wrap duo">
     <div class="duo__head"><h2 class="t2" id="h-faq">{{ u.faq_h }}.</h2></div>
     <div class="faq">
@@ -97,19 +103,22 @@
   </div>
 </section>
 
-<section class="band contact" id="contact" aria-labelledby="h-cta">
+<section class="band{{ a }} contact" id="contact" aria-labelledby="h-cta">
   <div class="wrap duo">
     <div class="duo__head">
       <h2 class="t2" id="h-cta">{{ ct_h2 }}{% if ct_h2[-1] not in ".?!" %}.{% endif %}</h2>
       <p class="lead">{{ ct_intro }}</p>
-      {{ sell_ui.nextsteps(sell) }}
-      <p class="channels">{{ channels }}</p>
     </div>
     {{ sell_ui.contact(fs, lang, form_action, ui.privacy_href, card.name) }}
+    <div class="contact__side">
+      {{ sell_ui.nextsteps(sell) }}
+      {{ sell_ui.near(near, lang) }}
+      <p class="channels">{{ channels }}</p>
+    </div>
   </div>
 </section>
 
-<section class="band band--coal" aria-labelledby="h-other">
+<section class="band{{ b }}" aria-labelledby="h-other">
   <div class="wrap">
     <h2 class="t2" id="h-other">{{ u.other_h }}.</h2>
     <div class="others">
@@ -119,7 +128,7 @@
   </div>
 </section>
 
-{% if related %}<section class="band" aria-labelledby="h-read">
+{% if related %}<section class="band{{ a }}" aria-labelledby="h-read">
   <div class="wrap">
     <h2 class="t2" id="h-read">{{ u.read_h }}.</h2>
     {{ rd.reads(related, ui.min) }}

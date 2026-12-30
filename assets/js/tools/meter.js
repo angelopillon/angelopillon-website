@@ -106,7 +106,12 @@
     tb.innerHTML = row(A.t("integrated"), R.I, REF.I, 1, "LU") + row(A.t("stmax"), R.STmax, REF.STmax, 1, "LU") + row(A.t("tp"), R.TP, REF.TP, 1, "dB") + row("LRA", R.LRA, REF.LRA, 1, "LU") + row("PLR", R.PLR, REF.PLR, 1, "dB") + row(A.t("corr"), R.corr, REF.corr, 2, "");
     var cap = $("[data-compare-names]"); if (cap) cap.textContent = name + "  /  " + refName;
   }
-  function render() { Array.prototype.forEach.call(d.querySelectorAll("[data-results]"), function (el) { el.hidden = false; }); readouts(); verdict(); timeline(); wave(); platforms(); checks(); compare(); }
+  /* what comes after the numbers: one suggestion, chosen from what the track says */
+  function next() {
+    var k = !isFinite(R.I) ? "" : R.corr < 0 ? "phase" : R.TP > 0 ? "clip" : R.I < -15.5 && R.TP < -1 ? "raw" : R.PLR < 6 ? "flat" : "ok";
+    A.pitch(k, { name: name, I: A.fmt(R.I, 1), TP: A.fmtSigned(R.TP, 1), PLR: A.fmt(R.PLR, 1), C: A.fmtSigned(R.corr, 2) }, "n_meter");
+  }
+  function render() { Array.prototype.forEach.call(d.querySelectorAll("[data-results]"), function (el) { el.hidden = false; }); readouts(); verdict(); timeline(); wave(); platforms(); checks(); compare(); next(); }
 
   function analyzeFile(file, asRef) {
     if (!A.isAudio(file)) { say(A.t("notAudio"), true); return; }
