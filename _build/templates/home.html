@@ -43,21 +43,23 @@
   <script type="application/json" data-open>{{ open_json }}</script>
 </section>
 
+{# First the engineer at the desk, then the presentation: the sentence says "I", and by then you know who is speaking. #}
+<figure class="me__photo">
+  <picture>
+    <source media="(max-width:760px)" type="image/avif" srcset="/assets/img/foto/profilo-m.avif">
+    <source media="(max-width:760px)" type="image/webp" srcset="/assets/img/foto/profilo-m.webp">
+    <source type="image/avif" srcset="/assets/img/foto/profilo-1600.avif 1600w, /assets/img/foto/profilo-2800.avif 2800w" sizes="100vw">
+    <source type="image/webp" srcset="/assets/img/foto/profilo-1600.webp 1600w, /assets/img/foto/profilo-2800.webp 2800w" sizes="100vw">
+    <img src="/assets/img/foto/profilo-1600.jpg" alt="{{ s.e_alt }}" width="1600" height="800" loading="lazy" decoding="async">
+  </picture>
+</figure>
+
 {# The presentation: what happens to a track here, in three sentences. The words light up while they are read. #}
 <section class="tale" aria-label="{{ v.manifesto_label }}" data-tale>
   <p class="wrap">{% for w in v.manifesto.split(" ") %}<span>{{ w }}</span> {% endfor %}</p>
 </section>
 
 <section class="me" id="engineer" aria-labelledby="h-eng">
-  <figure class="me__photo">
-    <picture>
-      <source media="(max-width:760px)" type="image/avif" srcset="/assets/img/foto/profilo-m.avif">
-      <source media="(max-width:760px)" type="image/webp" srcset="/assets/img/foto/profilo-m.webp">
-      <source type="image/avif" srcset="/assets/img/foto/profilo-1600.avif 1600w, /assets/img/foto/profilo-2800.avif 2800w" sizes="100vw">
-      <source type="image/webp" srcset="/assets/img/foto/profilo-1600.webp 1600w, /assets/img/foto/profilo-2800.webp 2800w" sizes="100vw">
-      <img src="/assets/img/foto/profilo-1600.jpg" alt="{{ s.e_alt }}" width="1600" height="800" loading="lazy" decoding="async">
-    </picture>
-  </figure>
   <div class="wrap me__text">
     <h2 class="t2" id="h-eng">{{ s.e_h2 }}</h2>
     <div>

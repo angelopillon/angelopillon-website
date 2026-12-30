@@ -151,11 +151,12 @@ def og_image(path, title, kicker="", cat=None, readout="angelopillon.com", lang=
     else:
         ph = 660
         pic = pic.resize((round(pic.width * ph / pic.height), ph), Image.LANCZOS)
-        pic = pic.point([min(255, round(v * 1.18)) for v in range(256)] * 3)
-        im.paste(pic, (W - pic.width + 40, -10))
+        pic = pic.point([min(255, round(v * 1.08)) for v in range(256)] * 3)
+        # the machine stays on the right, the words on the left: nothing is written over it
+        im.paste(pic, (590 if "/mix-" in src or "/feedback-" in src else W - pic.width + 40, -10))
     # the picture comes out of the dark
     fade = Image.new("L", (W, 1))
-    x0, x1, k = (430, 640, 1.35) if src.startswith("stage/") else (352, 930, .95)
+    x0, x1, k = (430, 640, 1.35) if src.startswith("stage/") else (600, 840, .95)
     fade.putdata([255 if x <= x0 else 0 if x >= x1 else round(255 * (1 - (x - x0) / (x1 - x0)) ** k) for x in range(W)])
     im.paste((0, 0, 0), (0, 0), fade.resize((W, H)))
     d = ImageDraw.Draw(im)
@@ -163,7 +164,7 @@ def og_image(path, title, kicker="", cat=None, readout="angelopillon.com", lang=
     mw = brand.draw_mark(im, 70, 58, 34, GOLD)
     _tracked(d, (70 + mw + 16, 85), "Angelo Pillon", ImageFont.truetype(F["name"], 30), IVORY, -.03)
     tr = 0 if cjk else -.048
-    box = 640 if src.startswith("stage/") else 720
+    box = 640 if src.startswith("stage/") else 600
     for size in range(88, 38, -2):
         f = ImageFont.truetype(cjk[0], int(size * .84), index=cjk[1]) if cjk else ImageFont.truetype(F["title"], size)
         if cjk:
