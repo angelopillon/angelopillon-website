@@ -20,12 +20,12 @@
 <meta property="og:title" content="Calculadora de royalties de streaming">
 <meta property="og:description" content="Calcula cuánto generan tus streams en Spotify, Apple Music, YouTube Music, Amazon Music, Tidal y Deezer, y cuántas reproducciones necesitas para llegar a una cifra.">
 <meta property="og:url" content="https://angelopillon.com/es/herramientas/calculadora-royalties-streaming">
-<meta property="og:image" content="https://angelopillon.com/assets/og/es-tool-royalties.png">
+<meta property="og:image" content="https://angelopillon.com/assets/og/es-tool-royalties.png?v=2">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Calculadora de royalties de streaming">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://angelopillon.com/assets/og/es-tool-royalties.png">
+<meta name="twitter:image" content="https://angelopillon.com/assets/og/es-tool-royalties.png?v=2">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 <meta name="google-site-verification" content="wnxrK4aFqeS4J8hFOd8uIUWCX_LBy9Z-C9fXz6y48zY">
 <meta name="theme-color" content="#000000">
@@ -36,7 +36,9 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="alternate" type="application/rss+xml" title="Angelo Pillon, diario del estudio" href="/feed.xml">
 <link rel="preload" href="/assets/fonts/mona-sans-vf.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/site.css?v=202612271328">
+<link rel="stylesheet" href="/assets/css/core.css?v=202612301327">
+<link rel="stylesheet" href="/assets/css/tools.css?v=202612301327">
+
 <meta name="google-adsense-account" content="ca-pub-1931563231268808">
 <script async src="https://fundingchoicesmessages.google.com/i/pub-1931563231268808?ers=1"></script><script>(function(){function s(){if(!window.frames.googlefcPresent){if(document.body){var i=document.createElement("iframe");i.style.cssText="width:0;height:0;border:none;z-index:-1000;left:-1000px;top:-1000px;display:none";i.name="googlefcPresent";document.body.appendChild(i);}else{setTimeout(s,0);}}}s();})();</script>
 
@@ -74,7 +76,7 @@
           
         </ul>
       </details>
-      <a class="btn btn--small" href="/es/#contact">Empezar un proyecto</a>
+      <a class="btn btn--small" href="/es/#contact">Envía un tema</a>
     </div>
     <a class="hdr-cta" href="/es/#contact">Envía un tema</a>
     <button class="menu-btn" type="button" aria-label="Menú" aria-expanded="false"><span></span><span></span></button>
@@ -84,10 +86,10 @@
 
 <header class="page-head wrap">
   <ol class="crumbs" aria-label="Ruta"><li><a href="/es/">Inicio</a></li><li><a href="/es/herramientas/">Herramientas</a></li><li><span aria-current="page">Calculadora de royalties de streaming</span></li></ol>
-  <h1 class="t-h1">Calculadora de royalties de streaming</h1>
-  <p class="t-lead">Escribe tus streams por plataforma y verás una estimación de los royalties de grabación, antes y después de lo que se queda tu distribuidora o tu sello.</p>
+  <h1>Calculadora de royalties de streaming</h1>
+  <p class="lead">Escribe tus streams por plataforma y verás una estimación de los royalties de grabación, antes y después de lo que se queda tu distribuidora o tu sello.</p>
 </header>
-<section class="wrap tool-wrap">
+<section class="wrap tool">
   <div class="glass panel" id="royalties">
   <p class="bridge__verdict" data-summary aria-live="polite" style="margin-top:0"></p>
   <dl class="grid-readouts" style="margin-top:22px">
@@ -113,12 +115,17 @@
   <div class="table-scroll" style="margin-top:12px"><table class="vtable"><tbody data-need></tbody></table></div>
 </div>
   
-  <section class="tsteps" aria-labelledby="h-steps">
-    <h2 id="h-steps">Cómo se usa</h2>
-    <ol><li><span class="tsteps__n" aria-hidden="true">1</span><h3>Introduce tus streams</h3><p>Escribe los streams de un tema o de un lanzamiento en cada plataforma, o parte de un reparto típico de 100.000 streams.</p></li><li><span class="tsteps__n" aria-hidden="true">2</span><h3>Fija la parte</h3><p>Añade lo que se queda tu distribuidora o tu sello, del 0% con una distribuidora de tarifa fija a lo que diga tu contrato.</p></li><li><span class="tsteps__n" aria-hidden="true">3</span><h3>Lee la estimación</h3><p>Royalties brutos y netos, la media por 1.000 streams y cuántos streams necesitas para llegar a una cifra.</p></li></ol>
-  </section>
-  <div class="explain prose">
-    <h2>De dónde salen las tarifas</h2>
+</section>
+<section class="band band--coal" aria-labelledby="h-steps">
+  <div class="wrap">
+    <h2 class="t2" id="h-steps">Cómo se usa</h2>
+    <ol class="steps steps--3"><li><h3 class="t3">Introduce tus streams</h3><p>Escribe los streams de un tema o de un lanzamiento en cada plataforma, o parte de un reparto típico de 100.000 streams.</p></li><li><h3 class="t3">Fija la parte</h3><p>Añade lo que se queda tu distribuidora o tu sello, del 0% con una distribuidora de tarifa fija a lo que diga tu contrato.</p></li><li><h3 class="t3">Lee la estimación</h3><p>Royalties brutos y netos, la media por 1.000 streams y cuántos streams necesitas para llegar a una cifra.</p></li></ol>
+  </div>
+</section>
+<section class="band">
+  <div class="wrap">
+    <div class="explain prose">
+      <h2>De dónde salen las tarifas</h2>
 <p>Los valores por defecto son los pagos medios por 1.000 streams a artistas independientes en 2024, según el informe de economía de la música de Duetti: unos 8,80 $ en Amazon Music, 6,80 $ en Tidal, 6,20 $ en Apple Music, 4,80 $ en YouTube Music y Deezer, y 3,00 $ en Spotify. Son medias: tu tarifa real depende de dónde viven tus oyentes, de cuántos pagan una suscripción y del mes del año. Todas las tarifas de la tabla se pueden editar, así que puedes pegar las cifras de las liquidaciones de tu propia distribuidora.</p>
 <h2>Qué incluye la estimación y qué no</h2>
 <ul>
@@ -129,37 +136,44 @@
 </ul>
 <h2>Por qué el sonido sigue importando</h2>
 <p>El número de streams depende de cuántas veces vuelve la gente a escuchar el tema y de cuántas playlists lo conservan. Un máster que aguanta junto a los demás temas de una playlist, una vez que la normalización lo ha llevado todo al mismo nivel, es la parte de esa ecuación que controlas en el estudio. Más sobre cómo se reparte el dinero en <a href="/how-much-does-spotify-pay-per-stream">How much does Spotify pay per stream?</a> (en inglés).</p>
-    <aside class="callout"><p>¿Números fuera de objetivo, o no sabes qué significan para tu track? Es el trabajo que hago cada día.</p><a class="cta" href="/es/#contact">Pedir mezcla o mastering</a></aside>
+    </div>
+    <aside class="ask"><p>¿Números fuera de objetivo, o no sabes qué significan para tu track? Es el trabajo que hago cada día.</p><a class="btn" href="/es/#contact">Pedir mezcla o mastering</a></aside>
   </div>
-  <section class="tfaq" aria-labelledby="h-faq">
-    <h2 id="h-faq">Preguntas frecuentes</h2>
+</section>
+<section class="band band--coal" aria-labelledby="h-faq">
+  <div class="wrap duo">
+    <div class="duo__head"><h2 class="t2" id="h-faq">Preguntas frecuentes</h2></div>
     <div class="faq"><details open><summary>¿Cuánto paga Spotify por 1.000 reproducciones?</summary><div><p>Los artistas independientes recibieron de media unos 3 $ por 1.000 streams de Spotify en 2024. La cifra real cambia según el país de los oyentes y cuántos pagan Premium.</p></div></details><details><summary>¿Qué plataforma de streaming paga más por reproducción?</summary><div><p>Entre las grandes, Amazon Music, Tidal y Apple Music pagan más por stream que Spotify y YouTube. Aun así, Spotify es la que más paga en total a la mayoría de los artistas, porque tiene más oyentes.</p></div></details><details><summary>¿Cuántos streams necesito para ganar 1.000 dólares?</summary><div><p>Con la tarifa media de Spotify, unos 333.000 streams antes de la parte de tu distribuidora. Con una mezcla de plataformas el número baja: la calculadora lo saca de tu propio reparto.</p></div></details><details><summary>¿Spotify paga por los temas con menos de 1.000 streams?</summary><div><p>Royalties de grabación, no: desde 2024 un tema necesita al menos 1.000 streams en los últimos 12 meses. Los derechos editoriales de los autores se siguen pagando.</p></div></details><details><summary>¿Estas cifras son exactas?</summary><div><p>No, son estimaciones a partir de tarifas medias. Los importes exactos están en las liquidaciones de tu distribuidora, desglosados por país y plataforma.</p></div></details></div>
-  </section>
-  
-  <section class="tguides" aria-labelledby="h-guides">
-    <h2 id="h-guides">Guías para esta herramienta (en inglés)</h2>
+  </div>
+</section>
+
+<section class="band" aria-labelledby="h-guides">
+  <div class="wrap">
+    <h2 class="t2" id="h-guides">Guías para esta herramienta (en inglés)</h2>
     <div class="reads">
   <a class="read" href="/how-much-does-spotify-pay-per-stream">
-    <span class="read__img" aria-hidden="true"><img src="/.netlify/images?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fa%2Fab%2FSpotify_on_smartphone_%2528Unsplash%2529.jpg%2F1920px-Spotify_on_smartphone_%2528Unsplash%2529.jpg&amp;w=720&amp;q=82" alt="" loading="lazy" decoding="async"></span>
-    <span class="front__meta">Music<span>5 min</span></span>
+    <span class="post__img" aria-hidden="true"><img src="/.netlify/images?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fa%2Fab%2FSpotify_on_smartphone_%2528Unsplash%2529.jpg%2F1920px-Spotify_on_smartphone_%2528Unsplash%2529.jpg&amp;w=720&amp;q=82" alt="" loading="lazy" decoding="async"></span>
+    <span class="post__meta">Music <time>5 min</time></span>
     <h3>How much does Spotify pay per stream? How artists really earn</h3>
   </a>
   <a class="read" href="/how-to-release-your-first-song-on-spotify">
-    <span class="read__img" aria-hidden="true"><img src="/.netlify/images?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F9%2F98%2FJohan_Larsson%2527s_Spotify.jpg%2F1920px-Johan_Larsson%2527s_Spotify.jpg&amp;w=720&amp;q=82" alt="" loading="lazy" decoding="async"></span>
-    <span class="front__meta">Tutorial<span>4 min</span></span>
+    <span class="post__img" aria-hidden="true"><img src="/.netlify/images?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F9%2F98%2FJohan_Larsson%2527s_Spotify.jpg%2F1920px-Johan_Larsson%2527s_Spotify.jpg&amp;w=720&amp;q=82" alt="" loading="lazy" decoding="async"></span>
+    <span class="post__meta">Tutorial <time>4 min</time></span>
     <h3>How to release your first song on Spotify, step by step</h3>
   </a>
   <a class="read" href="/spotify-wrapped-2026-for-artists">
-    <span class="read__img" aria-hidden="true"><img src="/.netlify/images?url=https%3A%2F%2Fimages.ctfassets.net%2Flnhrh9gqejzl%2F76UbZzMrYxGakRiLx7zyCn%2F5f1fd859d83352ffe868a08546149f68%2Fblog_header.png&amp;w=720&amp;q=82" alt="" loading="lazy" decoding="async"></span>
-    <span class="front__meta">News<span>3 min</span></span>
+    <span class="post__img" aria-hidden="true"><img src="/.netlify/images?url=https%3A%2F%2Fimages.ctfassets.net%2Flnhrh9gqejzl%2F76UbZzMrYxGakRiLx7zyCn%2F5f1fd859d83352ffe868a08546149f68%2Fblog_header.png&amp;w=720&amp;q=82" alt="" loading="lazy" decoding="async"></span>
+    <span class="post__meta">News <time>3 min</time></span>
     <h3>Spotify Wrapped 2026 for artists: super listeners, cities and what to do with the data</h3>
   </a>
   
 </div>
-  </section>
-  <div class="related trel">
-    <h2>Otras herramientas gratuitas</h2>
-    <div class="tgrid tgrid--3">
+  </div>
+</section>
+<section class="band band--coal" aria-labelledby="h-others">
+  <div class="wrap">
+    <h2 class="t2" id="h-others">Otras herramientas gratuitas</h2>
+    <div class="tgrid">
       <a class="tcard tcard--compact" href="/es/herramientas/calculadora-sonoridad-streaming">
   <span class="tcard__face" aria-hidden="true"><svg class="tface" viewBox="0 0 360 200" role="img" aria-label="Streaming loudness preview" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', sans-serif"><line x1="300" y1="12" x2="300" y2="170" stroke="rgba(255,255,255,.34)"/><text x="300" y="184" text-anchor="middle" font-size="9" fill="#6E6E73">0 dB</text><line x1="278.0" y1="12" x2="278.0" y2="170" stroke="rgba(255,255,255,.08)" stroke-dasharray="2 4"/><line x1="256.0" y1="12" x2="256.0" y2="170" stroke="rgba(255,255,255,.08)" stroke-dasharray="2 4"/><line x1="234.0" y1="12" x2="234.0" y2="170" stroke="rgba(255,255,255,.08)" stroke-dasharray="2 4"/><line x1="212.0" y1="12" x2="212.0" y2="170" stroke="rgba(255,255,255,.08)" stroke-dasharray="2 4"/><text x="30" y="30" font-size="11" fill="#F5F5F7">Spotify</text><rect class="" x="246.1" y="21" width="53.9" height="10" rx="5" fill="#D4B26A" fill-opacity="1"/><text x="238.1" y="30" text-anchor="end" font-size="10" fill="#D4B26A">−4,9</text><text x="30" y="55" font-size="11" fill="#A1A1A6">Apple Music</text><rect class="tf-glow" x="224.1" y="46" width="75.9" height="10" rx="5" fill="#F5F5F7" fill-opacity="0.62"/><text x="216.1" y="55" text-anchor="end" font-size="10" fill="#6E6E73">−6,9</text><text x="30" y="80" font-size="11" fill="#A1A1A6">YouTube</text><rect class="tf-glow" x="246.1" y="71" width="53.9" height="10" rx="5" fill="#F5F5F7" fill-opacity="0.62"/><text x="238.1" y="80" text-anchor="end" font-size="10" fill="#6E6E73">−4,9</text><text x="30" y="105" font-size="11" fill="#A1A1A6">Tidal</text><rect class="tf-glow" x="246.1" y="96" width="53.9" height="10" rx="5" fill="#F5F5F7" fill-opacity="0.62"/><text x="238.1" y="105" text-anchor="end" font-size="10" fill="#6E6E73">−4,9</text><text x="30" y="130" font-size="11" fill="#A1A1A6">Amazon</text><rect class="tf-glow" x="246.1" y="121" width="53.9" height="10" rx="5" fill="#F5F5F7" fill-opacity="0.62"/><text x="238.1" y="130" text-anchor="end" font-size="10" fill="#6E6E73">−4,9</text><text x="30" y="155" font-size="11" fill="#A1A1A6">Deezer</text><rect class="tf-glow" x="235.1" y="146" width="64.9" height="10" rx="5" fill="#F5F5F7" fill-opacity="0.62"/><text x="227.1" y="155" text-anchor="end" font-size="10" fill="#6E6E73">−5,9</text></svg></span>
   <span class="tcard__body">
@@ -219,10 +233,10 @@
   </div>
 </footer>
 
-<script src="/assets/js/site.js?v=202612271328" defer></script>
-<script src="/assets/js/motion.js?v=202612271328" defer></script>
-<script src="/assets/js/tools/common.js?v=202612271328" defer></script>
-<script src="/assets/js/tools/royalties.js?v=202612271328" defer></script>
+<script src="/assets/js/site.js?v=202612301327" defer></script>
+<script src="/assets/js/motion.js?v=202612301327" defer></script>
+<script src="/assets/js/tools/common.js?v=202612301327" defer></script>
+<script src="/assets/js/tools/royalties.js?v=202612301327" defer></script>
 
 </body>
 </html>

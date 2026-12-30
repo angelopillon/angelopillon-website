@@ -7,6 +7,7 @@
 """
 import datetime
 import html as H
+import unicodedata
 import json
 import math
 import os
@@ -32,6 +33,7 @@ import services as SV  # noqa: E402
 import brand  # noqa: E402
 import about as AB  # noqa: E402
 import production as PD  # noqa: E402
+import home_text as HT  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 B = ROOT / "_build"
@@ -49,6 +51,14 @@ V = datetime.datetime.now().strftime("%Y%m%d%H%M")
 SKIP_OG = "--no-og" in sys.argv
 
 env = Environment(loader=FileSystemLoader(str(B / "templates")), autoescape=True, trim_blocks=False, lstrip_blocks=False)
+
+
+def nb(text):
+    """Keeps short hyphenated words (passa-alto, radio-edit, LA-2A) on one line in large titles. The text itself does not change."""
+    return Markup(re.sub(r"[^\s<>&;]+(?:-[^\s<>&;]+)+", lambda m: f'<span class="nb">{m.group(0)}</span>' if len(m.group(0)) <= 15 else m.group(0), str(escape(text))))
+
+
+env.filters["nb"] = nb
 env.filters["lufs"] = lambda v, lang="en": "" if v is None else (f"{v:.1f}".replace("-", "\u2212").replace(".", "," if lang != "en" else "."))
 env.globals["preview"] = PREVIEW
 env.globals["brand_mark"] = Markup(brand.mark_svg(cls="brand__mark"))
@@ -316,6 +326,8 @@ FEEDBACK_STEPS = {
 }
 
 # Three reviews for each service page, picked by what they talk about (positions in S.REVIEWS).
+# the order on the home: never the same client twice in a row
+HOME_REVIEWS = (0, 4, 2, 5, 3, 1, 6, 11, 7, 8, 9, 10)
 SVC_REVIEWS = {"master": (3, 6, 2), "mix": (0, 5, 8), "stem": (1, 7, 4), "feedback": (7, 9, 10)}
 
 
@@ -386,6 +398,7 @@ def add_page(**kw):
     kw.setdefault("google_hidden", False)
     kw.setdefault("ads", False)
     kw.setdefault("og_title", kw["title"].split(" | ")[0])
+    kw.setdefault("css", ["core.css", "reading.css"])
     PAGES.append(kw)
 
 
@@ -624,7 +637,7 @@ def article_pages(arts):
                            "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": ans}} for q, ans in qa]})
             st = a.get("seo_title") or a["title"]
             page_title = st + " | Angelo Pillon" if len(st) <= 54 else st
-            add_page(path=a["path"], lang=lang, title=page_title, description=a["description"], main=main, og_type="article", alt_key="art:" + a["group"], ads=True,
+            add_page(path=a["path"], lang=lang, title=page_title, description=a["description"], main=main, og_type="article", alt_key="art:" + a["group"], css=["core.css", "reading.css"], ads=True,
                      og_image=f"/assets/og/{lang}-{a['slug']}.png", og_title=a["title"], jsonld=jl, nav_current="articles", progress=True, lastmod=a.get("updated") or a["date"],
                      og_args=dict(title=a["title"], kicker=a["cat_label"] + (" · Tutorial" if a["tutorial"] and a["cat"] != "tutorial" else ""), cat=a["cat"], readout="angelopillon.com" + (" · " + str(a["minutes"]) + " min")),
                      feed=dict(lang=lang, title=a["title"], description=a["description"], date=a["date"], path=a["path"], cat=a["cat"]),
@@ -632,15 +645,15 @@ def article_pages(arts):
         # hub
         h = dict(
             en=dict(crumb="Articles", h1="Studio journal", lead="Practical, opinionated articles on mixing, mastering and loudness: the same principles I apply to every track that comes through the studio. You will also find step-by-step tutorials, comparisons and news from the audio world.",
-                    search="Search articles", count_tpl="{n} articles", filter="Filter by topic", all="All", empty="No article matches. Try another word.",
+                    more="Show more", search="Search articles", count_tpl="{n} articles", filter="Filter by topic", all="All", empty="No article matches. Try another word.",
                     other="Leggi anche in italiano:", other_label="articoli in italiano", other_href="/it/articoli/", other_lang="it",
                     title="Mixing and mastering articles | Angelo Pillon", description="Articles on mixing, mastering and loudness: LUFS, true peak, low end, vocals, stems and streaming, from a working mixing and mastering engineer."),
             it=dict(crumb="Articoli", h1="Diario di studio", lead="Articoli pratici, con un punto di vista, su mix, mastering e loudness: gli stessi principi che applico a ogni brano che passa dallo studio. Ci trovi anche tutorial passo passo, confronti e notizie dal mondo dell’audio.",
-                    search="Cerca negli articoli", count_tpl="{n} articoli", filter="Filtra per argomento", all="Tutti", empty="Nessun articolo corrisponde. Prova un’altra parola.",
+                    more="Mostra altri", search="Cerca negli articoli", count_tpl="{n} articoli", filter="Filtra per argomento", all="Tutti", empty="Nessun articolo corrisponde. Prova un’altra parola.",
                     other="Also in English:", other_label="articles in English", other_href="/articles", other_lang="en",
                     title="Articoli su mix, mastering e loudness | Angelo Pillon", description="Articoli e tutorial in italiano su mix, mastering e loudness: LUFS, true peak, gain staging, voce, stem, fase e streaming, da un fonico di mix e mastering."),
             de=dict(crumb="Artikel", h1="Studio-Journal", lead="Praxisnahe Artikel mit klarer Haltung zu Mixing, Mastering und Lautheit: dieselben Prinzipien, die ich bei jedem Track im Studio anwende. Dazu Schritt-für-Schritt-Tutorials, Vergleiche und Neuigkeiten aus der Audiowelt.",
-                    search="Artikel durchsuchen", count_tpl="{n} Artikel", filter="Nach Thema filtern", all="Alle", empty="Kein Artikel passt. Versuch es mit einem anderen Wort.",
+                    more="Mehr anzeigen", search="Artikel durchsuchen", count_tpl="{n} Artikel", filter="Nach Thema filtern", all="Alle", empty="Kein Artikel passt. Versuch es mit einem anderen Wort.",
                     title="Artikel über Mixing, Mastering und Lautheit | Angelo Pillon", description="Artikel und Tutorials auf Deutsch über Mixing, Mastering und Lautheit: LUFS, True Peak, Gain Staging, Vocals, Stems, Phase und Streaming, von einem Mixing- und Mastering-Engineer."),
         )[lang]
         h["lang_label"] = {"en": "Article language", "it": "Lingua degli articoli", "de": "Sprache der Artikel"}[lang]
@@ -656,7 +669,7 @@ def article_pages(arts):
         jl = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": h["h1"], "description": h["description"], "inLanguage": lang, "url": SITE + hub_path,
                "mainEntity": {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": SITE + x["path"], "name": x["title"]} for i, x in enumerate(L)]}},
               crumbs_ld([(ui["home_label"], S.HOMES[lang]), (h["crumb"], hub_path)])]
-        add_page(path=hub_path, lang=lang, title=h["title"], description=h["description"], main=main, alt_key="hub-articles", nav_current="articles",
+        add_page(path=hub_path, lang=lang, title=h["title"], description=h["description"], main=main, alt_key="hub-articles", nav_current="articles", css=["core.css", "reading.css"],
                  og_image=f"/assets/og/{lang}-articles.png", jsonld=jl, og_args=dict(title=h["h1"] + {"en": ": mixing, mastering, loudness", "it": ": mix, mastering, loudness", "de": ": Mixing, Mastering, Lautheit"}[lang], kicker=h["crumb"]))
 
 
@@ -753,7 +766,7 @@ def tool_pages(arts):
             scripts = ["/assets/js/tools/common.js", f"/assets/js/tools/{t['js']}"]
             if t["id"] in DSP_TOOLS:
                 scripts.insert(1, "/assets/js/dsp.js")
-            add_page(path=t["path"][lang], lang=lang, title=t["title"][lang], description=t["description"][lang], main=main, alt_key="tool-" + t["id"], nav_current="tools", ads=True,
+            add_page(path=t["path"][lang], lang=lang, title=t["title"][lang], description=t["description"][lang], main=main, alt_key="tool-" + t["id"], nav_current="tools", css=["core.css", "tools.css"], ads=True,
                      scripts=scripts, jsonld=jl, og_image=f"/assets/og/{lang}-tool-{t['id']}.png", og_title=t["h1"][lang],
                      og_args=dict(title=t["h1"][lang], kicker=ui["tools_label"], readout=t["mini"][lang], lang=lang, fallback=(t["h1"]["en"], "Tools", t["mini"]["en"])))
         h = TL.HUB[lang]
@@ -764,7 +777,7 @@ def tool_pages(arts):
         jl = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": h["h1"], "description": h["description"], "inLanguage": lang, "url": SITE + hub_path,
                "mainEntity": {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": SITE + t["path"][lang], "name": t["name"][lang]} for i, t in enumerate(TL.TOOLS)]}},
               crumbs_ld([(ui["home_label"], S.HOMES[lang]), (ui["tools_label"], hub_path)])]
-        add_page(path=hub_path, lang=lang, title=h["title"], description=h["description"], main=main, alt_key="hub-tools", nav_current="tools", jsonld=jl,
+        add_page(path=hub_path, lang=lang, title=h["title"], description=h["description"], main=main, alt_key="hub-tools", nav_current="tools", css=["core.css", "tools.css"], jsonld=jl,
                  og_image=f"/assets/og/{lang}-tools.png", og_args=dict(title=h["h1"], kicker=ui["tools_label"], readout="−14.0 LUFS  −0.3 dBTP", lang=lang, fallback=(TL.HUB["en"]["h1"], "Tools", "−14.0 LUFS  −0.3 dBTP")))
 
 
@@ -1036,17 +1049,21 @@ def dsp_list():
     return out
 
 
-def country_rows(lang):
-    """The client countries of the globe, by name, split in two rows for the marquee."""
-    codes = [c[0] for c in json.loads((B / "js" / "globe-data.json").read_text())["cities"]]
+def countries(lang):
+    """The client countries of the globe as (code, name), in alphabetical order: the globe lights each one up in this list."""
+    codes = [c[0] for c in json.loads((B / "js" / "globe-cities.json").read_text())["cities"]]
     try:
         from babel import Locale
         terr = Locale(lang).territories
-        names = sorted({terr.get(c, c) for c in codes})
+        names = [(c, terr.get(c, c)) for c in codes]
     except Exception:
-        names = codes
-    half = (len(names) + 1) // 2
-    return [names[:half], names[half:]]
+        names = [(c, c) for c in codes]
+    key = lambda x: "".join(ch for ch in unicodedata.normalize("NFD", x[1].lower()) if not unicodedata.combining(ch))
+    return sorted(names, key=key)
+
+
+def listen_text(lang):
+    return dict(HT.LISTEN[lang], playlist=S.SPOTIFY_PLAYLIST)
 
 
 def home_pages(arts):
@@ -1057,18 +1074,22 @@ def home_pages(arts):
         ui = ui_for(lang)
         cl = S.CONTENT_LANG[lang]
         pool = sorted([a for a in arts if a["lang"] == S.ARTICLE_LANG[lang]], key=lambda a: (a["date"], -a["order"]), reverse=True)
-        posts = [a for a in pool if a["cat"] == "news"][:2] + [a for a in pool if a["cat"] != "news"][:2]
+        posts = [a for a in pool if a["cat"] == "news"][:2] + [a for a in pool if a["cat"] != "news"][:3]
         proof = [(v, S.COSMOS[lang].get(k, k)) for v, k in HOME_PROOF[lang]]
         posts = [dict(href=a["path"], title=a["title"], cat=a["cat"], img=hub_img(a), cover=post_cover(a), dek=a["dek"], cat_label=S.CATS[a["cat"]][lang] if lang in S.CATS[a["cat"]] else a["cat_label"], date=a["date"], date_label=S.date_label(a["date"], lang)) for a in posts]
         by_index = {SV.SVC_INDEX[x["key"]]: x["href"] for x in service_links(lang)}
         s["services"] = [dict(sv, href=by_index[i]) for i, sv in enumerate(s["services"])]
         s["sv_more"] = SV.UI[lang]["details"]
         adm = next((a for a in pool if "apple-digital-masters" in a["path"]), None)
-        main = env.get_template("home.html").render(platforms=dsp_list()[:8], dsps=dsp_list(), instagram=CFG.get("instagram"), ig_handle=(CFG.get("instagram") or "").rstrip("/").rsplit("/", 1)[-1],
+        o = HT.OPEN[lang]
+        lt = listen_text(lang)
+        open_json = Markup(json.dumps(dict(track=HT.OPEN_TRACK, raw=o["raw"], steps=o["steps"], done=o["done"], again=o["again"], play=o["play"], note=o["note"],
+                                           playLabel=o["play"], pause=AB_TEXT[lang]["pause"], error=AB_TEXT[lang]["error"]), ensure_ascii=False).replace("</", "<\\/"))
+        main = env.get_template("home.html").render(o=o, lt=lt, open_json=open_json, dsps=dsp_list(), instagram=CFG.get("instagram"), ig_handle=(CFG.get("instagram") or "").rstrip("/").rsplit("/", 1)[-1],
                                                      adm_href=adm["path"] if adm else None, asset_v=V,
-                                                     s=s, c=S.COSMOS[lang], lang=lang, reviews=S.REVIEWS, tools=tool_list(lang if lang in TL.LANGS else cl), posts=posts, channels=channels_html(lang),
+                                                     s=s, c=S.COSMOS[lang], lang=lang, reviews=[S.REVIEWS[i] for i in HOME_REVIEWS], tools=tool_list(lang if lang in TL.LANGS else cl), posts=posts, channels=channels_html(lang),
                                                      meter_href=ui["meter_href"], tools_href=ui["tools_href"], privacy_href=ui["privacy_href"], form_action=form_action(lang), sell=SELL[lang],
-                                                     codes=S.CLIENT_CODES, reviews_live=reviews_live(), playlist=S.SPOTIFY_PLAYLIST, proof=proof, ab=ab, abt=AB_TEXT[lang], v=HOME_V3[lang], country_rows=country_rows(lang), about=AB.ABOUT[lang],
+                                                     codes=S.CLIENT_CODES, reviews_live=reviews_live(), playlist=S.SPOTIFY_PLAYLIST, proof=proof, ab=ab, abt=AB_TEXT[lang], v=HOME_V3[lang], countries=countries(lang), about=AB.ABOUT[lang],
                                                      prod=pd)
         org = {"@context": "https://schema.org", "@type": "ProfessionalService", "@id": SITE + "/#service", "name": "Angelo Pillon, mixing and mastering",
                "description": s["description"], "url": SITE + S.HOMES[lang], "image": SITE + "/assets/img/studio-1-1400.jpg", "logo": SITE + "/assets/img/icon-512.png",
@@ -1079,28 +1100,16 @@ def home_pages(arts):
         faq = {"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": lang, "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in s["faqs"]]}
         site = {"@context": "https://schema.org", "@type": "WebSite", "name": "Angelo Pillon", "url": SITE + "/", "inLanguage": lang}
         add_page(path=S.HOMES[lang], lang=lang, title=s["title"], description=s["description"], main=Markup(main), alt_key="home", jsonld=[org, faq, site],
-                 scripts=(["/assets/js/ab-home.js"] if ab else []), og_image=f"/assets/og/{lang}-home.png", og_title=s["title"],
-                 og_args=dict(title=s["h1"], kicker={"en": "Mixing and mastering", "it": "Mix e mastering", "de": "Mixing und Mastering", "es": "Mezcla y mastering"}[lang], readout="−8.9 LUFS  −0.3 dBTP"),
+                 scripts=["/assets/js/home.js"], css=["core.css", "pages.css"], og_image=f"/assets/og/{lang}-home.png", og_title=s["title"],
+                 og_args=dict(title=o["h1a"] + " " + o["h1b"], kicker={"en": "Mixing and mastering", "it": "Mix e mastering", "de": "Mixing und Mastering", "es": "Mezcla y mastering"}[lang], readout=""),
                  body_class="is-home", contact_here=True)
-
-
-# Photographs of the first screens (assets/img/cine: crops of the studio pictures). Each sits in one frame close to square, the same file on every screen.
-# m = file without the extension, mw and mh = its size, jpg = fallback; fx and fy say which point stays in view when the frame is cut.
-PHOTO = {
-    "portrait": dict(m="cine/ritratto-q-1090", mw=1090, mh=964, jpg="about/ritratto-1600.jpg", fx="50%", fy="28%"),
-    "guitar": dict(m="cine/chitarra-m-920", mw=920, mh=766, jpg="cine/chitarra-1600.jpg", fx="50%", fy="46%"),
-    "mix": dict(m="cine/regia-m-953", mw=953, mh=884, jpg="cine/regia-1473.jpg", fx="56%", fy="26%"),
-    "master": dict(m="cine/vu-m-780", mw=780, mh=690, jpg="cine/console-1400.jpg", fx="50%", fy="62%"),
-    "stem": dict(m="cine/console-m-1040", mw=1040, mh=920, jpg="cine/console-1400.jpg", fx="62%", fy="30%"),
-    "feedback": dict(m="cine/desk-m-760", mw=760, mh=672, jpg="cine/regia-1473.jpg", fx="50%", fy="58%"),
-}
 
 
 def about_pages():
     """Chi sono / About: the path from the conservatory to the studio in Milan."""
     for lang in S.LANGS:
         a = AB.ABOUT[lang]
-        main = env.get_template("about.html").render(a=a, lang=lang, photo=PHOTO["portrait"], contact_href=S.HOMES[lang] + "#contact", services_href=S.HOMES[lang] + "#services")
+        main = env.get_template("about.html").render(a=a, lang=lang, contact_href=S.HOMES[lang] + "#contact", services_href=S.HOMES[lang] + "#services")
         person = dict(PERSON, description=a["faqs"][0][1], image=SITE + "/assets/img/angelo-ritratto-800.jpg",
                       knowsAbout=PERSON["knowsAbout"] + ["Phase and mono compatibility", "Stereo imaging", "Piano", "Rock guitar", "Blues guitar", "Live performance",
                                                          "Music production", "Hip hop production", "Techno production", "Sound engineering", "Session guitar recording"])
@@ -1110,14 +1119,14 @@ def about_pages():
                "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": ans}} for q, ans in a["faqs"]]}
         jl = [page, faq, crumbs_ld([(a["home"], S.HOMES[lang]), (a["crumb"], a["path"])])]
         add_page(path=a["path"], lang=lang, title=a["title"] + " | Angelo Pillon" if "Angelo Pillon" not in a["title"] else a["title"], description=a["description"], main=Markup(main),
-                 alt_key="about", nav_current="about", jsonld=jl, og_image="/assets/og/about-ritratto.jpg", og_title=a["h1"] + " " + a["h1b"], body_class="is-about is-cine")
+                 alt_key="about", nav_current="about", jsonld=jl, og_image="/assets/og/about-ritratto.jpg", og_title=a["h1"] + " " + a["h1b"], body_class="is-about", css=["core.css", "pages.css"])
 
 
 def production_pages():
     """Produzione e arrangiamento: production built around real guitars, with the instruments and the tech specs."""
     for lang in S.LANGS:
         p = PD.PRODUCTION[lang]
-        main = env.get_template("production.html").render(p=p, lang=lang, photo=PHOTO["guitar"], contact_href=S.HOMES[lang] + "?s=prod#contact", services_href=S.HOMES[lang] + "#services")
+        main = env.get_template("production.html").render(p=p, lang=lang, contact_href=S.HOMES[lang] + "?s=prod#contact", services_href=S.HOMES[lang] + "#services")
         svc = {"@context": "https://schema.org", "@type": "Service", "name": p["crumb"], "serviceType": "Music production and arrangement", "description": p["description"],
                "url": SITE + p["path"], "inLanguage": lang, "areaServed": "Worldwide",
                "provider": {"@type": "ProfessionalService", "@id": SITE + "/#service", "name": "Angelo Pillon, mixing and mastering", "url": SITE + "/",
@@ -1126,7 +1135,7 @@ def production_pages():
                                    "itemListElement": [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": t, "description": d}} for t, d in p["sv"]]}}
         jl = [svc, crumbs_ld([(p["home"], S.HOMES[lang]), (p["crumb"], p["path"])])]
         add_page(path=p["path"], lang=lang, title=p["title"], description=p["description"], main=Markup(main), alt_key="production", nav_current="production",
-                 jsonld=jl, og_image="/assets/og/produzione-chitarra.jpg", og_title=p["h1"] + " " + p["h1b"], body_class="is-production is-cine")
+                 jsonld=jl, og_image="/assets/og/produzione-chitarra.jpg", og_title=p["h1"] + " " + p["h1b"], body_class="is-production", css=["core.css", "pages.css"])
 
 
 def production_og():
@@ -1159,7 +1168,7 @@ def service_pages(arts):
             related = [read_card(a) for a in related]
             # the before/after pairs are mixes and masters: they are not shown on the page that sells a written report
             player = ab if k != "feedback" else None
-            main = env.get_template("service.html").render(ui=ui, u=u, p=p, card=card, photo=PHOTO[k], photo_alt=home["e_alt2" if k in ("mix", "feedback") else "e_alt"], proof=proof, steps=FEEDBACK_STEPS[lang] if k == "feedback" else home["steps"], others=[o for o in links if o["key"] != k],
+            main = env.get_template("service.html").render(ui=ui, u=u, p=p, card=card, key=k, cta=HT.OPEN[lang]["cta"], lt=listen_text(lang), photo_alt=home["e_alt2" if k in ("mix", "feedback") else "e_alt"], proof=proof, steps=FEEDBACK_STEPS[lang] if k == "feedback" else home["steps"], others=[o for o in links if o["key"] != k],
                                                           related=related, ct_h2=home["ct_h2"], ct_intro=home["ct_intro"], lang=lang, ab=player, abt=AB_TEXT[lang], quotes=[S.REVIEWS[i] for i in SVC_REVIEWS[k]],
                                                           rv_h2=home["rv_h2"], rv_intro=home["rv_intro"], sell=dict(SELL[lang], next=NEXT_FEEDBACK[lang]) if k == "feedback" else SELL[lang], fs=form_strings(lang), form_action=form_action(lang), channels=channels_html(lang))
             prices = [card["p"]] + [int(re.sub(r"[^0-9]", "", pr)) for _, pr in card["tiers"]]
@@ -1169,10 +1178,10 @@ def service_pages(arts):
                                                                                "aggregateRating": {"@type": "AggregateRating", "ratingValue": "4.9", "bestRating": "5", "ratingCount": "789"}},
                    "offers": {"@type": "AggregateOffer", "priceCurrency": "USD", "lowPrice": str(min(prices)), "highPrice": str(max(prices)), "offerCount": str(max(1, len(card["tiers"])))}}
             faq = {"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": lang, "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in p["faqs"]]}
-            add_page(path=p["path"], lang=lang, title=p["title"], description=p["description"], main=main, alt_key="svc-" + k, nav_current="services", body_class="is-service is-cine",
-                     scripts=(["/assets/js/ab-home.js"] if player else []), contact_here=True,
+            add_page(path=p["path"], lang=lang, title=p["title"], description=p["description"], main=main, alt_key="svc-" + k, nav_current="services", body_class="is-service", css=["core.css", "pages.css"],
+                     scripts=(["/assets/js/home.js"] if player else []), contact_here=True,
                      jsonld=[svc, faq, crumbs_ld([(ui["home_label"], S.HOMES[lang]), (p["name"], p["path"])])],
-                     og_image=f"/assets/og/{lang}-svc-{k}.png", og_title=p["h1"], og_args=dict(title=p["h1"], kicker=u["label"], readout=f"{card['price']}  {card['time']}"))
+                     og_image=f"/assets/og/{lang}-svc-{k}.png", og_title=p["h1"], og_args=dict(title=p["h1"], kicker=card["price"], readout=card["time"], art=f"macro/{k}-1600.webp"))
 
 
 # ---------------------------------------------------------------- legal + 404
@@ -1192,15 +1201,17 @@ def legal_pages():
         tmp.unlink()
         main = env.get_template("page.html").render(ui=ui_for(lang), p=dict(crumb=crumb, h1=h1, lead=None, body=Markup(body)))
         add_page(path=path, lang=lang, title=h1 + " | Angelo Pillon", description={"en": "How angelopillon.com handles personal data, cookies and the browser tools, under the GDPR.", "it": "Come angelopillon.com tratta dati personali, cookie e strumenti nel browser, secondo il GDPR."}[lang],
-                 main=main, alt_key="privacy", og_image=f"/assets/og/{lang}-home.png")
+                 main=main, alt_key="privacy", css=["core.css", "reading.css"], og_image=f"/assets/og/{lang}-home.png")
     ui = ui_for("en")
-    nf = Markup(f"""<section class="wrap notfound">
-  <div class="glass"><dl class="readouts"><div class="readout"><dt>Signal</dt><dd><b>−∞</b><small>LUFS</small></dd></div><div class="readout"><dt>Status</dt><dd><b>404</b></dd></div></dl></div>
-  <h1 class="t-h1">Nothing on this channel.</h1>
-  <p class="t-lead" style="max-width:56ch">The page you asked for is not here. It may have moved when the site was rebuilt. <span lang="it">La pagina che cercavi non è qui.</span></p>
-  <div class="btn-row"><a class="btn" href="/">Home</a><a class="btn btn--ghost" href="/articles">Articles</a><a class="btn btn--ghost" href="/tools/">Tools</a><a class="btn btn--ghost" href="/it/" lang="it">Italiano</a></div>
+    nf = Markup("""<section class="lost">
+  <picture><source type="image/avif" srcset="/assets/img/stage/nero.avif"><img src="/assets/img/stage/nero.webp" alt="" width="1600" height="880" decoding="async"></picture>
+  <div class="wrap">
+    <h1>Nothing on this channel.</h1>
+    <p class="lead">The page you asked for is not here. It may have moved when the site was rebuilt. <span lang="it">La pagina che cercavi non è qui.</span></p>
+    <p class="btn-row"><a class="btn" href="/">Home</a><a class="btn btn--ghost" href="/articles">Articles</a><a class="btn btn--ghost" href="/tools/">Tools</a><a class="btn btn--ghost" href="/it/" lang="it">Italiano</a></p>
+  </div>
 </section>""")
-    add_page(path="/404.html", lang="en", title="Page not found | Angelo Pillon", description="This page does not exist.", main=nf, noindex=True, og_image="/assets/og/en-home.png", sitemap=False)
+    add_page(path="/404.html", lang="en", title="Page not found | Angelo Pillon", description="This page does not exist.", main=nf, noindex=True, og_image="/assets/og/en-home.png", sitemap=False, css=["core.css", "reading.css"])
 
 
 # ---------------------------------------------------------------- reviews + story (Italian draft first)
@@ -1237,7 +1248,7 @@ def reviews_pages():
            "aggregateRating": {"@type": "AggregateRating", "ratingValue": "4.98", "bestRating": "5", "ratingCount": "791"}, "review": rv},
           crumbs_ld([(ui["home_label"], S.HOMES[lang]), (p["crumb"], p["path"])])]
     add_page(path=p["path"], lang=lang, title=p["title"], description=p["description"], main=main, alt_key="reviews", jsonld=jl,
-             og_image=f"/assets/og/{lang}-home.png", og_title=p["h1"], body_class="is-bands")
+             og_image=f"/assets/og/{lang}-home.png", og_title=p["h1"], css=["core.css", "pages.css"])
 
 
 # ---------------------------------------------------------------- render
@@ -1306,7 +1317,7 @@ def render_all():
         html = base.render(lang=p["lang"], ui=ui, title=p["title"], description=p["description"], canonical=canonical, alternates=alts, og_type=p["og_type"],
                            og_title=p["og_title"], og_image=SITE + p["og_image"], main=Markup(p["main"]), jsonld=[ld(j) for j in p["jsonld"]], body_class=p["body_class"],
                            nav_current=p["nav_current"], lang_links=lang_links(p, groups), progress=p["progress"], v=V, year=TODAY[:4], piva=CFG.get("piva"),
-                           ga=None if PREVIEW else CFG.get("ga4"), sw=not PREVIEW, gsc=None if PREVIEW else CFG.get("search_console"), adsense=ADS.get("client") if ads_on() else None, page_ads=p["ads"] and ads_live(), scripts=scripts, contact_float=float_html(), noindex=p["noindex"], google_hidden=p["google_hidden"], contact_here=p.get("contact_here", False))
+                           ga=None if PREVIEW else CFG.get("ga4"), sw=not PREVIEW, gsc=None if PREVIEW else CFG.get("search_console"), adsense=ADS.get("client") if ads_on() else None, page_ads=p["ads"] and ads_live(), scripts=scripts, contact_float=float_html(), noindex=p["noindex"], google_hidden=p["google_hidden"], contact_here=p.get("contact_here", False), css=p["css"], preload=p.get("preload"))
         f = file_for(p["path"])
         dest = OUT / f
         dest.parent.mkdir(parents=True, exist_ok=True)
@@ -1447,9 +1458,6 @@ def write_manifest_sw():
                      {"src": "/assets/img/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}],
            "shortcuts": [{"name": "LUFS meter", "url": "/loudness-meter"}, {"name": "Misuratore LUFS", "url": "/it/strumenti/misuratore-lufs"}, {"name": "Tools", "url": "/tools/"}]}
     (OUT / "manifest.webmanifest").write_text(json.dumps(man, ensure_ascii=False, indent=1))
-    tool_urls = sorted({p["path"] for p in PAGES if p["nav_current"] == "tools"})
-    precache = ["/", "/it/", "/offline.html", "/assets/css/site.css", "/assets/js/site.js", "/assets/js/motion.js", "/assets/js/cosmos.js", "/assets/js/dsp.js", "/assets/js/tools/common.js",
-                "/assets/fonts/mona-sans-vf.woff2", "/assets/fonts/hubot-sans-vf.woff2"] + [f"/assets/js/tools/{t['js']}" for t in TL.TOOLS] + tool_urls
     sw = """/* angelopillon.com: the service worker is retired (November 2026).
    It served cached CSS and JS after a redesign, so pages could mix old and new files.
    This version deletes every cache, unregisters itself and reloads open tabs once. */
@@ -1465,9 +1473,9 @@ self.addEventListener("activate", e => e.waitUntil((async () => {
     if PREVIEW:
         return
     (OUT / "sw.js").write_text(sw)
-    off = """<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><title>Offline | Angelo Pillon</title><link rel="stylesheet" href="/assets/css/site.css"></head>
-<body><main class="wrap notfound"><h1 class="t-h1">You are offline.</h1><p class="t-lead">The tools you opened before still work offline. <span lang="it">Sei offline: gli strumenti già aperti funzionano anche senza rete.</span></p>
-<div class="btn-row"><a class="btn" href="/loudness-meter">LUFS meter</a><a class="btn btn--ghost" href="/tools/">Tools</a><a class="btn btn--ghost" href="/it/strumenti/">Strumenti</a></div></main></body></html>"""
+    off = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><title>Offline | Angelo Pillon</title><link rel="stylesheet" href="/assets/css/core.css?v={V}"><link rel="stylesheet" href="/assets/css/reading.css?v={V}"></head>
+<body><main class="lost"><div class="wrap"><h1>You are offline.</h1><p class="lead">The tools you opened before still work offline. <span lang="it">Sei offline: gli strumenti già aperti funzionano anche senza rete.</span></p>
+<p class="btn-row"><a class="btn" href="/loudness-meter">LUFS meter</a><a class="btn btn--ghost" href="/tools/">Tools</a><a class="btn btn--ghost" href="/it/strumenti/">Strumenti</a></p></div></main></body></html>"""
     (OUT / "offline.html").write_text(off)
 
 
@@ -1665,7 +1673,7 @@ def favicon_svg():
 
 
 def bundle_js():
-    """Rebuilds assets/js/motion.js and cosmos.js with esbuild when the node toolchain is installed."""
+    """Rebuilds the scripts (motion, home, globe) and the stylesheets (core, pages, reading, tools) with esbuild when the node toolchain is installed."""
     import subprocess
     if (B / "js/node_modules").exists() and "--no-js" not in sys.argv:
         subprocess.run(["node", "bundle.mjs"], cwd=str(B / "js"), check=True, capture_output=True)
@@ -1686,9 +1694,6 @@ def main():
     images()
     production_og()
     brand.icons(ROOT)
-    if not (ROOT / "assets/img/world-clients.webp").exists():
-        import worldmap
-        worldmap.render()
     if not SKIP_OG:
         og_images()
     copy_assets()

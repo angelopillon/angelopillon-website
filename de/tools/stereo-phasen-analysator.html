@@ -20,12 +20,12 @@
 <meta property="og:title" content="Stereo- und Phasenanalysator">
 <meta property="og:description" content="Prüfe Phasenkorrelation, Stereobreite, Balance und Monokompatibilität eines Mixes oder Masters, insgesamt und pro Frequenzband, mit Live-Vektorskop und Mono-Schalter.">
 <meta property="og:url" content="https://angelopillon.com/de/tools/stereo-phasen-analysator">
-<meta property="og:image" content="https://angelopillon.com/assets/og/de-tool-stereo.png">
+<meta property="og:image" content="https://angelopillon.com/assets/og/de-tool-stereo.png?v=2">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Stereo- und Phasenanalysator">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://angelopillon.com/assets/og/de-tool-stereo.png">
+<meta name="twitter:image" content="https://angelopillon.com/assets/og/de-tool-stereo.png?v=2">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 <meta name="google-site-verification" content="wnxrK4aFqeS4J8hFOd8uIUWCX_LBy9Z-C9fXz6y48zY">
 <meta name="theme-color" content="#000000">
@@ -36,7 +36,9 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="alternate" type="application/rss+xml" title="Angelo Pillon, Studio-Journal" href="/de/feed.xml">
 <link rel="preload" href="/assets/fonts/mona-sans-vf.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/site.css?v=202612271328">
+<link rel="stylesheet" href="/assets/css/core.css?v=202612301327">
+<link rel="stylesheet" href="/assets/css/tools.css?v=202612301327">
+
 <meta name="google-adsense-account" content="ca-pub-1931563231268808">
 <script async src="https://fundingchoicesmessages.google.com/i/pub-1931563231268808?ers=1"></script><script>(function(){function s(){if(!window.frames.googlefcPresent){if(document.body){var i=document.createElement("iframe");i.style.cssText="width:0;height:0;border:none;z-index:-1000;left:-1000px;top:-1000px;display:none";i.name="googlefcPresent";document.body.appendChild(i);}else{setTimeout(s,0);}}}s();})();</script>
 
@@ -74,7 +76,7 @@
           
         </ul>
       </details>
-      <a class="btn btn--small" href="/de/#contact">Projekt starten</a>
+      <a class="btn btn--small" href="/de/#contact">Track senden</a>
     </div>
     <a class="hdr-cta" href="/de/#contact">Track senden</a>
     <button class="menu-btn" type="button" aria-label="Menü" aria-expanded="false"><span></span><span></span></button>
@@ -84,10 +86,10 @@
 
 <header class="page-head wrap">
   <ol class="crumbs" aria-label="Brotkrümel"><li><a href="/de/">Start</a></li><li><a href="/de/tools/">Tools</a></li><li><span aria-current="page">Stereo- und Phasenanalysator</span></li></ol>
-  <h1 class="t-h1">Stereo- und Phasenanalysator</h1>
-  <p class="t-lead">Wie breit dein Mix wirklich ist, wo er in Mono zerfällt und ob der Bass für eine Clubanlage sicher ist.</p>
+  <h1>Stereo- und Phasenanalysator</h1>
+  <p class="lead">Wie breit dein Mix wirklich ist, wo er in Mono zerfällt und ob der Bass für eine Clubanlage sicher ist.</p>
 </header>
-<section class="wrap tool-wrap">
+<section class="wrap tool">
   <div class="glass panel" id="stereo">
   <div class="panel__head"><span class="state" data-state-text><i></i> Warte auf einen Track</span><span>Läuft lokal. Nichts wird hochgeladen.</span></div>
   <div class="drop" data-drop style="margin-top:0">
@@ -123,12 +125,17 @@
   </div>
 </div>
   
-  <section class="tsteps" aria-labelledby="h-steps">
-    <h2 id="h-steps">So nutzt du es</h2>
-    <ol><li><span class="tsteps__n" aria-hidden="true">1</span><h3>Mix oder Master laden</h3><p>Die Analyse läuft in deinem Browser und lädt nichts hoch.</p></li><li><span class="tsteps__n" aria-hidden="true">2</span><h3>Korrelation und Bänder lesen</h3><p>Mittlere und niedrigste Korrelation, Mitte-Seite-Breite und Monokompatibilität, insgesamt und in sechs Bändern von Sub bis Air.</p></li><li><span class="tsteps__n" aria-hidden="true">3</span><h3>In Mono anhören</h3><p>Wechsle zwischen Stereo, Mono und Side, während das Vektorskop zeigt, wo sich das Bild öffnet oder auslöscht.</p></li></ol>
-  </section>
-  <div class="explain prose">
-    <h2>Was gemessen wird</h2>
+</section>
+<section class="band band--coal" aria-labelledby="h-steps">
+  <div class="wrap">
+    <h2 class="t2" id="h-steps">So nutzt du es</h2>
+    <ol class="steps steps--3"><li><h3 class="t3">Mix oder Master laden</h3><p>Die Analyse läuft in deinem Browser und lädt nichts hoch.</p></li><li><h3 class="t3">Korrelation und Bänder lesen</h3><p>Mittlere und niedrigste Korrelation, Mitte-Seite-Breite und Monokompatibilität, insgesamt und in sechs Bändern von Sub bis Air.</p></li><li><h3 class="t3">In Mono anhören</h3><p>Wechsle zwischen Stereo, Mono und Side, während das Vektorskop zeigt, wo sich das Bild öffnet oder auslöscht.</p></li></ol>
+  </div>
+</section>
+<section class="band">
+  <div class="wrap">
+    <div class="explain prose">
+      <h2>Was gemessen wird</h2>
 <ul>
 <li><strong>Mittlere und niedrigste Korrelation:</strong> wie ähnlich sich linker und rechter Kanal sind, von +1 (mono) über 0 (unabhängig) bis −1 (gegenphasig).</li>
 <li><strong>Zeit unter null:</strong> der Anteil des Tracks mit negativer Korrelation. Diese Stellen verlieren in Mono Pegel oder verschwinden.</li>
@@ -143,37 +150,44 @@
 <h2>Hör, was verschwindet</h2>
 <p>Wechsle zwischen <strong>Stereo</strong>, <strong>Mono</strong> und <strong>Side</strong>, während der Track läuft. Das Seitensignal ist genau das, was sich auslöscht, wenn der Track zu Mono summiert wird: Hörst du dort die Kick, den Bass oder die Lead-Stimme, ist etwas gegenphasig. Das ganze Verfahren steht im <a href="/de/artikel/phase-und-mono-kompatibilitaet">Tutorial zu Phase und Monokompatibilität</a>.</p>
 <p>Analyse und Wiedergabe laufen in deinem Browser. Nichts wird hochgeladen.</p>
-    <aside class="callout"><p>Werte nicht im Ziel, oder unklar, was sie für deinen Track bedeuten? Genau das ist meine tägliche Arbeit.</p><a class="cta" href="/de/#contact">Mix oder Master anfragen</a></aside>
+    </div>
+    <aside class="ask"><p>Werte nicht im Ziel, oder unklar, was sie für deinen Track bedeuten? Genau das ist meine tägliche Arbeit.</p><a class="btn" href="/de/#contact">Mix oder Master anfragen</a></aside>
   </div>
-  <section class="tfaq" aria-labelledby="h-faq">
-    <h2 id="h-faq">Häufige Fragen</h2>
+</section>
+<section class="band band--coal" aria-labelledby="h-faq">
+  <div class="wrap duo">
+    <div class="duo__head"><h2 class="t2" id="h-faq">Häufige Fragen</h2></div>
     <div class="faq"><details open><summary>Was bedeutet eine negative Phasenkorrelation?</summary><div><p>Dass die beiden Kanäle weitgehend gegenphasig sind: In Mono summiert verlieren diese Stellen Pegel oder verschwinden. Eine Korrelation, die dauerhaft unter null bleibt, ist ein Problem, das im Mix gelöst werden muss.</p></div></details><details><summary>Wie prüfe ich, ob mein Mix monokompatibel ist?</summary><div><p>Schau, wie viel Lautheit der Track in Mono verliert, und auf die Korrelation pro Band: Unter 200 Hz sollte der Bass fast mono sein, besonders für Vinyl und Clubanlagen.</p></div></details><details><summary>Welcher Korrelationswert ist gut?</summary><div><p>Zwischen +0,3 und +0,9 für die meiste Musik. Nahe +1 ist der Track fast mono; nahe null ist er sehr breit und braucht einen Mono-Check.</p></div></details><details><summary>Ist der Stereo-Analysator kostenlos?</summary><div><p>Ja, kostenlos und ohne Anmeldung. Deine Datei bleibt auf deinem Computer.</p></div></details></div>
-  </section>
-  
-  <section class="tguides" aria-labelledby="h-guides">
-    <h2 id="h-guides">Artikel zu diesem Tool</h2>
+  </div>
+</section>
+
+<section class="band" aria-labelledby="h-guides">
+  <div class="wrap">
+    <h2 class="t2" id="h-guides">Artikel zu diesem Tool</h2>
     <div class="reads">
   <a class="read" href="/de/artikel/phase-und-mono-kompatibilitaet">
-    <span class="read__img" aria-hidden="true"><svg viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice" role="presentation"><line x1="0" y1="31.0" x2="320" y2="31.0"/><rect x="18.0" y="77.0" width="3.4" height="26.0" rx="1.7"/><rect x="24.2" y="74.3" width="3.4" height="31.3" rx="1.7"/><rect x="30.3" y="70.5" width="3.4" height="39.0" rx="1.7"/><rect x="36.5" y="67.8" width="3.4" height="44.5" rx="1.7"/><rect x="42.7" y="69.0" width="3.4" height="41.9" rx="1.7"/><rect x="48.9" y="66.8" width="3.4" height="46.4" rx="1.7"/><rect x="55.0" y="57.4" width="3.4" height="65.3" rx="1.7"/><rect x="61.2" y="49.4" width="3.4" height="81.2" rx="1.7"/><rect x="67.4" y="52.8" width="3.4" height="74.5" rx="1.7"/><rect x="73.6" y="35.4" width="3.4" height="109.3" rx="1.7"/><rect x="79.7" y="50.6" width="3.4" height="78.8" rx="1.7"/><rect x="85.9" y="34.6" width="3.4" height="110.8" rx="1.7" class="is-hot"/><rect x="92.1" y="31.1" width="3.4" height="117.8" rx="1.7" class="is-hot"/><rect x="98.3" y="39.5" width="3.4" height="101.0" rx="1.7"/><rect x="104.4" y="35.9" width="3.4" height="108.3" rx="1.7"/><rect x="110.6" y="35.4" width="3.4" height="109.3" rx="1.7" class="is-hot"/><rect x="116.8" y="31.0" width="3.4" height="118.0" rx="1.7" class="is-hot"/><rect x="123.0" y="42.2" width="3.4" height="95.5" rx="1.7"/><rect x="129.1" y="46.1" width="3.4" height="87.8" rx="1.7"/><rect x="135.3" y="49.5" width="3.4" height="80.9" rx="1.7"/><rect x="141.5" y="52.9" width="3.4" height="74.3" rx="1.7"/><rect x="147.7" y="46.6" width="3.4" height="86.7" rx="1.7"/><rect x="153.8" y="58.8" width="3.4" height="62.5" rx="1.7"/><rect x="160.0" y="57.6" width="3.4" height="64.8" rx="1.7"/><rect x="166.2" y="41.3" width="3.4" height="97.4" rx="1.7"/><rect x="172.3" y="43.3" width="3.4" height="93.4" rx="1.7"/><rect x="178.5" y="38.1" width="3.4" height="103.8" rx="1.7"/><rect x="184.7" y="48.2" width="3.4" height="83.6" rx="1.7"/><rect x="190.9" y="42.4" width="3.4" height="95.3" rx="1.7"/><rect x="197.0" y="49.8" width="3.4" height="80.5" rx="1.7"/><rect x="203.2" y="51.0" width="3.4" height="78.1" rx="1.7"/><rect x="209.4" y="60.6" width="3.4" height="58.7" rx="1.7"/><rect x="215.6" y="53.0" width="3.4" height="74.0" rx="1.7"/><rect x="221.7" y="63.5" width="3.4" height="53.0" rx="1.7"/><rect x="227.9" y="52.4" width="3.4" height="75.2" rx="1.7"/><rect x="234.1" y="46.5" width="3.4" height="86.9" rx="1.7"/><rect x="240.3" y="58.7" width="3.4" height="62.6" rx="1.7"/><rect x="246.4" y="41.3" width="3.4" height="97.4" rx="1.7"/><rect x="252.6" y="42.0" width="3.4" height="95.9" rx="1.7"/><rect x="258.8" y="38.8" width="3.4" height="102.5" rx="1.7"/><rect x="265.0" y="37.5" width="3.4" height="105.1" rx="1.7"/><rect x="271.1" y="45.0" width="3.4" height="90.1" rx="1.7"/><rect x="277.3" y="50.5" width="3.4" height="79.0" rx="1.7"/><rect x="283.5" y="46.5" width="3.4" height="87.1" rx="1.7"/><rect x="289.7" y="53.7" width="3.4" height="72.6" rx="1.7"/><rect x="295.8" y="51.9" width="3.4" height="76.3" rx="1.7"/></svg></span>
-    <span class="front__meta">Tutorial<span>4 Min.</span></span>
+    <span class="post__img" aria-hidden="true"><svg viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice" role="presentation"><line x1="0" y1="31.0" x2="320" y2="31.0"/><rect x="18.0" y="77.0" width="3.4" height="26.0" rx="1.7"/><rect x="24.2" y="74.3" width="3.4" height="31.3" rx="1.7"/><rect x="30.3" y="70.5" width="3.4" height="39.0" rx="1.7"/><rect x="36.5" y="67.8" width="3.4" height="44.5" rx="1.7"/><rect x="42.7" y="69.0" width="3.4" height="41.9" rx="1.7"/><rect x="48.9" y="66.8" width="3.4" height="46.4" rx="1.7"/><rect x="55.0" y="57.4" width="3.4" height="65.3" rx="1.7"/><rect x="61.2" y="49.4" width="3.4" height="81.2" rx="1.7"/><rect x="67.4" y="52.8" width="3.4" height="74.5" rx="1.7"/><rect x="73.6" y="35.4" width="3.4" height="109.3" rx="1.7"/><rect x="79.7" y="50.6" width="3.4" height="78.8" rx="1.7"/><rect x="85.9" y="34.6" width="3.4" height="110.8" rx="1.7" class="is-hot"/><rect x="92.1" y="31.1" width="3.4" height="117.8" rx="1.7" class="is-hot"/><rect x="98.3" y="39.5" width="3.4" height="101.0" rx="1.7"/><rect x="104.4" y="35.9" width="3.4" height="108.3" rx="1.7"/><rect x="110.6" y="35.4" width="3.4" height="109.3" rx="1.7" class="is-hot"/><rect x="116.8" y="31.0" width="3.4" height="118.0" rx="1.7" class="is-hot"/><rect x="123.0" y="42.2" width="3.4" height="95.5" rx="1.7"/><rect x="129.1" y="46.1" width="3.4" height="87.8" rx="1.7"/><rect x="135.3" y="49.5" width="3.4" height="80.9" rx="1.7"/><rect x="141.5" y="52.9" width="3.4" height="74.3" rx="1.7"/><rect x="147.7" y="46.6" width="3.4" height="86.7" rx="1.7"/><rect x="153.8" y="58.8" width="3.4" height="62.5" rx="1.7"/><rect x="160.0" y="57.6" width="3.4" height="64.8" rx="1.7"/><rect x="166.2" y="41.3" width="3.4" height="97.4" rx="1.7"/><rect x="172.3" y="43.3" width="3.4" height="93.4" rx="1.7"/><rect x="178.5" y="38.1" width="3.4" height="103.8" rx="1.7"/><rect x="184.7" y="48.2" width="3.4" height="83.6" rx="1.7"/><rect x="190.9" y="42.4" width="3.4" height="95.3" rx="1.7"/><rect x="197.0" y="49.8" width="3.4" height="80.5" rx="1.7"/><rect x="203.2" y="51.0" width="3.4" height="78.1" rx="1.7"/><rect x="209.4" y="60.6" width="3.4" height="58.7" rx="1.7"/><rect x="215.6" y="53.0" width="3.4" height="74.0" rx="1.7"/><rect x="221.7" y="63.5" width="3.4" height="53.0" rx="1.7"/><rect x="227.9" y="52.4" width="3.4" height="75.2" rx="1.7"/><rect x="234.1" y="46.5" width="3.4" height="86.9" rx="1.7"/><rect x="240.3" y="58.7" width="3.4" height="62.6" rx="1.7"/><rect x="246.4" y="41.3" width="3.4" height="97.4" rx="1.7"/><rect x="252.6" y="42.0" width="3.4" height="95.9" rx="1.7"/><rect x="258.8" y="38.8" width="3.4" height="102.5" rx="1.7"/><rect x="265.0" y="37.5" width="3.4" height="105.1" rx="1.7"/><rect x="271.1" y="45.0" width="3.4" height="90.1" rx="1.7"/><rect x="277.3" y="50.5" width="3.4" height="79.0" rx="1.7"/><rect x="283.5" y="46.5" width="3.4" height="87.1" rx="1.7"/><rect x="289.7" y="53.7" width="3.4" height="72.6" rx="1.7"/><rect x="295.8" y="51.9" width="3.4" height="76.3" rx="1.7"/></svg></span>
+    <span class="post__meta">Tutorial <time>4 Min.</time></span>
     <h3>Phase und Monokompatibilität: Tutorial für einen Mix, der überall trägt</h3>
   </a>
   <a class="read" href="/de/artikel/stereobreite-ohne-phasenprobleme">
-    <span class="read__img" aria-hidden="true"><img src="/.netlify/images?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F7%2F7d%2FRecording_studio_console_for_DAW_work_%25282016-03-23_15.01.29_by_DayronV_%2540pixabay_1290087%2529.jpg%2F1920px-Recording_studio_console_for_DAW_work_%25282016-03-23_15.01.29_by_DayronV_%2540pixabay_1290087%2529.jpg&amp;w=720&amp;q=82" alt="" loading="lazy" decoding="async"></span>
-    <span class="front__meta">Mixing<span>3 Min.</span></span>
+    <span class="post__img" aria-hidden="true"><img src="/.netlify/images?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F7%2F7d%2FRecording_studio_console_for_DAW_work_%25282016-03-23_15.01.29_by_DayronV_%2540pixabay_1290087%2529.jpg%2F1920px-Recording_studio_console_for_DAW_work_%25282016-03-23_15.01.29_by_DayronV_%2540pixabay_1290087%2529.jpg&amp;w=720&amp;q=82" alt="" loading="lazy" decoding="async"></span>
+    <span class="post__meta">Mixing <time>3 Min.</time></span>
     <h3>So wird ein Mix breiter ohne Phasenprobleme</h3>
   </a>
   <a class="read" href="/de/artikel/kick-und-bass-mischen">
-    <span class="read__img" aria-hidden="true"><img src="/.netlify/images?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F9%2F95%2FRolandTR-909-front.jpg%2F1920px-RolandTR-909-front.jpg&amp;w=720&amp;q=80" alt="" loading="lazy" decoding="async"></span>
-    <span class="front__meta">Mixing<span>4 Min.</span></span>
+    <span class="post__img" aria-hidden="true"><img src="/.netlify/images?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F9%2F95%2FRolandTR-909-front.jpg%2F1920px-RolandTR-909-front.jpg&amp;w=720&amp;q=80" alt="" loading="lazy" decoding="async"></span>
+    <span class="post__meta">Mixing <time>4 Min.</time></span>
     <h3>Kick und Bass mischen, ohne dass sie sich verdecken: mit Phasentest</h3>
   </a>
   
 </div>
-  </section>
-  <div class="related trel">
-    <h2>Weitere kostenlose Tools</h2>
-    <div class="tgrid tgrid--3">
+  </div>
+</section>
+<section class="band band--coal" aria-labelledby="h-others">
+  <div class="wrap">
+    <h2 class="t2" id="h-others">Weitere kostenlose Tools</h2>
+    <div class="tgrid">
       <a class="tcard tcard--compact" href="/de/tools/lufs-meter">
   <span class="tcard__face" aria-hidden="true"><svg class="tface" viewBox="0 0 360 200" role="img" aria-label="LUFS meter" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', sans-serif"><path class="tf-glow" d="M166.0 34.7 A134 134 0 0 1 258.8 59.6" fill="none" stroke="#D4B26A" stroke-opacity=".55" stroke-width="2.4" stroke-linecap="round"/><line x1="67.0" y1="168.0" x2="54.0" y2="168.0" stroke="rgba(255,255,255,.34)" stroke-width="1.3"/><text x="80.0" y="171.5" text-anchor="middle" font-size="10" fill="#6E6E73">−30</text><line x1="58.2" y1="161.6" x2="54.2" y2="161.4" stroke="rgba(255,255,255,.16)" stroke-width="0.8"/><line x1="58.7" y1="155.2" x2="54.7" y2="154.8" stroke="rgba(255,255,255,.16)" stroke-width="0.8"/><line x1="59.5" y1="148.9" x2="55.6" y2="148.3" stroke="rgba(255,255,255,.16)" stroke-width="0.8"/><line x1="64.6" y1="143.5" x2="56.8" y2="141.8" stroke="rgba(255,255,255,.16)" stroke-width="0.8"/><line x1="62.2" y1="136.4" x2="58.3" y2="135.4" stroke="rgba(255,255,255,.16)" stroke-width="0.8"/><line x1="64.0" y1="130.3" x2="60.2" y2="129.1" stroke="rgba(255,255,255,.16)" stroke-width="0.8"/><line x1="66.1" y1="124.3" x2="62.4" y2="122.8" stroke="rgba(255,255,255,.16)" stroke-width="0.8"/><line x1="72.2" y1="120.0" x2="64.9" y2="116.8" stroke="rgba(255,255,255,.16)" stroke-width="0.8"/><line x1="71.3" y1="112.6" x2="67.7" y2="110.8" stroke="rgba(255,255,255,.16)" stroke-width="0.8"/><line x1="74.3" y1="107.0" x2="70.9" y2="105.0" stroke="rgba(255,255,255,.16)" stroke-width="0.8"/><line x1="77.7" y1="101.6" x2="74.3" y2="99.4" stroke="rgba(255,255,255,.16)" stroke-width="0.8"/><line x1="88.6" y1="101.6" x2="78.1" y2="93.9" stroke="rgba(255,255,255,.34)" stroke-width="1.3"/><text x="99.1" y="112.7" text-anchor="middle" font-size="10" fill="#6E6E73">−24</text><line x1="85.2" y1="91.2" x2="82.1" y2="88.7" stroke="rgba(255,255,255,.16)" stroke-width="0.8"/><line x1="89.3" y1="86.4" x2="86.4" y2="83.7" stroke="rgba(255,255,255,.16)" stroke-width="0.8"/><line x1="93.7" y1="81.7" x2="90.9" y2="78.9" stroke="rgba(255,255,255,.16)" stroke-width="0.8"/><line x1="101.0" y1="80.3" x2="95.7" y2="74.4" stroke="rgba(255,255,255,.16)" stroke-width="0.8"/><line x1="103.2" y1="73.2" x2="100.7" y2="70.1" stroke="rgba(255,255,255,.16)" stroke-width="0.8"/><line x1="108.3" y1="69.3" x2="105.9" y2="66.1" stroke="rgba(255,255,255,.16)" stroke-width="0.8"/><line x1="113.6" y1="65.7" x2="111.4" y2="62.3" stroke="rgba(255,255,255,.16)" stroke-width="0.8"/><line x1="121.0" y1="65.8" x2="117.0" y2="58.9" stroke="rgba(255,255,255,.16)" stroke-width="0.8"/><line x1="124.6" y1="59.3" x2="122.8" y2="55.7" stroke="rgba(255,255,255,.16)" stroke-width="0.8"/><line x1="130.4" y1="56.5" x2="128.8" y2="52.9" stroke="rgba(255,255,255,.16)" stroke-width="0.8"/><line x1="136.3" y1="54.1" x2="134.8" y2="50.4" stroke="rgba(255,255,255,.16)" stroke-width="0.8"/><line x1="145.1" y1="60.5" x2="141.1" y2="48.2" stroke="rgba(255,255,255,.34)" stroke-width="1.3"/><text x="149.1" y="76.4" text-anchor="middle" font-size="10" fill="#6E6E73">−18</text><line x1="148.4" y1="50.2" x2="147.4" y2="46.3" stroke="rgba(255,255,255,.16)" stroke-width="0.8"/><line x1="154.6" y1="48.7" x2="153.8" y2="44.8" stroke="rgba(255,255,255,.16)" stroke-width="0.8"/><line x1="160.9" y1="47.5" x2="160.3" y2="43.6" stroke="rgba(255,255,255,.16)" stroke-width="0.8"/><line x1="167.7" y1="50.6" x2="166.8" y2="42.7" stroke="rgba(255,255,255,.16)" stroke-width="0.8"/><line x1="173.6" y1="46.2" x2="173.4" y2="42.2" stroke="rgba(255,255,255,.16)" stroke-width="0.8"/><line x1="180.0" y1="46.0" x2="180.0" y2="42.0" stroke="rgba(255,255,255,.16)" stroke-width="0.8"/><line x1="186.4" y1="46.2" x2="186.6" y2="42.2" stroke="rgba(255,255,255,.16)" stroke-width="0.8"/><line x1="192.3" y1="50.6" x2="193.2" y2="42.7" stroke="rgba(255,255,255,.16)" stroke-width="0.8"/><line x1="199.1" y1="47.5" x2="199.7" y2="43.6" stroke="rgba(255,255,255,.16)" stroke-width="0.8"/><line x1="205.4" y1="48.7" x2="206.2" y2="44.8" stroke="rgba(255,255,255,.16)" stroke-width="0.8"/><line x1="211.6" y1="50.2" x2="212.6" y2="46.3" stroke="rgba(255,255,255,.16)" stroke-width="0.8"/><line x1="214.9" y1="60.5" x2="218.9" y2="48.2" stroke="rgba(255,255,255,.34)" stroke-width="1.3"/><text x="210.9" y="76.4" text-anchor="middle" font-size="10" fill="#6E6E73">−12</text><line x1="223.7" y1="54.1" x2="225.2" y2="50.4" stroke="rgba(255,255,255,.16)" stroke-width="0.8"/><line x1="229.6" y1="56.5" x2="231.2" y2="52.9" stroke="rgba(255,255,255,.16)" stroke-width="0.8"/><line x1="235.4" y1="59.3" x2="237.2" y2="55.7" stroke="rgba(255,255,255,.16)" stroke-width="0.8"/><line x1="239.0" y1="65.8" x2="243.0" y2="58.9" stroke="rgba(255,255,255,.16)" stroke-width="0.8"/><line x1="246.4" y1="65.7" x2="248.6" y2="62.3" stroke="rgba(255,255,255,.16)" stroke-width="0.8"/><line x1="251.7" y1="69.3" x2="254.1" y2="66.1" stroke="rgba(255,255,255,.16)" stroke-width="0.8"/><line x1="256.8" y1="73.2" x2="259.3" y2="70.1" stroke="rgba(255,255,255,.16)" stroke-width="0.8"/><line x1="259.0" y1="80.3" x2="264.3" y2="74.4" stroke="rgba(255,255,255,.16)" stroke-width="0.8"/><line x1="266.3" y1="81.7" x2="269.1" y2="78.9" stroke="rgba(255,255,255,.16)" stroke-width="0.8"/><line x1="270.7" y1="86.4" x2="273.6" y2="83.7" stroke="rgba(255,255,255,.16)" stroke-width="0.8"/><line x1="274.8" y1="91.2" x2="277.9" y2="88.7" stroke="rgba(255,255,255,.16)" stroke-width="0.8"/><line x1="271.4" y1="101.6" x2="281.9" y2="93.9" stroke="rgba(255,255,255,.34)" stroke-width="1.3"/><text x="260.9" y="112.7" text-anchor="middle" font-size="10" fill="#6E6E73">−6</text><line x1="282.3" y1="101.6" x2="285.7" y2="99.4" stroke="rgba(255,255,255,.16)" stroke-width="0.8"/><line x1="285.7" y1="107.0" x2="289.1" y2="105.0" stroke="rgba(255,255,255,.16)" stroke-width="0.8"/><line x1="288.7" y1="112.6" x2="292.3" y2="110.8" stroke="rgba(255,255,255,.16)" stroke-width="0.8"/><line x1="287.8" y1="120.0" x2="295.1" y2="116.8" stroke="rgba(255,255,255,.16)" stroke-width="0.8"/><line x1="293.9" y1="124.3" x2="297.6" y2="122.8" stroke="rgba(255,255,255,.16)" stroke-width="0.8"/><line x1="296.0" y1="130.3" x2="299.8" y2="129.1" stroke="rgba(255,255,255,.16)" stroke-width="0.8"/><line x1="297.8" y1="136.4" x2="301.7" y2="135.4" stroke="rgba(255,255,255,.16)" stroke-width="0.8"/><line x1="295.4" y1="143.5" x2="303.2" y2="141.8" stroke="rgba(255,255,255,.16)" stroke-width="0.8"/><line x1="300.5" y1="148.9" x2="304.4" y2="148.3" stroke="rgba(255,255,255,.16)" stroke-width="0.8"/><line x1="301.3" y1="155.2" x2="305.3" y2="154.8" stroke="rgba(255,255,255,.16)" stroke-width="0.8"/><line x1="301.8" y1="161.6" x2="305.8" y2="161.4" stroke="rgba(255,255,255,.16)" stroke-width="0.8"/><line x1="293.0" y1="168.0" x2="306.0" y2="168.0" stroke="rgba(255,255,255,.34)" stroke-width="1.3"/><text x="280.0" y="171.5" text-anchor="middle" font-size="10" fill="#6E6E73">0</text><g class="tf-needle" style="transform-origin:180px 168px"><line x1="190.0" y1="72.5" x2="193.6" y2="38.7" stroke="#D4B26A" stroke-width="2.4" stroke-linecap="round"/><circle cx="190.0" cy="72.5" r="2.6" fill="#D4B26A"/></g><text x="180" y="146" text-anchor="middle" font-size="36" font-weight="300" letter-spacing="-1" fill="#F5F5F7">−14,0</text><text x="180" y="164" text-anchor="middle" font-size="9.5" letter-spacing="1.6" fill="#A1A1A6">LUFS · INT</text></svg></span>
   <span class="tcard__body">
@@ -233,11 +247,11 @@
   </div>
 </footer>
 
-<script src="/assets/js/site.js?v=202612271328" defer></script>
-<script src="/assets/js/motion.js?v=202612271328" defer></script>
-<script src="/assets/js/tools/common.js?v=202612271328" defer></script>
-<script src="/assets/js/dsp.js?v=202612271328" defer></script>
-<script src="/assets/js/tools/stereo.js?v=202612271328" defer></script>
+<script src="/assets/js/site.js?v=202612301327" defer></script>
+<script src="/assets/js/motion.js?v=202612301327" defer></script>
+<script src="/assets/js/tools/common.js?v=202612301327" defer></script>
+<script src="/assets/js/dsp.js?v=202612301327" defer></script>
+<script src="/assets/js/tools/stereo.js?v=202612301327" defer></script>
 
 </body>
 </html>

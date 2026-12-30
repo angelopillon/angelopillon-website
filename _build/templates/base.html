@@ -13,12 +13,12 @@
 <meta property="og:title" content="{{ og_title }}">
 <meta property="og:description" content="{{ description }}">
 <meta property="og:url" content="{{ canonical }}">
-<meta property="og:image" content="{{ og_image }}">
+<meta property="og:image" content="{{ og_image }}?v=2">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="{{ og_title }}">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="{{ og_image }}">
+<meta name="twitter:image" content="{{ og_image }}?v=2">
 {% if noindex %}<meta name="robots" content="noindex">
 {% else %}<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 {% endif %}{% if google_hidden %}<meta name="googlebot" content="noindex">
@@ -31,7 +31,8 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="alternate" type="application/rss+xml" title="{{ ui.feed_title }}" href="{{ ui.feed_href }}">
 <link rel="preload" href="/assets/fonts/mona-sans-vf.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/site.css?v={{ v }}">
+{% for c in css %}<link rel="stylesheet" href="/assets/css/{{ c }}?v={{ v }}">
+{% endfor %}
 {% if adsense %}<meta name="google-adsense-account" content="{{ adsense }}">
 {% endif %}{% if page_ads %}<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={{ adsense }}" crossorigin="anonymous"></script>
 {% elif adsense %}<script async src="https://fundingchoicesmessages.google.com/i/{{ adsense|replace('ca-pub-', 'pub-') }}?ers=1"></script><script>(function(){function s(){if(!window.frames.googlefcPresent){if(document.body){var i=document.createElement("iframe");i.style.cssText="width:0;height:0;border:none;z-index:-1000;left:-1000px;top:-1000px;display:none";i.name="googlefcPresent";document.body.appendChild(i);}else{setTimeout(s,0);}}}s();})();</script>
@@ -56,7 +57,7 @@
           {% endfor %}
         </ul>
       </details>
-      <a class="btn btn--small" href="{{ '#contact' if contact_here else ui.contact_href }}">{{ ui.cta }}</a>
+      <a class="btn btn--small" href="{{ '#contact' if contact_here else ui.contact_href }}">{{ ui.cta_short }}</a>
     </div>
     <a class="hdr-cta" href="{{ '#contact' if contact_here else ui.contact_href }}">{{ ui.cta_short }}</a>
     <button class="menu-btn" type="button" aria-label="{{ ui.menu }}" aria-expanded="false"><span></span><span></span></button>

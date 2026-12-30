@@ -20,12 +20,12 @@
 <meta property="og:title" content="Rechner für Streaming-Einnahmen">
 <meta property="og:description" content="Schätze, was deine Streams bei Spotify, Apple Music, YouTube Music, Amazon Music, Tidal und Deezer einbringen und wie viele Streams du für einen Zielbetrag brauchst.">
 <meta property="og:url" content="https://angelopillon.com/de/tools/streaming-einnahmen-rechner">
-<meta property="og:image" content="https://angelopillon.com/assets/og/de-tool-royalties.png">
+<meta property="og:image" content="https://angelopillon.com/assets/og/de-tool-royalties.png?v=2">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Rechner für Streaming-Einnahmen">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://angelopillon.com/assets/og/de-tool-royalties.png">
+<meta name="twitter:image" content="https://angelopillon.com/assets/og/de-tool-royalties.png?v=2">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 <meta name="google-site-verification" content="wnxrK4aFqeS4J8hFOd8uIUWCX_LBy9Z-C9fXz6y48zY">
 <meta name="theme-color" content="#000000">
@@ -36,7 +36,9 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="alternate" type="application/rss+xml" title="Angelo Pillon, Studio-Journal" href="/de/feed.xml">
 <link rel="preload" href="/assets/fonts/mona-sans-vf.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/site.css?v=202612271328">
+<link rel="stylesheet" href="/assets/css/core.css?v=202612301327">
+<link rel="stylesheet" href="/assets/css/tools.css?v=202612301327">
+
 <meta name="google-adsense-account" content="ca-pub-1931563231268808">
 <script async src="https://fundingchoicesmessages.google.com/i/pub-1931563231268808?ers=1"></script><script>(function(){function s(){if(!window.frames.googlefcPresent){if(document.body){var i=document.createElement("iframe");i.style.cssText="width:0;height:0;border:none;z-index:-1000;left:-1000px;top:-1000px;display:none";i.name="googlefcPresent";document.body.appendChild(i);}else{setTimeout(s,0);}}}s();})();</script>
 
@@ -74,7 +76,7 @@
           
         </ul>
       </details>
-      <a class="btn btn--small" href="/de/#contact">Projekt starten</a>
+      <a class="btn btn--small" href="/de/#contact">Track senden</a>
     </div>
     <a class="hdr-cta" href="/de/#contact">Track senden</a>
     <button class="menu-btn" type="button" aria-label="Menü" aria-expanded="false"><span></span><span></span></button>
@@ -84,10 +86,10 @@
 
 <header class="page-head wrap">
   <ol class="crumbs" aria-label="Brotkrümel"><li><a href="/de/">Start</a></li><li><a href="/de/tools/">Tools</a></li><li><span aria-current="page">Streaming-Einnahmen-Rechner</span></li></ol>
-  <h1 class="t-h1">Rechner für Streaming-Einnahmen</h1>
-  <p class="t-lead">Trag deine Streams pro Plattform ein und sieh eine Schätzung der Einnahmen aus der Aufnahme, vor und nach dem Anteil von Vertrieb oder Label.</p>
+  <h1>Rechner für Streaming-Einnahmen</h1>
+  <p class="lead">Trag deine Streams pro Plattform ein und sieh eine Schätzung der Einnahmen aus der Aufnahme, vor und nach dem Anteil von Vertrieb oder Label.</p>
 </header>
-<section class="wrap tool-wrap">
+<section class="wrap tool">
   <div class="glass panel" id="royalties">
   <p class="bridge__verdict" data-summary aria-live="polite" style="margin-top:0"></p>
   <dl class="grid-readouts" style="margin-top:22px">
@@ -113,12 +115,17 @@
   <div class="table-scroll" style="margin-top:12px"><table class="vtable"><tbody data-need></tbody></table></div>
 </div>
   
-  <section class="tsteps" aria-labelledby="h-steps">
-    <h2 id="h-steps">So nutzt du es</h2>
-    <ol><li><span class="tsteps__n" aria-hidden="true">1</span><h3>Streams eintragen</h3><p>Trag die Streams eines Tracks oder eines Releases pro Plattform ein oder starte mit einer typischen Verteilung von 100.000 Streams.</p></li><li><span class="tsteps__n" aria-hidden="true">2</span><h3>Anteil festlegen</h3><p>Trag ein, was dein Vertrieb oder Label behält, von 0 % bei einem Vertrieb mit Pauschalpreis bis zu dem, was in deinem Vertrag steht.</p></li><li><span class="tsteps__n" aria-hidden="true">3</span><h3>Schätzung ablesen</h3><p>Einnahmen brutto und netto, der Schnitt pro 1.000 Streams und wie viele Streams du für einen Zielbetrag brauchst.</p></li></ol>
-  </section>
-  <div class="explain prose">
-    <h2>Woher die Sätze kommen</h2>
+</section>
+<section class="band band--coal" aria-labelledby="h-steps">
+  <div class="wrap">
+    <h2 class="t2" id="h-steps">So nutzt du es</h2>
+    <ol class="steps steps--3"><li><h3 class="t3">Streams eintragen</h3><p>Trag die Streams eines Tracks oder eines Releases pro Plattform ein oder starte mit einer typischen Verteilung von 100.000 Streams.</p></li><li><h3 class="t3">Anteil festlegen</h3><p>Trag ein, was dein Vertrieb oder Label behält, von 0 % bei einem Vertrieb mit Pauschalpreis bis zu dem, was in deinem Vertrag steht.</p></li><li><h3 class="t3">Schätzung ablesen</h3><p>Einnahmen brutto und netto, der Schnitt pro 1.000 Streams und wie viele Streams du für einen Zielbetrag brauchst.</p></li></ol>
+  </div>
+</section>
+<section class="band">
+  <div class="wrap">
+    <div class="explain prose">
+      <h2>Woher die Sätze kommen</h2>
 <p>Die voreingestellten Werte sind die durchschnittlichen Auszahlungen pro 1.000 Streams an unabhängige Artists im Jahr 2024, aus dem Musikwirtschaftsbericht von Duetti: etwa 8,80 $ bei Amazon Music, 6,80 $ bei Tidal, 6,20 $ bei Apple Music, 4,80 $ bei YouTube Music und Deezer und 3,00 $ bei Spotify. Es sind Durchschnittswerte: Dein tatsächlicher Satz hängt davon ab, wo deine Hörer leben, wie viele von ihnen ein Abo bezahlen und in welchem Monat gestreamt wird. Jeder Satz in der Tabelle lässt sich ändern, du kannst also die Zahlen aus den Abrechnungen deines Vertriebs eintragen.</p>
 <h2>Was die Schätzung enthält und was nicht</h2>
 <ul>
@@ -129,37 +136,44 @@
 </ul>
 <h2>Warum der Klang trotzdem zählt</h2>
 <p>Die Zahl der Streams hängt davon ab, wie oft Menschen den Track wieder abspielen und wie viele Playlists ihn behalten. Ein Master, der neben den anderen Tracks einer Playlist besteht, sobald die Normalisierung alles auf denselben Pegel gebracht hat, ist der Teil dieser Gleichung, den du im Studio in der Hand hast. Mehr dazu, wie das Geld verteilt wird, in <a href="/de/artikel/wie-viel-zahlt-spotify-pro-stream">Wie viel zahlt Spotify pro Stream?</a></p>
-    <aside class="callout"><p>Werte nicht im Ziel, oder unklar, was sie für deinen Track bedeuten? Genau das ist meine tägliche Arbeit.</p><a class="cta" href="/de/#contact">Mix oder Master anfragen</a></aside>
+    </div>
+    <aside class="ask"><p>Werte nicht im Ziel, oder unklar, was sie für deinen Track bedeuten? Genau das ist meine tägliche Arbeit.</p><a class="btn" href="/de/#contact">Mix oder Master anfragen</a></aside>
   </div>
-  <section class="tfaq" aria-labelledby="h-faq">
-    <h2 id="h-faq">Häufige Fragen</h2>
+</section>
+<section class="band band--coal" aria-labelledby="h-faq">
+  <div class="wrap duo">
+    <div class="duo__head"><h2 class="t2" id="h-faq">Häufige Fragen</h2></div>
     <div class="faq"><details open><summary>Wie viel zahlt Spotify pro 1.000 Streams?</summary><div><p>Unabhängige Artists bekamen 2024 im Schnitt etwa 3 $ pro 1.000 Spotify-Streams. Der tatsächliche Wert ändert sich mit dem Land der Hörer und damit, wie viele von ihnen Premium bezahlen.</p></div></details><details><summary>Welcher Streamingdienst zahlt am meisten pro Stream?</summary><div><p>Unter den großen zahlen Amazon Music, Tidal und Apple Music pro Stream mehr als Spotify und YouTube. Insgesamt zahlt Spotify den meisten Artists trotzdem am meisten, weil es die meisten Hörer hat.</p></div></details><details><summary>Wie viele Streams brauche ich für 1.000 $?</summary><div><p>Bei Spotifys Durchschnittssatz etwa 333.000 Streams, vor dem Anteil deines Vertriebs. Mit einem Mix aus Plattformen sinkt die Zahl: Der Rechner ermittelt sie aus deiner eigenen Verteilung.</p></div></details><details><summary>Zahlt Spotify für Tracks unter 1.000 Streams?</summary><div><p>Keine Einnahmen aus der Aufnahme: Seit 2024 braucht ein Track mindestens 1.000 Streams in den letzten 12 Monaten. Die Urheberrechtsvergütung für Songwriter wird weiterhin gezahlt.</p></div></details><details><summary>Sind diese Zahlen exakt?</summary><div><p>Nein, es sind Schätzungen auf Basis von Durchschnittssätzen. Die genauen Beträge stehen in den Abrechnungen deines Vertriebs, aufgeschlüsselt nach Land und Plattform.</p></div></details></div>
-  </section>
-  
-  <section class="tguides" aria-labelledby="h-guides">
-    <h2 id="h-guides">Artikel zu diesem Tool</h2>
+  </div>
+</section>
+
+<section class="band" aria-labelledby="h-guides">
+  <div class="wrap">
+    <h2 class="t2" id="h-guides">Artikel zu diesem Tool</h2>
     <div class="reads">
   <a class="read" href="/de/artikel/wie-viel-zahlt-spotify-pro-stream">
-    <span class="read__img" aria-hidden="true"><img src="/.netlify/images?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fa%2Fab%2FSpotify_on_smartphone_%2528Unsplash%2529.jpg%2F1920px-Spotify_on_smartphone_%2528Unsplash%2529.jpg&amp;w=720&amp;q=82" alt="" loading="lazy" decoding="async"></span>
-    <span class="front__meta">Musik<span>4 Min.</span></span>
+    <span class="post__img" aria-hidden="true"><img src="/.netlify/images?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fa%2Fab%2FSpotify_on_smartphone_%2528Unsplash%2529.jpg%2F1920px-Spotify_on_smartphone_%2528Unsplash%2529.jpg&amp;w=720&amp;q=82" alt="" loading="lazy" decoding="async"></span>
+    <span class="post__meta">Musik <time>4 Min.</time></span>
     <h3>Wie viel zahlt Spotify pro Stream? So verdienen Artists wirklich</h3>
   </a>
   <a class="read" href="/de/artikel/ersten-song-auf-spotify-veroeffentlichen">
-    <span class="read__img" aria-hidden="true"><img src="/.netlify/images?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F9%2F98%2FJohan_Larsson%2527s_Spotify.jpg%2F1920px-Johan_Larsson%2527s_Spotify.jpg&amp;w=720&amp;q=82" alt="" loading="lazy" decoding="async"></span>
-    <span class="front__meta">Tutorial<span>4 Min.</span></span>
+    <span class="post__img" aria-hidden="true"><img src="/.netlify/images?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F9%2F98%2FJohan_Larsson%2527s_Spotify.jpg%2F1920px-Johan_Larsson%2527s_Spotify.jpg&amp;w=720&amp;q=82" alt="" loading="lazy" decoding="async"></span>
+    <span class="post__meta">Tutorial <time>4 Min.</time></span>
     <h3>Deinen ersten Song auf Spotify veröffentlichen, Schritt für Schritt</h3>
   </a>
   <a class="read" href="/de/artikel/spotify-wrapped-2026-fuer-artists">
-    <span class="read__img" aria-hidden="true"><img src="/.netlify/images?url=https%3A%2F%2Fimages.ctfassets.net%2Flnhrh9gqejzl%2F76UbZzMrYxGakRiLx7zyCn%2F5f1fd859d83352ffe868a08546149f68%2Fblog_header.png&amp;w=720&amp;q=82" alt="" loading="lazy" decoding="async"></span>
-    <span class="front__meta">News<span>3 Min.</span></span>
-    <h3>Spotify Wrapped 2026 für Artists: Super-Listener, Städte und was man mit den Daten macht</h3>
+    <span class="post__img" aria-hidden="true"><img src="/.netlify/images?url=https%3A%2F%2Fimages.ctfassets.net%2Flnhrh9gqejzl%2F76UbZzMrYxGakRiLx7zyCn%2F5f1fd859d83352ffe868a08546149f68%2Fblog_header.png&amp;w=720&amp;q=82" alt="" loading="lazy" decoding="async"></span>
+    <span class="post__meta">News <time>3 Min.</time></span>
+    <h3>Spotify Wrapped 2026 für Artists: <span class="nb">Super-Listener,</span> Städte und was man mit den Daten macht</h3>
   </a>
   
 </div>
-  </section>
-  <div class="related trel">
-    <h2>Weitere kostenlose Tools</h2>
-    <div class="tgrid tgrid--3">
+  </div>
+</section>
+<section class="band band--coal" aria-labelledby="h-others">
+  <div class="wrap">
+    <h2 class="t2" id="h-others">Weitere kostenlose Tools</h2>
+    <div class="tgrid">
       <a class="tcard tcard--compact" href="/de/tools/streaming-lautheit-rechner">
   <span class="tcard__face" aria-hidden="true"><svg class="tface" viewBox="0 0 360 200" role="img" aria-label="Streaming loudness preview" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', sans-serif"><line x1="300" y1="12" x2="300" y2="170" stroke="rgba(255,255,255,.34)"/><text x="300" y="184" text-anchor="middle" font-size="9" fill="#6E6E73">0 dB</text><line x1="278.0" y1="12" x2="278.0" y2="170" stroke="rgba(255,255,255,.08)" stroke-dasharray="2 4"/><line x1="256.0" y1="12" x2="256.0" y2="170" stroke="rgba(255,255,255,.08)" stroke-dasharray="2 4"/><line x1="234.0" y1="12" x2="234.0" y2="170" stroke="rgba(255,255,255,.08)" stroke-dasharray="2 4"/><line x1="212.0" y1="12" x2="212.0" y2="170" stroke="rgba(255,255,255,.08)" stroke-dasharray="2 4"/><text x="30" y="30" font-size="11" fill="#F5F5F7">Spotify</text><rect class="" x="246.1" y="21" width="53.9" height="10" rx="5" fill="#D4B26A" fill-opacity="1"/><text x="238.1" y="30" text-anchor="end" font-size="10" fill="#D4B26A">−4,9</text><text x="30" y="55" font-size="11" fill="#A1A1A6">Apple Music</text><rect class="tf-glow" x="224.1" y="46" width="75.9" height="10" rx="5" fill="#F5F5F7" fill-opacity="0.62"/><text x="216.1" y="55" text-anchor="end" font-size="10" fill="#6E6E73">−6,9</text><text x="30" y="80" font-size="11" fill="#A1A1A6">YouTube</text><rect class="tf-glow" x="246.1" y="71" width="53.9" height="10" rx="5" fill="#F5F5F7" fill-opacity="0.62"/><text x="238.1" y="80" text-anchor="end" font-size="10" fill="#6E6E73">−4,9</text><text x="30" y="105" font-size="11" fill="#A1A1A6">Tidal</text><rect class="tf-glow" x="246.1" y="96" width="53.9" height="10" rx="5" fill="#F5F5F7" fill-opacity="0.62"/><text x="238.1" y="105" text-anchor="end" font-size="10" fill="#6E6E73">−4,9</text><text x="30" y="130" font-size="11" fill="#A1A1A6">Amazon</text><rect class="tf-glow" x="246.1" y="121" width="53.9" height="10" rx="5" fill="#F5F5F7" fill-opacity="0.62"/><text x="238.1" y="130" text-anchor="end" font-size="10" fill="#6E6E73">−4,9</text><text x="30" y="155" font-size="11" fill="#A1A1A6">Deezer</text><rect class="tf-glow" x="235.1" y="146" width="64.9" height="10" rx="5" fill="#F5F5F7" fill-opacity="0.62"/><text x="227.1" y="155" text-anchor="end" font-size="10" fill="#6E6E73">−5,9</text></svg></span>
   <span class="tcard__body">
@@ -219,10 +233,10 @@
   </div>
 </footer>
 
-<script src="/assets/js/site.js?v=202612271328" defer></script>
-<script src="/assets/js/motion.js?v=202612271328" defer></script>
-<script src="/assets/js/tools/common.js?v=202612271328" defer></script>
-<script src="/assets/js/tools/royalties.js?v=202612271328" defer></script>
+<script src="/assets/js/site.js?v=202612301327" defer></script>
+<script src="/assets/js/motion.js?v=202612301327" defer></script>
+<script src="/assets/js/tools/common.js?v=202612301327" defer></script>
+<script src="/assets/js/tools/royalties.js?v=202612301327" defer></script>
 
 </body>
 </html>

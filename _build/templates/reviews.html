@@ -1,60 +1,30 @@
-<header class="page-head wrap rvp-head">
+{% import "_sell.html" as sell_ui %}{# Reviews and story. Still a draft: rendered only in preview builds. #}
+<header class="page-head wrap">
   <ol class="crumbs" aria-label="{{ ui.crumbs_label }}"><li><a href="{{ ui.home }}">{{ ui.home_label }}</a></li><li><span aria-current="page">{{ p.crumb }}</span></li></ol>
-  <p class="rvp-kicker">{{ p.kicker }}</p>
-  <h1 class="t-h1">{{ p.h1 }}</h1>
-  <p class="t-lead">{{ p.lead }}</p>
-  <dl class="rvp-stats">
-    {% for v, k in p.stats %}<div><dd>{{ v }}</dd><dt>{{ k }}</dt></div>{% endfor %}
-  </dl>
+  <h1>{{ p.h1 }}</h1>
+  <p class="lead">{{ p.lead }}</p>
 </header>
+<div class="wrap proof"><dl>{% for v, k in p.stats %}<div><dt>{{ k }}</dt><dd>{{ v }}</dd></div>{% endfor %}</dl></div>
 
-<section class="rvp-band">
-  <div class="wrap rvp-feature">
-    {% set f = feature %}
-    <figure class="rvp-big">
-      <blockquote><p>“{{ f.text }}”</p></blockquote>
-      <figcaption><b>{{ f.who }}</b><span>{{ f.where }} · {{ f.badge }}</span></figcaption>
-    </figure>
-    <figure class="rvp-photo"><img src="/assets/img/photo/engineer-desk.webp" alt="Angelo Pillon al lavoro nel suo studio di Milano" width="1166" height="614" loading="lazy" decoding="async"></figure>
-  </div>
-</section>
+<section class="band band--coal"><div class="wrap">
+  {% set f = feature %}<figure><blockquote lang="en"><p class="say">“{{ f.text }}”</p></blockquote><figcaption class="small" style="margin-top:26px"><b>{{ f.who }}</b>, {{ f.where }}, {{ f.badge }}</figcaption></figure>
+</div></section>
 
-<section class="rvp-band" aria-labelledby="h-words">
-  <div class="wrap rvp-words">
-    <h2 id="h-words" class="rvp-h2">{{ p.words_h2 }}</h2>
-    <ul>{% for it, en in p.words %}<li><b>{{ it }}</b><span lang="en">“{{ en }}”</span></li>{% endfor %}</ul>
-  </div>
-</section>
+<section class="band" aria-labelledby="h-words"><div class="wrap duo">
+  <div class="duo__head"><h2 class="t2" id="h-words">{{ p.words_h2 }}</h2></div>
+  <dl class="ledger">{% for it, en in p.words %}<div><dt lang="en">“{{ en }}”</dt><dd>{{ it }}</dd></div>{% endfor %}</dl>
+</div></section>
 
-{% for g in groups %}
-<section class="rvp-band" id="{{ g.id }}" aria-labelledby="h-{{ g.id }}">
-  <div class="wrap rvp-group">
-    <div class="rvp-group__head"><h2 id="h-{{ g.id }}" class="rvp-h2">{{ g.h2 }}</h2><p>{{ g.intro }}</p></div>
-    <div class="rvp-grid">
-      {% for q in g.quotes if not q.feature %}<figure class="rvp-card">
-        <blockquote{% if q.lang %} lang="{{ q.lang }}"{% endif %}><p>“{{ q.text }}”</p></blockquote>
-        <figcaption><b>{{ q.who }}</b><span>{{ q.where }} · {{ q.badge }}</span></figcaption>
-      </figure>{% endfor %}
-    </div>
-  </div>
-</section>
-{% if loop.index == 1 %}
-<section class="rvp-band" id="storia" aria-labelledby="h-story">
-  <div class="wrap rvp-story">
-    <figure class="rvp-story__photo"><img src="/assets/img/photo/console-wide.webp" alt="Mani sulla catena analogica dello studio" width="1200" height="389" loading="lazy" decoding="async"></figure>
-    <div class="rvp-story__body">
-      <h2 id="h-story" class="rvp-h2">{{ p.story_h2 }}</h2>
-      <div class="prose">{{ story }}</div>
-    </div>
-  </div>
-</section>
-{% endif %}
+{% for g in groups %}<section class="band{% if loop.index is odd %} band--coal{% endif %}" id="{{ g.id }}" aria-labelledby="h-{{ g.id }}"><div class="wrap">
+  <div class="split-head"><h2 class="t2" id="h-{{ g.id }}">{{ g.h2 }}</h2><p class="lead">{{ g.intro }}</p></div>
+  <ul class="points">{% for q in g.quotes if not q.feature %}<li><blockquote{% if q.lang %} lang="{{ q.lang }}"{% endif %}><p>“{{ q.text }}”</p></blockquote><p class="small"><b>{{ q.who }}</b>, {{ q.where }}, {{ q.badge }}</p></li>{% endfor %}</ul>
+</div></section>
+{% if loop.index == 1 %}<section class="band" id="storia" aria-labelledby="h-story"><div class="wrap essay">
+  <h2 class="t4" id="h-story">{{ p.story_h2 }}</h2><div class="essay__text">{{ story }}</div>
+</div></section>{% endif %}
 {% endfor %}
 
-<section class="rvp-band">
-  <div class="wrap rvp-cta">
-    <h2 class="t-display">{{ p.cta_h2 }}</h2>
-    <p class="t-lead">{{ p.cta_p }}</p>
-    <a class="btn btn--glow" href="{{ ui.home }}#contact">{{ p.cta_btn }}</a>
-  </div>
-</section>
+<section class="band band--gold closing"><div class="wrap closing__in">
+  <h2 class="t1 t1--page">{{ p.cta_h2 }}</h2>
+  <div><p class="lead">{{ p.cta_p }}</p><p class="hero__cta"><a class="btn" href="{{ ui.home }}#contact">{{ p.cta_btn }}</a></p></div>
+</div></section>

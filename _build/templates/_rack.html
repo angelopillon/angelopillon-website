@@ -1,0 +1,20 @@
+{# The six analog stages as a real rack. The faceplates are original renders (assets/img/rack, made in Blender: generic units, no brand, no copy of a real product).
+   What moves is on top of the picture and only moves with the sound: VU needles, tape reels. Coordinates are in millimetres on a 480 x 150 plate. #}
+{% set VU = {"fet": [38, 34, 130, 82, "gr"], "opto": [38, 28, 158, 94, "opto"], "vca": [304, 34, 130, 82, "vu"]} %}
+{% macro reel(cx, pack, id) %}<svg class="reel reel--{{ id }}" viewBox="-64 -64 128 128" style="left:{{ ((cx - 64) / 4.8)|round(3) }}%"><defs><radialGradient id="rl-{{ id }}" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="64">
+  <stop offset=".40" stop-color="#1b100a"/><stop offset="{{ (pack / 64 - 0.012)|round(3) }}" stop-color="#2e1c11"/><stop offset="{{ (pack / 64)|round(3) }}" stop-color="#0c0906"/><stop offset="{{ (pack / 64 + 0.05)|round(3) }}" stop-color="#1d1913"/><stop offset=".9" stop-color="#332d24"/></radialGradient></defs>
+  {% for a in (0, 120, 240) %}<g transform="rotate({{ a }})" fill="none" stroke-linecap="round"><path d="M-23.5 -34.8A42 42 0 0 1 23.5 -34.8" stroke="#17120c" stroke-width="25"/><path d="M-23.5 -34.8A42 42 0 0 1 23.5 -34.8" stroke="url(#rl-{{ id }})" stroke-width="23.4"/></g>{% endfor %}</svg>{% endmacro %}
+{% macro rack(units) %}<ol class="rack">
+  {% for name, role, kind in units %}<li class="unit unit--{{ kind }}">
+    <div class="unit__face" aria-hidden="true">
+      <picture>
+        <source type="image/avif" srcset="/assets/img/rack/{{ kind }}-960.avif 960w, /assets/img/rack/{{ kind }}-1920.avif 1920w" sizes="(max-width:900px) 100vw, 800px">
+        <img src="/assets/img/rack/{{ kind }}-960.webp" srcset="/assets/img/rack/{{ kind }}-960.webp 960w, /assets/img/rack/{{ kind }}-1920.webp 1920w" sizes="(max-width:900px) 100vw, 800px" alt="" width="1920" height="600" loading="lazy" decoding="async">
+      </picture>
+      {% if VU[kind] %}{% set g = VU[kind] %}<span class="vu" style="left:{{ (g[0] / 4.8)|round(3) }}%;top:{{ (g[1] / 1.5)|round(3) }}%;width:{{ (g[2] / 4.8)|round(3) }}%;height:{{ (g[3] / 1.5)|round(3) }}%"><i data-needle="{{ g[4] }}"></i></span>{% endif %}
+      {% if kind == "tape" %}{{ reel(112, 50, "a") }}{{ reel(368, 36, "b") }}{% endif %}
+    </div>
+    <div class="unit__text"><h3 class="t3">{{ name }}</h3><p>{{ role }}</p></div>
+  </li>
+  {% endfor %}
+</ol>{% endmacro %}

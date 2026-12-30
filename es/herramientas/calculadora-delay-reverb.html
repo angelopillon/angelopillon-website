@@ -20,12 +20,12 @@
 <meta property="og:title" content="Calculadora de tiempos de delay y reverb">
 <meta property="og:description" content="Convierte BPM en tiempos de delay en milisegundos para figuras normales, con puntillo y tresillos, con pre-delay y decay de reverb, release de compresor y tap tempo.">
 <meta property="og:url" content="https://angelopillon.com/es/herramientas/calculadora-delay-reverb">
-<meta property="og:image" content="https://angelopillon.com/assets/og/es-tool-delay.png">
+<meta property="og:image" content="https://angelopillon.com/assets/og/es-tool-delay.png?v=2">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Calculadora de tiempos de delay y reverb">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://angelopillon.com/assets/og/es-tool-delay.png">
+<meta name="twitter:image" content="https://angelopillon.com/assets/og/es-tool-delay.png?v=2">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 <meta name="google-site-verification" content="wnxrK4aFqeS4J8hFOd8uIUWCX_LBy9Z-C9fXz6y48zY">
 <meta name="theme-color" content="#000000">
@@ -36,7 +36,9 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="alternate" type="application/rss+xml" title="Angelo Pillon, diario del estudio" href="/feed.xml">
 <link rel="preload" href="/assets/fonts/mona-sans-vf.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/site.css?v=202612271328">
+<link rel="stylesheet" href="/assets/css/core.css?v=202612301327">
+<link rel="stylesheet" href="/assets/css/tools.css?v=202612301327">
+
 <meta name="google-adsense-account" content="ca-pub-1931563231268808">
 <script async src="https://fundingchoicesmessages.google.com/i/pub-1931563231268808?ers=1"></script><script>(function(){function s(){if(!window.frames.googlefcPresent){if(document.body){var i=document.createElement("iframe");i.style.cssText="width:0;height:0;border:none;z-index:-1000;left:-1000px;top:-1000px;display:none";i.name="googlefcPresent";document.body.appendChild(i);}else{setTimeout(s,0);}}}s();})();</script>
 
@@ -74,7 +76,7 @@
           
         </ul>
       </details>
-      <a class="btn btn--small" href="/es/#contact">Empezar un proyecto</a>
+      <a class="btn btn--small" href="/es/#contact">Envía un tema</a>
     </div>
     <a class="hdr-cta" href="/es/#contact">Envía un tema</a>
     <button class="menu-btn" type="button" aria-label="Menú" aria-expanded="false"><span></span><span></span></button>
@@ -84,10 +86,10 @@
 
 <header class="page-head wrap">
   <ol class="crumbs" aria-label="Ruta"><li><a href="/es/">Inicio</a></li><li><a href="/es/herramientas/">Herramientas</a></li><li><span aria-current="page">Calculadora de delay y reverb</span></li></ol>
-  <h1 class="t-h1">Calculadora de tiempos de delay y reverb</h1>
-  <p class="t-lead">Escribe el tempo o márcalo con toques. Todos los valores están en milisegundos y se copian con un clic.</p>
+  <h1>Calculadora de tiempos de delay y reverb</h1>
+  <p class="lead">Escribe el tempo o márcalo con toques. Todos los valores están en milisegundos y se copian con un clic.</p>
 </header>
-<section class="wrap tool-wrap">
+<section class="wrap tool">
   <div class="glass panel" id="delay">
   <div class="two-col">
     <div class="gfield"><span>Tempo (BPM)</span>
@@ -104,12 +106,17 @@
   </div>
 </div>
   
-  <section class="tsteps" aria-labelledby="h-steps">
-    <h2 id="h-steps">Cómo se usa</h2>
-    <ol><li><span class="tsteps__n" aria-hidden="true">1</span><h3>Escribe los BPM o márcalos</h3><p>Introduce el tempo del tema o márcalo con toques; la barra espaciadora también sirve.</p></li><li><span class="tsteps__n" aria-hidden="true">2</span><h3>Lee los tiempos en milisegundos</h3><p>Figuras normales, con puntillo y tresillos, de la redonda a la semifusa.</p></li><li><span class="tsteps__n" aria-hidden="true">3</span><h3>Copia un valor</h3><p>Un clic lo copia: pégalo en tu delay, en el pre-delay de la reverb o en el release del compresor.</p></li></ol>
-  </section>
-  <div class="explain prose">
-    <h2>La tabla de delay</h2>
+</section>
+<section class="band band--coal" aria-labelledby="h-steps">
+  <div class="wrap">
+    <h2 class="t2" id="h-steps">Cómo se usa</h2>
+    <ol class="steps steps--3"><li><h3 class="t3">Escribe los BPM o márcalos</h3><p>Introduce el tempo del tema o márcalo con toques; la barra espaciadora también sirve.</p></li><li><h3 class="t3">Lee los tiempos en milisegundos</h3><p>Figuras normales, con puntillo y tresillos, de la redonda a la semifusa.</p></li><li><h3 class="t3">Copia un valor</h3><p>Un clic lo copia: pégalo en tu delay, en el pre-delay de la reverb o en el release del compresor.</p></li></ol>
+  </div>
+</section>
+<section class="band">
+  <div class="wrap">
+    <div class="explain prose">
+      <h2>La tabla de delay</h2>
 <p>Cada fila es una figura a tu tempo, en milisegundos, en tres versiones: normal, con puntillo (una vez y media más larga) y tresillo (dos tercios). La última columna da el mismo valor como frecuencia en hercios, para LFO, trémolo y auto-pan. Haz clic en cualquier valor para copiarlo.</p>
 <p>Los delays de negra se asientan con el groove. Las corcheas con puntillo crean ese patrón rodante de tantos discos de pop y de dance. Los tresillos se balancean contra una batería recta. En una voz, una corchea o una negra, filtrada para que solo se repitan los medios, no estorba a la frase siguiente.</p>
 <h2>Reverb y dinámica</h2>
@@ -118,37 +125,44 @@
 <h2>Tap tempo</h2>
 <p>Si no conoces los BPM, pulsa el botón grande, o la barra espaciadora, al ritmo del tema. Unos pocos toques dan una lectura estable. Usa mitad y doble para pasar entre sensaciones de half-time y double-time.</p>
 <p>Estos valores son puntos de partida: un arreglo cargado suele pedir colas más cortas de lo que sugiere la aritmética.</p>
-    <aside class="callout"><p>¿Números fuera de objetivo, o no sabes qué significan para tu track? Es el trabajo que hago cada día.</p><a class="cta" href="/es/#contact">Pedir mezcla o mastering</a></aside>
+    </div>
+    <aside class="ask"><p>¿Números fuera de objetivo, o no sabes qué significan para tu track? Es el trabajo que hago cada día.</p><a class="btn" href="/es/#contact">Pedir mezcla o mastering</a></aside>
   </div>
-  <section class="tfaq" aria-labelledby="h-faq">
-    <h2 id="h-faq">Preguntas frecuentes</h2>
+</section>
+<section class="band band--coal" aria-labelledby="h-faq">
+  <div class="wrap duo">
+    <div class="duo__head"><h2 class="t2" id="h-faq">Preguntas frecuentes</h2></div>
     <div class="faq"><details open><summary>¿Cómo se convierten los BPM en milisegundos?</summary><div><p>Una negra dura 60.000 dividido entre los BPM: a 120 BPM son 500 ms. Una corchea es la mitad, una figura con puntillo una vez y media, y un tresillo dos tercios.</p></div></details><details><summary>¿Qué pre-delay uso en la reverb de una voz?</summary><div><p>Un pre-delay sincronizado con el tempo, a menudo una semifusa (1/64) o una fusa (1/32), separa la voz de la reverb y la mantiene delante sin dejarla seca.</p></div></details><details><summary>¿Cómo ajusto el release de un compresor al tempo?</summary><div><p>La calculadora da un release ligado a los BPM, para que el compresor respire con el groove en lugar de bombear fuera de tiempo.</p></div></details><details><summary>¿Sirve para LFO y sidechain?</summary><div><p>Sí: muestra frecuencias de LFO sincronizadas con el tempo, tiempos de ducking por sidechain y de hold de puerta.</p></div></details></div>
-  </section>
-  
-  <section class="tguides" aria-labelledby="h-guides">
-    <h2 id="h-guides">Guías para esta herramienta (en inglés)</h2>
+  </div>
+</section>
+
+<section class="band" aria-labelledby="h-guides">
+  <div class="wrap">
+    <h2 class="t2" id="h-guides">Guías para esta herramienta (en inglés)</h2>
     <div class="reads">
   <a class="read" href="/bpm-to-ms-delay-chart">
-    <span class="read__img" aria-hidden="true"><img src="/.netlify/images?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Ff%2Ffb%2FRE201_Face.JPG%2F1920px-RE201_Face.JPG&amp;w=720&amp;q=80" alt="" loading="lazy" decoding="async"></span>
-    <span class="front__meta">Mixing<span>4 min</span></span>
+    <span class="post__img" aria-hidden="true"><img src="/.netlify/images?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Ff%2Ffb%2FRE201_Face.JPG%2F1920px-RE201_Face.JPG&amp;w=720&amp;q=80" alt="" loading="lazy" decoding="async"></span>
+    <span class="post__meta">Mixing <time>4 min</time></span>
     <h3>BPM to ms: the delay time chart, from 60 to 180 BPM</h3>
   </a>
   <a class="read" href="/vocal-reverb-settings">
-    <span class="read__img" aria-hidden="true"><img src="/.netlify/images?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F8%2F83%2FEMT_140.jpg%2F1920px-EMT_140.jpg&amp;w=720&amp;q=80" alt="" loading="lazy" decoding="async"></span>
-    <span class="front__meta">Mixing<span>6 min</span></span>
-    <h3>Vocal reverb settings: decay, pre-delay and EQ for every genre</h3>
+    <span class="post__img" aria-hidden="true"><img src="/.netlify/images?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F8%2F83%2FEMT_140.jpg%2F1920px-EMT_140.jpg&amp;w=720&amp;q=80" alt="" loading="lazy" decoding="async"></span>
+    <span class="post__meta">Mixing <time>6 min</time></span>
+    <h3>Vocal reverb settings: decay, <span class="nb">pre-delay</span> and EQ for every genre</h3>
   </a>
   <a class="read" href="/reverb-and-delay-in-the-mix">
-    <span class="read__img" aria-hidden="true"><svg viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice" role="presentation"><line x1="0" y1="31.0" x2="320" y2="31.0"/><rect x="18.0" y="75.8" width="3.4" height="28.5" rx="1.7"/><rect x="24.2" y="72.7" width="3.4" height="34.6" rx="1.7"/><rect x="30.3" y="68.3" width="3.4" height="43.4" rx="1.7"/><rect x="36.5" y="59.3" width="3.4" height="61.4" rx="1.7"/><rect x="42.7" y="58.1" width="3.4" height="63.8" rx="1.7"/><rect x="48.9" y="54.4" width="3.4" height="71.2" rx="1.7"/><rect x="55.0" y="50.4" width="3.4" height="79.3" rx="1.7"/><rect x="61.2" y="38.2" width="3.4" height="103.6" rx="1.7" class="is-hot"/><rect x="67.4" y="44.5" width="3.4" height="91.0" rx="1.7"/><rect x="73.6" y="34.0" width="3.4" height="112.1" rx="1.7" class="is-hot"/><rect x="79.7" y="36.0" width="3.4" height="107.9" rx="1.7" class="is-hot"/><rect x="85.9" y="31.0" width="3.4" height="118.0" rx="1.7" class="is-hot"/><rect x="92.1" y="41.5" width="3.4" height="97.0" rx="1.7"/><rect x="98.3" y="47.9" width="3.4" height="84.3" rx="1.7"/><rect x="104.4" y="55.1" width="3.4" height="69.7" rx="1.7"/><rect x="110.6" y="60.5" width="3.4" height="59.0" rx="1.7"/><rect x="116.8" y="58.0" width="3.4" height="64.1" rx="1.7"/><rect x="123.0" y="63.0" width="3.4" height="54.0" rx="1.7"/><rect x="129.1" y="74.1" width="3.4" height="31.8" rx="1.7"/><rect x="135.3" y="76.0" width="3.4" height="27.9" rx="1.7"/><rect x="141.5" y="78.0" width="3.4" height="24.1" rx="1.7"/><rect x="147.7" y="81.3" width="3.4" height="17.4" rx="1.7"/><rect x="153.8" y="83.2" width="3.4" height="13.7" rx="1.7"/><rect x="160.0" y="83.7" width="3.4" height="12.7" rx="1.7"/><rect x="166.2" y="84.8" width="3.4" height="10.3" rx="1.7"/><rect x="172.3" y="86.7" width="3.4" height="6.7" rx="1.7"/><rect x="178.5" y="86.2" width="3.4" height="7.6" rx="1.7"/><rect x="184.7" y="87.0" width="3.4" height="5.9" rx="1.7"/><rect x="190.9" y="86.5" width="3.4" height="7.1" rx="1.7"/><rect x="197.0" y="86.3" width="3.4" height="7.4" rx="1.7"/><rect x="203.2" y="87.0" width="3.4" height="5.9" rx="1.7"/><rect x="209.4" y="87.0" width="3.4" height="5.9" rx="1.7"/><rect x="215.6" y="87.0" width="3.4" height="5.9" rx="1.7"/><rect x="221.7" y="86.5" width="3.4" height="7.1" rx="1.7"/><rect x="227.9" y="87.0" width="3.4" height="5.9" rx="1.7"/><rect x="234.1" y="86.9" width="3.4" height="6.2" rx="1.7"/><rect x="240.3" y="86.9" width="3.4" height="6.2" rx="1.7"/><rect x="246.4" y="87.0" width="3.4" height="5.9" rx="1.7"/><rect x="252.6" y="86.6" width="3.4" height="6.8" rx="1.7"/><rect x="258.8" y="87.0" width="3.4" height="5.9" rx="1.7"/><rect x="265.0" y="87.0" width="3.4" height="5.9" rx="1.7"/><rect x="271.1" y="87.0" width="3.4" height="6.1" rx="1.7"/><rect x="277.3" y="86.6" width="3.4" height="6.8" rx="1.7"/><rect x="283.5" y="87.0" width="3.4" height="5.9" rx="1.7"/><rect x="289.7" y="87.0" width="3.4" height="6.0" rx="1.7"/><rect x="295.8" y="86.8" width="3.4" height="6.5" rx="1.7"/></svg></span>
-    <span class="front__meta">Mixing<span>3 min</span></span>
+    <span class="post__img" aria-hidden="true"><svg viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice" role="presentation"><line x1="0" y1="31.0" x2="320" y2="31.0"/><rect x="18.0" y="75.8" width="3.4" height="28.5" rx="1.7"/><rect x="24.2" y="72.7" width="3.4" height="34.6" rx="1.7"/><rect x="30.3" y="68.3" width="3.4" height="43.4" rx="1.7"/><rect x="36.5" y="59.3" width="3.4" height="61.4" rx="1.7"/><rect x="42.7" y="58.1" width="3.4" height="63.8" rx="1.7"/><rect x="48.9" y="54.4" width="3.4" height="71.2" rx="1.7"/><rect x="55.0" y="50.4" width="3.4" height="79.3" rx="1.7"/><rect x="61.2" y="38.2" width="3.4" height="103.6" rx="1.7" class="is-hot"/><rect x="67.4" y="44.5" width="3.4" height="91.0" rx="1.7"/><rect x="73.6" y="34.0" width="3.4" height="112.1" rx="1.7" class="is-hot"/><rect x="79.7" y="36.0" width="3.4" height="107.9" rx="1.7" class="is-hot"/><rect x="85.9" y="31.0" width="3.4" height="118.0" rx="1.7" class="is-hot"/><rect x="92.1" y="41.5" width="3.4" height="97.0" rx="1.7"/><rect x="98.3" y="47.9" width="3.4" height="84.3" rx="1.7"/><rect x="104.4" y="55.1" width="3.4" height="69.7" rx="1.7"/><rect x="110.6" y="60.5" width="3.4" height="59.0" rx="1.7"/><rect x="116.8" y="58.0" width="3.4" height="64.1" rx="1.7"/><rect x="123.0" y="63.0" width="3.4" height="54.0" rx="1.7"/><rect x="129.1" y="74.1" width="3.4" height="31.8" rx="1.7"/><rect x="135.3" y="76.0" width="3.4" height="27.9" rx="1.7"/><rect x="141.5" y="78.0" width="3.4" height="24.1" rx="1.7"/><rect x="147.7" y="81.3" width="3.4" height="17.4" rx="1.7"/><rect x="153.8" y="83.2" width="3.4" height="13.7" rx="1.7"/><rect x="160.0" y="83.7" width="3.4" height="12.7" rx="1.7"/><rect x="166.2" y="84.8" width="3.4" height="10.3" rx="1.7"/><rect x="172.3" y="86.7" width="3.4" height="6.7" rx="1.7"/><rect x="178.5" y="86.2" width="3.4" height="7.6" rx="1.7"/><rect x="184.7" y="87.0" width="3.4" height="5.9" rx="1.7"/><rect x="190.9" y="86.5" width="3.4" height="7.1" rx="1.7"/><rect x="197.0" y="86.3" width="3.4" height="7.4" rx="1.7"/><rect x="203.2" y="87.0" width="3.4" height="5.9" rx="1.7"/><rect x="209.4" y="87.0" width="3.4" height="5.9" rx="1.7"/><rect x="215.6" y="87.0" width="3.4" height="5.9" rx="1.7"/><rect x="221.7" y="86.5" width="3.4" height="7.1" rx="1.7"/><rect x="227.9" y="87.0" width="3.4" height="5.9" rx="1.7"/><rect x="234.1" y="86.9" width="3.4" height="6.2" rx="1.7"/><rect x="240.3" y="86.9" width="3.4" height="6.2" rx="1.7"/><rect x="246.4" y="87.0" width="3.4" height="5.9" rx="1.7"/><rect x="252.6" y="86.6" width="3.4" height="6.8" rx="1.7"/><rect x="258.8" y="87.0" width="3.4" height="5.9" rx="1.7"/><rect x="265.0" y="87.0" width="3.4" height="5.9" rx="1.7"/><rect x="271.1" y="87.0" width="3.4" height="6.1" rx="1.7"/><rect x="277.3" y="86.6" width="3.4" height="6.8" rx="1.7"/><rect x="283.5" y="87.0" width="3.4" height="5.9" rx="1.7"/><rect x="289.7" y="87.0" width="3.4" height="6.0" rx="1.7"/><rect x="295.8" y="86.8" width="3.4" height="6.5" rx="1.7"/></svg></span>
+    <span class="post__meta">Mixing <time>3 min</time></span>
     <h3>Reverb and delay in the mix: creating space without washing it out</h3>
   </a>
   
 </div>
-  </section>
-  <div class="related trel">
-    <h2>Otras herramientas gratuitas</h2>
-    <div class="tgrid tgrid--3">
+  </div>
+</section>
+<section class="band band--coal" aria-labelledby="h-others">
+  <div class="wrap">
+    <h2 class="t2" id="h-others">Otras herramientas gratuitas</h2>
+    <div class="tgrid">
       <a class="tcard tcard--compact" href="/es/herramientas/metronomo-online">
   <span class="tcard__face" aria-hidden="true"><svg class="tface" viewBox="0 0 360 200" role="img" aria-label="Metronome" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', sans-serif"><path d="M74 26 L118 26 L146 172 L46 172 Z" fill="#0E0E10" stroke="rgba(255,255,255,.16)" stroke-linejoin="round"/><line x1="52" y1="150" x2="140" y2="150" stroke="rgba(255,255,255,.08)"/><line x1="91" y1="42" x2="101" y2="42" stroke="rgba(255,255,255,.16)"/><line x1="93" y1="54" x2="99" y2="54" stroke="rgba(255,255,255,.16)"/><line x1="91" y1="66" x2="101" y2="66" stroke="rgba(255,255,255,.16)"/><line x1="93" y1="78" x2="99" y2="78" stroke="rgba(255,255,255,.16)"/><line x1="91" y1="90" x2="101" y2="90" stroke="rgba(255,255,255,.16)"/><line x1="93" y1="102" x2="99" y2="102" stroke="rgba(255,255,255,.16)"/><line x1="91" y1="114" x2="101" y2="114" stroke="rgba(255,255,255,.16)"/><line x1="93" y1="126" x2="99" y2="126" stroke="rgba(255,255,255,.16)"/><line x1="91" y1="138" x2="101" y2="138" stroke="rgba(255,255,255,.16)"/><g class="tf-pend" style="transform-origin:96px 150px"><line x1="96" y1="150" x2="96" y2="30" stroke="#F5F5F7" stroke-width="1.8" stroke-linecap="round"/><rect x="88" y="60" width="16" height="13" rx="3" fill="#D4B26A"/></g><circle cx="96" cy="150" r="3" fill="#F5F5F7"/><text x="196" y="88" font-size="46" font-weight="300" letter-spacing="-1" fill="#F5F5F7">120</text><text x="198" y="108" font-size="9.5" letter-spacing="1.6" fill="#A1A1A6">BPM · 4/4</text><rect class="" x="198" y="130" width="8" height="30" rx="4" fill="#D4B26A" fill-opacity="1"/><rect class="tf-glow" x="228" y="142" width="8" height="18" rx="4" fill="#F5F5F7" fill-opacity="0.5"/><rect class="tf-glow" x="258" y="142" width="8" height="18" rx="4" fill="#F5F5F7" fill-opacity="0.5"/><rect class="tf-glow" x="288" y="142" width="8" height="18" rx="4" fill="#F5F5F7" fill-opacity="0.5"/><line x1="196" y1="166" x2="300" y2="166" stroke="rgba(255,255,255,.16)"/></svg></span>
   <span class="tcard__body">
@@ -208,10 +222,10 @@
   </div>
 </footer>
 
-<script src="/assets/js/site.js?v=202612271328" defer></script>
-<script src="/assets/js/motion.js?v=202612271328" defer></script>
-<script src="/assets/js/tools/common.js?v=202612271328" defer></script>
-<script src="/assets/js/tools/delay.js?v=202612271328" defer></script>
+<script src="/assets/js/site.js?v=202612301327" defer></script>
+<script src="/assets/js/motion.js?v=202612301327" defer></script>
+<script src="/assets/js/tools/common.js?v=202612301327" defer></script>
+<script src="/assets/js/tools/delay.js?v=202612301327" defer></script>
 
 </body>
 </html>

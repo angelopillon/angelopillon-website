@@ -20,12 +20,12 @@
 <meta property="og:title" content="音符频率表与 Hz 转音名换算器">
 <meta property="og:description" content="从 C0 到 B8 每个音的频率，附 MIDI 编号、带音分的 Hz 转音名换算器，标准音可在 432 到 444 Hz 之间任意设定。点击任意一个音即可试听。">
 <meta property="og:url" content="https://angelopillon.com/zh/tools/note-frequency-chart">
-<meta property="og:image" content="https://angelopillon.com/assets/og/zh-tool-notes.png">
+<meta property="og:image" content="https://angelopillon.com/assets/og/zh-tool-notes.png?v=2">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="音符频率表与 Hz 转音名换算器">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://angelopillon.com/assets/og/zh-tool-notes.png">
+<meta name="twitter:image" content="https://angelopillon.com/assets/og/zh-tool-notes.png?v=2">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 <meta name="google-site-verification" content="wnxrK4aFqeS4J8hFOd8uIUWCX_LBy9Z-C9fXz6y48zY">
 <meta name="theme-color" content="#000000">
@@ -36,7 +36,9 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="alternate" type="application/rss+xml" title="Angelo Pillon 录音棚日志" href="/feed.xml">
 <link rel="preload" href="/assets/fonts/mona-sans-vf.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/site.css?v=202612271328">
+<link rel="stylesheet" href="/assets/css/core.css?v=202612301327">
+<link rel="stylesheet" href="/assets/css/tools.css?v=202612301327">
+
 <meta name="google-adsense-account" content="ca-pub-1931563231268808">
 <script async src="https://fundingchoicesmessages.google.com/i/pub-1931563231268808?ers=1"></script><script>(function(){function s(){if(!window.frames.googlefcPresent){if(document.body){var i=document.createElement("iframe");i.style.cssText="width:0;height:0;border:none;z-index:-1000;left:-1000px;top:-1000px;display:none";i.name="googlefcPresent";document.body.appendChild(i);}else{setTimeout(s,0);}}}s();})();</script>
 
@@ -84,10 +86,10 @@
 
 <header class="page-head wrap">
   <ol class="crumbs" aria-label="当前位置"><li><a href="/">首页</a></li><li><a href="/zh/tools/">工具</a></li><li><span aria-current="page">音符频率表</span></li></ol>
-  <h1 class="t-h1">音符频率表与 Hz 转音名换算器</h1>
-  <p class="t-lead">所有音符和对应的频率，都在一张表里。把频率换算成最接近的音，或者把音名换算成赫兹。</p>
+  <h1>音符频率表与 Hz 转音名换算器</h1>
+  <p class="lead">所有音符和对应的频率，都在一张表里。把频率换算成最接近的音，或者把音名换算成赫兹。</p>
 </header>
-<section class="wrap tool-wrap">
+<section class="wrap tool">
   <div class="glass panel" id="notes">
   <div class="controls">
     <label class="gfield"><span>标准音 A4 (Hz)</span><input type="number" min="400" max="480" step="0.1" value="440" inputmode="decimal" data-a4></label>
@@ -123,12 +125,17 @@
   <div class="table-scroll" style="margin-top:12px"><table class="vtable nchart"><thead><tr><th>音名</th><th scope="col">0</th><th scope="col">1</th><th scope="col">2</th><th scope="col">3</th><th scope="col">4</th><th scope="col">5</th><th scope="col">6</th><th scope="col">7</th><th scope="col">8</th></tr></thead><tbody data-chart></tbody></table></div>
 </div>
   
-  <section class="tsteps" aria-labelledby="h-steps">
-    <h2 id="h-steps">使用方法</h2>
-    <ol><li><span class="tsteps__n" aria-hidden="true">1</span><h3>选择标准音</h3><p>440 Hz 是标准；432、442 和 444 Hz 点一下就能选，也可以输入任何其他数值。</p></li><li><span class="tsteps__n" aria-hidden="true">2</span><h3>换算</h3><p>把 Hz 换算成最接近的音并显示音分偏差，或者把音名和八度换算成频率、波长和 MIDI 编号。</p></li><li><span class="tsteps__n" aria-hidden="true">3</span><h3>使用表格</h3><p>从 C0 到 B8 的每个音一目了然。点击任意一个即可试听。</p></li></ol>
-  </section>
-  <div class="explain prose">
-    <h2>这些频率从哪里来</h2>
+</section>
+<section class="band band--coal" aria-labelledby="h-steps">
+  <div class="wrap">
+    <h2 class="t2" id="h-steps">使用方法</h2>
+    <ol class="steps steps--3"><li><h3 class="t3">选择标准音</h3><p>440 Hz 是标准；432、442 和 444 Hz 点一下就能选，也可以输入任何其他数值。</p></li><li><h3 class="t3">换算</h3><p>把 Hz 换算成最接近的音并显示音分偏差，或者把音名和八度换算成频率、波长和 MIDI 编号。</p></li><li><h3 class="t3">使用表格</h3><p>从 C0 到 B8 的每个音一目了然。点击任意一个即可试听。</p></li></ol>
+  </div>
+</section>
+<section class="band">
+  <div class="wrap">
+    <div class="explain prose">
+      <h2>这些频率从哪里来</h2>
 <p>在十二平均律中，每个半音都比前一个高出相同的倍数：2 的十二次方根，约 1.0595。十二个半音构成一个八度，频率正好翻倍。一切都从标准音 A4 出发，通常是 440 Hz。对任何一个音：频率 = 标准音 × 2 的（相距的半音数 ÷ 12）次方。</p>
 <h2>Hz 转音名与音名转 Hz</h2>
 <p>输入一个频率，比如你用均衡器找到的某个共振，就能看到最接近的音，以及它偏离了多少音分。一音分是半音的百分之一。反过来，第二个面板会给出任意一个音的频率、波长和 MIDI 编号。</p>
@@ -136,37 +143,44 @@
 <p>知道一个频率落在哪个音上，能帮你做出更好的均衡决定。落在调性主音上的共振往往属于音乐本身；落在两个音之间的共振几乎总是碍事。对底鼓和 808 来说，音高决定了低频是托住曲目还是和它打架：<a href="/zh/tools/kick-808-tuning">底鼓与 808 调音</a> 工具就是为此准备的。各种乐器在频谱上的位置，见 <a href="/instrument-frequency-chart-eq">instrument frequency chart</a>（英文）。</p>
 <h2>标准音与记谱法</h2>
 <p>440 Hz 是标准。有些乐团调到 442 或 443 Hz，有些作品用 432 Hz：改变标准音，整张表都会重新计算。表格使用科学音高记谱法：中央 C 是 C4，也是 MIDI 第 60 号音，不过有些 DAW 把它叫作 C3。</p>
-    <aside class="callout"><p>想让一双受过训练的耳朵来听你的作品？混音和母带处理是我每天的工作。</p><a class="cta" href="/#contact">预约混音或母带</a></aside>
+    </div>
+    <aside class="ask"><p>想让一双受过训练的耳朵来听你的作品？混音和母带处理是我每天的工作。</p><a class="btn" href="/#contact">预约混音或母带</a></aside>
   </div>
-  <section class="tfaq" aria-labelledby="h-faq">
-    <h2 id="h-faq">常见问题</h2>
+</section>
+<section class="band band--coal" aria-labelledby="h-faq">
+  <div class="wrap duo">
+    <div class="duo__head"><h2 class="t2" id="h-faq">常见问题</h2></div>
     <div class="faq"><details open><summary>A4 的频率是多少？</summary><div><p>440 Hz。这是国际通用的标准音；有些乐团调得稍高一点，到 442 或 443 Hz。</p></div></details><details><summary>中央 C 的频率是多少？</summary><div><p>以 A4 = 440 Hz 为准，中央 C（也就是 C4、MIDI 第 60 号音）是 261.63 Hz。</p></div></details><details><summary>怎样把 Hz 换算成音名？</summary><div><p>输入频率：换算器会显示最接近的音，以及它高出或低了多少音分。背后的公式是 12 × log2(频率 ÷ 标准音)。</p></div></details><details><summary>音符的 MIDI 编号是什么？</summary><div><p>MIDI 按半音给音符编号：C4 是 60，A4 是 69，每升一个八度加 12。“音名转 Hz”面板会显示任意一个音的编号。</p></div></details><details><summary>改成 432 Hz 会有什么变化？</summary><div><p>每个音都比 440 Hz 时低大约 32 音分。把标准音设为 432，表格就会显示新的频率。</p></div></details></div>
-  </section>
-  
-  <section class="tguides" aria-labelledby="h-guides">
-    <h2 id="h-guides">相关指南（英文）</h2>
+  </div>
+</section>
+
+<section class="band" aria-labelledby="h-guides">
+  <div class="wrap">
+    <h2 class="t2" id="h-guides">相关指南（英文）</h2>
     <div class="reads">
   <a class="read" href="/instrument-frequency-chart-eq">
-    <span class="read__img" aria-hidden="true"><img src="/.netlify/images?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fd%2Fdb%2FAPI_550_Equalizer_-_angled_from_right_-_Control_Room_A%252C_In_Your_Ear_Studios.jpg%2F1920px-API_550_Equalizer_-_angled_from_right_-_Control_Room_A%252C_In_Your_Ear_Studios.jpg&amp;w=720&amp;q=80" alt="" loading="lazy" decoding="async"></span>
-    <span class="front__meta">Mixing<span>6 分钟</span></span>
+    <span class="post__img" aria-hidden="true"><img src="/.netlify/images?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fd%2Fdb%2FAPI_550_Equalizer_-_angled_from_right_-_Control_Room_A%252C_In_Your_Ear_Studios.jpg%2F1920px-API_550_Equalizer_-_angled_from_right_-_Control_Room_A%252C_In_Your_Ear_Studios.jpg&amp;w=720&amp;q=80" alt="" loading="lazy" decoding="async"></span>
+    <span class="post__meta">Mixing <time>6 分钟</time></span>
     <h3>Instrument frequency chart: the map for using EQ in your mix</h3>
   </a>
   <a class="read" href="/tuning-kick-and-808">
-    <span class="read__img" aria-hidden="true"><svg viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice" role="presentation"><line x1="0" y1="31.0" x2="320" y2="31.0"/><rect x="18.0" y="70.7" width="3.4" height="38.7" rx="1.7"/><rect x="24.2" y="69.0" width="3.4" height="42.0" rx="1.7"/><rect x="30.3" y="65.8" width="3.4" height="48.3" rx="1.7"/><rect x="36.5" y="64.1" width="3.4" height="51.8" rx="1.7"/><rect x="42.7" y="68.8" width="3.4" height="42.4" rx="1.7"/><rect x="48.9" y="63.4" width="3.4" height="53.3" rx="1.7"/><rect x="55.0" y="57.5" width="3.4" height="65.0" rx="1.7"/><rect x="61.2" y="59.5" width="3.4" height="60.9" rx="1.7"/><rect x="67.4" y="65.3" width="3.4" height="49.3" rx="1.7"/><rect x="73.6" y="58.0" width="3.4" height="64.0" rx="1.7"/><rect x="79.7" y="66.5" width="3.4" height="46.9" rx="1.7"/><rect x="85.9" y="65.7" width="3.4" height="48.6" rx="1.7"/><rect x="92.1" y="52.9" width="3.4" height="74.3" rx="1.7"/><rect x="98.3" y="57.2" width="3.4" height="65.5" rx="1.7"/><rect x="104.4" y="60.1" width="3.4" height="59.8" rx="1.7"/><rect x="110.6" y="55.0" width="3.4" height="70.1" rx="1.7"/><rect x="116.8" y="53.4" width="3.4" height="73.2" rx="1.7"/><rect x="123.0" y="39.2" width="3.4" height="101.6" rx="1.7" class="is-hot"/><rect x="129.1" y="43.8" width="3.4" height="92.4" rx="1.7"/><rect x="135.3" y="48.5" width="3.4" height="83.1" rx="1.7"/><rect x="141.5" y="31.0" width="3.4" height="118.0" rx="1.7" class="is-hot"/><rect x="147.7" y="41.2" width="3.4" height="97.6" rx="1.7"/><rect x="153.8" y="48.9" width="3.4" height="82.3" rx="1.7"/><rect x="160.0" y="37.5" width="3.4" height="105.0" rx="1.7" class="is-hot"/><rect x="166.2" y="40.4" width="3.4" height="99.3" rx="1.7" class="is-hot"/><rect x="172.3" y="52.9" width="3.4" height="74.3" rx="1.7"/><rect x="178.5" y="54.0" width="3.4" height="72.1" rx="1.7"/><rect x="184.7" y="58.5" width="3.4" height="63.1" rx="1.7"/><rect x="190.9" y="57.2" width="3.4" height="65.5" rx="1.7"/><rect x="197.0" y="61.6" width="3.4" height="56.8" rx="1.7"/><rect x="203.2" y="59.4" width="3.4" height="61.3" rx="1.7"/><rect x="209.4" y="60.0" width="3.4" height="60.0" rx="1.7"/><rect x="215.6" y="55.5" width="3.4" height="69.0" rx="1.7"/><rect x="221.7" y="59.0" width="3.4" height="62.1" rx="1.7"/><rect x="227.9" y="61.6" width="3.4" height="56.7" rx="1.7"/><rect x="234.1" y="69.2" width="3.4" height="41.7" rx="1.7"/><rect x="240.3" y="68.9" width="3.4" height="42.2" rx="1.7"/><rect x="246.4" y="70.4" width="3.4" height="39.2" rx="1.7"/><rect x="252.6" y="75.2" width="3.4" height="29.6" rx="1.7"/><rect x="258.8" y="77.4" width="3.4" height="25.2" rx="1.7"/><rect x="265.0" y="76.3" width="3.4" height="27.3" rx="1.7"/><rect x="271.1" y="78.9" width="3.4" height="22.2" rx="1.7"/><rect x="277.3" y="80.5" width="3.4" height="18.9" rx="1.7"/><rect x="283.5" y="84.3" width="3.4" height="11.3" rx="1.7"/><rect x="289.7" y="83.3" width="3.4" height="13.4" rx="1.7"/><rect x="295.8" y="85.3" width="3.4" height="9.4" rx="1.7"/></svg></span>
-    <span class="front__meta">Tutorial<span>5 分钟</span></span>
-    <h3>Tuning the kick and 808 to the key of the track: step-by-step tutorial</h3>
+    <span class="post__img" aria-hidden="true"><svg viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice" role="presentation"><line x1="0" y1="31.0" x2="320" y2="31.0"/><rect x="18.0" y="70.7" width="3.4" height="38.7" rx="1.7"/><rect x="24.2" y="69.0" width="3.4" height="42.0" rx="1.7"/><rect x="30.3" y="65.8" width="3.4" height="48.3" rx="1.7"/><rect x="36.5" y="64.1" width="3.4" height="51.8" rx="1.7"/><rect x="42.7" y="68.8" width="3.4" height="42.4" rx="1.7"/><rect x="48.9" y="63.4" width="3.4" height="53.3" rx="1.7"/><rect x="55.0" y="57.5" width="3.4" height="65.0" rx="1.7"/><rect x="61.2" y="59.5" width="3.4" height="60.9" rx="1.7"/><rect x="67.4" y="65.3" width="3.4" height="49.3" rx="1.7"/><rect x="73.6" y="58.0" width="3.4" height="64.0" rx="1.7"/><rect x="79.7" y="66.5" width="3.4" height="46.9" rx="1.7"/><rect x="85.9" y="65.7" width="3.4" height="48.6" rx="1.7"/><rect x="92.1" y="52.9" width="3.4" height="74.3" rx="1.7"/><rect x="98.3" y="57.2" width="3.4" height="65.5" rx="1.7"/><rect x="104.4" y="60.1" width="3.4" height="59.8" rx="1.7"/><rect x="110.6" y="55.0" width="3.4" height="70.1" rx="1.7"/><rect x="116.8" y="53.4" width="3.4" height="73.2" rx="1.7"/><rect x="123.0" y="39.2" width="3.4" height="101.6" rx="1.7" class="is-hot"/><rect x="129.1" y="43.8" width="3.4" height="92.4" rx="1.7"/><rect x="135.3" y="48.5" width="3.4" height="83.1" rx="1.7"/><rect x="141.5" y="31.0" width="3.4" height="118.0" rx="1.7" class="is-hot"/><rect x="147.7" y="41.2" width="3.4" height="97.6" rx="1.7"/><rect x="153.8" y="48.9" width="3.4" height="82.3" rx="1.7"/><rect x="160.0" y="37.5" width="3.4" height="105.0" rx="1.7" class="is-hot"/><rect x="166.2" y="40.4" width="3.4" height="99.3" rx="1.7" class="is-hot"/><rect x="172.3" y="52.9" width="3.4" height="74.3" rx="1.7"/><rect x="178.5" y="54.0" width="3.4" height="72.1" rx="1.7"/><rect x="184.7" y="58.5" width="3.4" height="63.1" rx="1.7"/><rect x="190.9" y="57.2" width="3.4" height="65.5" rx="1.7"/><rect x="197.0" y="61.6" width="3.4" height="56.8" rx="1.7"/><rect x="203.2" y="59.4" width="3.4" height="61.3" rx="1.7"/><rect x="209.4" y="60.0" width="3.4" height="60.0" rx="1.7"/><rect x="215.6" y="55.5" width="3.4" height="69.0" rx="1.7"/><rect x="221.7" y="59.0" width="3.4" height="62.1" rx="1.7"/><rect x="227.9" y="61.6" width="3.4" height="56.7" rx="1.7"/><rect x="234.1" y="69.2" width="3.4" height="41.7" rx="1.7"/><rect x="240.3" y="68.9" width="3.4" height="42.2" rx="1.7"/><rect x="246.4" y="70.4" width="3.4" height="39.2" rx="1.7"/><rect x="252.6" y="75.2" width="3.4" height="29.6" rx="1.7"/><rect x="258.8" y="77.4" width="3.4" height="25.2" rx="1.7"/><rect x="265.0" y="76.3" width="3.4" height="27.3" rx="1.7"/><rect x="271.1" y="78.9" width="3.4" height="22.2" rx="1.7"/><rect x="277.3" y="80.5" width="3.4" height="18.9" rx="1.7"/><rect x="283.5" y="84.3" width="3.4" height="11.3" rx="1.7"/><rect x="289.7" y="83.3" width="3.4" height="13.4" rx="1.7"/><rect x="295.8" y="85.3" width="3.4" height="9.4" rx="1.7"/></svg></span>
+    <span class="post__meta">Tutorial <time>5 分钟</time></span>
+    <h3>Tuning the kick and 808 to the key of the track: <span class="nb">step-by-step</span> tutorial</h3>
   </a>
   <a class="read" href="/natural-vocal-tuning-with-melodyne">
-    <span class="read__img read__img--ui" aria-hidden="true"><img src="/.netlify/images?url=https%3A%2F%2Fassets.celemony.com%2Fcode%2FCMS-Shoprahmen-M5%3Flanguage%3Den%26dppx%3D2x&amp;w=720&amp;q=80" alt="" loading="lazy" decoding="async"></span>
-    <span class="front__meta">Tutorial<span>5 分钟</span></span>
+    <span class="post__img post__img--ui" aria-hidden="true"><img src="/.netlify/images?url=https%3A%2F%2Fassets.celemony.com%2Fcode%2FCMS-Shoprahmen-M5%3Flanguage%3Den%26dppx%3D2x&amp;w=720&amp;q=80" alt="" loading="lazy" decoding="async"></span>
+    <span class="post__meta">Tutorial <time>5 分钟</time></span>
     <h3>Tuning vocals with Melodyne: natural, not robotic</h3>
   </a>
   
 </div>
-  </section>
-  <div class="related trel">
-    <h2>其他免费工具</h2>
-    <div class="tgrid tgrid--3">
+  </div>
+</section>
+<section class="band band--coal" aria-labelledby="h-others">
+  <div class="wrap">
+    <h2 class="t2" id="h-others">其他免费工具</h2>
+    <div class="tgrid">
       <a class="tcard tcard--compact" href="/zh/tools/kick-808-tuning">
   <span class="tcard__face" aria-hidden="true"><svg class="tface" viewBox="0 0 360 200" role="img" aria-label="Kick and 808 tuning" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', sans-serif"><line x1="34" y1="90" x2="326" y2="90" stroke="rgba(255,255,255,.08)"/><polyline class="tf-glow" points="34.0,90.0 35.0,88.8 36.0,87.6 37.0,86.4 38.0,85.2 39.0,84.1 40.0,82.9 41.0,81.8 42.0,80.7 43.0,79.6 44.0,78.5 45.0,77.5 46.0,76.5 47.0,75.5 48.0,74.6 49.0,73.6 50.0,72.7 51.0,71.9 52.0,71.1 53.0,70.3 54.0,69.6 55.0,68.9 56.0,68.2 57.0,67.6 58.0,67.0 59.0,66.5 60.0,66.0 61.0,65.6 62.0,65.2 63.0,64.9 64.0,64.6 65.0,64.4 66.0,64.2 67.0,64.0 68.0,63.9 69.0,63.9 70.0,63.9 71.0,63.9 72.0,64.0 73.0,64.2 74.0,64.4 75.0,64.6 76.0,64.9 77.0,65.2 78.0,65.6 79.0,66.0 80.0,66.5 81.0,67.0 82.0,67.5 83.0,68.1 84.0,68.7 85.0,69.4 86.0,70.1 87.0,70.8 88.0,71.6 89.0,72.4 90.0,73.2 91.0,74.1 92.0,74.9 93.0,75.8 94.0,76.8 95.0,77.7 96.0,78.7 97.0,79.7 98.0,80.6 99.0,81.7 100.0,82.7 101.0,83.7 102.0,84.8 103.0,85.8 104.0,86.8 105.0,87.9 106.0,89.0 107.0,90.0 108.0,91.0 109.0,92.1 110.0,93.1 111.0,94.1 112.0,95.1 113.0,96.1 114.0,97.1 115.0,98.1 116.0,99.0 117.0,100.0 118.0,100.9 119.0,101.7 120.0,102.6 121.0,103.4 122.0,104.2 123.0,105.0 124.0,105.7 125.0,106.4 126.0,107.1 127.0,107.8 128.0,108.4 129.0,108.9 130.0,109.5 131.0,110.0 132.0,110.4 133.0,110.8 134.0,111.2 135.0,111.5 136.0,111.8 137.0,112.1 138.0,112.3 139.0,112.5 140.0,112.6 141.0,112.7 142.0,112.7 143.0,112.7 144.0,112.7 145.0,112.6 146.0,112.4 147.0,112.3 148.0,112.1 149.0,111.8 150.0,111.5 151.0,111.2 152.0,110.8 153.0,110.4 154.0,110.0 155.0,109.5 156.0,109.0 157.0,108.5 158.0,107.9 159.0,107.3 160.0,106.7 161.0,106.0 162.0,105.3 163.0,104.6 164.0,103.9 165.0,103.1 166.0,102.3 167.0,101.5 168.0,100.7 169.0,99.8 170.0,99.0 171.0,98.1 172.0,97.2 173.0,96.4 174.0,95.5 175.0,94.6 176.0,93.7 177.0,92.7 178.0,91.8 179.0,90.9 180.0,90.0 181.0,89.1 182.0,88.2 183.0,87.3 184.0,86.4 185.0,85.5 186.0,84.7 187.0,83.8 188.0,83.0 189.0,82.2 190.0,81.3 191.0,80.6 192.0,79.8 193.0,79.1 194.0,78.3 195.0,77.6 196.0,77.0 197.0,76.3 198.0,75.7 199.0,75.1 200.0,74.6 201.0,74.0 202.0,73.6 203.0,73.1 204.0,72.7 205.0,72.3 206.0,71.9 207.0,71.6 208.0,71.3 209.0,71.0 210.0,70.8 211.0,70.6 212.0,70.5 213.0,70.4 214.0,70.3 215.0,70.3 216.0,70.3 217.0,70.3 218.0,70.4 219.0,70.5 220.0,70.6 221.0,70.8 222.0,71.0 223.0,71.3 224.0,71.6 225.0,71.9 226.0,72.2 227.0,72.6 228.0,73.0 229.0,73.5 230.0,73.9 231.0,74.4 232.0,75.0 233.0,75.5 234.0,76.1 235.0,76.7 236.0,77.3 237.0,78.0 238.0,78.6 239.0,79.3 240.0,80.0 241.0,80.7 242.0,81.4 243.0,82.2 244.0,82.9 245.0,83.7 246.0,84.5 247.0,85.3 248.0,86.0 249.0,86.8 250.0,87.6 251.0,88.4 252.0,89.2 253.0,90.0 254.0,90.8 255.0,91.6 256.0,92.4 257.0,93.1 258.0,93.9 259.0,94.6 260.0,95.4 261.0,96.1 262.0,96.8 263.0,97.5 264.0,98.2 265.0,98.9 266.0,99.5 267.0,100.1 268.0,100.7 269.0,101.3 270.0,101.9 271.0,102.4 272.0,102.9 273.0,103.4 274.0,103.9 275.0,104.3 276.0,104.7 277.0,105.1 278.0,105.4 279.0,105.7 280.0,106.0 281.0,106.3 282.0,106.5 283.0,106.7 284.0,106.8 285.0,107.0 286.0,107.1 287.0,107.1 288.0,107.1 289.0,107.1 290.0,107.1 291.0,107.0 292.0,106.9 293.0,106.8 294.0,106.7 295.0,106.5 296.0,106.3 297.0,106.0 298.0,105.7 299.0,105.4 300.0,105.1 301.0,104.7 302.0,104.4 303.0,104.0 304.0,103.5 305.0,103.1 306.0,102.6 307.0,102.1 308.0,101.6 309.0,101.0 310.0,100.5 311.0,99.9 312.0,99.3 313.0,98.7 314.0,98.1 315.0,97.4 316.0,96.8 317.0,96.1 318.0,95.5 319.0,94.8 320.0,94.1 321.0,93.4 322.0,92.8 323.0,92.1 324.0,91.4 325.0,90.7 326.0,90.0" fill="none" stroke="#F5F5F7" stroke-opacity=".85" stroke-width="1.6"/><rect x="55.0" y="126" width="34.0" height="58" rx="4" fill="#1D1D1F" stroke="rgba(255,255,255,.16)"/><text x="72.0" y="175" text-anchor="middle" font-size="9" fill="#6E6E73">C1</text><rect x="91.0" y="126" width="34.0" height="58" rx="4" fill="#1D1D1F" stroke="rgba(255,255,255,.16)"/><text x="108.0" y="175" text-anchor="middle" font-size="9" fill="#6E6E73">D1</text><rect x="127.0" y="126" width="34.0" height="58" rx="4" fill="#1D1D1F" stroke="rgba(255,255,255,.16)"/><text x="144.0" y="175" text-anchor="middle" font-size="9" fill="#6E6E73">E1</text><rect x="163.0" y="126" width="34.0" height="58" rx="4" fill="#D4B26A" stroke="#D4B26A"/><text x="180.0" y="175" text-anchor="middle" font-size="9" fill="#0B0B0C">F1</text><rect x="199.0" y="126" width="34.0" height="58" rx="4" fill="#1D1D1F" stroke="rgba(255,255,255,.16)"/><text x="216.0" y="175" text-anchor="middle" font-size="9" fill="#6E6E73">G1</text><rect x="235.0" y="126" width="34.0" height="58" rx="4" fill="#1D1D1F" stroke="rgba(255,255,255,.16)"/><text x="252.0" y="175" text-anchor="middle" font-size="9" fill="#6E6E73">A1</text><rect x="271.0" y="126" width="34.0" height="58" rx="4" fill="#1D1D1F" stroke="rgba(255,255,255,.16)"/><text x="288.0" y="175" text-anchor="middle" font-size="9" fill="#6E6E73">B1</text><rect x="79.2" y="126" width="21.6" height="32.5" rx="3" fill="#000" stroke="rgba(255,255,255,.16)"/><rect x="115.2" y="126" width="21.6" height="32.5" rx="3" fill="#000" stroke="rgba(255,255,255,.16)"/><rect x="187.2" y="126" width="21.6" height="32.5" rx="3" fill="#000" stroke="rgba(255,255,255,.16)"/><rect x="223.2" y="126" width="21.6" height="32.5" rx="3" fill="#000" stroke="rgba(255,255,255,.16)"/><rect x="259.2" y="126" width="21.6" height="32.5" rx="3" fill="#000" stroke="rgba(255,255,255,.16)"/><text x="326" y="30" text-anchor="end" font-size="24" font-weight="300" fill="#F5F5F7">43.7 Hz</text><text x="326" y="46" text-anchor="end" font-size="9" letter-spacing="1.4" fill="#A1A1A6">F1 · ROOT</text></svg></span>
   <span class="tcard__body">
@@ -226,10 +240,10 @@
   </div>
 </footer>
 
-<script src="/assets/js/site.js?v=202612271328" defer></script>
-<script src="/assets/js/motion.js?v=202612271328" defer></script>
-<script src="/assets/js/tools/common.js?v=202612271328" defer></script>
-<script src="/assets/js/tools/notes.js?v=202612271328" defer></script>
+<script src="/assets/js/site.js?v=202612301327" defer></script>
+<script src="/assets/js/motion.js?v=202612301327" defer></script>
+<script src="/assets/js/tools/common.js?v=202612301327" defer></script>
+<script src="/assets/js/tools/notes.js?v=202612301327" defer></script>
 
 </body>
 </html>

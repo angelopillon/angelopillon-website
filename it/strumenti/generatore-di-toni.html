@@ -20,12 +20,12 @@
 <meta property="og:title" content="Generatore di toni online">
 <meta property="og:description" content="Generatore di toni e frequenze online, gratuito: sinusoide, triangolare, quadra e dente di sega da 20 Hz a 20 kHz, sweep, rumore rosa e bianco, per canale e a un livello preciso.">
 <meta property="og:url" content="https://angelopillon.com/it/strumenti/generatore-di-toni">
-<meta property="og:image" content="https://angelopillon.com/assets/og/it-tool-tone.png">
+<meta property="og:image" content="https://angelopillon.com/assets/og/it-tool-tone.png?v=2">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Generatore di toni online">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://angelopillon.com/assets/og/it-tool-tone.png">
+<meta name="twitter:image" content="https://angelopillon.com/assets/og/it-tool-tone.png?v=2">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 <meta name="google-site-verification" content="wnxrK4aFqeS4J8hFOd8uIUWCX_LBy9Z-C9fXz6y48zY">
 <meta name="theme-color" content="#000000">
@@ -36,7 +36,9 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="alternate" type="application/rss+xml" title="Angelo Pillon, articoli in italiano" href="/it/feed.xml">
 <link rel="preload" href="/assets/fonts/mona-sans-vf.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/site.css?v=202612271328">
+<link rel="stylesheet" href="/assets/css/core.css?v=202612301327">
+<link rel="stylesheet" href="/assets/css/tools.css?v=202612301327">
+
 <meta name="google-adsense-account" content="ca-pub-1931563231268808">
 <script async src="https://fundingchoicesmessages.google.com/i/pub-1931563231268808?ers=1"></script><script>(function(){function s(){if(!window.frames.googlefcPresent){if(document.body){var i=document.createElement("iframe");i.style.cssText="width:0;height:0;border:none;z-index:-1000;left:-1000px;top:-1000px;display:none";i.name="googlefcPresent";document.body.appendChild(i);}else{setTimeout(s,0);}}}s();})();</script>
 
@@ -74,7 +76,7 @@
           
         </ul>
       </details>
-      <a class="btn btn--small" href="/it/#contact">Inizia un progetto</a>
+      <a class="btn btn--small" href="/it/#contact">Invia un brano</a>
     </div>
     <a class="hdr-cta" href="/it/#contact">Invia un brano</a>
     <button class="menu-btn" type="button" aria-label="Menu" aria-expanded="false"><span></span><span></span></button>
@@ -84,10 +86,10 @@
 
 <header class="page-head wrap">
   <ol class="crumbs" aria-label="Percorso"><li><a href="/it/">Home</a></li><li><a href="/it/strumenti/">Strumenti</a></li><li><span aria-current="page">Generatore di toni</span></li></ol>
-  <h1 class="t-h1">Generatore di toni online</h1>
-  <p class="t-lead">Scegli forma d’onda e frequenza e premi play. Nota, periodo e lunghezza d’onda si aggiornano mentre ti sposti.</p>
+  <h1>Generatore di toni online</h1>
+  <p class="lead">Scegli forma d’onda e frequenza e premi play. Nota, periodo e lunghezza d’onda si aggiornano mentre ti sposti.</p>
 </header>
-<section class="wrap tool-wrap">
+<section class="wrap tool">
   <div class="glass panel" id="tone">
   <div class="two-col">
     <div>
@@ -126,12 +128,17 @@
   <p class="note" data-sw-now aria-live="off" style="margin-top:12px">Lo sweep attraversa le frequenze in modo logaritmico: ogni ottava dura lo stesso tempo.</p>
 </div>
   
-  <section class="tsteps" aria-labelledby="h-steps">
-    <h2 id="h-steps">Come si usa</h2>
-    <ol><li><span class="tsteps__n" aria-hidden="true">1</span><h3>Scegli la forma d’onda</h3><p>Sinusoide, triangolare, quadra o dente di sega, oppure rumore rosa e bianco.</p></li><li><span class="tsteps__n" aria-hidden="true">2</span><h3>Imposta frequenza e livello</h3><p>Da 20 Hz a 20 kHz, scrivendo il valore, con il cursore o con i pulsanti di ottava, a un livello in dBFS e sul canale sinistro, destro o su entrambi.</p></li><li><span class="tsteps__n" aria-hidden="true">3</span><h3>Premi play o avvia uno sweep</h3><p>Un tono fisso per misurare e accordare, oppure uno sweep logaritmico per ascoltare stanza e casse.</p></li></ol>
-  </section>
-  <div class="explain prose">
-    <h2>A cosa serve un generatore di toni in studio</h2>
+</section>
+<section class="band band--coal" aria-labelledby="h-steps">
+  <div class="wrap">
+    <h2 class="t2" id="h-steps">Come si usa</h2>
+    <ol class="steps steps--3"><li><h3 class="t3">Scegli la forma d’onda</h3><p>Sinusoide, triangolare, quadra o dente di sega, oppure rumore rosa e bianco.</p></li><li><h3 class="t3">Imposta frequenza e livello</h3><p>Da 20 Hz a 20 kHz, scrivendo il valore, con il cursore o con i pulsanti di ottava, a un livello in dBFS e sul canale sinistro, destro o su entrambi.</p></li><li><h3 class="t3">Premi play o avvia uno sweep</h3><p>Un tono fisso per misurare e accordare, oppure uno sweep logaritmico per ascoltare stanza e casse.</p></li></ol>
+  </div>
+</section>
+<section class="band">
+  <div class="wrap">
+    <div class="explain prose">
+      <h2>A cosa serve un generatore di toni in studio</h2>
 <p>Un tono puro è il segnale di test più semplice che esista, ed è proprio per questo che mostra cose che la musica nasconde. Con una sinusoide trovi la frequenza a cui la stanza rimbomba, il punto in cui un altoparlante comincia a vibrare, o la nota su cui cade una risonanza in una registrazione. Mandala in un plugin di saturazione e guarda su un analizzatore quali armoniche aggiunge.</p>
 <h2>Forme d’onda e rumore</h2>
 <ul>
@@ -144,37 +151,44 @@
 <p>Per le quattro forme d’onda il livello è il picco in dBFS. Una sinusoide a −18 o −20 dBFS è il classico tono di riferimento per allineare macchine e convertitori. Per il rumore è il livello RMS, misurato come per una sinusoide: il rumore rosa a −20 dBFS è il segnale standard per calibrare il volume di ascolto. Il rumore ha picchi alti, quindi il suo livello non può arrivare fino a 0 dBFS.</p>
 <h2>Sweep, periodo e lunghezza d’onda</h2>
 <p>Lo sweep passa da una frequenza all’altra in modo logaritmico, quindi ogni ottava dura lo stesso tempo. Fallo suonare piano sui monitor e ascolta le note che diventano più forti o che quasi spariscono: lì stanno i modi e le cancellazioni della tua stanza. La lunghezza d’onda aiuta a capire perché: 100 Hz in aria sono lunghi 3,43 m, ed è per questo che le stanze piccole reagiscono così tanto sulle basse. Cosa fare con la stanza è spiegato in <a href="/it/articoli/trattamento-acustico-home-studio">Trattamento acustico dell’home studio</a>.</p>
-    <aside class="callout"><p>Vuoi un orecchio allenato sul tuo brano? Mix e mastering sono il lavoro che faccio ogni giorno.</p><a class="cta" href="/it/#contact">Fai mixare o masterizzare il brano</a></aside>
+    </div>
+    <aside class="ask"><p>Vuoi un orecchio allenato sul tuo brano? Mix e mastering sono il lavoro che faccio ogni giorno.</p><a class="btn" href="/it/#contact">Fai mixare o masterizzare il brano</a></aside>
   </div>
-  <section class="tfaq" aria-labelledby="h-faq">
-    <h2 id="h-faq">Domande frequenti</h2>
+</section>
+<section class="band band--coal" aria-labelledby="h-faq">
+  <div class="wrap duo">
+    <div class="duo__head"><h2 class="t2" id="h-faq">Domande frequenti</h2></div>
     <div class="faq"><details open><summary>Come genero un tono a 440 Hz?</summary><div><p>Scegli la sinusoide, tocca 440 Hz e premi play. 440 Hz è il La4, il diapason su cui si accorda la maggior parte degli strumenti.</p></div></details><details><summary>A cosa serve il rumore rosa?</summary><div><p>Il rumore rosa ha la stessa energia in ogni ottava e suona equilibrato. In studio si usa per regolare il livello dei monitor, di solito a −20 dBFS, e per confrontare le casse.</p></div></details><details><summary>Che differenza c’è tra rumore rosa e rumore bianco?</summary><div><p>Il rumore bianco ha la stessa energia a ogni frequenza e suona chiaro e sibilante. Il rumore rosa scende di 3 dB per ottava, più vicino a come percepiamo il volume lungo lo spettro.</p></div></details><details><summary>Un tono di test può rovinare le casse?</summary><div><p>Ad alto volume sì: i toni molto bassi sovraccaricano i woofer piccoli e quelli molto alti possono surriscaldare i tweeter. Parti basso e tieni i toni fissi per poco tempo.</p></div></details><details><summary>Il generatore di toni è gratuito?</summary><div><p>Sì, gratuito e senza registrazione. Il suono viene generato nel tuo browser.</p></div></details></div>
-  </section>
-  
-  <section class="tguides" aria-labelledby="h-guides">
-    <h2 id="h-guides">Guide collegate a questo strumento</h2>
+  </div>
+</section>
+
+<section class="band" aria-labelledby="h-guides">
+  <div class="wrap">
+    <h2 class="t2" id="h-guides">Guide collegate a questo strumento</h2>
     <div class="reads">
   <a class="read" href="/it/articoli/frequenze-degli-strumenti-eq">
-    <span class="read__img" aria-hidden="true"><img src="/.netlify/images?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fd%2Fdb%2FAPI_550_Equalizer_-_angled_from_right_-_Control_Room_A%252C_In_Your_Ear_Studios.jpg%2F1920px-API_550_Equalizer_-_angled_from_right_-_Control_Room_A%252C_In_Your_Ear_Studios.jpg&amp;w=720&amp;q=80" alt="" loading="lazy" decoding="async"></span>
-    <span class="front__meta">Mix<span>6 min</span></span>
+    <span class="post__img" aria-hidden="true"><img src="/.netlify/images?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fd%2Fdb%2FAPI_550_Equalizer_-_angled_from_right_-_Control_Room_A%252C_In_Your_Ear_Studios.jpg%2F1920px-API_550_Equalizer_-_angled_from_right_-_Control_Room_A%252C_In_Your_Ear_Studios.jpg&amp;w=720&amp;q=80" alt="" loading="lazy" decoding="async"></span>
+    <span class="post__meta">Mix <time>6 min</time></span>
     <h3>Le frequenze degli strumenti: la mappa per usare l’EQ nel mix</h3>
   </a>
   <a class="read" href="/it/articoli/trattamento-acustico-home-studio">
-    <span class="read__img" aria-hidden="true"><img src="/.netlify/images?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F6%2F64%2FVocal_recording_setup_%2526_IYE_-_Studio_B%252C_In_Your_Ear_Studios.jpg%2F1920px-Vocal_recording_setup_%2526_IYE_-_Studio_B%252C_In_Your_Ear_Studios.jpg&amp;w=720&amp;q=80" alt="" loading="lazy" decoding="async"></span>
-    <span class="front__meta">Mix<span>7 min</span></span>
+    <span class="post__img" aria-hidden="true"><img src="/.netlify/images?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F6%2F64%2FVocal_recording_setup_%2526_IYE_-_Studio_B%252C_In_Your_Ear_Studios.jpg%2F1920px-Vocal_recording_setup_%2526_IYE_-_Studio_B%252C_In_Your_Ear_Studios.jpg&amp;w=720&amp;q=80" alt="" loading="lazy" decoding="async"></span>
+    <span class="post__meta">Mix <time>7 min</time></span>
     <h3>Trattamento acustico dell’home studio: da dove partire davvero</h3>
   </a>
   <a class="read" href="/it/articoli/saturazione-mix-master">
-    <span class="read__img" aria-hidden="true"><svg viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice" role="presentation"><line x1="0" y1="31.0" x2="320" y2="31.0"/><rect x="18.0" y="84.8" width="3.4" height="10.4" rx="1.7"/><rect x="24.2" y="85.0" width="3.4" height="10.1" rx="1.7"/><rect x="30.3" y="84.5" width="3.4" height="11.0" rx="1.7"/><rect x="36.5" y="84.8" width="3.4" height="10.4" rx="1.7"/><rect x="42.7" y="81.5" width="3.4" height="17.1" rx="1.7"/><rect x="48.9" y="80.8" width="3.4" height="18.4" rx="1.7"/><rect x="55.0" y="77.6" width="3.4" height="24.8" rx="1.7"/><rect x="61.2" y="71.0" width="3.4" height="38.1" rx="1.7"/><rect x="67.4" y="63.4" width="3.4" height="53.3" rx="1.7"/><rect x="73.6" y="61.9" width="3.4" height="56.2" rx="1.7"/><rect x="79.7" y="52.9" width="3.4" height="74.3" rx="1.7"/><rect x="85.9" y="33.5" width="3.4" height="113.1" rx="1.7" class="is-hot"/><rect x="92.1" y="40.8" width="3.4" height="98.4" rx="1.7"/><rect x="98.3" y="39.0" width="3.4" height="101.9" rx="1.7" class="is-hot"/><rect x="104.4" y="31.0" width="3.4" height="118.0" rx="1.7" class="is-hot"/><rect x="110.6" y="33.5" width="3.4" height="113.1" rx="1.7" class="is-hot"/><rect x="116.8" y="40.1" width="3.4" height="99.8" rx="1.7"/><rect x="123.0" y="41.5" width="3.4" height="97.1" rx="1.7"/><rect x="129.1" y="56.8" width="3.4" height="66.5" rx="1.7"/><rect x="135.3" y="54.2" width="3.4" height="71.5" rx="1.7"/><rect x="141.5" y="61.5" width="3.4" height="57.0" rx="1.7"/><rect x="147.7" y="54.5" width="3.4" height="70.9" rx="1.7"/><rect x="153.8" y="58.1" width="3.4" height="63.7" rx="1.7"/><rect x="160.0" y="55.5" width="3.4" height="69.1" rx="1.7"/><rect x="166.2" y="58.1" width="3.4" height="63.7" rx="1.7"/><rect x="172.3" y="59.0" width="3.4" height="62.0" rx="1.7"/><rect x="178.5" y="55.4" width="3.4" height="69.2" rx="1.7"/><rect x="184.7" y="55.3" width="3.4" height="69.4" rx="1.7"/><rect x="190.9" y="60.9" width="3.4" height="58.3" rx="1.7"/><rect x="197.0" y="57.6" width="3.4" height="64.8" rx="1.7"/><rect x="203.2" y="69.1" width="3.4" height="41.8" rx="1.7"/><rect x="209.4" y="70.0" width="3.4" height="39.9" rx="1.7"/><rect x="215.6" y="75.8" width="3.4" height="28.4" rx="1.7"/><rect x="221.7" y="74.5" width="3.4" height="31.0" rx="1.7"/><rect x="227.9" y="72.5" width="3.4" height="35.0" rx="1.7"/><rect x="234.1" y="68.5" width="3.4" height="43.0" rx="1.7"/><rect x="240.3" y="61.4" width="3.4" height="57.2" rx="1.7"/><rect x="246.4" y="61.2" width="3.4" height="57.6" rx="1.7"/><rect x="252.6" y="69.1" width="3.4" height="41.8" rx="1.7"/><rect x="258.8" y="76.2" width="3.4" height="27.6" rx="1.7"/><rect x="265.0" y="83.2" width="3.4" height="13.5" rx="1.7"/><rect x="271.1" y="84.0" width="3.4" height="12.0" rx="1.7"/><rect x="277.3" y="86.0" width="3.4" height="8.1" rx="1.7"/><rect x="283.5" y="85.0" width="3.4" height="9.9" rx="1.7"/><rect x="289.7" y="85.0" width="3.4" height="10.1" rx="1.7"/><rect x="295.8" y="86.5" width="3.4" height="7.1" rx="1.7"/></svg></span>
-    <span class="front__meta">Mastering<span>3 min</span></span>
+    <span class="post__img" aria-hidden="true"><svg viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice" role="presentation"><line x1="0" y1="31.0" x2="320" y2="31.0"/><rect x="18.0" y="84.8" width="3.4" height="10.4" rx="1.7"/><rect x="24.2" y="85.0" width="3.4" height="10.1" rx="1.7"/><rect x="30.3" y="84.5" width="3.4" height="11.0" rx="1.7"/><rect x="36.5" y="84.8" width="3.4" height="10.4" rx="1.7"/><rect x="42.7" y="81.5" width="3.4" height="17.1" rx="1.7"/><rect x="48.9" y="80.8" width="3.4" height="18.4" rx="1.7"/><rect x="55.0" y="77.6" width="3.4" height="24.8" rx="1.7"/><rect x="61.2" y="71.0" width="3.4" height="38.1" rx="1.7"/><rect x="67.4" y="63.4" width="3.4" height="53.3" rx="1.7"/><rect x="73.6" y="61.9" width="3.4" height="56.2" rx="1.7"/><rect x="79.7" y="52.9" width="3.4" height="74.3" rx="1.7"/><rect x="85.9" y="33.5" width="3.4" height="113.1" rx="1.7" class="is-hot"/><rect x="92.1" y="40.8" width="3.4" height="98.4" rx="1.7"/><rect x="98.3" y="39.0" width="3.4" height="101.9" rx="1.7" class="is-hot"/><rect x="104.4" y="31.0" width="3.4" height="118.0" rx="1.7" class="is-hot"/><rect x="110.6" y="33.5" width="3.4" height="113.1" rx="1.7" class="is-hot"/><rect x="116.8" y="40.1" width="3.4" height="99.8" rx="1.7"/><rect x="123.0" y="41.5" width="3.4" height="97.1" rx="1.7"/><rect x="129.1" y="56.8" width="3.4" height="66.5" rx="1.7"/><rect x="135.3" y="54.2" width="3.4" height="71.5" rx="1.7"/><rect x="141.5" y="61.5" width="3.4" height="57.0" rx="1.7"/><rect x="147.7" y="54.5" width="3.4" height="70.9" rx="1.7"/><rect x="153.8" y="58.1" width="3.4" height="63.7" rx="1.7"/><rect x="160.0" y="55.5" width="3.4" height="69.1" rx="1.7"/><rect x="166.2" y="58.1" width="3.4" height="63.7" rx="1.7"/><rect x="172.3" y="59.0" width="3.4" height="62.0" rx="1.7"/><rect x="178.5" y="55.4" width="3.4" height="69.2" rx="1.7"/><rect x="184.7" y="55.3" width="3.4" height="69.4" rx="1.7"/><rect x="190.9" y="60.9" width="3.4" height="58.3" rx="1.7"/><rect x="197.0" y="57.6" width="3.4" height="64.8" rx="1.7"/><rect x="203.2" y="69.1" width="3.4" height="41.8" rx="1.7"/><rect x="209.4" y="70.0" width="3.4" height="39.9" rx="1.7"/><rect x="215.6" y="75.8" width="3.4" height="28.4" rx="1.7"/><rect x="221.7" y="74.5" width="3.4" height="31.0" rx="1.7"/><rect x="227.9" y="72.5" width="3.4" height="35.0" rx="1.7"/><rect x="234.1" y="68.5" width="3.4" height="43.0" rx="1.7"/><rect x="240.3" y="61.4" width="3.4" height="57.2" rx="1.7"/><rect x="246.4" y="61.2" width="3.4" height="57.6" rx="1.7"/><rect x="252.6" y="69.1" width="3.4" height="41.8" rx="1.7"/><rect x="258.8" y="76.2" width="3.4" height="27.6" rx="1.7"/><rect x="265.0" y="83.2" width="3.4" height="13.5" rx="1.7"/><rect x="271.1" y="84.0" width="3.4" height="12.0" rx="1.7"/><rect x="277.3" y="86.0" width="3.4" height="8.1" rx="1.7"/><rect x="283.5" y="85.0" width="3.4" height="9.9" rx="1.7"/><rect x="289.7" y="85.0" width="3.4" height="10.1" rx="1.7"/><rect x="295.8" y="86.5" width="3.4" height="7.1" rx="1.7"/></svg></span>
+    <span class="post__meta">Mastering <time>3 min</time></span>
     <h3>Saturazione nel mix e nel master: calore, densità e quando fermarsi</h3>
   </a>
   
 </div>
-  </section>
-  <div class="related trel">
-    <h2>Altri strumenti gratuiti</h2>
-    <div class="tgrid tgrid--3">
+  </div>
+</section>
+<section class="band band--coal" aria-labelledby="h-others">
+  <div class="wrap">
+    <h2 class="t2" id="h-others">Altri strumenti gratuiti</h2>
+    <div class="tgrid">
       <a class="tcard tcard--compact" href="/it/strumenti/test-casse-cuffie">
   <span class="tcard__face" aria-hidden="true"><svg class="tface" viewBox="0 0 360 200" role="img" aria-label="Speaker and headphone test" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', sans-serif"><rect x="40" y="34" width="68" height="118" rx="10" fill="#0E0E10" stroke="rgba(255,255,255,.16)"/><circle cx="74" cy="66" r="9" fill="none" stroke="#D4B26A" stroke-width="1.2"/><circle cx="74" cy="66" r="2.4" fill="#D4B26A"/><circle cx="74" cy="114" r="23" fill="none" stroke="#D4B26A" stroke-width="1.4"/><circle cx="74" cy="114" r="13" fill="none" stroke="rgba(255,255,255,.16)"/><circle cx="74" cy="114" r="4" fill="#D4B26A"/><rect x="252" y="34" width="68" height="118" rx="10" fill="#0E0E10" stroke="rgba(255,255,255,.16)"/><circle cx="286" cy="66" r="9" fill="none" stroke="rgba(255,255,255,.34)" stroke-width="1.2"/><circle cx="286" cy="66" r="2.4" fill="rgba(255,255,255,.34)"/><circle cx="286" cy="114" r="23" fill="none" stroke="rgba(255,255,255,.34)" stroke-width="1.4"/><circle cx="286" cy="114" r="13" fill="none" stroke="rgba(255,255,255,.16)"/><circle cx="286" cy="114" r="4" fill="rgba(255,255,255,.34)"/><path class="tf-glow" d="M128.6 84.1 A16 16 0 0 1 128.6 103.9" fill="none" stroke="#D4B26A" stroke-opacity="0.95" stroke-width="1.6" stroke-linecap="round"/><path d="M231.4 84.1 A16 16 0 0 0 231.4 103.9" fill="none" stroke="rgba(255,255,255,.08)" stroke-width="1.4" stroke-linecap="round"/><path class="tf-glow" d="M139.6 75.5 A30 30 0 0 1 139.6 112.5" fill="none" stroke="#D4B26A" stroke-opacity="0.67" stroke-width="1.6" stroke-linecap="round"/><path d="M220.4 75.5 A30 30 0 0 0 220.4 112.5" fill="none" stroke="rgba(255,255,255,.08)" stroke-width="1.4" stroke-linecap="round"/><path class="tf-glow" d="M150.7 66.9 A44 44 0 0 1 150.7 121.1" fill="none" stroke="#D4B26A" stroke-opacity="0.39" stroke-width="1.6" stroke-linecap="round"/><path d="M209.3 66.9 A44 44 0 0 0 209.3 121.1" fill="none" stroke="rgba(255,255,255,.08)" stroke-width="1.4" stroke-linecap="round"/><line x1="180" y1="52" x2="180" y2="136" stroke="rgba(255,255,255,.08)" stroke-dasharray="2 4"/><text x="74" y="176" text-anchor="middle" font-size="12" font-weight="600" fill="#D4B26A">L</text><text x="286" y="176" text-anchor="middle" font-size="12" font-weight="600" fill="#6E6E73">R</text><text x="180" y="176" text-anchor="middle" font-size="9" letter-spacing="1.4" fill="#A1A1A6">SINISTRA · DESTRA · FASE</text></svg></span>
   <span class="tcard__body">
@@ -234,10 +248,10 @@
   </div>
 </footer>
 
-<script src="/assets/js/site.js?v=202612271328" defer></script>
-<script src="/assets/js/motion.js?v=202612271328" defer></script>
-<script src="/assets/js/tools/common.js?v=202612271328" defer></script>
-<script src="/assets/js/tools/tone.js?v=202612271328" defer></script>
+<script src="/assets/js/site.js?v=202612301327" defer></script>
+<script src="/assets/js/motion.js?v=202612301327" defer></script>
+<script src="/assets/js/tools/common.js?v=202612301327" defer></script>
+<script src="/assets/js/tools/tone.js?v=202612301327" defer></script>
 
 </body>
 </html>

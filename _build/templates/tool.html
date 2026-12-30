@@ -1,32 +1,44 @@
-{% from "_tool_card.html" import card %}{% import "_photo.html" as ph %}
+{% from "_tool_card.html" import card %}{% import "_reads.html" as ph %}
 <header class="page-head wrap">
   <ol class="crumbs" aria-label="{{ ui.crumbs_label }}"><li><a href="{{ ui.home }}">{{ ui.home_label }}</a></li><li><a href="{{ ui.tools_href }}">{{ ui.tools_label }}</a></li><li><span aria-current="page">{{ t.name }}</span></li></ol>
-  <h1 class="t-h1">{{ t.h1_html }}</h1>
-  <p class="t-lead">{{ t.lead }}</p>
+  <h1>{{ t.h1_html }}</h1>
+  <p class="lead">{{ t.lead }}</p>
 </header>
-<section class="wrap tool-wrap">
+<section class="wrap tool">
   {{ ui_html }}
   {{ ad_after }}
-  {% if seo.steps %}<section class="tsteps" aria-labelledby="h-steps">
-    <h2 id="h-steps">{{ seo.steps_h }}</h2>
-    <ol>{% for title, text in seo.steps %}<li><span class="tsteps__n" aria-hidden="true">{{ loop.index }}</span><h3>{{ title }}</h3><p>{{ text }}</p></li>{% endfor %}</ol>
-  </section>{% endif %}
-  <div class="explain prose">
-    {{ explain }}
-    <aside class="callout"><p>{{ t.cta_text or ui.tool_cta_text }}</p><a class="cta" href="{{ ui.contact_href }}">{{ ui.tool_cta }}</a></aside>
+</section>
+{% if seo.steps %}<section class="band band--coal" aria-labelledby="h-steps">
+  <div class="wrap">
+    <h2 class="t2" id="h-steps">{{ seo.steps_h }}</h2>
+    <ol class="steps steps--3">{% for title, text in seo.steps %}<li><h3 class="t3">{{ title }}</h3><p>{{ text }}</p></li>{% endfor %}</ol>
   </div>
-  {% if seo.faq %}<section class="tfaq" aria-labelledby="h-faq">
-    <h2 id="h-faq">{{ seo.faq_h }}</h2>
+</section>{% endif %}
+<section class="band">
+  <div class="wrap">
+    <div class="explain prose">
+      {{ explain }}
+    </div>
+    <aside class="ask"><p>{{ t.cta_text or ui.tool_cta_text }}</p><a class="btn" href="{{ ui.contact_href }}">{{ ui.tool_cta }}</a></aside>
+  </div>
+</section>
+{% if seo.faq %}<section class="band band--coal" aria-labelledby="h-faq">
+  <div class="wrap duo">
+    <div class="duo__head"><h2 class="t2" id="h-faq">{{ seo.faq_h }}</h2></div>
     <div class="faq">{% for q, a in seo.faq %}<details{% if loop.first %} open{% endif %}><summary>{{ q }}</summary><div><p>{{ a }}</p></div></details>{% endfor %}</div>
-  </section>{% endif %}
-  {{ ad_end }}
-  {% if guides %}<section class="tguides" aria-labelledby="h-guides">
-    <h2 id="h-guides">{{ ui.tool_guides }}</h2>
+  </div>
+</section>{% endif %}
+{{ ad_end }}
+{% if guides %}<section class="band" aria-labelledby="h-guides">
+  <div class="wrap">
+    <h2 class="t2" id="h-guides">{{ ui.tool_guides }}</h2>
     {{ ph.reads(guides, ui.min) }}
-  </section>{% endif %}
-  <div class="related trel">
-    <h2>{{ ui.other_tools }}</h2>
-    <div class="tgrid tgrid--3">
+  </div>
+</section>{% endif %}
+<section class="band band--coal" aria-labelledby="h-others">
+  <div class="wrap">
+    <h2 class="t2" id="h-others">{{ ui.other_tools }}</h2>
+    <div class="tgrid">
       {% for o in others %}{{ card(o, ui.open, "tcard--compact", "h3") }}
       {% endfor %}
     </div>

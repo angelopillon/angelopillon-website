@@ -20,12 +20,12 @@
 <meta property="og:title" content="ストリーミング収益計算機">
 <meta property="og:description" content="Spotify、Apple Music、YouTube Music、Amazon Music、Tidal、Deezer での再生回数からおおよその収益を計算し、目標金額に必要な再生回数も分かります。">
 <meta property="og:url" content="https://angelopillon.com/ja/tools/streaming-royalties-calculator">
-<meta property="og:image" content="https://angelopillon.com/assets/og/ja-tool-royalties.png">
+<meta property="og:image" content="https://angelopillon.com/assets/og/ja-tool-royalties.png?v=2">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="ストリーミング収益計算機">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://angelopillon.com/assets/og/ja-tool-royalties.png">
+<meta name="twitter:image" content="https://angelopillon.com/assets/og/ja-tool-royalties.png?v=2">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 <meta name="google-site-verification" content="wnxrK4aFqeS4J8hFOd8uIUWCX_LBy9Z-C9fXz6y48zY">
 <meta name="theme-color" content="#000000">
@@ -36,7 +36,9 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="alternate" type="application/rss+xml" title="Angelo Pillon スタジオジャーナル" href="/feed.xml">
 <link rel="preload" href="/assets/fonts/mona-sans-vf.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/site.css?v=202612271328">
+<link rel="stylesheet" href="/assets/css/core.css?v=202612301327">
+<link rel="stylesheet" href="/assets/css/tools.css?v=202612301327">
+
 <meta name="google-adsense-account" content="ca-pub-1931563231268808">
 <script async src="https://fundingchoicesmessages.google.com/i/pub-1931563231268808?ers=1"></script><script>(function(){function s(){if(!window.frames.googlefcPresent){if(document.body){var i=document.createElement("iframe");i.style.cssText="width:0;height:0;border:none;z-index:-1000;left:-1000px;top:-1000px;display:none";i.name="googlefcPresent";document.body.appendChild(i);}else{setTimeout(s,0);}}}s();})();</script>
 
@@ -84,10 +86,10 @@
 
 <header class="page-head wrap">
   <ol class="crumbs" aria-label="パンくずリスト"><li><a href="/">ホーム</a></li><li><a href="/ja/tools/">ツール</a></li><li><span aria-current="page">ストリーミング収益計算機</span></li></ol>
-  <h1 class="t-h1">ストリーミング<wbr>収益計算機</h1>
-  <p class="t-lead">サービスごとの再生回数を入力すると、原盤ロイヤリティの目安が、ディストリビューターやレーベルの取り分を引く前と後で表示されます。</p>
+  <h1>ストリーミング<wbr>収益計算機</h1>
+  <p class="lead">サービスごとの再生回数を入力すると、原盤ロイヤリティの目安が、ディストリビューターやレーベルの取り分を引く前と後で表示されます。</p>
 </header>
-<section class="wrap tool-wrap">
+<section class="wrap tool">
   <div class="glass panel" id="royalties">
   <p class="bridge__verdict" data-summary aria-live="polite" style="margin-top:0"></p>
   <dl class="grid-readouts" style="margin-top:22px">
@@ -113,12 +115,17 @@
   <div class="table-scroll" style="margin-top:12px"><table class="vtable"><tbody data-need></tbody></table></div>
 </div>
   
-  <section class="tsteps" aria-labelledby="h-steps">
-    <h2 id="h-steps">使い方</h2>
-    <ol><li><span class="tsteps__n" aria-hidden="true">1</span><h3>再生回数を入力</h3><p>曲やリリースの再生回数をサービスごとに入力するか、100,000 再生の典型的な配分から始めます。</p></li><li><span class="tsteps__n" aria-hidden="true">2</span><h3>取り分を設定</h3><p>ディストリビューターやレーベルの取り分を加えます。定額制のディストリビューターなら 0%、それ以外は契約の内容に合わせます。</p></li><li><span class="tsteps__n" aria-hidden="true">3</span><h3>目安を読む</h3><p>ロイヤリティの総額と手取り、1,000 再生あたりの平均、目標に必要な再生回数。</p></li></ol>
-  </section>
-  <div class="explain prose">
-    <h2>単価の出どころ</h2>
+</section>
+<section class="band band--coal" aria-labelledby="h-steps">
+  <div class="wrap">
+    <h2 class="t2" id="h-steps">使い方</h2>
+    <ol class="steps steps--3"><li><h3 class="t3">再生回数を入力</h3><p>曲やリリースの再生回数をサービスごとに入力するか、100,000 再生の典型的な配分から始めます。</p></li><li><h3 class="t3">取り分を設定</h3><p>ディストリビューターやレーベルの取り分を加えます。定額制のディストリビューターなら 0%、それ以外は契約の内容に合わせます。</p></li><li><h3 class="t3">目安を読む</h3><p>ロイヤリティの総額と手取り、1,000 再生あたりの平均、目標に必要な再生回数。</p></li></ol>
+  </div>
+</section>
+<section class="band">
+  <div class="wrap">
+    <div class="explain prose">
+      <h2>単価の出どころ</h2>
 <p>初期値は、2024 年にインディペンデントのアーティストが受け取った 1,000 再生あたりの平均額で、Duetti の音楽経済レポートによるものです。Amazon Music が約 8.80 ドル、Tidal が 6.80 ドル、Apple Music が 6.20 ドル、YouTube Music と Deezer が 4.80 ドル、Spotify が 3.00 ドルです。これらは平均値で、実際の単価は、リスナーの住む国、有料会員の割合、時期によって変わります。表の単価はすべて編集できるので、自分のディストリビューターの明細にある数字を入れることもできます。</p>
 <h2>目安に含まれるもの、含まれないもの</h2>
 <ul>
@@ -129,37 +136,44 @@
 </ul>
 <h2>それでも音が大事な理由</h2>
 <p>再生回数は、人がその曲をどれだけ繰り返し聴くか、どれだけ多くのプレイリストに残り続けるかで決まります。ノーマライズですべてが同じレベルに揃えられたあとも、プレイリストのほかの曲の隣で見劣りしないマスター。それが、この式の中でスタジオでコントロールできる部分です。お金の配分について詳しくは <a href="/how-much-does-spotify-pay-per-stream">How much does Spotify pay per stream?</a>（英語）をご覧ください。</p>
-    <aside class="callout"><p>数値が目標から外れている、あるいはその数値が自分の曲にとって何を意味するのか分からない。それを解決するのが、私が毎日している仕事です。</p><a class="cta" href="/#contact">ミックス・マスタリングを依頼する</a></aside>
+    </div>
+    <aside class="ask"><p>数値が目標から外れている、あるいはその数値が自分の曲にとって何を意味するのか分からない。それを解決するのが、私が毎日している仕事です。</p><a class="btn" href="/#contact">ミックス・マスタリングを依頼する</a></aside>
   </div>
-  <section class="tfaq" aria-labelledby="h-faq">
-    <h2 id="h-faq">よくある質問</h2>
+</section>
+<section class="band band--coal" aria-labelledby="h-faq">
+  <div class="wrap duo">
+    <div class="duo__head"><h2 class="t2" id="h-faq">よくある質問</h2></div>
     <div class="faq"><details open><summary>Spotify は 1,000 再生でいくら支払いますか？</summary><div><p>2024 年、インディペンデントのアーティストが受け取った額は、Spotify の 1,000 再生あたり平均で約 3 ドルでした。実際の金額は、リスナーの国と、そのうち Premium 会員がどれだけいるかで変わります。</p></div></details><details><summary>1 再生あたりの支払いがいちばん多いサービスはどこですか？</summary><div><p>大手の中では、Amazon Music、Tidal、Apple Music が、Spotify や YouTube よりも 1 再生あたり多く支払います。それでも、リスナー数が最も多いので、ほとんどのアーティストにとって合計額がいちばん多いのは Spotify です。</p></div></details><details><summary>1,000 ドル稼ぐには何回の再生が必要ですか？</summary><div><p>Spotify の平均単価なら、ディストリビューターの取り分を引く前で約 333,000 回です。複数のサービスを合わせると必要な回数は下がります。計算機が、あなたの配分から算出します。</p></div></details><details><summary>Spotify は 1,000 再生未満の曲にも支払いますか？</summary><div><p>原盤ロイヤリティは支払われません。2024 年以降、1 曲につき直近 12 か月で 1,000 回以上の再生が必要です。作詞作曲者への著作権使用料は、引き続き支払われます。</p></div></details><details><summary>この数字は正確ですか？</summary><div><p>いいえ、平均単価に基づく目安です。正確な金額は、ディストリビューターの明細に、国別・サービス別に記載されています。</p></div></details></div>
-  </section>
-  
-  <section class="tguides" aria-labelledby="h-guides">
-    <h2 id="h-guides">関連ガイド（英語）</h2>
+  </div>
+</section>
+
+<section class="band" aria-labelledby="h-guides">
+  <div class="wrap">
+    <h2 class="t2" id="h-guides">関連ガイド（英語）</h2>
     <div class="reads">
   <a class="read" href="/how-much-does-spotify-pay-per-stream">
-    <span class="read__img" aria-hidden="true"><img src="/.netlify/images?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fa%2Fab%2FSpotify_on_smartphone_%2528Unsplash%2529.jpg%2F1920px-Spotify_on_smartphone_%2528Unsplash%2529.jpg&amp;w=720&amp;q=82" alt="" loading="lazy" decoding="async"></span>
-    <span class="front__meta">Music<span>5 分</span></span>
+    <span class="post__img" aria-hidden="true"><img src="/.netlify/images?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fa%2Fab%2FSpotify_on_smartphone_%2528Unsplash%2529.jpg%2F1920px-Spotify_on_smartphone_%2528Unsplash%2529.jpg&amp;w=720&amp;q=82" alt="" loading="lazy" decoding="async"></span>
+    <span class="post__meta">Music <time>5 分</time></span>
     <h3>How much does Spotify pay per stream? How artists really earn</h3>
   </a>
   <a class="read" href="/how-to-release-your-first-song-on-spotify">
-    <span class="read__img" aria-hidden="true"><img src="/.netlify/images?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F9%2F98%2FJohan_Larsson%2527s_Spotify.jpg%2F1920px-Johan_Larsson%2527s_Spotify.jpg&amp;w=720&amp;q=82" alt="" loading="lazy" decoding="async"></span>
-    <span class="front__meta">Tutorial<span>4 分</span></span>
+    <span class="post__img" aria-hidden="true"><img src="/.netlify/images?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F9%2F98%2FJohan_Larsson%2527s_Spotify.jpg%2F1920px-Johan_Larsson%2527s_Spotify.jpg&amp;w=720&amp;q=82" alt="" loading="lazy" decoding="async"></span>
+    <span class="post__meta">Tutorial <time>4 分</time></span>
     <h3>How to release your first song on Spotify, step by step</h3>
   </a>
   <a class="read" href="/spotify-wrapped-2026-for-artists">
-    <span class="read__img" aria-hidden="true"><img src="/.netlify/images?url=https%3A%2F%2Fimages.ctfassets.net%2Flnhrh9gqejzl%2F76UbZzMrYxGakRiLx7zyCn%2F5f1fd859d83352ffe868a08546149f68%2Fblog_header.png&amp;w=720&amp;q=82" alt="" loading="lazy" decoding="async"></span>
-    <span class="front__meta">News<span>3 分</span></span>
+    <span class="post__img" aria-hidden="true"><img src="/.netlify/images?url=https%3A%2F%2Fimages.ctfassets.net%2Flnhrh9gqejzl%2F76UbZzMrYxGakRiLx7zyCn%2F5f1fd859d83352ffe868a08546149f68%2Fblog_header.png&amp;w=720&amp;q=82" alt="" loading="lazy" decoding="async"></span>
+    <span class="post__meta">News <time>3 分</time></span>
     <h3>Spotify Wrapped 2026 for artists: super listeners, cities and what to do with the data</h3>
   </a>
   
 </div>
-  </section>
-  <div class="related trel">
-    <h2>その他の無料ツール</h2>
-    <div class="tgrid tgrid--3">
+  </div>
+</section>
+<section class="band band--coal" aria-labelledby="h-others">
+  <div class="wrap">
+    <h2 class="t2" id="h-others">その他の無料ツール</h2>
+    <div class="tgrid">
       <a class="tcard tcard--compact" href="/ja/tools/streaming-loudness-calculator">
   <span class="tcard__face" aria-hidden="true"><svg class="tface" viewBox="0 0 360 200" role="img" aria-label="Streaming loudness preview" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', sans-serif"><line x1="300" y1="12" x2="300" y2="170" stroke="rgba(255,255,255,.34)"/><text x="300" y="184" text-anchor="middle" font-size="9" fill="#6E6E73">0 dB</text><line x1="278.0" y1="12" x2="278.0" y2="170" stroke="rgba(255,255,255,.08)" stroke-dasharray="2 4"/><line x1="256.0" y1="12" x2="256.0" y2="170" stroke="rgba(255,255,255,.08)" stroke-dasharray="2 4"/><line x1="234.0" y1="12" x2="234.0" y2="170" stroke="rgba(255,255,255,.08)" stroke-dasharray="2 4"/><line x1="212.0" y1="12" x2="212.0" y2="170" stroke="rgba(255,255,255,.08)" stroke-dasharray="2 4"/><text x="30" y="30" font-size="11" fill="#F5F5F7">Spotify</text><rect class="" x="246.1" y="21" width="53.9" height="10" rx="5" fill="#D4B26A" fill-opacity="1"/><text x="238.1" y="30" text-anchor="end" font-size="10" fill="#D4B26A">−4.9</text><text x="30" y="55" font-size="11" fill="#A1A1A6">Apple Music</text><rect class="tf-glow" x="224.1" y="46" width="75.9" height="10" rx="5" fill="#F5F5F7" fill-opacity="0.62"/><text x="216.1" y="55" text-anchor="end" font-size="10" fill="#6E6E73">−6.9</text><text x="30" y="80" font-size="11" fill="#A1A1A6">YouTube</text><rect class="tf-glow" x="246.1" y="71" width="53.9" height="10" rx="5" fill="#F5F5F7" fill-opacity="0.62"/><text x="238.1" y="80" text-anchor="end" font-size="10" fill="#6E6E73">−4.9</text><text x="30" y="105" font-size="11" fill="#A1A1A6">Tidal</text><rect class="tf-glow" x="246.1" y="96" width="53.9" height="10" rx="5" fill="#F5F5F7" fill-opacity="0.62"/><text x="238.1" y="105" text-anchor="end" font-size="10" fill="#6E6E73">−4.9</text><text x="30" y="130" font-size="11" fill="#A1A1A6">Amazon</text><rect class="tf-glow" x="246.1" y="121" width="53.9" height="10" rx="5" fill="#F5F5F7" fill-opacity="0.62"/><text x="238.1" y="130" text-anchor="end" font-size="10" fill="#6E6E73">−4.9</text><text x="30" y="155" font-size="11" fill="#A1A1A6">Deezer</text><rect class="tf-glow" x="235.1" y="146" width="64.9" height="10" rx="5" fill="#F5F5F7" fill-opacity="0.62"/><text x="227.1" y="155" text-anchor="end" font-size="10" fill="#6E6E73">−5.9</text></svg></span>
   <span class="tcard__body">
@@ -219,10 +233,10 @@
   </div>
 </footer>
 
-<script src="/assets/js/site.js?v=202612271328" defer></script>
-<script src="/assets/js/motion.js?v=202612271328" defer></script>
-<script src="/assets/js/tools/common.js?v=202612271328" defer></script>
-<script src="/assets/js/tools/royalties.js?v=202612271328" defer></script>
+<script src="/assets/js/site.js?v=202612301327" defer></script>
+<script src="/assets/js/motion.js?v=202612301327" defer></script>
+<script src="/assets/js/tools/common.js?v=202612301327" defer></script>
+<script src="/assets/js/tools/royalties.js?v=202612301327" defer></script>
 
 </body>
 </html>

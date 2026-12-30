@@ -1,0 +1,11 @@
+{# Articles with their own picture: "keep reading", the journal on service pages, the guides of a tool #}
+{% macro reads(items, min_label, tag="h3") -%}
+<div class="reads">
+  {% for r in items %}<a class="read" href="{{ r.href }}">
+    <span class="post__img{% if r.img and r.img.contain %} post__img--ui{% endif %}" aria-hidden="true">{% if r.img %}<img src="{{ r.img.src }}" alt="" loading="lazy" decoding="async">{% else %}{{ r.cover }}{% endif %}</span>
+    <span class="post__meta">{{ r.cat_label }} <time>{{ r.minutes }} {{ min_label }}</time></span>
+    <{{ tag }}>{{ r.title|nb }}</{{ tag }}>
+  </a>
+  {% endfor %}
+</div>
+{%- endmacro %}

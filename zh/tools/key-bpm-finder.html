@@ -20,12 +20,12 @@
 <meta property="og:title" content="歌曲调性与 BPM 检测">
 <meta property="og:description" content="免费在浏览器里从音频文件检测任何歌曲的调性、Camelot 编号和 BPM，附带可信度、关系大小调以及半速和倍速数值。">
 <meta property="og:url" content="https://angelopillon.com/zh/tools/key-bpm-finder">
-<meta property="og:image" content="https://angelopillon.com/assets/og/zh-tool-keybpm.png">
+<meta property="og:image" content="https://angelopillon.com/assets/og/zh-tool-keybpm.png?v=2">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="歌曲调性与 BPM 检测">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://angelopillon.com/assets/og/zh-tool-keybpm.png">
+<meta name="twitter:image" content="https://angelopillon.com/assets/og/zh-tool-keybpm.png?v=2">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 <meta name="google-site-verification" content="wnxrK4aFqeS4J8hFOd8uIUWCX_LBy9Z-C9fXz6y48zY">
 <meta name="theme-color" content="#000000">
@@ -36,7 +36,9 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="alternate" type="application/rss+xml" title="Angelo Pillon 录音棚日志" href="/feed.xml">
 <link rel="preload" href="/assets/fonts/mona-sans-vf.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/site.css?v=202612271328">
+<link rel="stylesheet" href="/assets/css/core.css?v=202612301327">
+<link rel="stylesheet" href="/assets/css/tools.css?v=202612301327">
+
 <meta name="google-adsense-account" content="ca-pub-1931563231268808">
 <script async src="https://fundingchoicesmessages.google.com/i/pub-1931563231268808?ers=1"></script><script>(function(){function s(){if(!window.frames.googlefcPresent){if(document.body){var i=document.createElement("iframe");i.style.cssText="width:0;height:0;border:none;z-index:-1000;left:-1000px;top:-1000px;display:none";i.name="googlefcPresent";document.body.appendChild(i);}else{setTimeout(s,0);}}}s();})();</script>
 
@@ -84,10 +86,10 @@
 
 <header class="page-head wrap">
   <ol class="crumbs" aria-label="当前位置"><li><a href="/">首页</a></li><li><a href="/zh/tools/">工具</a></li><li><span aria-current="page">调性与 BPM 检测</span></li></ol>
-  <h1 class="t-h1">歌曲调性与 BPM 检测</h1>
-  <p class="t-lead">拖入一首曲目，得到它的调性、Camelot 编号和速度。分析在你的电脑上完成，不会上传任何内容。</p>
+  <h1>歌曲调性与 BPM 检测</h1>
+  <p class="lead">拖入一首曲目，得到它的调性、Camelot 编号和速度。分析在你的电脑上完成，不会上传任何内容。</p>
 </header>
-<section class="wrap tool-wrap">
+<section class="wrap tool">
   <div class="glass panel" id="keybpm">
   <div class="panel__head" style="margin:0"><span class="state" data-state-text><i></i> 本地运行，不上传任何内容。</span></div>
   <div class="drop" data-drop style="margin-top:10px">
@@ -111,12 +113,17 @@
   </div>
 </div>
   
-  <section class="tsteps" aria-labelledby="h-steps">
-    <h2 id="h-steps">使用方法</h2>
-    <ol><li><span class="tsteps__n" aria-hidden="true">1</span><h3>拖入你的曲目</h3><p>WAV、AIFF、FLAC 或 MP3：在你的浏览器里解码和分析，不上传任何内容。</p></li><li><span class="tsteps__n" aria-hidden="true">2</span><h3>读取调性和速度</h3><p>调性连同 Camelot 编号和关系调，BPM 连同半速和倍速，以及可信度。</p></li><li><span class="tsteps__n" aria-hidden="true">3</span><h3>使用结果</h3><p>查看它适合搭配哪些调性，在 Camelot 轮盘上打开，或者获取这个速度下的延迟时间。</p></li></ol>
-  </section>
-  <div class="explain prose">
-    <h2>检测的原理</h2>
+</section>
+<section class="band band--coal" aria-labelledby="h-steps">
+  <div class="wrap">
+    <h2 class="t2" id="h-steps">使用方法</h2>
+    <ol class="steps steps--3"><li><h3 class="t3">拖入你的曲目</h3><p>WAV、AIFF、FLAC 或 MP3：在你的浏览器里解码和分析，不上传任何内容。</p></li><li><h3 class="t3">读取调性和速度</h3><p>调性连同 Camelot 编号和关系调，BPM 连同半速和倍速，以及可信度。</p></li><li><h3 class="t3">使用结果</h3><p>查看它适合搭配哪些调性，在 Camelot 轮盘上打开，或者获取这个速度下的延迟时间。</p></li></ol>
+  </div>
+</section>
+<section class="band">
+  <div class="wrap">
+    <div class="explain prose">
+      <h2>检测的原理</h2>
 <p>页面在浏览器里解码你的文件，并做两次分析。对于 <strong>调性</strong>，它先建立色度分布，也就是整首曲目里十二个音各自占了多少能量，然后与 24 个大小调的分布作比较。最接近的那个胜出，它与第二名之间的差距就成为可信度。对于 <strong>速度</strong>，它跟踪曲目的起音，也就是能量突然跳升的瞬间，并找出它们重复得最规律的周期。</p>
 <h2>可以相信到什么程度</h2>
 <ul>
@@ -126,37 +133,44 @@
 </ul>
 <h2>结果怎么用</h2>
 <p>Camelot 编号告诉你哪些曲目能和这一首做和声混音：兼容的调性列在结果下方，并可以在 <a href="/zh/tools/camelot-wheel">Camelot 调性轮盘</a> 上打开。速度可以在 <a href="/zh/tools/delay-reverb-calculator">延迟与混响计算器</a> 里打开，让延迟和混响尾音落在网格上。如果你还需要响度和真峰值，<a href="/zh/tools/lufs-meter">LUFS 响度表</a> 会把它们和调性、速度一起测出来。</p>
-    <aside class="callout"><p>数值没有达标，或者不确定它们对你的作品意味着什么？这正是我每天的工作。</p><a class="cta" href="/#contact">预约混音或母带</a></aside>
+    </div>
+    <aside class="ask"><p>数值没有达标，或者不确定它们对你的作品意味着什么？这正是我每天的工作。</p><a class="btn" href="/#contact">预约混音或母带</a></aside>
   </div>
-  <section class="tfaq" aria-labelledby="h-faq">
-    <h2 id="h-faq">常见问题</h2>
+</section>
+<section class="band band--coal" aria-labelledby="h-faq">
+  <div class="wrap duo">
+    <div class="duo__head"><h2 class="t2" id="h-faq">常见问题</h2></div>
     <div class="faq"><details open><summary>怎样知道一首歌是什么调？</summary><div><p>把文件拖到这个页面上：它会把曲目里十二个音的比例与 24 个大小调作比较，显示最接近的那个，并给出 Camelot 编号。然后在贝斯线上弹出主音来确认。</p></div></details><details><summary>怎样知道一首歌的 BPM？</summary><div><p>同一次分析会根据起音的节奏找出速度。如果结果是你预期的一半或两倍，下方会显示半速和倍速的数值。</p></div></details><details><summary>Camelot 编号是什么？</summary><div><p>一个 1 到 12 的数字，加上代表小调的 A 或代表大调的 B。编号相同或相邻的曲目可以做和声混音：8A 可以搭配 7A、9A 和 8B。</p></div></details><details><summary>这个调性与 BPM 检测工具是免费的吗？</summary><div><p>是的，免费且不用注册。你的文件留在你的电脑上，所以可以用在未发行的音乐上。</p></div></details><details><summary>为什么 trap 节奏显示的是 70 BPM 而不是 140？</summary><div><p>半速的律动把军鼓放在第三拍，所以两种读数都是对的。用和你 DAW 工程设置一致的那一个。</p></div></details></div>
-  </section>
-  
-  <section class="tguides" aria-labelledby="h-guides">
-    <h2 id="h-guides">相关指南（英文）</h2>
+  </div>
+</section>
+
+<section class="band" aria-labelledby="h-guides">
+  <div class="wrap">
+    <h2 class="t2" id="h-guides">相关指南（英文）</h2>
     <div class="reads">
   <a class="read" href="/camelot-wheel-harmonic-mixing">
-    <span class="read__img" aria-hidden="true"><svg viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice" role="presentation"><line x1="0" y1="31.0" x2="320" y2="31.0"/><rect x="18.0" y="86.2" width="3.4" height="7.7" rx="1.7"/><rect x="24.2" y="86.5" width="3.4" height="6.9" rx="1.7"/><rect x="30.3" y="86.8" width="3.4" height="6.5" rx="1.7"/><rect x="36.5" y="85.9" width="3.4" height="8.2" rx="1.7"/><rect x="42.7" y="86.9" width="3.4" height="6.2" rx="1.7"/><rect x="48.9" y="86.8" width="3.4" height="6.5" rx="1.7"/><rect x="55.0" y="86.0" width="3.4" height="8.1" rx="1.7"/><rect x="61.2" y="87.0" width="3.4" height="5.9" rx="1.7"/><rect x="67.4" y="86.7" width="3.4" height="6.7" rx="1.7"/><rect x="73.6" y="87.0" width="3.4" height="5.9" rx="1.7"/><rect x="79.7" y="86.6" width="3.4" height="6.8" rx="1.7"/><rect x="85.9" y="87.0" width="3.4" height="5.9" rx="1.7"/><rect x="92.1" y="87.0" width="3.4" height="6.1" rx="1.7"/><rect x="98.3" y="85.8" width="3.4" height="8.3" rx="1.7"/><rect x="104.4" y="87.0" width="3.4" height="5.9" rx="1.7"/><rect x="110.6" y="86.0" width="3.4" height="8.0" rx="1.7"/><rect x="116.8" y="86.0" width="3.4" height="7.9" rx="1.7"/><rect x="123.0" y="87.0" width="3.4" height="5.9" rx="1.7"/><rect x="129.1" y="87.0" width="3.4" height="6.0" rx="1.7"/><rect x="135.3" y="86.4" width="3.4" height="7.2" rx="1.7"/><rect x="141.5" y="85.8" width="3.4" height="8.4" rx="1.7"/><rect x="147.7" y="86.5" width="3.4" height="7.0" rx="1.7"/><rect x="153.8" y="87.0" width="3.4" height="6.0" rx="1.7"/><rect x="160.0" y="87.0" width="3.4" height="6.0" rx="1.7"/><rect x="166.2" y="86.8" width="3.4" height="6.3" rx="1.7"/><rect x="172.3" y="86.8" width="3.4" height="6.3" rx="1.7"/><rect x="178.5" y="86.7" width="3.4" height="6.6" rx="1.7"/><rect x="184.7" y="85.0" width="3.4" height="9.9" rx="1.7"/><rect x="190.9" y="83.9" width="3.4" height="12.2" rx="1.7"/><rect x="197.0" y="83.7" width="3.4" height="12.6" rx="1.7"/><rect x="203.2" y="79.8" width="3.4" height="20.5" rx="1.7"/><rect x="209.4" y="74.6" width="3.4" height="30.8" rx="1.7"/><rect x="215.6" y="66.3" width="3.4" height="47.3" rx="1.7"/><rect x="221.7" y="64.2" width="3.4" height="51.6" rx="1.7"/><rect x="227.9" y="57.0" width="3.4" height="65.9" rx="1.7"/><rect x="234.1" y="48.4" width="3.4" height="83.3" rx="1.7" class="is-hot"/><rect x="240.3" y="31.0" width="3.4" height="118.0" rx="1.7" class="is-hot"/><rect x="246.4" y="49.1" width="3.4" height="81.8" rx="1.7"/><rect x="252.6" y="48.8" width="3.4" height="82.5" rx="1.7" class="is-hot"/><rect x="258.8" y="48.6" width="3.4" height="82.7" rx="1.7" class="is-hot"/><rect x="265.0" y="57.5" width="3.4" height="65.1" rx="1.7"/><rect x="271.1" y="62.0" width="3.4" height="56.0" rx="1.7"/><rect x="277.3" y="55.2" width="3.4" height="69.6" rx="1.7"/><rect x="283.5" y="64.8" width="3.4" height="50.3" rx="1.7"/><rect x="289.7" y="75.3" width="3.4" height="29.4" rx="1.7"/><rect x="295.8" y="74.4" width="3.4" height="31.2" rx="1.7"/></svg></span>
-    <span class="front__meta">Electronic<span>5 分钟</span></span>
+    <span class="post__img" aria-hidden="true"><svg viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice" role="presentation"><line x1="0" y1="31.0" x2="320" y2="31.0"/><rect x="18.0" y="86.2" width="3.4" height="7.7" rx="1.7"/><rect x="24.2" y="86.5" width="3.4" height="6.9" rx="1.7"/><rect x="30.3" y="86.8" width="3.4" height="6.5" rx="1.7"/><rect x="36.5" y="85.9" width="3.4" height="8.2" rx="1.7"/><rect x="42.7" y="86.9" width="3.4" height="6.2" rx="1.7"/><rect x="48.9" y="86.8" width="3.4" height="6.5" rx="1.7"/><rect x="55.0" y="86.0" width="3.4" height="8.1" rx="1.7"/><rect x="61.2" y="87.0" width="3.4" height="5.9" rx="1.7"/><rect x="67.4" y="86.7" width="3.4" height="6.7" rx="1.7"/><rect x="73.6" y="87.0" width="3.4" height="5.9" rx="1.7"/><rect x="79.7" y="86.6" width="3.4" height="6.8" rx="1.7"/><rect x="85.9" y="87.0" width="3.4" height="5.9" rx="1.7"/><rect x="92.1" y="87.0" width="3.4" height="6.1" rx="1.7"/><rect x="98.3" y="85.8" width="3.4" height="8.3" rx="1.7"/><rect x="104.4" y="87.0" width="3.4" height="5.9" rx="1.7"/><rect x="110.6" y="86.0" width="3.4" height="8.0" rx="1.7"/><rect x="116.8" y="86.0" width="3.4" height="7.9" rx="1.7"/><rect x="123.0" y="87.0" width="3.4" height="5.9" rx="1.7"/><rect x="129.1" y="87.0" width="3.4" height="6.0" rx="1.7"/><rect x="135.3" y="86.4" width="3.4" height="7.2" rx="1.7"/><rect x="141.5" y="85.8" width="3.4" height="8.4" rx="1.7"/><rect x="147.7" y="86.5" width="3.4" height="7.0" rx="1.7"/><rect x="153.8" y="87.0" width="3.4" height="6.0" rx="1.7"/><rect x="160.0" y="87.0" width="3.4" height="6.0" rx="1.7"/><rect x="166.2" y="86.8" width="3.4" height="6.3" rx="1.7"/><rect x="172.3" y="86.8" width="3.4" height="6.3" rx="1.7"/><rect x="178.5" y="86.7" width="3.4" height="6.6" rx="1.7"/><rect x="184.7" y="85.0" width="3.4" height="9.9" rx="1.7"/><rect x="190.9" y="83.9" width="3.4" height="12.2" rx="1.7"/><rect x="197.0" y="83.7" width="3.4" height="12.6" rx="1.7"/><rect x="203.2" y="79.8" width="3.4" height="20.5" rx="1.7"/><rect x="209.4" y="74.6" width="3.4" height="30.8" rx="1.7"/><rect x="215.6" y="66.3" width="3.4" height="47.3" rx="1.7"/><rect x="221.7" y="64.2" width="3.4" height="51.6" rx="1.7"/><rect x="227.9" y="57.0" width="3.4" height="65.9" rx="1.7"/><rect x="234.1" y="48.4" width="3.4" height="83.3" rx="1.7" class="is-hot"/><rect x="240.3" y="31.0" width="3.4" height="118.0" rx="1.7" class="is-hot"/><rect x="246.4" y="49.1" width="3.4" height="81.8" rx="1.7"/><rect x="252.6" y="48.8" width="3.4" height="82.5" rx="1.7" class="is-hot"/><rect x="258.8" y="48.6" width="3.4" height="82.7" rx="1.7" class="is-hot"/><rect x="265.0" y="57.5" width="3.4" height="65.1" rx="1.7"/><rect x="271.1" y="62.0" width="3.4" height="56.0" rx="1.7"/><rect x="277.3" y="55.2" width="3.4" height="69.6" rx="1.7"/><rect x="283.5" y="64.8" width="3.4" height="50.3" rx="1.7"/><rect x="289.7" y="75.3" width="3.4" height="29.4" rx="1.7"/><rect x="295.8" y="74.4" width="3.4" height="31.2" rx="1.7"/></svg></span>
+    <span class="post__meta">Electronic <time>5 分钟</time></span>
     <h3>The Camelot Wheel: Harmonic Mixing for Producers and DJs</h3>
   </a>
   <a class="read" href="/tuning-kick-and-808">
-    <span class="read__img" aria-hidden="true"><svg viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice" role="presentation"><line x1="0" y1="31.0" x2="320" y2="31.0"/><rect x="18.0" y="70.7" width="3.4" height="38.7" rx="1.7"/><rect x="24.2" y="69.0" width="3.4" height="42.0" rx="1.7"/><rect x="30.3" y="65.8" width="3.4" height="48.3" rx="1.7"/><rect x="36.5" y="64.1" width="3.4" height="51.8" rx="1.7"/><rect x="42.7" y="68.8" width="3.4" height="42.4" rx="1.7"/><rect x="48.9" y="63.4" width="3.4" height="53.3" rx="1.7"/><rect x="55.0" y="57.5" width="3.4" height="65.0" rx="1.7"/><rect x="61.2" y="59.5" width="3.4" height="60.9" rx="1.7"/><rect x="67.4" y="65.3" width="3.4" height="49.3" rx="1.7"/><rect x="73.6" y="58.0" width="3.4" height="64.0" rx="1.7"/><rect x="79.7" y="66.5" width="3.4" height="46.9" rx="1.7"/><rect x="85.9" y="65.7" width="3.4" height="48.6" rx="1.7"/><rect x="92.1" y="52.9" width="3.4" height="74.3" rx="1.7"/><rect x="98.3" y="57.2" width="3.4" height="65.5" rx="1.7"/><rect x="104.4" y="60.1" width="3.4" height="59.8" rx="1.7"/><rect x="110.6" y="55.0" width="3.4" height="70.1" rx="1.7"/><rect x="116.8" y="53.4" width="3.4" height="73.2" rx="1.7"/><rect x="123.0" y="39.2" width="3.4" height="101.6" rx="1.7" class="is-hot"/><rect x="129.1" y="43.8" width="3.4" height="92.4" rx="1.7"/><rect x="135.3" y="48.5" width="3.4" height="83.1" rx="1.7"/><rect x="141.5" y="31.0" width="3.4" height="118.0" rx="1.7" class="is-hot"/><rect x="147.7" y="41.2" width="3.4" height="97.6" rx="1.7"/><rect x="153.8" y="48.9" width="3.4" height="82.3" rx="1.7"/><rect x="160.0" y="37.5" width="3.4" height="105.0" rx="1.7" class="is-hot"/><rect x="166.2" y="40.4" width="3.4" height="99.3" rx="1.7" class="is-hot"/><rect x="172.3" y="52.9" width="3.4" height="74.3" rx="1.7"/><rect x="178.5" y="54.0" width="3.4" height="72.1" rx="1.7"/><rect x="184.7" y="58.5" width="3.4" height="63.1" rx="1.7"/><rect x="190.9" y="57.2" width="3.4" height="65.5" rx="1.7"/><rect x="197.0" y="61.6" width="3.4" height="56.8" rx="1.7"/><rect x="203.2" y="59.4" width="3.4" height="61.3" rx="1.7"/><rect x="209.4" y="60.0" width="3.4" height="60.0" rx="1.7"/><rect x="215.6" y="55.5" width="3.4" height="69.0" rx="1.7"/><rect x="221.7" y="59.0" width="3.4" height="62.1" rx="1.7"/><rect x="227.9" y="61.6" width="3.4" height="56.7" rx="1.7"/><rect x="234.1" y="69.2" width="3.4" height="41.7" rx="1.7"/><rect x="240.3" y="68.9" width="3.4" height="42.2" rx="1.7"/><rect x="246.4" y="70.4" width="3.4" height="39.2" rx="1.7"/><rect x="252.6" y="75.2" width="3.4" height="29.6" rx="1.7"/><rect x="258.8" y="77.4" width="3.4" height="25.2" rx="1.7"/><rect x="265.0" y="76.3" width="3.4" height="27.3" rx="1.7"/><rect x="271.1" y="78.9" width="3.4" height="22.2" rx="1.7"/><rect x="277.3" y="80.5" width="3.4" height="18.9" rx="1.7"/><rect x="283.5" y="84.3" width="3.4" height="11.3" rx="1.7"/><rect x="289.7" y="83.3" width="3.4" height="13.4" rx="1.7"/><rect x="295.8" y="85.3" width="3.4" height="9.4" rx="1.7"/></svg></span>
-    <span class="front__meta">Tutorial<span>5 分钟</span></span>
-    <h3>Tuning the kick and 808 to the key of the track: step-by-step tutorial</h3>
+    <span class="post__img" aria-hidden="true"><svg viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice" role="presentation"><line x1="0" y1="31.0" x2="320" y2="31.0"/><rect x="18.0" y="70.7" width="3.4" height="38.7" rx="1.7"/><rect x="24.2" y="69.0" width="3.4" height="42.0" rx="1.7"/><rect x="30.3" y="65.8" width="3.4" height="48.3" rx="1.7"/><rect x="36.5" y="64.1" width="3.4" height="51.8" rx="1.7"/><rect x="42.7" y="68.8" width="3.4" height="42.4" rx="1.7"/><rect x="48.9" y="63.4" width="3.4" height="53.3" rx="1.7"/><rect x="55.0" y="57.5" width="3.4" height="65.0" rx="1.7"/><rect x="61.2" y="59.5" width="3.4" height="60.9" rx="1.7"/><rect x="67.4" y="65.3" width="3.4" height="49.3" rx="1.7"/><rect x="73.6" y="58.0" width="3.4" height="64.0" rx="1.7"/><rect x="79.7" y="66.5" width="3.4" height="46.9" rx="1.7"/><rect x="85.9" y="65.7" width="3.4" height="48.6" rx="1.7"/><rect x="92.1" y="52.9" width="3.4" height="74.3" rx="1.7"/><rect x="98.3" y="57.2" width="3.4" height="65.5" rx="1.7"/><rect x="104.4" y="60.1" width="3.4" height="59.8" rx="1.7"/><rect x="110.6" y="55.0" width="3.4" height="70.1" rx="1.7"/><rect x="116.8" y="53.4" width="3.4" height="73.2" rx="1.7"/><rect x="123.0" y="39.2" width="3.4" height="101.6" rx="1.7" class="is-hot"/><rect x="129.1" y="43.8" width="3.4" height="92.4" rx="1.7"/><rect x="135.3" y="48.5" width="3.4" height="83.1" rx="1.7"/><rect x="141.5" y="31.0" width="3.4" height="118.0" rx="1.7" class="is-hot"/><rect x="147.7" y="41.2" width="3.4" height="97.6" rx="1.7"/><rect x="153.8" y="48.9" width="3.4" height="82.3" rx="1.7"/><rect x="160.0" y="37.5" width="3.4" height="105.0" rx="1.7" class="is-hot"/><rect x="166.2" y="40.4" width="3.4" height="99.3" rx="1.7" class="is-hot"/><rect x="172.3" y="52.9" width="3.4" height="74.3" rx="1.7"/><rect x="178.5" y="54.0" width="3.4" height="72.1" rx="1.7"/><rect x="184.7" y="58.5" width="3.4" height="63.1" rx="1.7"/><rect x="190.9" y="57.2" width="3.4" height="65.5" rx="1.7"/><rect x="197.0" y="61.6" width="3.4" height="56.8" rx="1.7"/><rect x="203.2" y="59.4" width="3.4" height="61.3" rx="1.7"/><rect x="209.4" y="60.0" width="3.4" height="60.0" rx="1.7"/><rect x="215.6" y="55.5" width="3.4" height="69.0" rx="1.7"/><rect x="221.7" y="59.0" width="3.4" height="62.1" rx="1.7"/><rect x="227.9" y="61.6" width="3.4" height="56.7" rx="1.7"/><rect x="234.1" y="69.2" width="3.4" height="41.7" rx="1.7"/><rect x="240.3" y="68.9" width="3.4" height="42.2" rx="1.7"/><rect x="246.4" y="70.4" width="3.4" height="39.2" rx="1.7"/><rect x="252.6" y="75.2" width="3.4" height="29.6" rx="1.7"/><rect x="258.8" y="77.4" width="3.4" height="25.2" rx="1.7"/><rect x="265.0" y="76.3" width="3.4" height="27.3" rx="1.7"/><rect x="271.1" y="78.9" width="3.4" height="22.2" rx="1.7"/><rect x="277.3" y="80.5" width="3.4" height="18.9" rx="1.7"/><rect x="283.5" y="84.3" width="3.4" height="11.3" rx="1.7"/><rect x="289.7" y="83.3" width="3.4" height="13.4" rx="1.7"/><rect x="295.8" y="85.3" width="3.4" height="9.4" rx="1.7"/></svg></span>
+    <span class="post__meta">Tutorial <time>5 分钟</time></span>
+    <h3>Tuning the kick and 808 to the key of the track: <span class="nb">step-by-step</span> tutorial</h3>
   </a>
   <a class="read" href="/dj-friendly-track-intro-outro">
-    <span class="read__img" aria-hidden="true"><img src="/.netlify/images?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fd%2Fd6%2FDJ_booth_with_DJ-Mixer%252C_two_turntables_and_two_CDJ-players_in_former_Bob_Beaman_nightclub_in_Munich.jpg%2F1920px-DJ_booth_with_DJ-Mixer%252C_two_turntables_and_two_CDJ-players_in_former_Bob_Beaman_nightclub_in_Munich.jpg&amp;w=720&amp;q=82" alt="" loading="lazy" decoding="async"></span>
-    <span class="front__meta">Electronic<span>3 分钟</span></span>
-    <h3>How to make a DJ-friendly track: intros, outros, phrasing and the low end</h3>
+    <span class="post__img" aria-hidden="true"><img src="/.netlify/images?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fd%2Fd6%2FDJ_booth_with_DJ-Mixer%252C_two_turntables_and_two_CDJ-players_in_former_Bob_Beaman_nightclub_in_Munich.jpg%2F1920px-DJ_booth_with_DJ-Mixer%252C_two_turntables_and_two_CDJ-players_in_former_Bob_Beaman_nightclub_in_Munich.jpg&amp;w=720&amp;q=82" alt="" loading="lazy" decoding="async"></span>
+    <span class="post__meta">Electronic <time>3 分钟</time></span>
+    <h3>How to make a <span class="nb">DJ-friendly</span> track: intros, outros, phrasing and the low end</h3>
   </a>
   
 </div>
-  </section>
-  <div class="related trel">
-    <h2>其他免费工具</h2>
-    <div class="tgrid tgrid--3">
+  </div>
+</section>
+<section class="band band--coal" aria-labelledby="h-others">
+  <div class="wrap">
+    <h2 class="t2" id="h-others">其他免费工具</h2>
+    <div class="tgrid">
       <a class="tcard tcard--compact" href="/zh/tools/camelot-wheel">
   <span class="tcard__face" aria-hidden="true"><svg class="tface" viewBox="0 0 360 200" role="img" aria-label="Camelot wheel" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', sans-serif"><path class="" d="M158.1 10.7 A92 92 0 0 1 201.9 10.7 L195.3 37.8 A64 64 0 0 0 164.7 37.8Z" fill="#1D1D1F" fill-opacity="1" stroke="rgba(255,255,255,.08)"/><text x="180.0" y="25.5" text-anchor="middle" font-size="9.5" font-weight="400" fill="#6E6E73">1B</text><path class="" d="M205.7 11.7 A92 92 0 0 1 243.7 33.6 L224.3 53.8 A64 64 0 0 0 197.9 38.5Z" fill="#1D1D1F" fill-opacity="1" stroke="rgba(255,255,255,.08)"/><text x="219.0" y="36.0" text-anchor="middle" font-size="9.5" font-weight="400" fill="#6E6E73">2B</text><path class="" d="M246.4 36.3 A92 92 0 0 1 268.3 74.3 L241.5 82.1 A64 64 0 0 0 226.2 55.7Z" fill="#1D1D1F" fill-opacity="1" stroke="rgba(255,255,255,.08)"/><text x="247.5" y="64.5" text-anchor="middle" font-size="9.5" font-weight="400" fill="#6E6E73">3B</text><path class="" d="M269.3 78.1 A92 92 0 0 1 269.3 121.9 L242.2 115.3 A64 64 0 0 0 242.2 84.7Z" fill="#1D1D1F" fill-opacity="1" stroke="rgba(255,255,255,.08)"/><text x="258.0" y="103.5" text-anchor="middle" font-size="9.5" font-weight="400" fill="#6E6E73">4B</text><path class="" d="M268.3 125.7 A92 92 0 0 1 246.4 163.7 L226.2 144.3 A64 64 0 0 0 241.5 117.9Z" fill="#1D1D1F" fill-opacity="1" stroke="rgba(255,255,255,.08)"/><text x="247.5" y="142.5" text-anchor="middle" font-size="9.5" font-weight="400" fill="#6E6E73">5B</text><path class="" d="M243.7 166.4 A92 92 0 0 1 205.7 188.3 L197.9 161.5 A64 64 0 0 0 224.3 146.2Z" fill="#1D1D1F" fill-opacity="1" stroke="rgba(255,255,255,.08)"/><text x="219.0" y="171.0" text-anchor="middle" font-size="9.5" font-weight="400" fill="#6E6E73">6B</text><path class="" d="M201.9 189.3 A92 92 0 0 1 158.1 189.3 L164.7 162.2 A64 64 0 0 0 195.3 162.2Z" fill="#1D1D1F" fill-opacity="1" stroke="rgba(255,255,255,.08)"/><text x="180.0" y="181.5" text-anchor="middle" font-size="9.5" font-weight="400" fill="#6E6E73">7B</text><path class="tf-glow" d="M154.3 188.3 A92 92 0 0 1 116.3 166.4 L135.7 146.2 A64 64 0 0 0 162.1 161.5Z" fill="#F5F5F7" fill-opacity="0.22" stroke="rgba(255,255,255,.08)"/><text x="141.0" y="171.0" text-anchor="middle" font-size="9.5" font-weight="600" fill="#F5F5F7">8B</text><path class="" d="M113.6 163.7 A92 92 0 0 1 91.7 125.7 L118.5 117.9 A64 64 0 0 0 133.8 144.3Z" fill="#1D1D1F" fill-opacity="1" stroke="rgba(255,255,255,.08)"/><text x="112.5" y="142.5" text-anchor="middle" font-size="9.5" font-weight="400" fill="#6E6E73">9B</text><path class="" d="M90.7 121.9 A92 92 0 0 1 90.7 78.1 L117.8 84.7 A64 64 0 0 0 117.8 115.3Z" fill="#1D1D1F" fill-opacity="1" stroke="rgba(255,255,255,.08)"/><text x="102.0" y="103.5" text-anchor="middle" font-size="9.5" font-weight="400" fill="#6E6E73">10B</text><path class="" d="M91.7 74.3 A92 92 0 0 1 113.6 36.3 L133.8 55.7 A64 64 0 0 0 118.5 82.1Z" fill="#1D1D1F" fill-opacity="1" stroke="rgba(255,255,255,.08)"/><text x="112.5" y="64.5" text-anchor="middle" font-size="9.5" font-weight="400" fill="#6E6E73">11B</text><path class="" d="M116.3 33.6 A92 92 0 0 1 154.3 11.7 L162.1 38.5 A64 64 0 0 0 135.7 53.8Z" fill="#1D1D1F" fill-opacity="1" stroke="rgba(255,255,255,.08)"/><text x="141.0" y="36.0" text-anchor="middle" font-size="9.5" font-weight="400" fill="#6E6E73">12B</text><path class="" d="M165.2 39.8 A62 62 0 0 1 194.8 39.8 L189.1 63.1 A38 38 0 0 0 170.9 63.1Z" fill="#1D1D1F" fill-opacity="1" stroke="rgba(255,255,255,.08)"/><text x="180.0" y="53.5" text-anchor="middle" font-size="8.5" font-weight="400" fill="#6E6E73">1A</text><path class="" d="M197.3 40.5 A62 62 0 0 1 222.9 55.3 L206.3 72.6 A38 38 0 0 0 190.6 63.5Z" fill="#1D1D1F" fill-opacity="1" stroke="rgba(255,255,255,.08)"/><text x="205.0" y="60.2" text-anchor="middle" font-size="8.5" font-weight="400" fill="#6E6E73">2A</text><path class="" d="M224.7 57.1 A62 62 0 0 1 239.5 82.7 L216.5 89.4 A38 38 0 0 0 207.4 73.7Z" fill="#1D1D1F" fill-opacity="1" stroke="rgba(255,255,255,.08)"/><text x="223.3" y="78.5" text-anchor="middle" font-size="8.5" font-weight="400" fill="#6E6E73">3A</text><path class="" d="M240.2 85.2 A62 62 0 0 1 240.2 114.8 L216.9 109.1 A38 38 0 0 0 216.9 90.9Z" fill="#1D1D1F" fill-opacity="1" stroke="rgba(255,255,255,.08)"/><text x="230.0" y="103.5" text-anchor="middle" font-size="8.5" font-weight="400" fill="#6E6E73">4A</text><path class="" d="M239.5 117.3 A62 62 0 0 1 224.7 142.9 L207.4 126.3 A38 38 0 0 0 216.5 110.6Z" fill="#1D1D1F" fill-opacity="1" stroke="rgba(255,255,255,.08)"/><text x="223.3" y="128.5" text-anchor="middle" font-size="8.5" font-weight="400" fill="#6E6E73">5A</text><path class="" d="M222.9 144.7 A62 62 0 0 1 197.3 159.5 L190.6 136.5 A38 38 0 0 0 206.3 127.4Z" fill="#1D1D1F" fill-opacity="1" stroke="rgba(255,255,255,.08)"/><text x="205.0" y="146.8" text-anchor="middle" font-size="8.5" font-weight="400" fill="#6E6E73">6A</text><path class="tf-glow" d="M194.8 160.2 A62 62 0 0 1 165.2 160.2 L170.9 136.9 A38 38 0 0 0 189.1 136.9Z" fill="#F5F5F7" fill-opacity="0.22" stroke="rgba(255,255,255,.08)"/><text x="180.0" y="153.5" text-anchor="middle" font-size="8.5" font-weight="600" fill="#F5F5F7">7A</text><path class="" d="M162.7 159.5 A62 62 0 0 1 137.1 144.7 L153.7 127.4 A38 38 0 0 0 169.4 136.5Z" fill="#D4B26A" fill-opacity="1" stroke="rgba(255,255,255,.08)"/><text x="155.0" y="146.8" text-anchor="middle" font-size="8.5" font-weight="600" fill="#0B0B0C">8A</text><path class="tf-glow" d="M135.3 142.9 A62 62 0 0 1 120.5 117.3 L143.5 110.6 A38 38 0 0 0 152.6 126.3Z" fill="#F5F5F7" fill-opacity="0.22" stroke="rgba(255,255,255,.08)"/><text x="136.7" y="128.5" text-anchor="middle" font-size="8.5" font-weight="600" fill="#F5F5F7">9A</text><path class="" d="M119.8 114.8 A62 62 0 0 1 119.8 85.2 L143.1 90.9 A38 38 0 0 0 143.1 109.1Z" fill="#1D1D1F" fill-opacity="1" stroke="rgba(255,255,255,.08)"/><text x="130.0" y="103.5" text-anchor="middle" font-size="8.5" font-weight="400" fill="#6E6E73">10A</text><path class="" d="M120.5 82.7 A62 62 0 0 1 135.3 57.1 L152.6 73.7 A38 38 0 0 0 143.5 89.4Z" fill="#1D1D1F" fill-opacity="1" stroke="rgba(255,255,255,.08)"/><text x="136.7" y="78.5" text-anchor="middle" font-size="8.5" font-weight="400" fill="#6E6E73">11A</text><path class="" d="M137.1 55.3 A62 62 0 0 1 162.7 40.5 L169.4 63.5 A38 38 0 0 0 153.7 72.6Z" fill="#1D1D1F" fill-opacity="1" stroke="rgba(255,255,255,.08)"/><text x="155.0" y="60.2" text-anchor="middle" font-size="8.5" font-weight="400" fill="#6E6E73">12A</text><circle cx="180" cy="100" r="34" fill="#000" stroke="rgba(255,255,255,.16)"/><text x="180" y="102" text-anchor="middle" font-size="14" font-weight="500" fill="#D4B26A">8A</text><text x="180" y="115" text-anchor="middle" font-size="7.5" letter-spacing="1" fill="#A1A1A6">A MIN</text></svg></span>
   <span class="tcard__body">
@@ -216,11 +230,11 @@
   </div>
 </footer>
 
-<script src="/assets/js/site.js?v=202612271328" defer></script>
-<script src="/assets/js/motion.js?v=202612271328" defer></script>
-<script src="/assets/js/tools/common.js?v=202612271328" defer></script>
-<script src="/assets/js/dsp.js?v=202612271328" defer></script>
-<script src="/assets/js/tools/keybpm.js?v=202612271328" defer></script>
+<script src="/assets/js/site.js?v=202612301327" defer></script>
+<script src="/assets/js/motion.js?v=202612301327" defer></script>
+<script src="/assets/js/tools/common.js?v=202612301327" defer></script>
+<script src="/assets/js/dsp.js?v=202612301327" defer></script>
+<script src="/assets/js/tools/keybpm.js?v=202612301327" defer></script>
 
 </body>
 </html>

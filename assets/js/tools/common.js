@@ -33,7 +33,7 @@
     return { ctx: ctx, W: W, H: H };
   }
   /* silver for the traces, like the panels; the champagne accent marks targets and selections */
-  var COL = { vfd: "#E8E8ED", mid: "rgba(232,232,237,0.62)", dim: "rgba(232,232,237,0.16)", ghost: "rgba(232,232,237,0.07)", over: "#FF5A40", grid: "rgba(232,232,237,0.10)", white: "#FFFFFF", accent: "#D4B26A" };
+  var COL = { vfd: "#F6F2EA", mid: "rgba(246,242,234,0.62)", dim: "rgba(246,242,234,0.16)", ghost: "rgba(246,242,234,0.07)", over: "#FF5A40", grid: "rgba(246,242,234,0.10)", white: "#FFFFFF", accent: "#D8B56C" };
 
   /* File input + drag and drop on a zone */
   function dropzone(zone, onFile) {

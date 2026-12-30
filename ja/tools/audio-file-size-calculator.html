@@ -20,12 +20,12 @@
 <meta property="og:title" content="オーディオファイルのサイズとビットレートの計算機">
 <meta property="og:description" content="サンプルレート、ビット深度、チャンネル数、長さから、WAV、AIFF、FLAC、MP3、AAC ファイルのサイズとビットレートを計算。決まった容量にどれだけの音声が入るかも分かります。">
 <meta property="og:url" content="https://angelopillon.com/ja/tools/audio-file-size-calculator">
-<meta property="og:image" content="https://angelopillon.com/assets/og/ja-tool-filesize.png">
+<meta property="og:image" content="https://angelopillon.com/assets/og/ja-tool-filesize.png?v=2">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="オーディオファイルのサイズとビットレートの計算機">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://angelopillon.com/assets/og/ja-tool-filesize.png">
+<meta name="twitter:image" content="https://angelopillon.com/assets/og/ja-tool-filesize.png?v=2">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 <meta name="google-site-verification" content="wnxrK4aFqeS4J8hFOd8uIUWCX_LBy9Z-C9fXz6y48zY">
 <meta name="theme-color" content="#000000">
@@ -36,7 +36,9 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="alternate" type="application/rss+xml" title="Angelo Pillon スタジオジャーナル" href="/feed.xml">
 <link rel="preload" href="/assets/fonts/mona-sans-vf.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/site.css?v=202612271328">
+<link rel="stylesheet" href="/assets/css/core.css?v=202612301327">
+<link rel="stylesheet" href="/assets/css/tools.css?v=202612301327">
+
 <meta name="google-adsense-account" content="ca-pub-1931563231268808">
 <script async src="https://fundingchoicesmessages.google.com/i/pub-1931563231268808?ers=1"></script><script>(function(){function s(){if(!window.frames.googlefcPresent){if(document.body){var i=document.createElement("iframe");i.style.cssText="width:0;height:0;border:none;z-index:-1000;left:-1000px;top:-1000px;display:none";i.name="googlefcPresent";document.body.appendChild(i);}else{setTimeout(s,0);}}}s();})();</script>
 
@@ -84,10 +86,10 @@
 
 <header class="page-head wrap">
   <ol class="crumbs" aria-label="パンくずリスト"><li><a href="/">ホーム</a></li><li><a href="/ja/tools/">ツール</a></li><li><span aria-current="page">オーディオファイルサイズ計算機</span></li></ol>
-  <h1 class="t-h1">オーディオファイルの<wbr>サイズと<wbr>ビットレートの<wbr>計算機</h1>
-  <p class="t-lead">フォーマットと長さを選ぶと、入力に合わせてサイズとビットレートが更新され、よく納品するフォーマットも並べて表示されます。</p>
+  <h1>オーディオファイルの<wbr>サイズと<wbr>ビットレートの<wbr>計算機</h1>
+  <p class="lead">フォーマットと長さを選ぶと、入力に合わせてサイズとビットレートが更新され、よく納品するフォーマットも並べて表示されます。</p>
 </header>
-<section class="wrap tool-wrap">
+<section class="wrap tool">
   <div class="glass panel" id="filesize">
   <div class="controls" style="align-items:flex-end;flex-wrap:wrap">
     <label class="gfield"><span>フォーマット</span><select data-fmt><option value="pcm">WAV / AIFF（非圧縮）</option><option value="flac">FLAC（ロスレス）</option><option value="mp3">MP3</option><option value="aac">AAC / M4A</option></select></label>
@@ -113,12 +115,17 @@
   <p class="note">音楽 CD：16 bit / 44.1 kHz で 74〜80 分、約 700 MB。</p>
 </div>
   
-  <section class="tsteps" aria-labelledby="h-steps">
-    <h2 id="h-steps">使い方</h2>
-    <ol><li><span class="tsteps__n" aria-hidden="true">1</span><h3>フォーマットを選ぶ</h3><p>WAV か AIFF、FLAC、MP3、AAC。サンプルレートとビット深度、またはビットレートも設定します。</p></li><li><span class="tsteps__n" aria-hidden="true">2</span><h3>長さを入力</h3><p>曲、アルバム、セッションの長さを分と秒で入力します。</p></li><li><span class="tsteps__n" aria-hidden="true">3</span><h3>サイズとビットレートを読む</h3><p>MB 単位のサイズ（macOS と Windows それぞれの表示）、ビットレート、そしてよく納品するフォーマットでの同じ長さのサイズ。</p></li></ol>
-  </section>
-  <div class="explain prose">
-    <h2>サイズの計算方法</h2>
+</section>
+<section class="band band--coal" aria-labelledby="h-steps">
+  <div class="wrap">
+    <h2 class="t2" id="h-steps">使い方</h2>
+    <ol class="steps steps--3"><li><h3 class="t3">フォーマットを選ぶ</h3><p>WAV か AIFF、FLAC、MP3、AAC。サンプルレートとビット深度、またはビットレートも設定します。</p></li><li><h3 class="t3">長さを入力</h3><p>曲、アルバム、セッションの長さを分と秒で入力します。</p></li><li><h3 class="t3">サイズとビットレートを読む</h3><p>MB 単位のサイズ（macOS と Windows それぞれの表示）、ビットレート、そしてよく納品するフォーマットでの同じ長さのサイズ。</p></li></ol>
+  </div>
+</section>
+<section class="band">
+  <div class="wrap">
+    <div class="explain prose">
+      <h2>サイズの計算方法</h2>
 <p>非圧縮の WAV や AIFF ファイルは単純な算数です。サンプルレート × ビット深度 × チャンネル数で 1 秒あたりのビット数が出て、あとは長さを掛けるだけです。24 bit、48 kHz のステレオ音声 3 分は、1 秒あたり 288,000 バイト、約 51.8 MB になります。MP3 と AAC はビットレートが固定なので、サイズはそのビットレートと長さだけで決まります。FLAC はロスレスですが圧縮がかかり、どれだけ縮むかは音楽次第です。密度が高く音の大きいマスターは、静かなアコースティック録音ほどは縮みません。</p>
 <h2>MB か MiB か</h2>
 <p>計算機はサイズを 10 進のメガバイトで表示します。macOS やストレージメーカーと同じ数え方です。Windows は 1,000 ではなく 1,024 で割るので、同じファイルでも小さい数字になります。ページには両方の値が出ています。</p>
@@ -128,37 +135,44 @@
 <li><strong>ディストリビューターへ：</strong> ふつうは 16 bit か 24 bit、44.1 kHz 以上の WAV で、先方の仕様に従います。全体の一覧は <a href="/master-delivery-formats">Master delivery formats</a>（英語）にあります。</li>
 <li><strong>4 GB を超える場合：</strong> 標準の WAV ファイルは 4 GB を超えられません。高いサンプルレートでの長時間のマルチトラック録音には、RF64 か BWF64 が必要です。</li>
 </ul>
-    <aside class="callout"><p>数値が目標から外れている、あるいはその数値が自分の曲にとって何を意味するのか分からない。それを解決するのが、私が毎日している仕事です。</p><a class="cta" href="/#contact">ミックス・マスタリングを依頼する</a></aside>
+    </div>
+    <aside class="ask"><p>数値が目標から外れている、あるいはその数値が自分の曲にとって何を意味するのか分からない。それを解決するのが、私が毎日している仕事です。</p><a class="btn" href="/#contact">ミックス・マスタリングを依頼する</a></aside>
   </div>
-  <section class="tfaq" aria-labelledby="h-faq">
-    <h2 id="h-faq">よくある質問</h2>
+</section>
+<section class="band band--coal" aria-labelledby="h-faq">
+  <div class="wrap duo">
+    <div class="duo__head"><h2 class="t2" id="h-faq">よくある質問</h2></div>
     <div class="faq"><details open><summary>3 分の WAV ファイルのサイズはどのくらいですか？</summary><div><p>16 bit・44.1 kHz のステレオで約 31.8 MB、24 bit・48 kHz で約 51.8 MB、32 bit フロート・48 kHz で約 69.1 MB です。</p></div></details><details><summary>オーディオファイルのサイズはどう計算しますか？</summary><div><p>サンプルレート、ビット深度、チャンネル数を掛けて 1 秒あたりのビット数を求め、8 で割ってバイトに直し、秒単位の長さを掛けます。</p></div></details><details><summary>WAV ファイルのビットレートはいくつですか？</summary><div><p>サンプルレート × ビット深度 × チャンネル数です。CD 品質で 1,411 kbps、24 bit・48 kHz のステレオで 2,304 kbps になります。</p></div></details><details><summary>FLAC は WAV よりどのくらい小さくなりますか？</summary><div><p>ふつうは WAV の 50〜70% のサイズで、音質の劣化はありません。密度が高く音の大きいマスターは、静かな録音ほどは縮みません。</p></div></details><details><summary>WAV ファイルが 4 GB までなのはなぜですか？</summary><div><p>標準の WAV ヘッダーは、サイズを 32 ビットで記録するからです。それより長いファイルには RF64 か BWF64 が必要で、ほとんどの DAW で書き出せます。</p></div></details></div>
-  </section>
-  
-  <section class="tguides" aria-labelledby="h-guides">
-    <h2 id="h-guides">関連ガイド（英語）</h2>
+  </div>
+</section>
+
+<section class="band" aria-labelledby="h-guides">
+  <div class="wrap">
+    <h2 class="t2" id="h-guides">関連ガイド（英語）</h2>
     <div class="reads">
   <a class="read" href="/master-delivery-formats">
-    <span class="read__img" aria-hidden="true"><svg viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice" role="presentation"><line x1="0" y1="31.0" x2="320" y2="31.0"/><rect x="18.0" y="84.3" width="3.4" height="11.3" rx="1.7"/><rect x="24.2" y="84.6" width="3.4" height="10.8" rx="1.7"/><rect x="30.3" y="85.2" width="3.4" height="9.5" rx="1.7"/><rect x="36.5" y="85.5" width="3.4" height="8.9" rx="1.7"/><rect x="42.7" y="85.0" width="3.4" height="10.1" rx="1.7"/><rect x="48.9" y="84.8" width="3.4" height="10.3" rx="1.7"/><rect x="55.0" y="80.0" width="3.4" height="19.9" rx="1.7"/><rect x="61.2" y="74.1" width="3.4" height="31.8" rx="1.7"/><rect x="67.4" y="64.3" width="3.4" height="51.4" rx="1.7"/><rect x="73.6" y="44.0" width="3.4" height="91.9" rx="1.7"/><rect x="79.7" y="41.0" width="3.4" height="98.0" rx="1.7" class="is-hot"/><rect x="85.9" y="50.5" width="3.4" height="78.9" rx="1.7"/><rect x="92.1" y="47.0" width="3.4" height="86.0" rx="1.7"/><rect x="98.3" y="64.9" width="3.4" height="50.2" rx="1.7"/><rect x="104.4" y="73.4" width="3.4" height="33.2" rx="1.7"/><rect x="110.6" y="81.8" width="3.4" height="16.3" rx="1.7"/><rect x="116.8" y="82.3" width="3.4" height="15.4" rx="1.7"/><rect x="123.0" y="82.8" width="3.4" height="14.4" rx="1.7"/><rect x="129.1" y="81.2" width="3.4" height="17.7" rx="1.7"/><rect x="135.3" y="77.7" width="3.4" height="24.6" rx="1.7"/><rect x="141.5" y="67.0" width="3.4" height="45.9" rx="1.7"/><rect x="147.7" y="59.4" width="3.4" height="61.3" rx="1.7"/><rect x="153.8" y="52.9" width="3.4" height="74.2" rx="1.7"/><rect x="160.0" y="63.1" width="3.4" height="53.8" rx="1.7"/><rect x="166.2" y="59.0" width="3.4" height="61.9" rx="1.7"/><rect x="172.3" y="67.2" width="3.4" height="45.6" rx="1.7"/><rect x="178.5" y="68.7" width="3.4" height="42.6" rx="1.7"/><rect x="184.7" y="65.3" width="3.4" height="49.4" rx="1.7"/><rect x="190.9" y="55.6" width="3.4" height="68.7" rx="1.7"/><rect x="197.0" y="63.0" width="3.4" height="54.1" rx="1.7"/><rect x="203.2" y="48.1" width="3.4" height="83.8" rx="1.7"/><rect x="209.4" y="54.0" width="3.4" height="72.0" rx="1.7"/><rect x="215.6" y="50.0" width="3.4" height="79.9" rx="1.7"/><rect x="221.7" y="37.9" width="3.4" height="104.2" rx="1.7" class="is-hot"/><rect x="227.9" y="45.8" width="3.4" height="88.5" rx="1.7"/><rect x="234.1" y="31.0" width="3.4" height="118.0" rx="1.7" class="is-hot"/><rect x="240.3" y="49.1" width="3.4" height="81.8" rx="1.7"/><rect x="246.4" y="47.6" width="3.4" height="84.8" rx="1.7"/><rect x="252.6" y="41.4" width="3.4" height="97.3" rx="1.7" class="is-hot"/><rect x="258.8" y="58.9" width="3.4" height="62.3" rx="1.7"/><rect x="265.0" y="58.0" width="3.4" height="64.1" rx="1.7"/><rect x="271.1" y="63.2" width="3.4" height="53.6" rx="1.7"/><rect x="277.3" y="70.0" width="3.4" height="40.0" rx="1.7"/><rect x="283.5" y="73.0" width="3.4" height="33.9" rx="1.7"/><rect x="289.7" y="71.2" width="3.4" height="37.6" rx="1.7"/><rect x="295.8" y="73.9" width="3.4" height="32.2" rx="1.7"/></svg></span>
-    <span class="front__meta">Mastering<span>3 分</span></span>
+    <span class="post__img" aria-hidden="true"><svg viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice" role="presentation"><line x1="0" y1="31.0" x2="320" y2="31.0"/><rect x="18.0" y="84.3" width="3.4" height="11.3" rx="1.7"/><rect x="24.2" y="84.6" width="3.4" height="10.8" rx="1.7"/><rect x="30.3" y="85.2" width="3.4" height="9.5" rx="1.7"/><rect x="36.5" y="85.5" width="3.4" height="8.9" rx="1.7"/><rect x="42.7" y="85.0" width="3.4" height="10.1" rx="1.7"/><rect x="48.9" y="84.8" width="3.4" height="10.3" rx="1.7"/><rect x="55.0" y="80.0" width="3.4" height="19.9" rx="1.7"/><rect x="61.2" y="74.1" width="3.4" height="31.8" rx="1.7"/><rect x="67.4" y="64.3" width="3.4" height="51.4" rx="1.7"/><rect x="73.6" y="44.0" width="3.4" height="91.9" rx="1.7"/><rect x="79.7" y="41.0" width="3.4" height="98.0" rx="1.7" class="is-hot"/><rect x="85.9" y="50.5" width="3.4" height="78.9" rx="1.7"/><rect x="92.1" y="47.0" width="3.4" height="86.0" rx="1.7"/><rect x="98.3" y="64.9" width="3.4" height="50.2" rx="1.7"/><rect x="104.4" y="73.4" width="3.4" height="33.2" rx="1.7"/><rect x="110.6" y="81.8" width="3.4" height="16.3" rx="1.7"/><rect x="116.8" y="82.3" width="3.4" height="15.4" rx="1.7"/><rect x="123.0" y="82.8" width="3.4" height="14.4" rx="1.7"/><rect x="129.1" y="81.2" width="3.4" height="17.7" rx="1.7"/><rect x="135.3" y="77.7" width="3.4" height="24.6" rx="1.7"/><rect x="141.5" y="67.0" width="3.4" height="45.9" rx="1.7"/><rect x="147.7" y="59.4" width="3.4" height="61.3" rx="1.7"/><rect x="153.8" y="52.9" width="3.4" height="74.2" rx="1.7"/><rect x="160.0" y="63.1" width="3.4" height="53.8" rx="1.7"/><rect x="166.2" y="59.0" width="3.4" height="61.9" rx="1.7"/><rect x="172.3" y="67.2" width="3.4" height="45.6" rx="1.7"/><rect x="178.5" y="68.7" width="3.4" height="42.6" rx="1.7"/><rect x="184.7" y="65.3" width="3.4" height="49.4" rx="1.7"/><rect x="190.9" y="55.6" width="3.4" height="68.7" rx="1.7"/><rect x="197.0" y="63.0" width="3.4" height="54.1" rx="1.7"/><rect x="203.2" y="48.1" width="3.4" height="83.8" rx="1.7"/><rect x="209.4" y="54.0" width="3.4" height="72.0" rx="1.7"/><rect x="215.6" y="50.0" width="3.4" height="79.9" rx="1.7"/><rect x="221.7" y="37.9" width="3.4" height="104.2" rx="1.7" class="is-hot"/><rect x="227.9" y="45.8" width="3.4" height="88.5" rx="1.7"/><rect x="234.1" y="31.0" width="3.4" height="118.0" rx="1.7" class="is-hot"/><rect x="240.3" y="49.1" width="3.4" height="81.8" rx="1.7"/><rect x="246.4" y="47.6" width="3.4" height="84.8" rx="1.7"/><rect x="252.6" y="41.4" width="3.4" height="97.3" rx="1.7" class="is-hot"/><rect x="258.8" y="58.9" width="3.4" height="62.3" rx="1.7"/><rect x="265.0" y="58.0" width="3.4" height="64.1" rx="1.7"/><rect x="271.1" y="63.2" width="3.4" height="53.6" rx="1.7"/><rect x="277.3" y="70.0" width="3.4" height="40.0" rx="1.7"/><rect x="283.5" y="73.0" width="3.4" height="33.9" rx="1.7"/><rect x="289.7" y="71.2" width="3.4" height="37.6" rx="1.7"/><rect x="295.8" y="73.9" width="3.4" height="32.2" rx="1.7"/></svg></span>
+    <span class="post__meta">Mastering <time>3 分</time></span>
     <h3>Master delivery formats: bit depth, sample rate, dither and metadata</h3>
   </a>
   <a class="read" href="/sample-rate-44-1-48-or-96-khz">
-    <span class="read__img" aria-hidden="true"><img src="/.netlify/images?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F2%2F26%2FTASCAM_Track_Factory_Project_-_Intel_NUC_TASCAM_ver._pre-loaded_with_SONAR_Professional%252C_US-2x2_USB_Audio_Interface%252C_TM-80_Condenser_Microphone%252C_TH-02_Headphone_-_2017_NAMM_Show_%25282017-01-20_15.52.21_by_Pete_Brown_%2540_Flickr_32473938735%2529.jpg%2F1920px-TASCAM_Track_Factory_Project_-_Intel_NUC_TASCAM_ver._pre-loaded_with_SONAR_Professional%252C_US-2x2_USB_Audio_Interface%252C_TM-80_Condenser_Microphone%252C_TH-02_Headphone_-_2017_NAMM_Show_%25282017-01-20_15.52.21_by_Pete_Brown_%2540_Flickr_32473938735%2529.jpg&amp;w=720&amp;q=82" alt="" loading="lazy" decoding="async"></span>
-    <span class="front__meta">Mixing<span>3 分</span></span>
+    <span class="post__img" aria-hidden="true"><img src="/.netlify/images?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F2%2F26%2FTASCAM_Track_Factory_Project_-_Intel_NUC_TASCAM_ver._pre-loaded_with_SONAR_Professional%252C_US-2x2_USB_Audio_Interface%252C_TM-80_Condenser_Microphone%252C_TH-02_Headphone_-_2017_NAMM_Show_%25282017-01-20_15.52.21_by_Pete_Brown_%2540_Flickr_32473938735%2529.jpg%2F1920px-TASCAM_Track_Factory_Project_-_Intel_NUC_TASCAM_ver._pre-loaded_with_SONAR_Professional%252C_US-2x2_USB_Audio_Interface%252C_TM-80_Condenser_Microphone%252C_TH-02_Headphone_-_2017_NAMM_Show_%25282017-01-20_15.52.21_by_Pete_Brown_%2540_Flickr_32473938735%2529.jpg&amp;w=720&amp;q=82" alt="" loading="lazy" decoding="async"></span>
+    <span class="post__meta">Mixing <time>3 分</time></span>
     <h3>44.1, 48 or 96 kHz: which sample rate should you record and mix at?</h3>
   </a>
   <a class="read" href="/export-tracks-for-mixing-and-mastering">
-    <span class="read__img" aria-hidden="true"><svg viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice" role="presentation"><line x1="0" y1="31.0" x2="320" y2="31.0"/><rect x="18.0" y="81.7" width="3.4" height="16.7" rx="1.7"/><rect x="24.2" y="80.3" width="3.4" height="19.3" rx="1.7"/><rect x="30.3" y="80.1" width="3.4" height="19.8" rx="1.7"/><rect x="36.5" y="68.8" width="3.4" height="42.5" rx="1.7"/><rect x="42.7" y="63.9" width="3.4" height="52.2" rx="1.7"/><rect x="48.9" y="48.8" width="3.4" height="82.4" rx="1.7"/><rect x="55.0" y="43.1" width="3.4" height="93.8" rx="1.7"/><rect x="61.2" y="49.4" width="3.4" height="81.3" rx="1.7"/><rect x="67.4" y="49.2" width="3.4" height="81.5" rx="1.7"/><rect x="73.6" y="70.2" width="3.4" height="39.7" rx="1.7"/><rect x="79.7" y="78.1" width="3.4" height="23.8" rx="1.7"/><rect x="85.9" y="80.5" width="3.4" height="18.9" rx="1.7"/><rect x="92.1" y="83.0" width="3.4" height="14.1" rx="1.7"/><rect x="98.3" y="83.8" width="3.4" height="12.5" rx="1.7"/><rect x="104.4" y="84.8" width="3.4" height="10.3" rx="1.7"/><rect x="110.6" y="84.7" width="3.4" height="10.7" rx="1.7"/><rect x="116.8" y="83.0" width="3.4" height="14.0" rx="1.7"/><rect x="123.0" y="83.1" width="3.4" height="13.8" rx="1.7"/><rect x="129.1" y="83.0" width="3.4" height="14.0" rx="1.7"/><rect x="135.3" y="83.8" width="3.4" height="12.4" rx="1.7"/><rect x="141.5" y="83.2" width="3.4" height="13.6" rx="1.7"/><rect x="147.7" y="83.9" width="3.4" height="12.2" rx="1.7"/><rect x="153.8" y="83.1" width="3.4" height="13.8" rx="1.7"/><rect x="160.0" y="83.2" width="3.4" height="13.5" rx="1.7"/><rect x="166.2" y="83.1" width="3.4" height="13.8" rx="1.7"/><rect x="172.3" y="84.3" width="3.4" height="11.4" rx="1.7"/><rect x="178.5" y="84.3" width="3.4" height="11.4" rx="1.7"/><rect x="184.7" y="83.4" width="3.4" height="13.2" rx="1.7"/><rect x="190.9" y="83.5" width="3.4" height="13.0" rx="1.7"/><rect x="197.0" y="83.5" width="3.4" height="12.9" rx="1.7"/><rect x="203.2" y="82.5" width="3.4" height="15.1" rx="1.7"/><rect x="209.4" y="82.1" width="3.4" height="15.8" rx="1.7"/><rect x="215.6" y="83.0" width="3.4" height="14.0" rx="1.7"/><rect x="221.7" y="84.3" width="3.4" height="11.4" rx="1.7"/><rect x="227.9" y="79.9" width="3.4" height="20.2" rx="1.7"/><rect x="234.1" y="80.8" width="3.4" height="18.5" rx="1.7"/><rect x="240.3" y="72.1" width="3.4" height="35.8" rx="1.7"/><rect x="246.4" y="66.4" width="3.4" height="47.2" rx="1.7"/><rect x="252.6" y="39.0" width="3.4" height="102.0" rx="1.7" class="is-hot"/><rect x="258.8" y="31.0" width="3.4" height="118.0" rx="1.7" class="is-hot"/><rect x="265.0" y="32.2" width="3.4" height="115.5" rx="1.7" class="is-hot"/><rect x="271.1" y="34.6" width="3.4" height="110.7" rx="1.7" class="is-hot"/><rect x="277.3" y="53.7" width="3.4" height="72.6" rx="1.7"/><rect x="283.5" y="68.5" width="3.4" height="42.9" rx="1.7"/><rect x="289.7" y="75.8" width="3.4" height="28.5" rx="1.7"/><rect x="295.8" y="78.1" width="3.4" height="23.8" rx="1.7"/></svg></span>
-    <span class="front__meta">Tutorial<span>5 分</span></span>
+    <span class="post__img" aria-hidden="true"><svg viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice" role="presentation"><line x1="0" y1="31.0" x2="320" y2="31.0"/><rect x="18.0" y="81.7" width="3.4" height="16.7" rx="1.7"/><rect x="24.2" y="80.3" width="3.4" height="19.3" rx="1.7"/><rect x="30.3" y="80.1" width="3.4" height="19.8" rx="1.7"/><rect x="36.5" y="68.8" width="3.4" height="42.5" rx="1.7"/><rect x="42.7" y="63.9" width="3.4" height="52.2" rx="1.7"/><rect x="48.9" y="48.8" width="3.4" height="82.4" rx="1.7"/><rect x="55.0" y="43.1" width="3.4" height="93.8" rx="1.7"/><rect x="61.2" y="49.4" width="3.4" height="81.3" rx="1.7"/><rect x="67.4" y="49.2" width="3.4" height="81.5" rx="1.7"/><rect x="73.6" y="70.2" width="3.4" height="39.7" rx="1.7"/><rect x="79.7" y="78.1" width="3.4" height="23.8" rx="1.7"/><rect x="85.9" y="80.5" width="3.4" height="18.9" rx="1.7"/><rect x="92.1" y="83.0" width="3.4" height="14.1" rx="1.7"/><rect x="98.3" y="83.8" width="3.4" height="12.5" rx="1.7"/><rect x="104.4" y="84.8" width="3.4" height="10.3" rx="1.7"/><rect x="110.6" y="84.7" width="3.4" height="10.7" rx="1.7"/><rect x="116.8" y="83.0" width="3.4" height="14.0" rx="1.7"/><rect x="123.0" y="83.1" width="3.4" height="13.8" rx="1.7"/><rect x="129.1" y="83.0" width="3.4" height="14.0" rx="1.7"/><rect x="135.3" y="83.8" width="3.4" height="12.4" rx="1.7"/><rect x="141.5" y="83.2" width="3.4" height="13.6" rx="1.7"/><rect x="147.7" y="83.9" width="3.4" height="12.2" rx="1.7"/><rect x="153.8" y="83.1" width="3.4" height="13.8" rx="1.7"/><rect x="160.0" y="83.2" width="3.4" height="13.5" rx="1.7"/><rect x="166.2" y="83.1" width="3.4" height="13.8" rx="1.7"/><rect x="172.3" y="84.3" width="3.4" height="11.4" rx="1.7"/><rect x="178.5" y="84.3" width="3.4" height="11.4" rx="1.7"/><rect x="184.7" y="83.4" width="3.4" height="13.2" rx="1.7"/><rect x="190.9" y="83.5" width="3.4" height="13.0" rx="1.7"/><rect x="197.0" y="83.5" width="3.4" height="12.9" rx="1.7"/><rect x="203.2" y="82.5" width="3.4" height="15.1" rx="1.7"/><rect x="209.4" y="82.1" width="3.4" height="15.8" rx="1.7"/><rect x="215.6" y="83.0" width="3.4" height="14.0" rx="1.7"/><rect x="221.7" y="84.3" width="3.4" height="11.4" rx="1.7"/><rect x="227.9" y="79.9" width="3.4" height="20.2" rx="1.7"/><rect x="234.1" y="80.8" width="3.4" height="18.5" rx="1.7"/><rect x="240.3" y="72.1" width="3.4" height="35.8" rx="1.7"/><rect x="246.4" y="66.4" width="3.4" height="47.2" rx="1.7"/><rect x="252.6" y="39.0" width="3.4" height="102.0" rx="1.7" class="is-hot"/><rect x="258.8" y="31.0" width="3.4" height="118.0" rx="1.7" class="is-hot"/><rect x="265.0" y="32.2" width="3.4" height="115.5" rx="1.7" class="is-hot"/><rect x="271.1" y="34.6" width="3.4" height="110.7" rx="1.7" class="is-hot"/><rect x="277.3" y="53.7" width="3.4" height="72.6" rx="1.7"/><rect x="283.5" y="68.5" width="3.4" height="42.9" rx="1.7"/><rect x="289.7" y="75.8" width="3.4" height="28.5" rx="1.7"/><rect x="295.8" y="78.1" width="3.4" height="23.8" rx="1.7"/></svg></span>
+    <span class="post__meta">Tutorial <time>5 分</time></span>
     <h3>How to export tracks for mixing and mastering: Ableton, FL Studio, Logic, Pro Tools and Cubase</h3>
   </a>
   
 </div>
-  </section>
-  <div class="related trel">
-    <h2>その他の無料ツール</h2>
-    <div class="tgrid tgrid--3">
+  </div>
+</section>
+<section class="band band--coal" aria-labelledby="h-others">
+  <div class="wrap">
+    <h2 class="t2" id="h-others">その他の無料ツール</h2>
+    <div class="tgrid">
       <a class="tcard tcard--compact" href="/ja/tools/streaming-royalties-calculator">
   <span class="tcard__face" aria-hidden="true"><svg class="tface" viewBox="0 0 360 200" role="img" aria-label="Streaming royalties calculator" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', sans-serif"><text x="30" y="38" font-size="10.5" fill="#A1A1A6">Amazon Music</text><rect class="tf-glow" x="132" y="29.5" width="136.4" height="9" rx="4.5" fill="#F5F5F7" fill-opacity="0.5"/><text x="276.4" y="37.5" font-size="9.5" fill="#6E6E73">$8.80</text><text x="30" y="60" font-size="10.5" fill="#A1A1A6">Tidal</text><rect class="tf-glow" x="132" y="51.5" width="105.4" height="9" rx="4.5" fill="#F5F5F7" fill-opacity="0.5"/><text x="245.4" y="59.5" font-size="9.5" fill="#6E6E73">$6.80</text><text x="30" y="82" font-size="10.5" fill="#A1A1A6">Apple Music</text><rect class="tf-glow" x="132" y="73.5" width="96.1" height="9" rx="4.5" fill="#F5F5F7" fill-opacity="0.5"/><text x="236.1" y="81.5" font-size="9.5" fill="#6E6E73">$6.20</text><text x="30" y="104" font-size="10.5" fill="#A1A1A6">YouTube Music</text><rect class="tf-glow" x="132" y="95.5" width="74.4" height="9" rx="4.5" fill="#F5F5F7" fill-opacity="0.5"/><text x="214.4" y="103.5" font-size="9.5" fill="#6E6E73">$4.80</text><text x="30" y="126" font-size="10.5" fill="#A1A1A6">Deezer</text><rect class="tf-glow" x="132" y="117.5" width="74.4" height="9" rx="4.5" fill="#F5F5F7" fill-opacity="0.5"/><text x="214.4" y="125.5" font-size="9.5" fill="#6E6E73">$4.80</text><text x="30" y="148" font-size="10.5" fill="#F5F5F7">Spotify</text><rect class="" x="132" y="139.5" width="46.5" height="9" rx="4.5" fill="#D4B26A" fill-opacity="1"/><text x="186.5" y="147.5" font-size="9.5" fill="#D4B26A">$3.00</text><text x="30" y="184" font-size="9" letter-spacing="1.4" fill="#6E6E73">PER 1,000 STREAMS</text></svg></span>
   <span class="tcard__body">
@@ -218,10 +232,10 @@
   </div>
 </footer>
 
-<script src="/assets/js/site.js?v=202612271328" defer></script>
-<script src="/assets/js/motion.js?v=202612271328" defer></script>
-<script src="/assets/js/tools/common.js?v=202612271328" defer></script>
-<script src="/assets/js/tools/filesize.js?v=202612271328" defer></script>
+<script src="/assets/js/site.js?v=202612301327" defer></script>
+<script src="/assets/js/motion.js?v=202612301327" defer></script>
+<script src="/assets/js/tools/common.js?v=202612301327" defer></script>
+<script src="/assets/js/tools/filesize.js?v=202612301327" defer></script>
 
 </body>
 </html>

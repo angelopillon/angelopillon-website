@@ -129,18 +129,27 @@
   var hub = $("[data-hub]");
   if (hub) {
     var q = $("[data-hub-search]", hub), chips = $$("[data-filter]", hub), rows = $$("[data-row]", hub);
-    var empty = $(".hub-empty", hub), count = $(".hub-count", hub), cat = "all";
+    var empty = $(".hub-empty", hub), count = $(".hub-count", hub), more = $("[data-hub-more]", hub), cat = "all";
+    /* every article is in the page; they are shown a page at a time, so the list never runs for metres on a phone */
+    var PAGE = parseInt(hub.getAttribute("data-page"), 10) || 1e6, limit = PAGE;
     var norm = function (s) { return (s || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, ""); };
-    var apply = function () {
-      var term = norm(q && q.value).trim(), shown = 0;
-      rows.forEach(function (r) {
-        var okCat = cat === "all" || (r.getAttribute("data-cat") || "").split(" ").indexOf(cat) >= 0;
-        var okQ = !term || norm(r.getAttribute("data-text")).indexOf(term) >= 0;
-        r.hidden = !(okCat && okQ); if (!r.hidden) shown++;
+    var texts = rows.map(function (r) { return norm(r.getAttribute("data-text")); });
+    var apply = function (keep) {
+      var term = norm(q && q.value).trim(), found = 0;
+      if (keep !== true) limit = PAGE;
+      rows.forEach(function (r, i) {
+        var ok = (cat === "all" || (r.getAttribute("data-cat") || "").split(" ").indexOf(cat) >= 0) && (!term || texts[i].indexOf(term) >= 0);
+        if (ok) found++;
+        r.hidden = !ok || found > limit;
       });
-      if (empty) empty.hidden = shown > 0;
-      if (count) count.textContent = (count.getAttribute("data-tpl") || "{n}").replace("{n}", shown);
+      if (empty) empty.hidden = found > 0;
+      if (more) more.hidden = found <= limit;
+      if (count) count.textContent = (count.getAttribute("data-tpl") || "{n}").replace("{n}", found);
     };
+    if (more) more.addEventListener("click", function () {
+      var from = limit; limit += PAGE; apply(true);
+      var next = rows.filter(function (r) { return !r.hidden; })[from]; if (next) next.focus({ preventScroll: true });
+    });
     if (q) q.addEventListener("input", apply);
     chips.forEach(function (c) {
       c.addEventListener("click", function () {

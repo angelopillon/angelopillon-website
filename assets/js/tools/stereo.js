@@ -38,7 +38,7 @@
     var c = A.canvas(cv), ctx = c.ctx, W = c.W, H = c.H, mL = 30, mB = 18;
     ctx.clearRect(0, 0, W, H);
     var Y = function (v) { return 6 + (1 - v) / 2 * (H - 6 - mB); }, X = function (t) { return mL + t / S.dur * (W - mL - 4); };
-    ctx.font = "600 10px 'Hubot Sans', sans-serif"; ctx.fillStyle = A.COL.mid; ctx.textAlign = "right";
+    ctx.font = "600 10px 'Mona Sans', sans-serif"; ctx.fillStyle = A.COL.mid; ctx.textAlign = "right";
     [1, 0.5, 0, -0.5, -1].forEach(function (g) { var y = Math.round(Y(g)) + 0.5; ctx.strokeStyle = g === 0 ? "rgba(255,90,64,0.45)" : A.COL.grid; ctx.beginPath(); ctx.moveTo(mL, y); ctx.lineTo(W, y); ctx.stroke(); ctx.fillText((g > 0 ? "+" : "") + g, mL - 6, y + 3); });
     ctx.textAlign = "center"; var step = S.dur > 240 ? 60 : 30; for (var s = 0; s <= S.dur; s += step) ctx.fillText(A.fmtTime(s), X(s), H - 4);
     ctx.lineWidth = 1.5;
@@ -57,14 +57,14 @@
     ctx.beginPath(); ctx.moveTo(cx, cy - r); ctx.lineTo(cx, cy + r); ctx.moveTo(cx - r, cy); ctx.lineTo(cx + r, cy);
     ctx.moveTo(cx - r * 0.707, cy - r * 0.707); ctx.lineTo(cx + r * 0.707, cy + r * 0.707); ctx.moveTo(cx + r * 0.707, cy - r * 0.707); ctx.lineTo(cx - r * 0.707, cy + r * 0.707); ctx.stroke();
     ctx.beginPath(); ctx.arc(cx, cy, r, 0, Math.PI * 2); ctx.stroke();
-    ctx.fillStyle = A.COL.mid; ctx.font = "600 10px 'Hubot Sans', sans-serif"; ctx.textAlign = "center";
+    ctx.fillStyle = A.COL.mid; ctx.font = "600 10px 'Mona Sans', sans-serif"; ctx.textAlign = "center";
     ctx.fillText("M", cx, cy - r - 0 + 12); ctx.fillText("L", cx - r * 0.707 + 10, cy - r * 0.707 + 4); ctx.fillText("R", cx + r * 0.707 - 10, cy - r * 0.707 + 4); ctx.fillText("S", cx + r - 10, cy - 6);
     return { cx: cx, cy: cy, r: r };
   }
   function plot(ctx, g, L, R, n, alpha) {
     var peak = 1e-6; for (var i = 0; i < n; i++) { var a = Math.abs(L[i]) + Math.abs(R[i]); if (a > peak) peak = a; }
     var k = g.r / Math.max(0.25, peak) * 0.95;
-    ctx.fillStyle = "rgba(232,232,237," + alpha + ")";
+    ctx.fillStyle = "rgba(246,242,234," + alpha + ")";
     for (var j = 0; j < n; j++) { var m = (L[j] + R[j]) * 0.7071, s = (L[j] - R[j]) * 0.7071; ctx.fillRect(g.cx - s * k, g.cy - m * k, 1.2, 1.2); }
   }
   function drawScope() {
