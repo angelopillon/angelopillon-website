@@ -122,14 +122,14 @@ html:not(.is-intro) .ident:not(.is-off){ display:none; }
 @keyframes dawn{ to{ filter:brightness(1); } }
 .ident.is-off{ opacity:0; transition:opacity .45s ease; }
 .is-intro .stage__poster{ opacity:0; }
-.is-intro :is(.site-header, .hero__cta, .hero .lead, .stage__deck, .part, .proof){ opacity:0; }
+.is-intro :is(.site-header, .hero__cta, .hero__reply, .hero .lead, .stage__deck, .part, .proof){ opacity:0; }
 .is-intro :is(.site-header, .hero__in, .proof){ pointer-events:none; }
 .is-intro .hero h1 span{ --l:0; }
 .hero h1 span{ padding-bottom:.2em; margin-bottom:-.2em; }
 :is(.is-intro, .is-entering) .hero h1 span{ -webkit-mask:linear-gradient(100deg, #000 calc(var(--l) * 150% - 50%), transparent calc(var(--l) * 150%)); mask:linear-gradient(100deg, #000 calc(var(--l) * 150% - 50%), transparent calc(var(--l) * 150%)); }
 .is-entering .hero h1 span{ transition:--l 1.3s cubic-bezier(.35,.05,.25,1); } .is-entering .hero h1 span + span{ transition-delay:.16s; }
-.is-entering :where(.site-header, .hero__cta, .hero .lead, .stage__deck, .part, .proof){ transition:opacity .9s ease; }
-.is-entering .hero .lead{ transition-delay:.35s; } .is-entering .hero__cta{ transition-delay:.5s; } .is-entering .stage__deck{ transition-delay:.6s; } .is-entering .part{ transition-delay:.75s; } .is-entering .proof{ transition-delay:.85s; } .is-entering .site-header{ transition-delay:.2s; }
+.is-entering :where(.site-header, .hero__cta, .hero__reply, .hero .lead, .stage__deck, .part, .proof){ transition:opacity .9s ease; }
+.is-entering .hero .lead{ transition-delay:.35s; } .is-entering .hero__cta{ transition-delay:.5s; } .is-entering .hero__reply{ transition-delay:.58s; } .is-entering .stage__deck{ transition-delay:.6s; } .is-entering .part{ transition-delay:.75s; } .is-entering .proof{ transition-delay:.85s; } .is-entering .site-header{ transition-delay:.2s; }
 
 @media (min-width:600px) and (max-width:1000px){ .hero h1.t1{ font-size:clamp(3.25rem, 8.1vw, 5rem); } }
 

@@ -5,7 +5,7 @@ CASES: what the meter, the stereo analyser and the A/B player say about the trac
 The conditions are in assets/js/tools/*.js. Nothing here promises a result: it says what the numbers mean and what I would do."""
 import re
 
-CTA = {"it": "Invia un brano", "en": "Send a track", "de": "Track senden", "es": "Enviar un tema", "pt": "Enviar uma faixa", "zh": "发送歌曲", "ja": "曲を送る"}
+CTA = {"it": "Invia un brano", "en": "Send a track", "de": "Track senden", "es": "Envía un tema", "pt": "Envie uma faixa", "zh": "发送歌曲", "ja": "曲を送る"}
 CTA_THIS = {"it": "Mandami questo brano", "en": "Send me this track", "de": "Diesen Track schicken", "es": "Envíame este tema", "pt": "Enviar esta faixa", "zh": "把这首歌发给我", "ja": "この曲を送る"}
 CTA_PROD = {"it": "Raccontami il brano", "en": "Tell me about the track", "de": "Erzähl mir vom Track"}
 MORE = {"it": "Come funziona", "en": "How it works", "de": "So läuft es ab", "es": "Cómo funciona", "pt": "Como funciona", "zh": "了解流程", "ja": "進め方を見る"}
