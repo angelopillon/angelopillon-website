@@ -85,10 +85,32 @@ export function createOpening(el, engine, reduced) {
   el.addEventListener("pointermove", (e) => { if (!stage || e.pointerType === "touch") return; stage.aim((e.clientX / window.innerWidth - 0.5) * 0.42); }, { passive: true });
   new IntersectionObserver((es) => { visible = es.some((x) => x.isIntersecting); }, { rootMargin: "0px 0px -18% 0px" }).observe(mark);
 
-  const flat = () => { el.classList.remove("is-live"); stage = createFlat($(".stage__poster", el)); stage.gold(engine.track === track ? engine.mask : ALL); };
-  const make = () => { stage = createStage(canvas, mark, { reduced, intro: false, onFirst: () => el.classList.add("is-live"), onLost: flat }); if (stage) stage.gold(engine.track === track ? engine.mask : ALL); else flat(); };
+  /* ---------- the entrance (first visit of the session) ---------- */
+  const root = document.documentElement, ident = $("[data-ident]", el), late = () => performance.now() > (window.apLate || 3200); let intro = root.classList.contains("is-intro"), hurry = null;
+  window.apIn = true;
+  const words = $$(".lit", ident), cue = (n) => {
+    if (n === "name") words.forEach((w) => w.classList.remove("is-dark"));
+    else if (n === "leave") ident.classList.add("is-off");
+    else if (n === "page") { root.classList.add("is-entering"); void el.offsetWidth; root.classList.remove("is-intro"); }
+    else { setTimeout(() => root.classList.remove("is-entering"), 2200); ident.remove(); away.forEach((k) => window.removeEventListener(k, skip)); }
+  };
+  const away = ["wheel", "touchstart", "keydown", "pointerdown"], skip = () => { if (hurry) hurry(); };
+  const enter = () => { intro = false; hurry = () => stage.hurry(); stage.enter($("[data-seat]", ident), cue); };
+  /* no graphics card: the name, then the page */
+  const plain = () => { intro = false; ident.classList.add("is-plain"); let at = [["name", 750], ["leave", 2700], ["page", 2950], ["end", 4000]].map(([n, t]) => setTimeout(() => cue(n), t)); hurry = () => { at.forEach(clearTimeout); at = [["leave", 0], ["page", 120], ["end", 900]].map(([n, t]) => setTimeout(() => cue(n), t)); hurry = null; }; };
+  /* a slow connection has already made the visitor wait: straight to the page */
+  const now = () => { intro = false; cue("leave"); cue("page"); setTimeout(() => cue("end"), 900); };
+  if (intro) away.forEach((k) => window.addEventListener(k, skip, { passive: true }));
+
+  const flat = () => { el.classList.remove("is-live"); stage = createFlat($(".stage__poster", el)); stage.gold(engine.track === track ? engine.mask : ALL); if (root.classList.contains("is-intro")) { if (intro && !late()) plain(); else now(); } };
+  const make = () => {
+    stage = createStage(canvas, mark, { reduced, onFirst: () => el.classList.add("is-live"), onLost: flat, onReady: () => { if (intro) { if (late()) now(); else enter(); } } });
+    if (stage) { if (!intro) stage.gold(engine.track === track ? engine.mask : ALL); } else flat();
+  };
   const idle = window.requestIdleCallback || ((f) => setTimeout(f, 200));
-  if (document.readyState === "complete") idle(make, { timeout: 1200 }); else window.addEventListener("load", () => idle(make, { timeout: 1200 }));
+  /* whatever goes wrong, the page is never left in the dark */
+  if (intro) { const guard = () => { if (!root.classList.contains("is-intro")) return; if (document.hidden) setTimeout(guard, 1500); else now(); }; setTimeout(guard, 7500); }
+  if (intro) { try { make(); } catch (e) { now(); } } else if (document.readyState === "complete") idle(make, { timeout: 1200 }); else window.addEventListener("load", () => idle(make, { timeout: 1200 }));
   show(ALL);
   return { el, track, get visible() { return visible; } };
 }

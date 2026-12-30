@@ -31,7 +31,8 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="alternate" type="application/rss+xml" title="{{ ui.feed_title }}" href="{{ ui.feed_href }}">
 <link rel="preload" href="/assets/fonts/mona-sans-vf.woff2" as="font" type="font/woff2" crossorigin>
-{% for c in css %}<link rel="stylesheet" href="/assets/css/{{ c }}?v={{ v }}">
+{% if body_class == 'is-home' %}<script>(function(){var r=document.documentElement;if(location.hash||matchMedia("(prefers-reduced-motion: reduce)").matches)return;try{var n=performance.getEntriesByType("navigation")[0];if(sessionStorage.getItem("ap-in")&&!(n&&n.type==="reload"))return;sessionStorage.setItem("ap-in","1")}catch(e){}r.classList.add("is-intro");setTimeout(function(){if(!window.apIn)r.classList.remove("is-intro")},3400)})()</script>
+{% endif %}{% for c in css %}<link rel="stylesheet" href="/assets/css/{{ c }}?v={{ v }}">
 {% endfor %}
 {% if adsense %}<meta name="google-adsense-account" content="{{ adsense }}">
 {% endif %}{% if page_ads %}<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={{ adsense }}" crossorigin="anonymous"></script>

@@ -9,7 +9,7 @@ const VQ = "attribute vec2 p;varying vec2 q;uniform float M;void main(){q=p*M;gl
 /* the planet: black glass with a gold edge, lit from the upper left, and the thin glow around it */
 const FQ = `precision highp float;varying vec2 q;
 void main(){
-  float r2=dot(q,q),r=sqrt(r2);vec3 L=normalize(vec3(-.62,.66,.42)),gold=vec3(.90,.72,.40);
+  float r2=dot(q,q),r=sqrt(r2);vec3 L=normalize(vec3(-.62,.66,.42)),gold=vec3(.92,.79,.57);
   float d=max(r-.998,0.),s=smoothstep(-.7,.95,dot(q/max(r,1e-3),normalize(L.xy)));
   float g=(exp(-d*22.)*.42+exp(-d*7.)*.16)*(.10+.90*s)*smoothstep(.42,.12,d);
   vec3 n=vec3(q,sqrt(max(1.-r2,0.)));float f=1.-n.z,k=max(dot(n,L),0.);
@@ -29,9 +29,9 @@ void main(){w=R*p;vec3 v=R*n;vec2 d=normalize(v.xy-w.xy+1e-6);float on=step(abs(
 const FA = `precision highp float;varying float t;varying float i;varying vec3 w;varying float e;uniform float A,D,O,P,Q;
 void main(){
   float hid=(w.z<0.&&dot(w.xy,w.xy)<1.)?0.:1.;if(hid<.5)discard;
-  float soft=1.-smoothstep(.45,1.,abs(e));float a=.20*smoothstep(-.35,.5,w.z);vec3 c=vec3(.80,.62,.33);
+  float soft=1.-smoothstep(.45,1.,abs(e));float a=.20*smoothstep(-.35,.5,w.z);vec3 c=vec3(.84,.72,.51);
   if(abs(i-P)<.5)a+=.75*Q;
-  if(abs(i-A)<.5){float on=step(t,D)*O;float g=exp(-max(D-t,0.)*9.)*step(t,D)*step(D,1.02);a+=on*.8+g*.6;c=mix(vec3(.93,.75,.42),vec3(1.,.95,.80),g);}
+  if(abs(i-A)<.5){float on=step(t,D)*O;float g=exp(-max(D-t,0.)*9.)*step(t,D)*step(D,1.02);a+=on*.8+g*.6;c=mix(vec3(.98,.86,.62),vec3(1.,.95,.80),g);}
   a*=soft;gl_FragColor=vec4(c*a,a*.5);
 }`;
 const VC = `attribute vec3 p;attribute vec2 k;varying float f;varying float o;varying float h;${ROT}uniform float A,D;

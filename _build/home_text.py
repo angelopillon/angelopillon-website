@@ -7,7 +7,7 @@ OPEN = {
     "it": dict(
         h1a="Il tuo brano,", h1b="mixato e masterizzato.",
         lead="Sono Angelo Pillon, ingegnere del suono e fonico a Milano. Mandami le tracce o il mix: ti torna un disco bilanciato, profondo e pronto per Spotify, club e radio.",
-        cta="Invia un brano", cta2="Vedi i prezzi",
+        cta="Invia un brano", cta2="Vedi i prezzi", job="Mix e mastering, Milano",
         play="Ascolta un brano mentre viene mixato", note="Ogni barra porta una parte dal mix ricevuto al master finito.",
         parts=["Basse", "Corpo", "Ampiezza", "Aria"], parts_label="Parti del brano: accese vengono dal master finito",
         raw=("È arrivato così.", "Il brano come è arrivato in studio."),
@@ -17,7 +17,7 @@ OPEN = {
     "en": dict(
         h1a="Your track,", h1b="mixed and mastered.",
         lead="I’m Angelo Pillon, a mix and mastering engineer in Milan. Send me your stems or your mix and you get back a record that is balanced, deep and ready for Spotify, the club and radio.",
-        cta="Send a track", cta2="See the prices",
+        cta="Send a track", cta2="See the prices", job="Mixing and mastering, Milan",
         play="Hear a track while it gets mixed", note="Each bar takes one part from the mix I received to the finished master.",
         parts=["Low end", "Body", "Width", "Air"], parts_label="Parts of the track: the lit ones come from the finished master",
         raw=("It came in like this.", "The track as it reached the studio."),
@@ -27,7 +27,7 @@ OPEN = {
     "de": dict(
         h1a="Dein Track,", h1b="gemischt und gemastert.",
         lead="Ich bin Angelo Pillon, Mixing- und Mastering-Engineer in Mailand. Schick mir deine Spuren oder deinen Mix und du bekommst eine Platte zurück: ausgewogen, tief und bereit für Spotify, Club und Radio.",
-        cta="Track senden", cta2="Preise ansehen",
+        cta="Track senden", cta2="Preise ansehen", job="Mixing und Mastering, Mailand",
         play="Hör zu, wie ein Track gemischt wird", note="Jeder Balken bringt einen Teil vom gelieferten Mix zum fertigen Master.",
         parts=["Bass", "Körper", "Breite", "Luft"], parts_label="Teile des Tracks: die leuchtenden kommen aus dem fertigen Master",
         raw=("So kam er an.", "Der Track, wie er im Studio ankam."),
@@ -37,7 +37,7 @@ OPEN = {
     "es": dict(
         h1a="Tu tema,", h1b="mezclado y masterizado.",
         lead="Soy Angelo Pillon, ingeniero de mezcla y mastering en Milán. Envíame tus pistas o tu mezcla y te devuelvo un disco equilibrado, profundo y listo para Spotify, el club y la radio.",
-        cta="Envía un tema", cta2="Ver los precios",
+        cta="Envía un tema", cta2="Ver los precios", job="Mezcla y mastering, Milán",
         play="Escucha un tema mientras se mezcla", note="Cada barra lleva una parte de la mezcla recibida al master terminado.",
         parts=["Graves", "Cuerpo", "Amplitud", "Aire"], parts_label="Partes del tema: las encendidas vienen del master terminado",
         raw=("Llegó así.", "El tema tal como llegó al estudio."),

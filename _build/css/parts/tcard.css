@@ -3,7 +3,7 @@
 .tgrid--4{ grid-template-columns:repeat(4, minmax(0, 1fr)); }
 .tcard{ display:flex; flex-direction:column; min-width:0; color:var(--ink); text-decoration:none; }
 .tcard__face{ display:flex; align-items:center; justify-content:center; aspect-ratio:4 / 3; padding:7%; border-radius:6px; background:#000; box-shadow:inset 0 0 0 1px var(--line); transition:box-shadow .25s ease; }
-.tcard:hover .tcard__face{ box-shadow:inset 0 0 0 1px var(--gold); }
+.tcard:hover .tcard__face{ box-shadow:inset 0 0 0 1px var(--ink); }
 .tface{ width:100%; max-width:420px; height:auto; max-height:100%; overflow:visible; font-family:var(--font); }
 .tface .tf-needle{ transition:transform .7s var(--ease); }
 .tcard:hover .tf-needle{ transform:rotate(14deg); }
@@ -12,9 +12,9 @@
 .tcard__text{ margin-top:7px; font-size:1rem; line-height:1.5; color:var(--ink-2); }
 .tcard__foot{ display:flex; align-items:baseline; justify-content:space-between; gap:14px; margin-top:auto; padding-top:16px; font-size:.9375rem; }
 .tcard__read{ color:var(--ink-3); font-variant-numeric:lining-nums; }
-.tcard__go{ color:var(--gold); font-weight:500; white-space:nowrap; }
+.tcard__go{ color:var(--ink); font-weight:500; white-space:nowrap; }
 .tcard__go svg{ display:none; }
-.tcard:hover .tcard__go{ color:var(--gold-hi); text-decoration:underline; text-underline-offset:.3em; }
+.tcard:hover .tcard__go{ color:#fff; text-decoration:underline; text-underline-offset:.3em; }
 .tcard--wide{ grid-column:span 2; flex-direction:row; align-items:stretch; }
 .tcard--wide .tcard__face{ flex:0 0 58%; aspect-ratio:auto; padding:4%; }
 .tcard--wide .tface{ max-width:500px; }

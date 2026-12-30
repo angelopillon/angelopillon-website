@@ -11,33 +11,27 @@ const float r = .35;
 const float D = 15.;
 #define X(i) (float(i)*1.2-1.8)
 
-float box(float x, float a, float b, float s){ return smoothstep(a-s,a+s,x)*(1.-smoothstep(b-s,b+s,x)); }
-// a soft box light far away, standing upright at an azimuth; u across, v up
-float soft(vec3 d, vec2 l, float hw, float v0, float v1, float s){
-  float c = d.x*l.x + d.z*l.y; if (c < .02) return 0.;
-  float u = (d.x*l.y - d.z*l.x)/c, v = d.y/c;
-  return box(u,-hw,hw,s)*box(v,v0,v1,s*2.5);
-}
 vec2 az(float a){ return vec2(sin(a),cos(a)); }
 float lobe(vec2 h, float a, float k){ return exp((dot(h,az(a))-1.)*k); }
 vec3 env(vec3 d){
   float k = L.y;
   vec2 h = d.xz/max(1e-4,length(d.xz));
-  float up = smoothstep(-.5,.9,d.y);
+  float a = atan(h.x,h.y);                       // azimuth: 0 is the camera, +-pi is behind the bars
+  float up = smoothstep(-.4,1.,d.y);
   vec3 c = vec3(0.);
-  // big front light, dim, a little to the left: fills the body of the metal
-  c += vec3(1.,.92,.78)*.62*lobe(h,-.34+k*.6,5.5);
-  // key: a tall strip with its own spill
-  c += vec3(1.,.96,.89)*(4.6*soft(d,az(-.86+k),.105,-.6,4.2,.06)+.75*lobe(h,-.86+k,60.));
-  // the other side: thinner, colder in level
-  c += vec3(1.,.94,.84)*(2.1*soft(d,az(.98+k*.6),.05,-.6,3.6,.05)+.40*lobe(h,.98+k*.6,46.));
+  // key: one large soft box on the left. Its far edge is the brightest, then the light falls away towards the middle
+  float x = (a+1.5-k)/1.9, w = clamp(1.-x,0.,1.);
+  c += (vec3(1.,.97,.92)*3.9*pow(w,5.) + vec3(1.,.90,.74)*1.05*pow(w,1.35))*smoothstep(-.28,.10,x);
+  // right side: a thin line, then a breath of light
+  float b = a-1.60-k*.5, y = clamp(1.+b/.95,0.,1.);
+  c += vec3(1.,.95,.87)*(1.5*exp(-b*b*110.) + .38*smoothstep(.03,-.03,b)*pow(y,2.6));
   // from behind, both edges
-  c += vec3(1.,.88,.70)*1.9*lobe(h,2.35,16.);
-  c += vec3(1.,.90,.76)*1.5*lobe(h,-2.45,18.);
+  c += vec3(1.,.93,.82)*1.8*lobe(h,2.62,20.);
+  c += vec3(1.,.94,.84)*.8*lobe(h,-2.70,22.);
   // ceiling
-  c += vec3(1.,.94,.85)*.9*smoothstep(.55,.98,d.y);
-  c += vec3(.030,.026,.021);
-  return c*L.x*mix(.75,1.1,up);
+  c += vec3(1.,.96,.90)*smoothstep(.50,.98,d.y);
+  c += vec3(.006,.0055,.005);
+  return c*L.x*mix(.70,1.14,up);
 }
 // nearest bar on a ray: returns bar index (or -1) and writes hit distance, edge coverage
 float hit(vec3 o, vec3 d, float w, out float tb, out float cov){
@@ -93,7 +87,7 @@ float seam(vec3 p, float i){
   float lv = g*(hx+.24)-.12;
   return exp(-abs(p.y-lv)*14.)*smoothstep(0.,.1,g)*(1.-smoothstep(.9,1.,g));
 }
-const vec3 AU = vec3(1.,.705,.305);
+const vec3 AU = vec3(1.,.75,.40);
 vec3 metal(vec3 n, vec3 v, float g, vec3 refl){
   float c = clamp(dot(n,-v),0.,1.), f = pow(1.-c,5.);
   vec3 F = mix(vec3(.052)+.55*f, AU+(1.-AU)*f, g);
@@ -119,7 +113,7 @@ vec3 bar(vec3 o, vec3 d, float t, float i, float blur){
   c *= mix(.55,1.,smoothstep(0.,.32,p.y));
   float e = i<.5?E.x:i<1.5?E.y:i<2.5?E.z:E.w;
   c += g*AU*(.02+.16*e)*pow(clamp(dot(n,-d),0.,1.),2.);
-  c += vec3(1.,.72,.34)*2.6*seam(p,i);
+  c += vec3(1.,.80,.48)*2.2*seam(p,i);
   return c;
 }
 vec4 ripple(vec2 p){
@@ -141,10 +135,9 @@ vec4 ripple(vec2 p){
   return vec4(normalize(vec3(-s.x,1.,-s.y)), gl);
 }
 vec3 back(vec3 d){
-  // a faint warm glow at the horizon behind the bars
+  // a breath of light on the horizon behind the bars
   float x = d.x*D + V.x, y = d.y*D;
-  float g = exp(-(x*x)/8.-(y*y)/1.5)*L.z;
-  return vec3(1.,.66,.30)*g;
+  return vec3(1.,.82,.60)*exp(-(x*x)/9.-(y*y)/2.6)*L.z*.5;
 }
 float hash(vec2 p){ vec3 q = fract(vec3(p.xyx)*.1031); q += dot(q,q.yzx+33.33); return fract((q.x+q.y)*q.z); }
 void main(){
@@ -171,7 +164,7 @@ void main(){
     bg = mix(back(d), e*f, ff);
     // the rings catch the light of the bars
     float gm = dot(G,vec4(.4,.3,.2,.1));
-    bg += mix(vec3(.55),vec3(1.,.72,.34),gm)*rn.w*(.35+1.5*gm)*L.x*exp(-abs(p.x)*.22);
+    bg += mix(vec3(.55),vec3(1.,.80,.52),gm)*rn.w*(.35+1.5*gm)*L.x*exp(-abs(p.x)*.22);
   } else bg = back(d);
   // the scene dissolves into the black of the page before its edges
   vec2 ed = min(gl_FragCoord.xy, R-gl_FragCoord.xy)/R.y;

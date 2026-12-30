@@ -5,6 +5,7 @@
    Every section is a band with a hard edge. What moves is inside its own object, only while it is on screen, and it moves with the music. Native scroll. #}
 <section class="hero" id="top" data-hero data-version="after">
   <canvas class="hero__canvas" aria-hidden="true"></canvas>
+  <div class="ident" data-ident aria-hidden="true"><i class="ident__seat" data-seat></i><p class="ident__name lit is-dark">Angelo Pillon</p><p class="ident__job lit is-dark">{{ o.job }}</p></div>
   <div class="wrap hero__in">
     <div class="hero__text">
       <div class="hero__rest">
@@ -42,12 +43,9 @@
   <script type="application/json" data-open>{{ open_json }}</script>
 </section>
 
-<section class="band band--coal listen" id="listen" aria-labelledby="h-listen">
-  <div class="wrap split-head">
-    <h2 class="t2" id="h-listen">{{ lt.h2 }}</h2>
-    <p class="lead">{{ lt.lead }}</p>
-  </div>
-  {{ sell_ui.player(ab, abt, lt) }}
+{# The presentation: what happens to a track here, in three sentences. The words light up while they are read. #}
+<section class="tale" aria-label="{{ v.manifesto_label }}" data-tale>
+  <p class="wrap">{% for w in v.manifesto.split(" ") %}<span>{{ w }}</span> {% endfor %}</p>
 </section>
 
 <section class="me" id="engineer" aria-labelledby="h-eng">
@@ -70,18 +68,32 @@
   </div>
 </section>
 
-<section class="band band--gold" id="services" aria-labelledby="h-svc">
+<section class="band band--coal listen" id="listen" aria-labelledby="h-listen">
+  <div class="wrap split-head">
+    <h2 class="t2" id="h-listen">{{ lt.h2 }}</h2>
+    <p class="lead">{{ lt.lead }}</p>
+  </div>
+  {{ sell_ui.player(ab, abt, lt) }}
+</section>
+
+<section class="band" id="services" aria-labelledby="h-svc">
   <div class="wrap">
     <div class="split-head">
       <h2 class="t2" id="h-svc">{{ s.sv_h2 }}.</h2>
       <p class="lead">{{ s.sv_intro }}</p>
     </div>
-    <ul class="prices">
-      {% for it in s.services %}<li class="price">
-        <div class="price__top"><h3 class="t3"><a href="{{ it.href }}">{{ it.name }}</a></h3><p class="price__from"><b>{{ it.price }}</b><span>{{ it.time }}</span></p></div>
-        <p class="price__desc">{{ it.desc }}</p>
-        {% if it.tiers %}<ul class="tiers">{% for label, pr in it.tiers %}<li><span>{{ label }}</span><b>{{ pr }}</b></li>{% endfor %}</ul>{% endif %}
-        <p class="price__go"><a class="btn btn--small" href="#contact" data-svc="{{ it.name }}">{{ o.cta }}<span class="sr-only">: {{ it.name }}</span></a><a class="link" href="{{ it.href }}">{{ s.sv_more }}<span class="sr-only">: {{ it.name }}</span></a></p>
+    <ul class="offers">
+      {% for it in s.services %}{% set pic = ["master", "mix", "stem", "feedback"][loop.index0] %}<li class="offer">
+        <picture class="offer__img" aria-hidden="true"><source type="image/avif" srcset="/assets/img/macro/{{ pic }}-900.avif 900w, /assets/img/macro/{{ pic }}-1600.avif 1600w" sizes="(max-width:900px) 100vw, 50vw"><img src="/assets/img/macro/{{ pic }}-900.webp" srcset="/assets/img/macro/{{ pic }}-900.webp 900w, /assets/img/macro/{{ pic }}-1600.webp 1600w" sizes="(max-width:900px) 100vw, 50vw" alt="" width="1600" height="1166" loading="lazy" decoding="async"></picture>
+        <div class="offer__in">
+          <h3><a href="{{ it.href }}">{{ it.name }}</a></h3>
+          <p class="offer__desc">{{ it.desc }}</p>
+          {% if it.tiers %}<ul class="tiers">{% for label, pr in it.tiers %}<li><span>{{ label }}</span><b>{{ pr }}</b></li>{% endfor %}</ul>{% endif %}
+          <div class="offer__foot">
+            <p class="offer__price"><b>{{ it.price }}</b><span>{{ it.time }}</span></p>
+            <p class="offer__go"><a class="link" href="{{ it.href }}">{{ s.sv_more }}<span class="sr-only">: {{ it.name }}</span></a><a class="btn btn--small" href="#contact" data-svc="{{ it.name }}">{{ o.cta }}<span class="sr-only">: {{ it.name }}</span></a></p>
+          </div>
+        </div>
       </li>
       {% endfor %}
     </ul>
@@ -101,7 +113,7 @@
   </div>
 </section>
 
-<section class="band" id="process" aria-labelledby="h-proc">
+<section class="band band--coal" id="process" aria-labelledby="h-proc">
   <div class="wrap">
     <h2 class="t2" id="h-proc">{{ s.pr_h2 }}.</h2>
     <ol class="steps">
@@ -111,7 +123,7 @@
   </div>
 </section>
 
-<section class="band band--coal voices" id="reviews" aria-labelledby="h-rev">
+<section class="band voices" id="reviews" aria-labelledby="h-rev">
   <div class="wrap voices__in">
     <div class="voices__head">
       <p class="figure">{{ proof[0][0] }}</p>
@@ -126,7 +138,7 @@
   </div>
 </section>
 
-<section class="band chain" id="chain" aria-labelledby="h-chain">
+<section class="band band--coal chain" id="chain" aria-labelledby="h-chain">
   <div class="wrap">
     <div class="split-head">
       <h2 class="t2" id="h-chain">{{ s.ch_h2 }}.</h2>
@@ -143,7 +155,7 @@
   </div>
 </section>
 
-<section class="band band--coal world" id="worldwide" aria-labelledby="h-world">
+<section class="band world" id="worldwide" aria-labelledby="h-world">
   <div class="wrap world__in">
     <div class="world__text">
       <p class="figure">66</p>
@@ -159,7 +171,7 @@
   </div>
 </section>
 
-<section class="band" id="labels" aria-labelledby="h-labels">
+<section class="band band--coal" id="labels" aria-labelledby="h-labels">
   <div class="wrap duo">
     <div class="duo__head">
       <h2 class="t2" id="h-labels">{{ v.lb_h2 }}</h2>
@@ -173,7 +185,7 @@
   </div>
 </section>
 
-<section class="band band--coal" id="faq" aria-labelledby="h-faq">
+<section class="band" id="faq" aria-labelledby="h-faq">
   <div class="wrap duo">
     <div class="duo__head">
       <h2 class="t2" id="h-faq">{{ s.fq_h2 }}.</h2>
@@ -186,7 +198,7 @@
   </div>
 </section>
 
-<section class="band contact" id="contact" aria-labelledby="h-ct">
+<section class="band band--coal contact" id="contact" aria-labelledby="h-ct">
   <div class="wrap duo">
     <div class="duo__head">
       <h2 class="t2" id="h-ct">{{ c.ct_big }}</h2>
@@ -198,7 +210,7 @@
   </div>
 </section>
 
-<section class="band band--coal" id="articles" aria-labelledby="h-art">
+<section class="band" id="articles" aria-labelledby="h-art">
   <div class="wrap">
     <div class="split-head split-head--links">
       <h2 class="t2" id="h-art">{{ s.ar_h2 }}.</h2>
@@ -216,7 +228,7 @@
   </div>
 </section>
 
-<section class="band" id="tools" aria-labelledby="h-tools">
+<section class="band band--coal" id="tools" aria-labelledby="h-tools">
   <div class="wrap">
     <div class="split-head">
       <h2 class="t2" id="h-tools">{{ s.tl_h2 }}.</h2>
@@ -227,7 +239,7 @@
 </section>
 
 {# The band that closes the home: every service a master goes to, then Instagram. A service shows its logo once the official file is in assets/img/platforms/. #}
-<section class="band band--coal outro" aria-label="{{ v.end_label }}">
+<section class="band outro" aria-label="{{ v.end_label }}">
   <div class="wrap">
     <h2 class="t3">{{ v.dsp_label }}</h2>
     <ul class="dsps">{% for p in dsps %}<li>{% if p.logo %}<img src="{{ p.logo }}?v={{ asset_v }}" alt="{{ p.name }}"{% if p.w %} width="{{ p.w }}" height="{{ p.h }}"{% endif %} style="--lh:{{ p.lh }}" loading="lazy" decoding="async">{% else %}{% if p.icon %}<svg aria-hidden="true" focusable="false"><use href="/assets/img/platforms/icons.svg?v={{ asset_v }}#{{ p.slug }}"></use></svg>{% endif %}{{ p.name }}{% endif %}</li>{% endfor %}</ul>
