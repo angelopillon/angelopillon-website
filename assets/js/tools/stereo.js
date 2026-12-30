@@ -13,34 +13,34 @@
 
   function render() {
     set("CORR", A.fmtSigned(S.corr, 2), S.corr < 0); set("CMIN", A.fmtSigned(S.corrMin, 2), S.corrMin < 0);
-    set("NEG", (S.corrNeg * 100).toFixed(1) + "%", S.corrNeg > 0.05);
-    set("BAL", Math.abs(S.balance) < 0.05 ? "0.0" : (S.balance > 0 ? "L " : "R ") + Math.abs(S.balance).toFixed(1), Math.abs(S.balance) > 1.5);
+    set("NEG", A.num(S.corrNeg * 100) + "%", S.corrNeg > 0.05);
+    set("BAL", Math.abs(S.balance) < 0.05 ? A.num(0) : (S.balance > 0 ? "L " : "R ") + A.num(Math.abs(S.balance)), Math.abs(S.balance) > 1.5);
     set("WIDTH", isFinite(S.widthDb) ? A.fmt(S.widthDb, 1) : "—");
     set("MONO", A.fmtSigned(S.monoDelta, 1), S.monoDelta < -3.5);
     var tb = $("[data-bands] tbody");
     tb.innerHTML = S.bands.map(function (b, i) {
       var warn = (i < 2 && b.corr < 0.7) || b.corr < 0;
       var bar = "<span class=\"meter-bar\" style=\"display:block;width:100%;min-width:80px\"><i style=\"width:" + Math.min(100, b.share * 100 / 0.5).toFixed(1) + "%\"></i></span>";
-      return "<tr><td>" + A.t("band" + i) + " <span class=\"is-dim\">" + bandName(b) + "</span></td><td class=\"r" + (warn ? " is-over" : "") + "\">" + A.fmtSigned(b.corr, 2) + "</td><td class=\"r\">" + (isFinite(b.width) ? A.fmt(b.width, 1, "dB") : "—") + "</td><td class=\"r\">" + (b.share * 100).toFixed(1) + "%</td><td style=\"width:30%\">" + bar + "</td></tr>";
+      return "<tr><td>" + A.t("band" + i) + " <span class=\"is-dim\">" + bandName(b) + "</span></td><td class=\"r" + (warn ? " is-over" : "") + "\">" + A.fmtSigned(b.corr, 2) + "</td><td class=\"r\">" + (isFinite(b.width) ? A.fmt(b.width, 1, "dB") : "—") + "</td><td class=\"r\">" + A.num(b.share * 100) + "%</td><td style=\"width:30%\">" + bar + "</td></tr>";
     }).join("");
     var notes = [];
     if (S.mono) notes.push(A.t("nMonoFile"));
     if (S.bands[0].corr < 0.7 || S.bands[1].corr < 0.7) notes.push(A.t("nLowWide"));
     if (S.corrNeg > 0.05) notes.push(A.t("nNeg", { p: (S.corrNeg * 100).toFixed(0) }));
     if (S.monoDelta < -3.5) notes.push(A.t("nMonoLoss", { d: A.fmt(-S.monoDelta, 1) }));
-    if (Math.abs(S.balance) > 1.5) notes.push(A.t("nBal", { s: S.balance > 0 ? A.t("left") : A.t("right"), d: Math.abs(S.balance).toFixed(1) }));
+    if (Math.abs(S.balance) > 1.5) notes.push(A.t("nBal", { s: S.balance > 0 ? A.t("left") : A.t("right"), d: A.num(Math.abs(S.balance)) }));
     if (!notes.length) notes.push(A.t("nOk"));
     $("[data-notes]").innerHTML = notes.map(function (n) { return "<li>" + n + "</li>"; }).join("");
     var out = $("[data-results]"); if (out) out.hidden = false; var pl = $("[data-player]"); if (pl) pl.hidden = false; drawTl(); drawScope();
   }
   function drawTl() {
     var cv = $("[data-corrtl]"); if (!cv) return;
-    var c = A.canvas(cv), ctx = c.ctx, W = c.W, H = c.H, mL = 30, mB = 18;
+    var c = A.canvas(cv), ctx = c.ctx, W = c.W, H = c.H, mL = 34, mB = 22;
     ctx.clearRect(0, 0, W, H);
     var Y = function (v) { return 6 + (1 - v) / 2 * (H - 6 - mB); }, X = function (t) { return mL + t / S.dur * (W - mL - 4); };
-    ctx.font = "600 10px 'Mona Sans', sans-serif"; ctx.fillStyle = A.COL.mid; ctx.textAlign = "right";
-    [1, 0.5, 0, -0.5, -1].forEach(function (g) { var y = Math.round(Y(g)) + 0.5; ctx.strokeStyle = g === 0 ? "rgba(255,90,64,0.45)" : A.COL.grid; ctx.beginPath(); ctx.moveTo(mL, y); ctx.lineTo(W, y); ctx.stroke(); ctx.fillText((g > 0 ? "+" : "") + g, mL - 6, y + 3); });
-    ctx.textAlign = "center"; var step = S.dur > 240 ? 60 : 30; for (var s = 0; s <= S.dur; s += step) ctx.fillText(A.fmtTime(s), X(s), H - 4);
+    ctx.font = "500 11px 'Mona Sans', sans-serif"; ctx.fillStyle = A.COL.mid; ctx.textAlign = "right";
+    [1, 0.5, 0, -0.5, -1].forEach(function (g) { var y = Math.round(Y(g)) + 0.5; ctx.strokeStyle = g === 0 ? "rgba(255,90,64,0.45)" : A.COL.grid; ctx.beginPath(); ctx.moveTo(mL, y); ctx.lineTo(W, y); ctx.stroke(); ctx.fillText(A.fmtSigned(g, g % 1 ? 1 : 0), mL - 6, y + 4); });
+    var step = S.dur > 240 ? 60 : S.dur > 75 ? 30 : 10; for (var s = 0; s <= S.dur; s += step) { ctx.textAlign = s ? (X(s) > W - 16 ? "right" : "center") : "left"; ctx.fillText(A.fmtTime(s), s ? Math.min(X(s), W) : mL, H - 3); }
     ctx.lineWidth = 1.5;
     var prev = null;
     for (var i = 0; i < S.corrTl.length; i++) {
@@ -57,7 +57,7 @@
     ctx.beginPath(); ctx.moveTo(cx, cy - r); ctx.lineTo(cx, cy + r); ctx.moveTo(cx - r, cy); ctx.lineTo(cx + r, cy);
     ctx.moveTo(cx - r * 0.707, cy - r * 0.707); ctx.lineTo(cx + r * 0.707, cy + r * 0.707); ctx.moveTo(cx + r * 0.707, cy - r * 0.707); ctx.lineTo(cx - r * 0.707, cy + r * 0.707); ctx.stroke();
     ctx.beginPath(); ctx.arc(cx, cy, r, 0, Math.PI * 2); ctx.stroke();
-    ctx.fillStyle = A.COL.mid; ctx.font = "600 10px 'Mona Sans', sans-serif"; ctx.textAlign = "center";
+    ctx.fillStyle = A.COL.mid; ctx.font = "500 11px 'Mona Sans', sans-serif"; ctx.textAlign = "center";
     ctx.fillText("M", cx, cy - r - 0 + 12); ctx.fillText("L", cx - r * 0.707 + 10, cy - r * 0.707 + 4); ctx.fillText("R", cx + r * 0.707 - 10, cy - r * 0.707 + 4); ctx.fillText("S", cx + r - 10, cy - 6);
     return { cx: cx, cy: cy, r: r };
   }

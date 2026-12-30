@@ -13,7 +13,7 @@
   <div data-player hidden style="margin-top:20px">
     <div class="ab-switch"><button type="button" data-pick-side="a" aria-pressed="true"><b data-side-label="a">A</b></button><button type="button" data-pick-side="b" aria-pressed="false"><b data-side-label="b">B</b></button></div>
     <div class="transport" style="margin-top:16px"><button class="btn btn--glass" type="button" data-play>{{ L.play }}</button><span class="time" data-time>0:00 / 0:00</span><input type="range" min="0" max="1000" value="0" data-seek aria-label="Position"></div>
-    <div class="controls" style="margin-top:16px">
+    <div class="controls controls--chk" style="margin-top:16px">
       <label class="note" style="display:flex;gap:8px;align-items:center"><input type="checkbox" data-match checked> {{ L.match }}</label>
       <label class="note" style="display:flex;gap:8px;align-items:center"><input type="checkbox" data-blind> {{ L.blind }}</label>
       <button class="btn btn--glass btn--small" type="button" data-reveal hidden>{{ L.reveal }}</button><span class="note" data-reveal-out></span>

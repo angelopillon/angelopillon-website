@@ -18,7 +18,8 @@
       else if (g.capped) note = A.t("pCapped");
       else if (g.gain < 0) note = A.t("pDown");
       else note = A.t("pOn");
-      return "<tr><td>" + p.name + "</td><td class=\"r\">" + (p.ref == null ? "—" : p.ref + " LUFS") + "</td><td class=\"r\">" + A.fmtSigned(g.gain, 1, "dB") + "</td><td class=\"r\">" + A.fmt(g.out, 1, "LUFS") + "</td><td class=\"r" + (g.peak > -0.1 ? " is-over" : "") + "\">" + A.fmtSigned(g.peak, 1, "dBTP") + "</td><td class=\"is-dim\">" + note + "</td></tr>";
+      var u = function (n) { return "<i class=\"u\"> " + n + "</i>"; };
+      return "<tr><td>" + p.name + "<small class=\"phone\">" + (p.ref == null ? "" : A.fmt(p.ref, 0) + " LUFS, ") + (p.ref == null ? note : note.charAt(0).toLowerCase() + note.slice(1)) + "</small></td><td class=\"r wide\">" + (p.ref == null ? "—" : A.fmt(p.ref, 0) + u("LUFS")) + "</td><td class=\"r\">" + A.fmtSigned(g.gain, 1) + u("dB") + "</td><td class=\"r\">" + A.fmt(g.out, 1) + u("LUFS") + "</td><td class=\"r" + (g.peak > -0.1 ? " is-over" : "") + "\">" + A.fmtSigned(g.peak, 1) + u("dBTP") + "</td><td class=\"is-dim wide\">" + note + "</td></tr>";
     }).join("");
     var sp = A.platformGain(A.PLATFORMS[0], I, TP);
     var sum = $("[data-summary]");

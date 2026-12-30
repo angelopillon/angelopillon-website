@@ -5,7 +5,7 @@
       <source media="(max-width:900px)" type="image/avif" srcset="/assets/img/foto/chitarra-m.avif">
       <source media="(max-width:900px)" type="image/webp" srcset="/assets/img/foto/chitarra-m.webp">
       <source type="image/avif" srcset="/assets/img/foto/chitarra-hero-1200.avif 1200w, /assets/img/foto/chitarra-hero-2200.avif 2200w" sizes="70vw">
-      <img src="/assets/img/foto/chitarra-1600.jpg" srcset="/assets/img/foto/chitarra-hero-1200.webp 1200w, /assets/img/foto/chitarra-hero-2200.webp 2200w" sizes="70vw" alt="{{ p.photo_alt }}" width="1600" height="1167" fetchpriority="high" decoding="async">
+      <img src="/assets/img/foto/chitarra-1600.jpg" srcset="/assets/img/foto/chitarra-hero-1200.webp 1200w, /assets/img/foto/chitarra-hero-2200.webp 2200w" sizes="70vw" alt="{{ p.photo_alt }}" width="1600" height="1167" fetchpriority="high" decoding="sync">
     </picture>
   </div>
   <div class="wrap ph__in">
@@ -48,7 +48,7 @@
     </div>
     <ul class="gear">
       {% for it in p.gear %}<li>
-        <div class="gear__img" aria-hidden="true"><picture><source type="image/avif" srcset="/assets/img/gear/{{ it.kind }}-1400.avif"><img src="/assets/img/gear/{{ it.kind }}-1400.webp" alt="" width="1400" height="1000" loading="lazy" decoding="async"></picture></div>
+        <div class="gear__img" aria-hidden="true"><picture><source type="image/avif" srcset="/assets/img/gear/{{ it.kind }}-800.avif 800w, /assets/img/gear/{{ it.kind }}-1400.avif 1400w" sizes="(max-width:900px) 100vw, 50vw"><img src="/assets/img/gear/{{ it.kind }}-800.webp" srcset="/assets/img/gear/{{ it.kind }}-800.webp 800w, /assets/img/gear/{{ it.kind }}-1400.webp 1400w" sizes="(max-width:900px) 100vw, 50vw" alt="" width="1400" height="1000" loading="lazy" decoding="async"></picture></div>
         <div class="gear__text">
           <h3 class="t2 gear__name">{{ it.name }}</h3>
           <p class="gear__meta">{{ it.type }}<br>{{ it.meta }}</p>
@@ -61,6 +61,7 @@
       </li>
       {% endfor %}
     </ul>
+    <p class="small gear__note">{{ p.gt_note|safe }}</p>
   </div>
 </section>
 

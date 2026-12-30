@@ -5,7 +5,7 @@
       <source media="(max-width:760px)" type="image/avif" srcset="/assets/img/foto/ritratto-m.avif">
       <source media="(max-width:760px)" type="image/webp" srcset="/assets/img/foto/ritratto-m.webp">
       <source type="image/avif" srcset="/assets/img/foto/ritratto-1600.avif 1600w, /assets/img/foto/ritratto-2800.avif 2800w" sizes="100vw">
-      <img src="/assets/img/foto/ritratto-1600.jpg" srcset="/assets/img/foto/ritratto-1600.webp 1600w, /assets/img/foto/ritratto-2800.webp 2800w" sizes="100vw" alt="{{ a.photo_alt }}" width="1600" height="1060" fetchpriority="high" decoding="async">
+      <img src="/assets/img/foto/ritratto-1600.jpg" srcset="/assets/img/foto/ritratto-1600.webp 1600w, /assets/img/foto/ritratto-2800.webp 2800w" sizes="100vw" alt="{{ a.photo_alt }}" width="1600" height="1060" fetchpriority="high" decoding="sync">
     </picture>
   </figure>
   <div class="wrap ph__under"><h1><span class="ph__name">{% for w in a.h1.split(" ") %}<span>{{ w }}</span>{% if not loop.last %} {% endif %}{% endfor %}</span> <span class="ph__role">{{ a.h1b }}</span></h1><p class="ph__intro">{{ a.lead }}</p></div>

@@ -81,7 +81,7 @@
       {% endfor %}
     </div>
     <div class="ft-bottom">
-      <span>© <span data-year>{{ year }}</span> Angelo Pillon, {{ ui.city }}{% if piva %} · P.IVA {{ piva }}{% endif %}</span>
+      <span>© <span data-year>{{ year }}</span> Angelo Pillon, {{ ui.city }}{% if piva %}. <span class="nb">P.IVA {{ piva }}</span>{% endif %}</span>
       <nav aria-label="{{ ui.legal_label }}"><a href="{{ ui.privacy_href }}">{{ ui.privacy }}</a><button type="button" data-consent-open data-consent-none="{{ ui.consent_none }}">{{ ui.cookie_settings }}</button></nav>
     </div>
   </div>

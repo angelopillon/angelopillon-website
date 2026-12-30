@@ -93,7 +93,7 @@ META = {
         lead="Elige una forma de onda y una frecuencia y pulsa play. La nota, el periodo y la longitud de onda se actualizan al moverte.",
         short="Senoidal, barridos y ruido rosa de 20 Hz a 20 kHz, a un nivel fijo y por canal."),
     "speakers": dict(
-        mini="I · D · fase", path=P + "prueba-altavoces-auriculares", name="Prueba de altavoces y auriculares", h1="Prueba de altavoces y auriculares",
+        mini="I, D, fase", path=P + "prueba-altavoces-auriculares", name="Prueba de altavoces y auriculares", h1="Prueba de altavoces y auriculares",
         title="Prueba de altavoces y auriculares: izquierda/derecha, polaridad | Angelo Pillon",
         description="Comprueba tus altavoces o auriculares en un minuto: canal izquierdo y derecho, polaridad, hasta dónde bajan los graves, hasta dónde llegan los agudos y un barrido completo de 20 Hz a 20 kHz.",
         lead="Antes de fiarte de una mezcla, comprueba con qué la escuchas. Cinco pruebas cortas, empezando con el volumen bajo.",
@@ -139,7 +139,7 @@ L["meter"] = dict(
 L["keybpm"] = dict(
     key="Tonalidad", cam="Camelot", tempo="Tempo", rel="Relativa", conf="Confianza", maj="mayor", min="menor",
     notes_maj=["Do", "Re♭", "Re", "Mi♭", "Mi", "Fa", "Fa♯", "Sol", "La♭", "La", "Si♭", "Si"], notes_min=["Do", "Do♯", "Re", "Mi♭", "Mi", "Fa", "Fa♯", "Sol", "Sol♯", "La", "Si♭", "Si"],
-    halfdouble="Mitad {h} · doble {d}", compat="Mezcla bien con", open_wheel="Abrir en la rueda de Camelot", open_delay="Tiempos de delay a este tempo",
+    halfdouble="Mitad {h}, doble {d}", compat="Mezcla bien con", open_wheel="Abrir en la rueda de Camelot", open_delay="Tiempos de delay a este tempo",
     noTempo="Sin pulso estable", tooShort="Menos de 15 segundos: demasiado corto para estimar el tempo.", empty="Suelta un tema para ver su tonalidad y su tempo.",
     conf_High="alta", conf_Medium="media", conf_Low="baja", copyAll="Copiar tonalidad y BPM", lowNote="Confianza baja: comprueba la tonalidad de oído sobre la línea de bajo.",
 )

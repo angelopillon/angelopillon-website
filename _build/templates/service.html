@@ -4,7 +4,7 @@
   <div class="ph__img ph__img--{{ key }}">
     <picture>
       <source type="image/avif" srcset="/assets/img/macro/{{ key }}-900.avif 900w, /assets/img/macro/{{ key }}-1600.avif 1600w" sizes="(max-width:900px) 100vw, 62vw">
-      <img src="/assets/img/macro/{{ key }}-900.webp" srcset="/assets/img/macro/{{ key }}-900.webp 900w, /assets/img/macro/{{ key }}-1600.webp 1600w" sizes="(max-width:900px) 100vw, 62vw" alt="" width="1600" height="1167" fetchpriority="high" decoding="async">
+      <img src="/assets/img/macro/{{ key }}-900.webp" srcset="/assets/img/macro/{{ key }}-900.webp 900w, /assets/img/macro/{{ key }}-1600.webp 1600w" sizes="(max-width:900px) 100vw, 62vw" alt="" width="1600" height="1167" fetchpriority="high" decoding="sync">
     </picture>
   </div>
   <div class="wrap ph__in">
@@ -100,7 +100,7 @@
 <section class="band contact" id="contact" aria-labelledby="h-cta">
   <div class="wrap duo">
     <div class="duo__head">
-      <h2 class="t2" id="h-cta">{{ ct_h2 }}</h2>
+      <h2 class="t2" id="h-cta">{{ ct_h2 }}{% if ct_h2[-1] not in ".?!" %}.{% endif %}</h2>
       <p class="lead">{{ ct_intro }}</p>
       {{ sell_ui.nextsteps(sell) }}
       <p class="channels">{{ channels }}</p>

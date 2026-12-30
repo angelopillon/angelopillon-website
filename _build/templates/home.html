@@ -1,5 +1,5 @@
 {% from "_tool_card.html" import card %}
-{% from "_rack.html" import rack %}{% import "_sell.html" as sell_ui %}{# Home, "Nero e oro" (December 2026).
+{% from "_rack.html" import rack, bridge %}{% import "_sell.html" as sell_ui %}{# Home, "Nero e oro" (December 2026).
    The opening is the work itself: four bars of the mark, black when the track arrives and gold when it is finished, and a track that gets mixed while you listen.
    Then, in the order a buyer needs: the twelve before/after tracks, the engineer, the prices, how it works, the reviews; then the chain, the countries, labels, questions, the form.
    Every section is a band with a hard edge. What moves is inside its own object, only while it is on screen, and it moves with the music. Native scroll. #}
@@ -19,7 +19,7 @@
       <div class="stage__mark" data-mark>
         <picture class="stage__poster">
           <source type="image/avif" srcset="/assets/img/stage/oro.avif">
-          <img src="/assets/img/stage/oro.webp" alt="" width="1600" height="880" fetchpriority="high" decoding="async">
+          <img src="/assets/img/stage/oro.webp" alt="" width="1600" height="880" fetchpriority="high" decoding="sync">
         </picture>
         <div role="group" aria-label="{{ o.parts_label }}">
           {% for p in o.parts %}<button class="part" type="button" data-part style="--i:{{ loop.index0 }}" aria-pressed="true"><span>{{ p }}</span></button>
@@ -50,7 +50,7 @@
     <source media="(max-width:760px)" type="image/webp" srcset="/assets/img/foto/profilo-m.webp">
     <source type="image/avif" srcset="/assets/img/foto/profilo-1600.avif 1600w, /assets/img/foto/profilo-2800.avif 2800w" sizes="100vw">
     <source type="image/webp" srcset="/assets/img/foto/profilo-1600.webp 1600w, /assets/img/foto/profilo-2800.webp 2800w" sizes="100vw">
-    <img src="/assets/img/foto/profilo-1600.jpg" alt="{{ s.e_alt }}" width="1600" height="800" loading="lazy" decoding="async">
+    <img src="/assets/img/foto/profilo-1600.jpg" alt="{{ s.e_alt }}" width="1600" height="960" loading="lazy" decoding="async">
   </picture>
 </figure>
 
@@ -149,11 +149,13 @@
         <button class="chain__play" type="button" data-play-any data-stop="{{ lt.chain_stop }}" hidden><span class="play play--small">{{ sell_ui.ico_play() }}</span><b>{{ lt.chain_play }}</b></button>
       </div>
     </div>
+    {{ bridge() }}
     {{ rack(s.units) }}
     <div class="two">
       <p>{{ s.ch_p1 }}</p>
       <p>{{ s.ch_p2 }}</p>
     </div>
+    <p class="small chain__note">{{ s.ch_note }}</p>
   </div>
 </section>
 
@@ -244,7 +246,8 @@
 <section class="band outro" aria-label="{{ v.end_label }}">
   <div class="wrap">
     <h2 class="t3">{{ v.dsp_label }}</h2>
-    <ul class="dsps">{% for p in dsps %}<li>{% if p.logo %}<img src="{{ p.logo }}?v={{ asset_v }}" alt="{{ p.name }}"{% if p.w %} width="{{ p.w }}" height="{{ p.h }}"{% endif %} style="--lh:{{ p.lh }}" loading="lazy" decoding="async">{% else %}{% if p.icon %}<svg aria-hidden="true" focusable="false"><use href="/assets/img/platforms/icons.svg?v={{ asset_v }}#{{ p.slug }}"></use></svg>{% endif %}{{ p.name }}{% endif %}</li>{% endfor %}</ul>
+    <ul class="dsps">{% for p in dsps if p.logo or p.icon %}<li>{% if p.logo %}<img src="{{ p.logo }}?v={{ asset_v }}" alt="{{ p.name }}"{% if p.w %} width="{{ p.w }}" height="{{ p.h }}"{% endif %} style="--lh:{{ p.lh }}" loading="lazy" decoding="async">{% else %}<svg aria-hidden="true" focusable="false"><use href="/assets/img/platforms/icons.svg?v={{ asset_v }}#{{ p.slug }}"></use></svg>{{ p.name }}{% endif %}</li>{% endfor %}</ul>
+    {% set rest = dsps|rejectattr("logo")|rejectattr("icon")|map(attribute="name")|list %}{% if rest %}<p class="dsps__more">{{ v.dsp_more }} {{ rest[:-1]|join(", ") }} {{ v.dsp_and }} {{ rest[-1] }}.</p>{% endif %}
     {% if instagram %}<a class="insta" href="{{ instagram }}" rel="me noopener" target="_blank">
       <span class="insta__handle"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg>@{{ ig_handle }}</span>
       <span class="insta__text">{{ v.ig_text }}</span>

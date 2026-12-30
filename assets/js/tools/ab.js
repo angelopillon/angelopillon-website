@@ -19,7 +19,7 @@
       var box = $("[data-info-" + k + "]"); if (!box) return;
       if (!M[k]) { box.textContent = A.t("empty"); return; }
       var g = 20 * Math.log10(gainFor(k));
-      box.innerHTML = (blind ? A.t("hidden") : "<b>" + esc(N[k]) + "</b>") + "<br>" + A.fmt(M[k].I, 1, "LUFS") + " · " + A.fmtSigned(M[k].TP, 1, "dBTP") + (match && Math.abs(g) > 0.05 ? " · " + A.t("applied", { g: A.fmtSigned(g, 1, "dB") }) : "");
+      box.innerHTML = (blind ? A.t("hidden") : "<b>" + esc(N[k]) + "</b>") + "<br>" + A.fmt(M[k].I, 1, "LUFS") + "&emsp;" + A.fmtSigned(M[k].TP, 1, "dBTP") + (match && Math.abs(g) > 0.05 ? "&emsp;" + A.t("applied", { g: A.fmtSigned(g, 1, "dB") }) : "");
     });
     var reveal = $("[data-reveal]"); if (reveal) reveal.hidden = !blind;
   }

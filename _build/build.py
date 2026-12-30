@@ -743,6 +743,8 @@ def tool_pages(arts):
         cards = {c["id"]: c for c in tool_list(lang)}
         for t in TL.TOOLS:
             L = TL.L[lang][t["id"]]
+            if t["id"] == "meter":  # the key it reads is written with the notes of the page's language, as in the key finder
+                L = {**{k: TL.L[lang]["keybpm"][k] for k in ("maj", "min", "notes_maj", "notes_min")}, **L}
             ts = SEO.get(t["id"], {})
             seo = dict(steps_h=SEO.get("steps_h"), faq_h=SEO.get("faq_h"), steps=ts.get("steps", []), faq=ts.get("faq", []))
             frag = env.get_template(f"tools/{t['id']}.html").render(L=L)
@@ -949,7 +951,7 @@ HOME_V3 = {
         home_city="Milan", kicker="Mix and mastering engineer · Milan", drag_hint="Drag the globe to spin it.", countries_label="Countries I have worked for",
         h1="Release-ready.", h1a="Your track,", h1b="mixed and mastered.", id_role="Apple Digital Masters certified",
         lead="Hybrid analog studio in Milan. Send your stems or your mix and get back a record that is balanced, deep and ready for Spotify, the club and radio.",
-        cta1="Send a track", adm_label="Certified engineer", pf_label="Masters ready for every platform", adm_more="What it means", manifesto_label="How I work", end_label="Platforms and Instagram", dsp_label="Where your music is released", ig_cta="Follow on Instagram",
+        cta1="Send a track", adm_label="Certified engineer", pf_label="Masters ready for every platform", adm_more="What it means", manifesto_label="How I work", end_label="Platforms and Instagram", dsp_label="Where your music is released", dsp_more="And on", dsp_and="and", ig_cta="Follow on Instagram",
         ig_text="The vocal chains behind well-known records, sound seen up close and short explanations of mixing and mastering.",
         manifesto="A track comes in as a mix and leaves as a record. Balanced, as loud as it should be, the same on headphones, in a club and in the car. I work on it myself from start to finish, with a real analog chain and fifteen years of listening.",
         lb_h2="Built for labels.", lb_intro="One engineer for the whole catalogue. Clear timing and pricing before we start.",
@@ -959,7 +961,7 @@ HOME_V3 = {
         home_city="Milano", kicker="Ingegnere del suono e fonico · Milano", drag_hint="Trascina il globo per farlo girare.", countries_label="Paesi per cui ho lavorato",
         h1="Pronto per l’uscita.", h1a="Il tuo brano,", h1b="mixato e masterizzato.", id_role="Certificato Apple Digital Masters",
         lead="Studio ibrido analogico a Milano. Mandami le tracce o il mix: ti torna un disco bilanciato, profondo e pronto per Spotify, club e radio.",
-        cta1="Invia un brano", adm_label="Fonico certificato", pf_label="Master pronti per tutte le piattaforme", adm_more="Cosa significa", manifesto_label="Come lavoro", end_label="Piattaforme e Instagram", dsp_label="Dove esce la tua musica", ig_cta="Seguimi su Instagram",
+        cta1="Invia un brano", adm_label="Fonico certificato", pf_label="Master pronti per tutte le piattaforme", adm_more="Cosa significa", manifesto_label="Come lavoro", end_label="Piattaforme e Instagram", dsp_label="Dove esce la tua musica", dsp_more="E anche su", dsp_and="e", ig_cta="Seguimi su Instagram",
         ig_text="Le catene vocali dei dischi famosi, il suono visto da vicino e brevi spiegazioni di mix e mastering.",
         manifesto="Un brano entra come mix ed esce come disco. Bilanciato, forte quanto deve esserlo, uguale in cuffia, in club e in macchina. Lo lavoro io dall’inizio alla fine, con una catena analogica vera e quindici anni di ascolto.",
         lb_h2="Fatto per le etichette.", lb_intro="Un solo fonico per tutto il catalogo. Tempi e prezzi chiari prima di iniziare.",
@@ -969,7 +971,7 @@ HOME_V3 = {
         home_city="Mailand", kicker="Mixing- und Mastering-Engineer · Mailand", drag_hint="Zieh den Globus, um ihn zu drehen.", countries_label="Länder, für die ich gearbeitet habe",
         h1="Bereit für den Release.", h1a="Dein Track,", h1b="gemischt und gemastert.", id_role="Apple Digital Masters zertifiziert",
         lead="Hybrides Analogstudio in Mailand. Schick mir deine Spuren oder deinen Mix und du bekommst eine Platte zurück, die ausgewogen, tief und bereit für Spotify, Club und Radio ist.",
-        cta1="Track senden", adm_label="Zertifizierter Engineer", pf_label="Master bereit für jede Plattform", adm_more="Was das bedeutet", manifesto_label="So arbeite ich", end_label="Plattformen und Instagram", dsp_label="Wo deine Musik erscheint", ig_cta="Auf Instagram folgen",
+        cta1="Track senden", adm_label="Zertifizierter Engineer", pf_label="Master bereit für jede Plattform", adm_more="Was das bedeutet", manifesto_label="So arbeite ich", end_label="Plattformen und Instagram", dsp_label="Wo deine Musik erscheint", dsp_more="Und auf", dsp_and="und", ig_cta="Auf Instagram folgen",
         ig_text="Die Vocal Chains bekannter Platten, Klang aus der Nähe und kurze Erklärungen zu Mixing und Mastering.",
         manifesto="Ein Track kommt als Mix und geht als Platte. Ausgewogen, so laut wie er sein soll, gleich auf Kopfhörern, im Club und im Auto. Ich bearbeite ihn selbst von Anfang bis Ende, mit einer echten Analogkette und fünfzehn Jahren Hörerfahrung.",
         lb_h2="Gemacht für Labels.", lb_intro="Ein Engineer für den ganzen Katalog. Klare Zeiten und Preise, bevor wir anfangen.",
@@ -979,7 +981,7 @@ HOME_V3 = {
         home_city="Milán", kicker="Ingeniero de mezcla y mastering · Milán", drag_hint="Arrastra el globo para girarlo.", countries_label="Países para los que he trabajado",
         h1="Listo para publicar.", h1a="Tu tema,", h1b="mezclado y masterizado.", id_role="Certificado Apple Digital Masters",
         lead="Estudio híbrido analógico en Milán. Envíame tus pistas o tu mezcla y te devuelvo un disco equilibrado, profundo y listo para Spotify, el club y la radio.",
-        cta1="Envía un tema", adm_label="Ingeniero certificado", pf_label="Masters listos para todas las plataformas", adm_more="Qué significa", manifesto_label="Cómo trabajo", end_label="Plataformas e Instagram", dsp_label="Dónde se publica tu música", ig_cta="Seguir en Instagram",
+        cta1="Envía un tema", adm_label="Ingeniero certificado", pf_label="Masters listos para todas las plataformas", adm_more="Qué significa", manifesto_label="Cómo trabajo", end_label="Plataformas e Instagram", dsp_label="Dónde se publica tu música", dsp_more="Y también en", dsp_and="y", ig_cta="Seguir en Instagram",
         ig_text="Las cadenas vocales de discos conocidos, el sonido visto de cerca y explicaciones breves de mezcla y mastering.",
         manifesto="Un tema entra como mezcla y sale como disco. Equilibrado, tan fuerte como debe ser, igual en auriculares, en el club y en el coche. Lo trabajo yo de principio a fin, con una cadena analógica real y quince años de escucha.",
         lb_h2="Hecho para sellos.", lb_intro="Un solo ingeniero para todo el catálogo. Plazos y precios claros antes de empezar.",
@@ -1143,7 +1145,7 @@ def production_og():
     dest = ROOT / "assets/og/produzione-chitarra.jpg"
     if dest.exists() and "--force-og" not in sys.argv:
         return
-    im = Image.open(ROOT / "assets/img/about/chitarra-1600.jpg").convert("RGB")
+    im = Image.open(ROOT / "assets/img/foto/chitarra-1600.jpg").convert("RGB")
     w, h = im.size
     ch = round(w * 630 / 1200)
     top = max(0, (h - ch) // 2)
@@ -1199,7 +1201,9 @@ def legal_pages():
         tmp.write_text(src)
         body = md_file(tmp)
         tmp.unlink()
-        main = env.get_template("page.html").render(ui=ui_for(lang), p=dict(crumb=crumb, h1=h1, lead=None, body=Markup(body)))
+        soup = BeautifulSoup(str(body), "html.parser")
+        stack_tables(soup)
+        main = env.get_template("page.html").render(ui=ui_for(lang), p=dict(crumb=crumb, h1=h1, lead=None, body=Markup(str(soup))))
         add_page(path=path, lang=lang, title=h1 + " | Angelo Pillon", description={"en": "How angelopillon.com handles personal data, cookies and the browser tools, under the GDPR.", "it": "Come angelopillon.com tratta dati personali, cookie e strumenti nel browser, secondo il GDPR."}[lang],
                  main=main, alt_key="privacy", css=["core.css", "reading.css"], og_image=f"/assets/og/{lang}-home.png")
     ui = ui_for("en")

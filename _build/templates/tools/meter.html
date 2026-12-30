@@ -1,5 +1,5 @@
 <div class="glass panel" id="meter">
-  <div class="panel__head"><span class="state" data-state-text><i></i> {{ L.waiting }}</span><span>ITU-R BS.1770-4 · {{ L.privacy }}</span></div>
+  <div class="panel__head"><span class="state" data-state-text><i></i> {{ L.waiting }}</span><span>ITU-R BS.1770-4. {{ L.privacy }}</span></div>
   <div class="drop" data-drop style="margin-top:0">
     <p>{{ L.drop }}</p>
     <input type="file" accept="audio/*,.wav,.aif,.aiff,.flac,.mp3,.m4a,.ogg" aria-label="{{ L.choose }}">
@@ -17,11 +17,11 @@
       <div class="readout"><dt>{{ L.corr }}</dt><dd><b data-ro="CORR">—</b></dd></div>
       <div class="readout"><dt>{{ L.width }}</dt><dd><b data-ro="W">—</b><small>dB</small></dd></div>
       <div class="readout"><dt>{{ L.tempo }}</dt><dd><b data-ro="BPM">—</b><small>{{ L.tempo_unit }}</small></dd></div>
-      <div class="readout"><dt>{{ L.key }}</dt><dd><b data-ro="KEY" style="font-size:1.6rem">—</b></dd></div>
+      <div class="readout"><dt>{{ L.key }}</dt><dd><b data-ro="KEY" style="font-size:1.6rem;letter-spacing:-.02em">—</b></dd></div>
       <div class="readout"><dt>{{ L.duration }}</dt><dd><b data-ro="DUR">—</b></dd></div>
     </dl>
     <div class="controls" style="margin-top:28px">
-      <div class="gfield"><span>{{ L.target }}</span>
+      <div class="gfield gfield--w"><span>{{ L.target }}</span>
         <div class="seg" role="group" aria-label="{{ L.target }}">
           <button type="button" data-target="-14" aria-pressed="true">{{ L.t_stream }}</button>
           <button type="button" data-target="-16" aria-pressed="false">{{ L.t_apple }}</button>
@@ -39,7 +39,7 @@
 </div>
 <div class="two-col" style="margin-top:16px" data-results hidden>
   <div class="glass panel"><h2>{{ L.h_platforms }}</h2>
-    <div class="table-scroll" style="margin-top:12px"><table class="vtable" data-platforms><thead><tr><th>{{ L.th_platform }}</th><th class="r">{{ L.th_ref }}</th><th class="r">{{ L.th_gain }}</th><th class="r">{{ L.th_peak }}</th><th>{{ L.th_note }}</th></tr></thead><tbody></tbody></table></div>
+    <div class="table-scroll" style="margin-top:12px"><table class="vtable" data-platforms><thead><tr><th>{{ L.th_platform }}</th><th class="r">{{ L.th_ref }}</th><th class="r">{{ L.th_gain }}</th><th class="r">{{ L.th_peak }}</th></tr></thead><tbody></tbody></table></div>
   </div>
   <div class="glass panel"><h2>{{ L.h_checks }}</h2>
     <table class="vtable" data-checks style="margin-top:12px"><tbody></tbody></table>

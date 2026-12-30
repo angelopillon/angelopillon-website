@@ -32,7 +32,7 @@ void main(){
   float soft=1.-smoothstep(.45,1.,abs(e));float a=.20*smoothstep(-.35,.5,w.z);vec3 c=vec3(.84,.72,.51);
   if(abs(i-P)<.5)a+=.75*Q;
   if(abs(i-A)<.5){float on=step(t,D)*O;float g=exp(-max(D-t,0.)*9.)*step(t,D)*step(D,1.02);a+=on*.8+g*.6;c=mix(vec3(.98,.86,.62),vec3(1.,.95,.80),g);}
-  a*=soft;gl_FragColor=vec4(c*a,a*.5);
+  a*=soft*(1.-smoothstep(1.19,1.29,length(w.xy)));gl_FragColor=vec4(c*a,a*.5);
 }`;
 const VC = `attribute vec3 p;attribute vec2 k;varying float f;varying float o;varying float h;${ROT}uniform float A,D;
 void main(){vec3 w=R*p;f=w.z;h=k.y;o=step(abs(k.x-A),.5)*smoothstep(.9,1.,D);gl_Position=vec4(w.xy/M,0.,1.);gl_PointSize=S*(k.y>.5?11.:4.6+o*9.);}`;

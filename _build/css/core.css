@@ -176,8 +176,8 @@ ul[class], ol[class]{ list-style:none; }
 
 /* running text is justified, with hyphens, wherever the column is wide enough; on phones it stays ragged */
 @media (min-width:761px){
-  .faq details > div p, .prose p, .prose li, .detail__sec p, .trail p, .me__text > div p, .two p, .essay__text p{ text-align:justify; -webkit-hyphens:auto; hyphens:auto; hyphenate-limit-chars:7 3 3; }
-  .prose .callout p, .prose .disclaimer, .prose td p, .prose .howto-meta p, .me__text > div p:last-child{ text-align:left; -webkit-hyphens:manual; hyphens:manual; }
+  .faq details > div p, .prose p, .prose li, .detail__sec p, .trail p, .me__text > div p, .two p, .essay__text p{ text-align:justify; text-wrap:wrap; -webkit-hyphens:auto; hyphens:auto; hyphenate-limit-chars:6 3 3; -webkit-hyphenate-limit-before:3; -webkit-hyphenate-limit-after:3; }
+  .prose .callout p, .prose .disclaimer, .prose td p, .prose .howto-meta p, .me__text > div p:last-child{ text-align:left; text-wrap:pretty; -webkit-hyphens:manual; hyphens:manual; }
 }
 
 /* ---------- footer ---------- */
@@ -204,9 +204,16 @@ ul[class], ol[class]{ list-style:none; }
 .crumbs{ display:flex; flex-wrap:wrap; gap:4px 0; list-style:none; font-size:.9375rem; color:var(--ink-3); }
 .crumbs li + li::before{ content:"/"; margin:0 .6em; color:var(--ink-3); opacity:.6; }
 .crumbs a{ color:var(--ink-2); text-decoration:none; }
+@media (max-width:640px){ .crumbs{ flex-wrap:nowrap; } .crumbs li{ flex:none; white-space:nowrap; } .crumbs li:last-child{ flex:0 1 auto; min-width:0; overflow:hidden; text-overflow:ellipsis; } }
 .crumbs a:hover{ color:#fff; }
 @media (prefers-reduced-motion:reduce){
   html{ scroll-behavior:auto; }
   *, *::before, *::after{ animation-duration:.01ms !important; animation-iteration-count:1 !important; transition-duration:.01ms !important; }
 }
 @media print{ .site-header, .site-footer, .mini{ display:none; } body{ background:#fff; color:#000; } }
+
+/* Japanese: no line starts with a small kana, and a heading breaks only between words (the marks in tools_ja.py, or the browser's own phrases) */
+:lang(ja){ line-break:strict; }
+:lang(ja) :is(h1, h2, h3){ word-break:keep-all; overflow-wrap:anywhere; }
+@supports (word-break:auto-phrase){ :lang(ja) :is(h1, h2, h3){ word-break:auto-phrase; } }
+@media (max-width:640px){ html:lang(ja) body main h1{ font-size:2.25rem; line-height:1.12; } }

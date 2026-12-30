@@ -30,7 +30,7 @@ function session(on) {
 
 export function createEngine() {
   const subs = {}, on = (n, f) => { (subs[n] = subs[n] || []).push(f); }, emit = (n, v) => (subs[n] || []).forEach((f) => f(v));
-  let ctx = null, out = null, an = null, anS = null, clip = null, split = null, graph = null;
+  let ctx = null, out = null, an = null, anS = null, anL = null, anR = null, fine = false, clip = null, split = null, graph = null;
   let track = null, playing = false, offset = 0, startedAt = 0, token = 0, loading = false;
   let mask = [0, 0, 0, 0], guided = false, timers = [];
   const cache = new Map();
@@ -45,6 +45,8 @@ export function createEngine() {
     // side signal, for the width of what is playing
     const sp = ctx.createChannelSplitter(2), l = ctx.createGain(), r = ctx.createGain(); l.gain.value = 0.5; r.gain.value = -0.5;
     anS = ctx.createAnalyser(); anS.fftSize = 1024; out.connect(sp); sp.connect(l, 0); sp.connect(r, 1); l.connect(anS); r.connect(anS);
+    // left and right on their own, for the two channels of the tape machine
+    anL = ctx.createAnalyser(); anR = ctx.createAnalyser(); anL.fftSize = anR.fftSize = 1024; sp.connect(anL, 0); sp.connect(anR, 1);
     // the parts meet here: a soft ceiling, because filters move the peaks of a finished master
     clip = ctx.createWaveShaper(); const n = 4097, c = new Float32Array(n), k = 0.8;
     for (let i = 0; i < n; i++) { const x = (i / (n - 1)) * 4 - 2, a = Math.abs(x); c[i] = Math.sign(x) * (a <= k ? a : k + (1.04 - k) * Math.tanh((a - k) / (1.04 - k))); }
@@ -184,9 +186,10 @@ export function createEngine() {
   const seek = (sec) => { offset = Math.max(0, Math.min(sec, Math.max(0, duration() - 0.05))); if (playing) startSources(); emit("seek", offset); };
 
   /* ---------- what is sounding now, for everything that moves ---------- */
-  const bins = { f: null, s: null }, env = [0, 0, 0, 0], avg = [0, 0, 0, 0], lastHit = [0, 0, 0, 0]; let vu = 0, raf = 0, prev = 0;
+  const TEN = [28, 63, 110, 190, 330, 580, 1000, 1900, 3600, 6800, 15000], ten = new Array(10).fill(-90); let left = -90, right = -90;
+  const bins = { f: null, s: null, x: null }, env = [0, 0, 0, 0], avg = [0, 0, 0, 0], lastHit = [0, 0, 0, 0]; let vu = 0, raf = 0, prev = 0;
   const meter = (now) => {
-    if (!bins.f) { bins.f = new Float32Array(an.frequencyBinCount); bins.s = new Float32Array(anS.fftSize); }
+    if (!bins.f) { bins.f = new Float32Array(an.frequencyBinCount); bins.s = new Float32Array(anS.fftSize); bins.x = new Float32Array(anL.fftSize); }
     an.getFloatFrequencyData(bins.f); anS.getFloatTimeDomainData(bins.s);
     const hz = ctx.sampleRate / an.fftSize, band = (a, b) => { let e = 0; for (let i = Math.max(1, Math.floor(a / hz)); i <= Math.min(bins.f.length - 1, Math.ceil(b / hz)); i++) e += Math.pow(10, bins.f[i] / 10); return 10 * Math.log10(e + 1e-12); };
     let ss = 0; for (let i = 0; i < bins.s.length; i++) ss += bins.s[i] * bins.s[i];
@@ -199,7 +202,11 @@ export function createEngine() {
     }
     const tot = 10 * Math.log10(Math.pow(10, lv[0] / 10) + Math.pow(10, lv[1] / 10) + Math.pow(10, lv[3] / 10)), dt = Math.min(0.1, (now - prev) / 1000 || 0.016); prev = now;
     vu += (tot - vu) * (1 - Math.exp(-dt / 0.13));
-    emit("level", { bands: env, vu: Math.max(0, Math.min(1, (vu + 30) / 27)), position: position(), duration: duration() });
+    if (fine) {
+      const side = (a) => { a.getFloatTimeDomainData(bins.x); let e = 0; for (let i = 0; i < bins.x.length; i++) e += bins.x[i] * bins.x[i]; return 10 * Math.log10(e / bins.x.length + 1e-9); };
+      for (let i = 0; i < 10; i++) ten[i] = band(TEN[i], TEN[i + 1]); left = side(anL); right = side(anR);
+    }
+    emit("level", { dt, ten, left, right, bands: env, vu: Math.max(0, Math.min(1, (vu + 30) / 27)), position: position(), duration: duration() });
   };
   const loop = () => { cancelAnimationFrame(raf); const f = (now) => { if (!playing) return; meter(now); raf = requestAnimationFrame(f); }; raf = requestAnimationFrame(f); };
 
@@ -208,6 +215,7 @@ export function createEngine() {
   return {
     on, play, pause, seek, setMask, duration, position,
     supported: !!AC,
+    set fine(v) { fine = v; },
     get track() { return track; }, get playing() { return playing; }, get loading() { return loading; }, get mask() { return mask; }, get guided() { return guided; },
     get version() { const k = sum(mask); return k === 0 ? "before" : k === 4 ? "after" : "mix"; }
   };

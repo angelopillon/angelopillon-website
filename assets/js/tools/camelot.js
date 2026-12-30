@@ -48,12 +48,12 @@
     var hub = d.createElementNS(NS, "text"); hub.setAttribute("x", cx); hub.setAttribute("y", cy + 6); hub.setAttribute("text-anchor", "middle"); hub.setAttribute("font-size", "22"); hub.setAttribute("data-hub", "1"); svg.appendChild(hub);
   }
   /* the chosen key in champagne, the compatible ones in silver, lighter as the move gets bolder */
-  var FILL = { same: "#D8B56C", adj: "rgba(246,242,234,0.55)", rel: "rgba(246,242,234,0.55)", boost: "rgba(246,242,234,0.28)", semi: "rgba(246,242,234,0.2)" };
+  var FILL = { same: "#E3CB98", adj: "rgba(246,242,234,0.55)", rel: "rgba(246,242,234,0.55)", boost: "rgba(246,242,234,0.28)", semi: "rgba(246,242,234,0.2)" };
   function select(code) {
     var map = {}; rel(code).forEach(function (r) { if (!map[r.c]) map[r.c] = r.kind; });
     Object.keys(segs).forEach(function (c) { segs[c].setAttribute("fill", map[c] ? FILL[map[c]] : "rgba(246,242,234,0.05)"); segs[c].setAttribute("stroke", "rgba(246,242,234,0.18)"); });
     Array.prototype.forEach.call(svg.querySelectorAll("text[data-code]"), function (t) { var k = map[t.getAttribute("data-code")]; t.setAttribute("fill", k === "same" || k === "adj" || k === "rel" ? "#0B0B0C" : "rgba(246,242,234,0.85)"); });
-    svg.querySelector("[data-hub]").setAttribute("fill", "#D8B56C"); svg.querySelector("[data-hub]").textContent = code;
+    svg.querySelector("[data-hub]").setAttribute("fill", "#E3CB98"); svg.querySelector("[data-hub]").textContent = code;
     var sel = $("[data-key]"); if (sel) sel.value = code;
     $("[data-list]").innerHTML = rel(code).map(function (r) { return "<tr" + (r.kind === "same" ? " class=\"is-hi\"" : "") + "><td>" + r.c + "</td><td>" + longName(r.c) + "</td><td class=\"is-dim\">" + A.t("k_" + r.kind) + "</td></tr>"; }).join("");
     try { history.replaceState(null, "", "?key=" + code); } catch (e) {}
@@ -61,7 +61,7 @@
   build();
   var keySel = $("[data-key]");
   var codes = []; for (var n = 1; n <= 12; n++) { codes.push(n + "A"); codes.push(n + "B"); }
-  keySel.innerHTML = codes.map(function (c) { return "<option value=\"" + c + "\">" + c + " · " + longName(c) + "</option>"; }).join("");
+  keySel.innerHTML = codes.map(function (c) { return "<option value=\"" + c + "\">" + c + ", " + longName(c) + "</option>"; }).join("");
   keySel.addEventListener("change", function () { select(keySel.value); });
   var q = new URLSearchParams(location.search).get("key");
   select(q && CODE[q.toUpperCase()] ? q.toUpperCase() : "8A");

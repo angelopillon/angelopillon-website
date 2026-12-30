@@ -96,9 +96,9 @@ def cjk_font(lang):
 
 
 def _wrap_cjk(draw, text, font, width):
-    """Chinese and Japanese break between any two characters; Latin words and numbers stay whole."""
+    """Chinese and Japanese break between any two characters; Latin words, numbers and katakana words stay whole."""
     lines, cur = [], ""
-    for tok in re.findall(r"[!-\u024f]+|\s+|.", text):
+    for tok in re.findall(r"[!-\u024f]+|[\u30a1-\u30ff]+|\s+|.", text):
         if tok.isspace():
             cur += " " if cur else ""
             continue
@@ -153,7 +153,7 @@ def og_image(path, title, kicker="", cat=None, readout="angelopillon.com", lang=
         pic = pic.resize((round(pic.width * ph / pic.height), ph), Image.LANCZOS)
         pic = pic.point([min(255, round(v * 1.08)) for v in range(256)] * 3)
         # the machine stays on the right, the words on the left: nothing is written over it
-        im.paste(pic, (590 if "/mix-" in src or "/feedback-" in src else W - pic.width + 40, -10))
+        im.paste(pic, (590 if any(k in src for k in ("/mix-", "/master-", "/feedback-")) else W - pic.width + 40, -10))
     # the picture comes out of the dark
     fade = Image.new("L", (W, 1))
     x0, x1, k = (430, 640, 1.35) if src.startswith("stage/") else (600, 840, .95)
@@ -165,23 +165,35 @@ def og_image(path, title, kicker="", cat=None, readout="angelopillon.com", lang=
     _tracked(d, (70 + mw + 16, 85), "Angelo Pillon", ImageFont.truetype(F["name"], 30), IVORY, -.03)
     tr = 0 if cjk else -.048
     box = 640 if src.startswith("stage/") else 600
+    def wrap(f, width):
+        if cjk:
+            return _wrap_cjk(d, title, f, width)
+        out, cur = [], ""
+        for w in title.split():
+            t = (cur + " " + w).strip()
+            if _width(t, f, tr) <= width or not cur:
+                cur = t
+            else:
+                out.append(cur)
+                cur = w
+        return out + [cur]
+
     for size in range(88, 38, -2):
         f = ImageFont.truetype(cjk[0], int(size * .84), index=cjk[1]) if cjk else ImageFont.truetype(F["title"], size)
-        if cjk:
-            lines = _wrap_cjk(d, title, f, box)
-        else:
-            lines, cur = [], ""
-            for w in title.split():
-                t = (cur + " " + w).strip()
-                if _width(t, f, tr) <= box or not cur:
-                    cur = t
-                else:
-                    lines.append(cur)
-                    cur = w
-            lines.append(cur)
+        lines = wrap(f, box)
         lh = size * (1.12 if cjk else 1.03)
         if len(lines) * lh <= 372 and max(_width(x, f, tr) for x in lines) <= box and len(lines) <= 6:
             break
+    # the same number of lines, as even as they can be: no single word left alone on a line
+    lo, hi = 0, box
+    while hi - lo > 4:
+        mid = (lo + hi) / 2
+        even = wrap(f, mid)
+        if len(even) <= len(lines) and max(_width(x, f, tr) for x in even) <= mid + 1:
+            hi = mid
+        else:
+            lo = mid
+    lines = wrap(f, hi)
     y = 132 + (400 - len(lines) * lh) / 2 + size * .76
     for i, ln in enumerate(lines):
         _tracked(d, (67, y + i * lh), ln, f, IVORY, tr)

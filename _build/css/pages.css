@@ -184,8 +184,8 @@ html:not(.is-intro) .ident:not(.is-off){ display:none; }
 .offers{ display:grid; grid-template-columns:repeat(2, minmax(0, 1fr)); gap:clamp(14px, 1.5vw, 24px); }
 .offer{ position:relative; display:flex; flex-direction:column; overflow:hidden; border-radius:18px; background:#0F0E0D; isolation:isolate; }
 .offer__img{ position:relative; z-index:-1; display:block; aspect-ratio:16 / 10.4; margin-bottom:clamp(-96px, -5.6vw, -58px); overflow:hidden; }
-.offer__img img{ width:100%; height:100%; object-fit:cover; transition:transform 2.2s cubic-bezier(.2,.6,.2,1), filter 1.8s cubic-bezier(.3,.05,.2,1); }
-.offer__img::after{ content:""; position:absolute; inset:0; background:linear-gradient(0deg, #0F0E0D 12%, rgba(15,14,13,.88) 24%, rgba(15,14,13,.30) 42%, transparent 60%); }
+.offer__img img{ width:100%; height:100%; object-fit:cover; object-position:50% 0; transition:transform 2.2s cubic-bezier(.2,.6,.2,1), filter 1.8s cubic-bezier(.3,.05,.2,1); }
+.offer__img::after{ content:""; position:absolute; inset:0; background:linear-gradient(0deg, #0F0E0D 18%, rgba(15,14,13,.93) 25%, rgba(15,14,13,.40) 40%, rgba(15,14,13,.09) 53%, transparent 62%); }
 .offer:hover .offer__img img{ transform:scale(1.045); }
 .offer__in{ display:flex; flex:1; flex-direction:column; padding:0 clamp(24px, 2.9vw, 46px) clamp(26px, 2.8vw, 42px); }
 .offer h3{ font-size:clamp(1.875rem, 3.25vw, 3.25rem); font-weight:410; font-stretch:118%; line-height:1.04; letter-spacing:-.05em; } .offer h3 a{ text-decoration:none; } .offer h3 a::after{ content:""; position:absolute; inset:0; z-index:0; }
@@ -240,26 +240,43 @@ html:not(.is-intro) .ident:not(.is-off){ display:none; }
 .chain__play{ display:inline-flex; align-items:center; gap:14px; padding:0; border:0; background:none; cursor:pointer; text-align:left; }
 .chain__play b{ font-size:1.0625rem; font-weight:540; font-stretch:104%; letter-spacing:-.018em; }
 .is-sounding .chain__play .ico-play{ display:none; } .is-sounding .chain__play .ico-pause{ display:block; }
-.rack{ display:grid; gap:3px; }
-.unit{ display:grid; grid-template-columns:minmax(0, 7.4fr) minmax(0, 4.6fr); gap:clamp(24px, 4vw, 64px); align-items:center; }
-.unit__face{ position:relative; background:#0E0D0B; }
-.unit:first-child .unit__face, .unit:first-child .unit__face img{ border-radius:6px 6px 0 0; } .unit:last-child .unit__face, .unit:last-child .unit__face img{ border-radius:0 0 6px 6px; }
-.unit__face img{ width:100%; height:auto; }
-.unit__text p{ margin-top:7px; max-width:34ch; color:var(--ink-2); line-height:1.5; }
-.vu{ position:absolute; overflow:hidden; clip-path:inset(0 0 12.4% 0); }   /* the needle goes down behind the black strip of the meter */
-.vu i{ position:absolute; left:calc(50% - .7px); bottom:-10%; width:1.4px; height:86%; background:#15110D; box-shadow:3px 3px 1.5px rgba(50,34,12,.28); transform-origin:50% 100%; transform:rotate(-46deg); transition:transform .5s cubic-bezier(.3,.7,.3,1); }
-.vu i[data-needle="gr"], .vu i[data-needle="opto"]{ transform:rotate(23.5deg); }
+/* the VU bridge of a real console, squared up so that its ten windows sit on the grid of the page: one for each slice of the sound, from the lows on the left to the air on the right */
+.bridge{ overflow:hidden; margin:calc(clamp(40px, 4.4vw, 68px) - 20px) -12px calc(clamp(48px, 6vw, 96px) - 20px); padding:20px 12px; }
+.bridge__in{ position:relative; aspect-ratio:3840 / 1314; }
+/* the picture has a margin of black panel all around: 48 parts in 3840 */
+.bridge__in picture{ position:absolute; left:-1.25%; top:-3.653%; width:102.5%; max-width:none; height:107.154%; }
+.bridge__in img{ width:100%; height:100%; max-width:none; }
+/* smaller screens keep the dials large: three whole columns, then two */
+@media (max-width:900px){ .bridge__in{ width:171.4286%; margin-left:-35.7143%; } }
+@media (max-width:640px){ .bridge__in{ width:266.6667%; margin-left:-55.5556%; } .bridge__in picture{ left:19.5833%; width:40%; } }
+
+.rack{ display:grid; gap:4px; }
+.unit{ display:grid; grid-template-columns:minmax(0, 8.5fr) minmax(0, 3.5fr); gap:clamp(24px, 3.4vw, 56px); align-items:center; }
+.unit__face{ overflow:hidden; } .unit__in{ position:relative; }
+.unit__face img{ display:block; width:100%; height:auto; }
+.unit__text p{ margin-top:7px; max-width:30ch; color:var(--ink-2); line-height:1.5; }
+.vu{ position:absolute; overflow:hidden; }
+.vu i{ position:absolute; margin-left:-.5%; background:linear-gradient(0deg, rgba(26,15,6,.1) 12%, rgba(26,15,6,.62) 34%, rgba(24,14,6,.94) 56%); transform-origin:50% 100%; transform:rotate(var(--rest)); transition:transform .5s cubic-bezier(.3,.7,.3,1); }
+.unit .vu i{ margin-left:-.8%; background:#17110B; box-shadow:2px 2px 1.5px rgba(40,24,8,.22); }
+/* the optical unit has a spade pointer */
+.unit--opto .vu i{ margin-left:-1.75%; box-shadow:none; clip-path:polygon(44% 100%, 44% 19%, 0 11%, 44% 4%, 46% 0, 54% 0, 56% 4%, 100% 11%, 56% 19%, 56% 100%); }
 .is-sounding .vu i{ transition:none; }
-.reel{ position:absolute; top:calc(11 / 150 * 100%); width:calc(128 / 480 * 100%); height:auto; aspect-ratio:1; }
-.is-sounding .reel{ animation:reel 2.7s linear infinite; } .is-sounding .reel--b{ animation-duration:1.95s; }
-@keyframes reel{ to{ transform:rotate(-360deg); } }
+/* the stages without a picture: same two columns as the rack */
+.stages{ margin-top:clamp(36px, 4vw, 60px); border-bottom:1px solid var(--line); }
+.stages li{ display:grid; grid-template-columns:minmax(0, 8.5fr) minmax(0, 3.5fr); align-items:baseline; gap:4px clamp(24px, 3.4vw, 56px); padding:clamp(16px, 1.7vw, 24px) 0 clamp(18px, 1.9vw, 27px); border-top:1px solid var(--line); }
+.stages h3{ font-size:clamp(1.75rem, 3.3vw, 3.125rem); font-weight:380; font-stretch:116%; line-height:1.05; letter-spacing:-.052em; } .stages p{ color:var(--ink-2); line-height:1.5; }
+.chain__note{ margin-top:clamp(28px, 3vw, 44px); }
 .two{ display:grid; grid-template-columns:repeat(2, minmax(0, 1fr)); gap:24px clamp(32px, 5vw, 96px); margin-top:clamp(44px, 5vw, 80px); color:var(--ink-2); font-size:1.0625rem; line-height:1.64; }
 @media (max-width:900px){
-  .unit{ grid-template-columns:minmax(0, 1fr); gap:16px; padding-bottom:30px; }
-  .unit .unit__face, .unit .unit__face img{ border-radius:4px !important; }
-  .unit__text p{ margin-top:4px; }
-  .two{ grid-template-columns:minmax(0, 1fr); margin-top:14px; }
+  .rack{ gap:0; }
+  .unit{ grid-template-columns:minmax(0, 1fr); gap:16px; padding-bottom:34px; }
+  .unit__face{ margin-inline:calc(-1 * var(--pad)); }
+  .unit__text p{ margin-top:4px; max-width:none; }
+  .stages{ margin-top:8px; } .stages li{ grid-template-columns:minmax(0, 1fr); }
+  .two{ grid-template-columns:minmax(0, 1fr); margin-top:40px; }
 }
+/* on a phone each unit is seen from closer: the part with the dial and the main controls */
+@media (max-width:640px){ .unit__in{ width:156vw; } .unit--fet .unit__in{ margin-left:-56vw; } .unit--opto .unit__in{ margin-left:-26vw; } .unit--pultec .unit__in{ margin-left:-31vw; } }
 
 /* ---------- 66 countries: the globe and the list are one instrument ---------- */
 .world{ overflow:clip; }
@@ -333,9 +350,12 @@ html:not(.is-intro) .ident:not(.is-off){ display:none; }
 }
 
 /* ---------- where the music goes, and Instagram ---------- */
-.dsps{ display:flex; flex-wrap:wrap; gap:18px clamp(24px, 3vw, 46px); margin-top:clamp(24px, 2.6vw, 38px); font-size:1.0625rem; font-weight:480; color:var(--ink-2); }
+.dsps{ display:grid; grid-template-columns:repeat(auto-fill, minmax(152px, 1fr)); gap:20px 24px; margin-top:clamp(24px, 2.6vw, 38px); font-size:1.0625rem; font-weight:480; color:var(--ink-2); }
+@media (min-width:641px){ .dsps{ grid-template-columns:repeat(4, minmax(0, 1fr)); row-gap:24px; } }
+@media (min-width:1181px){ .dsps{ grid-template-columns:repeat(6, minmax(0, 1fr)); } }
+.dsps__more{ margin-top:clamp(24px, 2.4vw, 34px); color:var(--ink-3); }
 .dsps li{ display:flex; align-items:center; gap:10px; white-space:nowrap; }
-.dsps svg{ width:21px; height:21px; fill:currentColor; color:var(--ink); }
+.dsps svg{ flex:none; width:21px; height:21px; fill:currentColor; color:var(--ink); }
 .insta{ display:grid; grid-template-columns:auto minmax(0, 1fr) auto; align-items:center; gap:16px clamp(28px, 4vw, 72px); margin-top:clamp(44px, 5vw, 80px); padding-top:clamp(30px, 3.4vw, 52px); border-top:1px solid var(--line); text-decoration:none; }
 .insta__handle{ display:flex; align-items:center; gap:14px; font-size:clamp(1.375rem, 2.5vw, 2.25rem); font-weight:490; font-stretch:114%; letter-spacing:-.046em; overflow-wrap:anywhere; }
 .insta__handle svg{ flex:none; width:1.1em; height:1.1em; color:var(--ink); }

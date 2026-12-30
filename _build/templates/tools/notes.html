@@ -1,7 +1,7 @@
 <div class="glass panel" id="notes">
   <div class="controls">
     <label class="gfield"><span>{{ L.a4 }}</span><input type="number" min="400" max="480" step="0.1" value="440" inputmode="decimal" data-a4></label>
-    <div class="gfield"><span>&nbsp;</span><div class="seg" role="group" aria-label="{{ L.a4 }}"><button type="button" data-a4-set="432">432</button><button type="button" data-a4-set="440">440</button><button type="button" data-a4-set="442">442</button><button type="button" data-a4-set="444">444</button></div></div>
+    <div class="gfield gfield--w gfield--set"><span>&nbsp;</span><div class="seg" role="group" aria-label="{{ L.a4 }}"><button type="button" data-a4-set="432" aria-pressed="false">432</button><button type="button" data-a4-set="440" aria-pressed="true">440</button><button type="button" data-a4-set="442" aria-pressed="false">442</button><button type="button" data-a4-set="444" aria-pressed="false">444</button></div></div>
     <div class="gfield"><span>{{ L.acc }}</span><div class="seg" role="group" aria-label="{{ L.acc }}"><button type="button" data-acc="sharps" aria-pressed="true" aria-label="{{ L.sharp }}" title="{{ L.sharp }}">♯</button><button type="button" data-acc="flats" aria-pressed="false" aria-label="{{ L.flat }}" title="{{ L.flat }}">♭</button></div></div>
     <label class="gfield" style="min-width:160px"><span>{{ L.vol }}</span><input type="range" min="0.05" max="0.6" step="0.05" value="0.2" data-vol></label>
   </div>
@@ -18,7 +18,7 @@
     <div>
       <h2>{{ L.h_note }}</h2>
       <div class="controls" style="margin-top:12px">
-        <label class="gfield"><span>{{ L.note }}</span><select data-n-name></select></label>
+        <label class="gfield gfield--w"><span>{{ L.note }}</span><select data-n-name></select></label>
         <label class="gfield"><span>{{ L.octave }}</span><select data-n-oct>{% for o in range(0, 9) %}<option value="{{ o }}"{% if o == 4 %} selected{% endif %}>{{ o }}</option>{% endfor %}</select></label>
         <label class="gfield"><span>{{ L.midi }}</span><input type="number" min="12" max="119" step="1" value="69" inputmode="numeric" data-n-midi style="width:100px"></label>
       </div>
