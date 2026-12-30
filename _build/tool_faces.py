@@ -4,7 +4,7 @@ Thin silver lines on black, one champagne accent. Nothing moves by itself; the c
 import math
 import random
 
-GOLD = "#D4B26A"
+GOLD = "#E3CB98"
 INK = "#F5F5F7"
 L1 = "rgba(255,255,255,.08)"
 L2 = "rgba(255,255,255,.16)"
@@ -58,7 +58,7 @@ def meter(lang):
     out.append(f'<g class="tf-needle" style="transform-origin:{cx}px {cy}px"><line x1="{px0:.1f}" y1="{py0:.1f}" x2="{px1:.1f}" y2="{py1:.1f}" stroke="{GOLD}" stroke-width="2.4" stroke-linecap="round"/>'
                f'<circle cx="{px0:.1f}" cy="{py0:.1f}" r="2.6" fill="{GOLD}"/></g>')
     out.append(f'<text x="{cx}" y="{cy - 22}" text-anchor="middle" font-size="36" font-weight="300" letter-spacing="-1" fill="{INK}">{_n(-14.0, lang)}</text>')
-    out.append(f'<text x="{cx}" y="{cy - 4}" text-anchor="middle" font-size="9.5" letter-spacing="1.6" fill="{T2}">LUFS · INT</text>')
+    out.append(f'<text x="{cx}" y="{cy - 4}" text-anchor="middle" font-size="9.5" letter-spacing="1.6" fill="{T2}">LUFS INT</text>')
     return _svg("".join(out), "LUFS meter")
 
 
@@ -143,8 +143,8 @@ def delay(lang):
         if k:
             out.append(f'<path d="M{x - step + 9:.1f} {base - 104 * 0.62 ** (k - 1) - 6:.1f} Q{x - step / 2:.1f} {base - 104 * 0.62 ** (k - 1) - 22:.1f} {x - 4:.1f} {base - h - 6:.1f}" fill="none" stroke="{L2}" stroke-dasharray="2 3"/>')
     out.append(f'<text x="{x1}" y="40" text-anchor="end" font-size="26" font-weight="300" fill="{INK}">484 ms</text>')
-    out.append(f'<text x="{x1}" y="57" text-anchor="end" font-size="9" letter-spacing="1.4" fill="{T2}">124 BPM · 1/4</text>')
-    out.append(f'<text x="{x1}" y="74" text-anchor="end" font-size="9" letter-spacing="1.4" fill="{T3}">{_w(lang, "DOTTED 1/8", "PUNTATA 1/8", "PUNKTIERT 1/8", es="1/8 CON PUNTILLO", pt="1/8 PONTUADA")} · 363 ms</text>')
+    out.append(f'<text x="{x1}" y="57" text-anchor="end" font-size="9" letter-spacing="1.4" fill="{T2}">124 BPM 1/4</text>')
+    out.append(f'<text x="{x1}" y="74" text-anchor="end" font-size="9" letter-spacing="1.4" fill="{T3}">{_w(lang, "DOTTED 1/8", "PUNTATA 1/8", "PUNKTIERT 1/8", es="1/8 CON PUNTILLO", pt="1/8 PONTUADA")} 363 ms</text>')
     return _svg("".join(out), "Delay calculator")
 
 
@@ -170,7 +170,7 @@ def tuning(lang):
         x = kx + (i + 1) * kw - kw * 0.3
         out.append(f'<rect x="{x:.1f}" y="{ky}" width="{kw * .6:.1f}" height="{kh * .56:.1f}" rx="3" fill="#000" stroke="{L2}"/>')
     out.append(f'<text x="326" y="30" text-anchor="end" font-size="24" font-weight="300" fill="{INK}">{_n(43.7, lang)} Hz</text>')
-    out.append(f'<text x="326" y="46" text-anchor="end" font-size="9" letter-spacing="1.4" fill="{T2}">{_w(lang, "F1 · ROOT", "FA1 · FONDAMENTALE", "F1 · GRUNDTON", es="FA1 · FUNDAMENTAL", pt="FÁ1 · FUNDAMENTAL")}</text>')
+    out.append(f'<text x="326" y="46" text-anchor="end" font-size="9" letter-spacing="1.4" fill="{T2}">{_w(lang, "F1 ROOT", "FA1 FONDAMENTALE", "F1 GRUNDTON", es="FA1 FUNDAMENTAL", pt="FÁ1 FUNDAMENTAL")}</text>')
     return _svg("".join(out), "Kick and 808 tuning")
 
 
@@ -272,7 +272,7 @@ def filesize(lang):
         out.append(f'<text x="{x0}" y="{y + 4}" font-size="10.5" fill="{INK if hi else T2}">{label}</text>')
         out.append(f'<rect class="{"" if hi else "tf-glow"}" x="{bar0}" y="{y - 4.5}" width="{mb * scale:.1f}" height="9" rx="4.5" fill="{GOLD if hi else INK}" fill-opacity="{1 if hi else .45}"/>')
         out.append(f'<text x="{bar0 + mb * scale + 8:.1f}" y="{y + 3.5}" font-size="9.5" fill="{GOLD if hi else T3}">{_n(mb, lang)} MB</text>')
-    out.append(f'<text x="{x0}" y="184" font-size="9" letter-spacing="1.4" fill="{T3}">{"STEREO · 3:00" }</text>')
+    out.append(f'<text x="{x0}" y="184" font-size="9" letter-spacing="1.4" fill="{T3}">{"STEREO 3:00" }</text>')
     return _svg("".join(out), "Audio file size calculator")
 
 
@@ -298,7 +298,7 @@ def tone(lang):
         out.append(f'<line x1="{fx(f):.1f}" y1="{y - 2}" x2="{fx(f):.1f}" y2="{y + 2}" stroke="{L1}"/>')
     out.append(f'<circle cx="{fx(440):.1f}" cy="{y}" r="3.6" fill="{GOLD}"/>')
     out.append(f'<text x="{x1}" y="30" text-anchor="end" font-size="26" font-weight="300" fill="{INK}">440 Hz</text>')
-    out.append(f'<text x="{x1}" y="46" text-anchor="end" font-size="9" letter-spacing="1.4" fill="{T2}">{_w(lang, "A4 · SINE", "LA4 · SINUSOIDE", "A4 · SINUS", es="LA4 · SENOIDAL", pt="LÁ4 · SENOIDAL")}</text>')
+    out.append(f'<text x="{x1}" y="46" text-anchor="end" font-size="9" letter-spacing="1.4" fill="{T2}">{_w(lang, "A4 SINE", "LA4 SINUSOIDE", "A4 SINUS", es="LA4 SENOIDAL", pt="LÁ4 SENOIDAL")}</text>')
     return _svg("".join(out), "Tone generator")
 
 
@@ -327,7 +327,7 @@ def speakers(lang):
     out.append(f'<line x1="180" y1="52" x2="180" y2="136" stroke="{L1}" stroke-dasharray="2 4"/>')
     out.append(f'<text x="74" y="176" text-anchor="middle" font-size="12" font-weight="600" fill="{GOLD}">L</text>')
     out.append(f'<text x="286" y="176" text-anchor="middle" font-size="12" font-weight="600" fill="{T3}">R</text>')
-    out.append(f'<text x="180" y="176" text-anchor="middle" font-size="9" letter-spacing="1.4" fill="{T2}">{_w(lang, "LEFT · RIGHT · PHASE", "SINISTRA · DESTRA · FASE", "LINKS · RECHTS · PHASE", es="IZQUIERDA · DERECHA · FASE", pt="ESQUERDA · DIREITA · FASE")}</text>')
+    out.append(f'<text x="180" y="176" text-anchor="middle" font-size="9" letter-spacing="1.4" fill="{T2}">{_w(lang, "LEFT RIGHT PHASE", "SINISTRA DESTRA FASE", "LINKS RECHTS PHASE", es="IZQUIERDA DERECHA FASE", pt="ESQUERDA DIREITA FASE")}</text>')
     return _svg("".join(out), "Speaker and headphone test")
 
 
@@ -346,7 +346,7 @@ def metronome(lang):
     out.append(f'<circle cx="{px}" cy="{py}" r="3" fill="{INK}"/>')
     x0 = 196
     out.append(f'<text x="{x0}" y="88" font-size="46" font-weight="300" letter-spacing="-1" fill="{INK}">120</text>')
-    out.append(f'<text x="{x0 + 2}" y="108" font-size="9.5" letter-spacing="1.6" fill="{T2}">BPM · 4/4</text>')
+    out.append(f'<text x="{x0 + 2}" y="108" font-size="9.5" letter-spacing="1.6" fill="{T2}">BPM 4/4</text>')
     for k in range(4):
         h = 30 if k == 0 else 18
         out.append(f'<rect class="{"" if k == 0 else "tf-glow"}" x="{x0 + 2 + k * 30}" y="{160 - h}" width="8" height="{h}" rx="4" fill="{GOLD if k == 0 else INK}" fill-opacity="{1 if k == 0 else .5}"/>')
@@ -396,7 +396,7 @@ def notes(lang):
             op = 1 if gold else (.2 if near else 1)
             out.append(f'<rect class="{"tf-glow" if near else ""}" x="{x:.1f}" y="{y}" width="{cw}" height="{ch}" rx="5" fill="{fill}" fill-opacity="{op}" stroke="{L1}"/>')
     out.append(f'<text x="{x0}" y="166" font-size="24" font-weight="300" fill="{INK}">{_n(440.0, lang)} Hz</text>')
-    out.append(f'<text x="{x0}" y="183" font-size="9" letter-spacing="1.4" fill="{T2}">{_w(lang, "A4", "LA4", "A4", es="LA4", pt="LÁ4")} · MIDI 69</text>')
+    out.append(f'<text x="{x0}" y="183" font-size="9" letter-spacing="1.4" fill="{T2}">{_w(lang, "A4", "LA4", "A4", es="LA4", pt="LÁ4")} MIDI 69</text>')
     out.append(f'<text x="326" y="183" text-anchor="end" font-size="9" letter-spacing="1.4" fill="{T3}">{_w(lang, "C0 TO B8", "DO0 – SI8", "C0 BIS B8", es="DO0 – SI8", pt="DÓ0 – SI8")}</text>')
     return _svg("".join(out), "Note frequency chart")
 

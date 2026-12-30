@@ -20,7 +20,7 @@
   function oct(m) { return Math.floor(m / 12) - 1; }
   function name(m) { return local()[pc(m)] + oct(m); }
   /* Italian pages add the letter name that DAWs show next to the Italian one */
-  function both(m) { var a = local()[pc(m)], b = INTL[S.acc][pc(m)]; return a === b ? a + oct(m) : a + oct(m) + " · " + b + oct(m); }
+  function both(m) { var a = local()[pc(m)], b = INTL[S.acc][pc(m)]; return a === b ? a + oct(m) : a + oct(m) + " (" + b + oct(m) + ")"; }
   function shown(f) { return nf(f, f < 100 ? 2 : f < 1000 ? 1 : 0); }
   function centsText(c) { return c === 0 ? A.t("inTune") : (c > 0 ? "+" : "−") + Math.abs(c) + " " + A.t("cents"); }
 
@@ -78,7 +78,10 @@
   octSel.addEventListener("change", function () { select(12 * (parseInt(octSel.value, 10) + 1) + parseInt(nameSel.value, 10)); });
   midiIn.addEventListener("input", function () { var m = parseInt(midiIn.value, 10); if (isFinite(m) && m >= LO && m <= HI) select(m, "midi"); });
   midiIn.addEventListener("change", function () { select(parseInt(midiIn.value, 10) || S.sel); });
-  function refresh() { build(); select(S.sel); fromHz(); }
+  function refresh() {
+    build(); select(S.sel); fromHz();
+    $$("[data-a4-set]").forEach(function (b) { b.setAttribute("aria-pressed", parseFloat(b.getAttribute("data-a4-set")) === parseFloat(a4In.value) ? "true" : "false"); });
+  }
   a4In.addEventListener("input", refresh);
   $$("[data-a4-set]").forEach(function (b) { b.addEventListener("click", function () { a4In.value = b.getAttribute("data-a4-set"); refresh(); }); });
   $$("[data-acc]").forEach(function (b) {

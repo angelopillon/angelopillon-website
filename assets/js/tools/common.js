@@ -10,17 +10,20 @@
     if (vars) Object.keys(vars).forEach(function (v) { s = s.split("{" + v + "}").join(vars[v]); });
     return s;
   }
+  /* numbers are read the way the page's language writes them: a comma for the decimals in Italian, German, Spanish and Portuguese */
+  var PAGE_LANG = (d.documentElement.lang || "en").slice(0, 2), COMMA = /^(it|de|es|pt)$/.test(PAGE_LANG);
+  function num(v, digits) { var s = v.toFixed(digits == null ? 1 : digits); return COMMA ? s.replace(".", ",") : s; }
   function fmt(v, digits, unit) {
     if (v == null || !isFinite(v)) return "—";
     var s = Math.abs(v).toFixed(digits == null ? 1 : digits);
     var sign = v < 0 && parseFloat(s) !== 0 ? "−" : "";
-    return sign + s + (unit ? " " + unit : "");
+    return sign + num(Math.abs(v), digits) + (unit ? " " + unit : "");
   }
   function fmtSigned(v, digits, unit) {
     if (v == null || !isFinite(v)) return "—";
     var s = Math.abs(v).toFixed(digits == null ? 1 : digits);
     var z = parseFloat(s) === 0;
-    return (z ? "" : (v < 0 ? "−" : "+")) + s + (unit ? " " + unit : "");
+    return (z ? "" : (v < 0 ? "−" : "+")) + num(Math.abs(v), digits) + (unit ? " " + unit : "");
   }
   function fmtTime(s) { if (!isFinite(s)) return "0:00"; s = Math.max(0, Math.floor(s)); return Math.floor(s / 60) + ":" + ("0" + (s % 60)).slice(-2); }
 
@@ -32,8 +35,30 @@
     var ctx = cv.getContext("2d"); ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
     return { ctx: ctx, W: W, H: H };
   }
+  /* a label written over a trace sits on its own small dark plate, so it can always be read */
+  function tag(ctx, text, x, y, align, color) {
+    ctx.font = "500 11px 'Mona Sans', sans-serif"; ctx.textAlign = "left"; ctx.textBaseline = "middle";
+    var w = ctx.measureText(text).width + 14, h = 20, x0 = align === "right" ? x - w : x, y0 = y - h / 2;
+    ctx.fillStyle = "rgba(14,13,11,0.92)"; ctx.beginPath(); if (ctx.roundRect) ctx.roundRect(x0, y0, w, h, 5); else ctx.rect(x0, y0, w, h); ctx.fill();
+    ctx.fillStyle = color || COL.vfd; ctx.fillText(text, x0 + 7, y + 0.5); ctx.textBaseline = "alphabetic";
+  }
   /* silver for the traces, like the panels; the champagne accent marks targets and selections */
-  var COL = { vfd: "#E8E8ED", mid: "rgba(232,232,237,0.62)", dim: "rgba(232,232,237,0.16)", ghost: "rgba(232,232,237,0.07)", over: "#FF5A40", grid: "rgba(232,232,237,0.10)", white: "#FFFFFF", accent: "#D4B26A" };
+  var COL = { vfd: "#F6F2EA", mid: "rgba(246,242,234,0.62)", dim: "rgba(246,242,234,0.16)", ghost: "rgba(246,242,234,0.07)", over: "#FF5A40", grid: "rgba(246,242,234,0.10)", white: "#FFFFFF", accent: "#E3CB98" };
+
+  /* After a measurement: what the numbers say, and what I would do about it. The texts are in the page, the conditions in the script of each tool.
+     The button opens the form of that service with the measured numbers already in the message. */
+  function pitch(key, v, noteKey) {
+    var el = d.querySelector("[data-pitch]"), c = T.pitch && T.pitch[key];
+    if (!el) return;
+    if (!c) { el.hidden = true; return; }
+    var o = el.querySelector("template").content.querySelector('[data-k="' + c[0] + '"]'), go = el.querySelector(".pitch__go .btn"), img = el.querySelector("img");
+    var fill = function (s) { return s.replace(/\{(\w+)\}/g, function (_, k) { return v[k] == null ? "—" : v[k]; }); };
+    img.src = img.getAttribute("src").replace(/[a-z]+-900/, c[0] + "-900");
+    el.querySelector(".pitch__t").textContent = c[1]; el.querySelector(".pitch__d").textContent = fill(c[2]);
+    el.querySelector(".pitch__sum b").textContent = o.getAttribute("data-price"); el.querySelector(".pitch__sum span").textContent = o.getAttribute("data-time");
+    go.href = o.getAttribute("href") + "#contact"; go.setAttribute("data-go", c[0]); go.setAttribute("data-note", fill(T.pitch[noteKey])); el.querySelector(".pitch__go .link").href = o.getAttribute("href");
+    el.hidden = false;
+  }
 
   /* File input + drag and drop on a zone */
   function dropzone(zone, onFile) {
@@ -120,12 +145,11 @@
     return out;
   }
   /* "A minor", "La minore", "A-Moll", "A小调", "Aマイナー": German joins the note and the mode with a hyphen, Chinese and Japanese with nothing */
-  var PAGE_LANG = (d.documentElement.lang || "en").slice(0, 2);
   function keyLabel(note, word) { return note + (PAGE_LANG === "de" ? "-" : PAGE_LANG === "zh" || PAGE_LANG === "ja" ? "" : " ") + word; }
   var KEYS = ["C", "C#", "D", "D#", "E", "F", "F#", "G", "G#", "A", "A#", "B"];
   var FLAT = { "C#": "D♭", "D#": "E♭", "F#": "G♭", "G#": "A♭", "A#": "B♭" };
   var CAM_MAJ = { 0: "8B", 7: "9B", 2: "10B", 9: "11B", 4: "12B", 11: "1B", 6: "2B", 1: "3B", 8: "4B", 3: "5B", 10: "6B", 5: "7B" };
   var CAM_MIN = { 9: "8A", 4: "9A", 11: "10A", 6: "11A", 1: "12A", 8: "1A", 3: "2A", 10: "3A", 5: "4A", 0: "5A", 7: "6A", 2: "7A" };
 
-  window.APT = { t: t, fmt: fmt, fmtSigned: fmtSigned, fmtTime: fmtTime, canvas: canvas, COL: COL, dropzone: dropzone, isAudio: isAudio, PLATFORMS: PLATFORMS, platformGain: platformGain, dsp: dsp, copy: copy, noise: noise, keyLabel: keyLabel, KEYS: KEYS, FLAT: FLAT, CAM_MAJ: CAM_MAJ, CAM_MIN: CAM_MIN };
+  window.APT = { t: t, num: num, tag: tag, pitch: pitch, fmt: fmt, fmtSigned: fmtSigned, fmtTime: fmtTime, canvas: canvas, COL: COL, dropzone: dropzone, isAudio: isAudio, PLATFORMS: PLATFORMS, platformGain: platformGain, dsp: dsp, copy: copy, noise: noise, keyLabel: keyLabel, KEYS: KEYS, FLAT: FLAT, CAM_MAJ: CAM_MAJ, CAM_MIN: CAM_MIN };
 })();

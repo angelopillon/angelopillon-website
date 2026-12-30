@@ -70,4 +70,4 @@ Prima di inviare qualsiasi file, prepara bene le tracce seguendo il [tutorial su
 
 Se vuoi farti un’idea delle cifre, leggi [quanto costa mix e mastering nel 2026](/it/articoli/quanto-costa-mix-e-mastering); per sapere come si svolge un progetto a distanza, c’è [mix e mastering online: come funziona](/it/articoli/mix-e-mastering-online-come-funziona).
 
-<div class="callout"><p><strong>Vuoi farle a me, queste domande?</strong> Rispondo di solito entro poche ore. Prezzi chiari, revisioni definite prima di cominciare, oltre 700 recensioni su Fiverr e SoundBetter.</p><a class="cta" href="/it/#contact">Inizia un progetto</a></div>
+<div class="callout"><p><strong>Vuoi farle a me, queste domande?</strong> Rispondo di solito entro poche ore. Prezzi chiari, revisioni definite prima di cominciare, oltre 800 recensioni su Fiverr e SoundBetter.</p><a class="cta" href="/it/#contact">Inizia un progetto</a></div>

@@ -6,7 +6,7 @@
   var $ = function (s) { return d.querySelector(s); };
   var bpmIn = $("[data-bpm]"), taps = [], tapBtn = $("[data-tap]");
   var NOTES = [["1/1", 4], ["1/2", 2], ["1/4", 1], ["1/8", 0.5], ["1/16", 0.25], ["1/32", 0.125], ["1/64", 0.0625]];
-  function ms(v) { return v >= 1000 ? (v / 1000).toFixed(2) + " s" : v.toFixed(v < 100 ? 1 : 0) + " ms"; }
+  function ms(v) { return v >= 1000 ? A.num(v / 1000, 2) + " s" : A.num(v, v < 100 ? 1 : 0) + " ms"; }
   function cell(v) { return "<button type=\"button\" class=\"copy\" data-v=\"" + v.toFixed(2) + "\">" + ms(v) + "</button>"; }
   function render() {
     var bpm = parseFloat(bpmIn.value);
@@ -14,14 +14,14 @@
     var beat = 60000 / bpm;
     $("[data-tbody]").innerHTML = NOTES.map(function (n) {
       var v = beat * n[1];
-      return "<tr><td>" + n[0] + "</td><td class=\"r\">" + cell(v) + "</td><td class=\"r\">" + cell(v * 1.5) + "</td><td class=\"r\">" + cell(v * 2 / 3) + "</td><td class=\"r is-dim\">" + (1000 / v).toFixed(2) + " Hz</td></tr>";
+      return "<tr><td>" + n[0] + "</td><td class=\"r\">" + cell(v) + "</td><td class=\"r\">" + cell(v * 1.5) + "</td><td class=\"r\">" + cell(v * 2 / 3) + "</td><td class=\"r is-dim\">" + A.num(1000 / v, 2) + " Hz</td></tr>";
     }).join("");
     var bar = beat * 4;
     var rows = [[A.t("rvTight"), beat * 0.0625, beat], [A.t("rvSmall"), beat * 0.125, beat * 2], [A.t("rvMedium"), beat * 0.25, bar], [A.t("rvLarge"), beat * 0.25, bar * 2]];
     $("[data-reverb]").innerHTML = rows.map(function (r) { return "<tr><td>" + r[0] + "</td><td class=\"r\">" + cell(r[1]) + "</td><td class=\"r\">" + cell(r[2] - r[1]) + "</td><td class=\"r is-dim\">" + ms(r[2]) + "</td></tr>"; }).join("");
     $("[data-dyn]").innerHTML = [[A.t("dynComp"), beat * 0.25, beat * 0.5], [A.t("dynSide"), beat * 0.5, beat], [A.t("dynGate"), beat * 0.125, beat * 0.25]]
       .map(function (r) { return "<tr><td>" + r[0] + "</td><td class=\"r\">" + cell(r[1]) + "</td><td class=\"r\">" + cell(r[2]) + "</td></tr>"; }).join("");
-    var big = $("[data-bpm-read]"); if (big) big.textContent = bpm.toFixed(bpm % 1 ? 1 : 0);
+    var big = $("[data-bpm-read]"); if (big) big.textContent = A.num(bpm, bpm % 1 ? 1 : 0);
     try { history.replaceState(null, "", "?bpm=" + bpm); } catch (e) {}
   }
   root.addEventListener("click", function (e) { var b = e.target.closest("button.copy"); if (b) A.copy(b.getAttribute("data-v"), A.t("copiedMs", { v: b.textContent })); });

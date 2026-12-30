@@ -1,104 +1,109 @@
-{% import "_gear.html" as g %}{% import "_photo.html" as ph %}{# Produzione e arrangiamento: the guitar-first production page. Native scroll, nothing moves.
-   Rows of the tech specs with no items are skipped. #}
-<section class="cine cine--page" style="--fx:{{ photo.fx }};--fy:{{ photo.fy }}">
-  <div class="wrap cine__in">
-    <div class="cine__text">
-      <p class="cine__role">{{ p.eyebrow }}</p>
-      <h1 class="cine__title"><span>{{ p.h1 }}</span> <span>{{ p.h1b }}</span></h1>
-      <p class="cine__lead">{{ p.lead }}</p>
-      <div class="cine__cta">
-        <a class="ah-btn" href="{{ contact_href }}">{{ p.cta_btn }}</a>
-        <a class="ah-more" href="#{{ p.gt_id }}">{{ p.gt_more }}</a>
-      </div>
+{# Produzione e arrangiamento: the guitar-first production page. Native scroll, nothing moves. Rows of the tech specs with no items are skipped. #}
+<section class="ph ph--guitar" id="top">
+  <div class="ph__img">
+    <picture>
+      <source media="(max-width:900px)" type="image/avif" srcset="/assets/img/foto/chitarra-m.avif">
+      <source media="(max-width:900px)" type="image/webp" srcset="/assets/img/foto/chitarra-m.webp">
+      <source type="image/avif" srcset="/assets/img/foto/chitarra-hero-1200.avif 1200w, /assets/img/foto/chitarra-hero-2200.avif 2200w" sizes="70vw">
+      <img src="/assets/img/foto/chitarra-1600.jpg" srcset="/assets/img/foto/chitarra-hero-1200.webp 1200w, /assets/img/foto/chitarra-hero-2200.webp 2200w" sizes="70vw" alt="{{ p.photo_alt }}" width="1600" height="1167" fetchpriority="high" decoding="sync">
+    </picture>
+  </div>
+  <div class="wrap ph__in">
+    <div class="ph__text">
+      <h1 class="t1 t1--page"><span>{{ p.h1 }}</span> <span>{{ p.h1b }}</span></h1>
+      <p class="lead">{{ p.lead }}</p>
+      <p class="hero__cta"><a class="btn" href="{{ contact_href }}">{{ p.cta_btn }}</a><a class="link" href="#{{ p.gt_id }}">{{ p.gt_more }}</a></p>
     </div>
-    {{ ph.cine(photo, p.photo_alt) }}
-    {{ ph.facts(p.nums) }}
+  </div>
+  <div class="wrap proof">
+    <dl>
+      {% for val, label in p.nums %}<div><dt>{{ label }}</dt><dd>{{ val }}</dd></div>
+      {% endfor %}
+    </dl>
   </div>
 </section>
 
-{% set say = p.statement.split('. ', 1) %}<section class="sec say" aria-label="{{ p.statement_label }}">
-  <div class="wrap"><p class="say__text"><span>{{ say[0] }}{% if say|length > 1 %}.</span> {{ say[1] }}{% else %}</span>{% endif %}</p></div>
+<section class="band band--coal" aria-label="{{ p.statement_label }}">
+  <div class="wrap"><p class="say">{{ p.statement }}</p></div>
 </section>
 
-<section class="sec sec--first" aria-labelledby="h-sv">
+<section class="band" aria-labelledby="h-sv">
   <div class="wrap">
-    <header class="hd">
-      <h2 class="t-h2" id="h-sv">{{ p.sv_h2 }}</h2>
-      <p class="t-lead">{{ p.sv_intro }}</p>
-    </header>
+    <div class="split-head">
+      <h2 class="t2" id="h-sv">{{ p.sv_h2 }}</h2>
+      <p class="lead">{{ p.sv_intro }}</p>
+    </div>
     <ul class="points">
-      {% for t, txt in p.sv %}<li><h3>{{ t }}</h3><p>{{ txt }}</p></li>
+      {% for t, txt in p.sv %}<li><h3 class="t3">{{ t }}</h3><p>{{ txt }}</p></li>
       {% endfor %}
     </ul>
   </div>
 </section>
 
-<section class="sec ah-gear-sec" id="{{ p.gt_id }}" aria-labelledby="h-gt">
-  {{ g.defs() }}
+<section class="band band--coal" id="{{ p.gt_id }}" aria-labelledby="h-gt">
   <div class="wrap">
-    <header class="hd">
-      <h2 class="t-h2" id="h-gt">{{ p.gt_h2 }}</h2>
-      <p class="t-lead">{{ p.gt_intro }}</p>
-    </header>
-    <ul class="ah-gear">
-      {% for it in p.gear %}<li class="ah-gear__card" data-kind="{{ it.kind }}">
-        <div class="ah-gear__face" aria-hidden="true">{{ g.face(it.kind) }}</div>
-        <p class="ah-gear__type">{{ it.type }}</p>
-        <h3>{{ it.name }}</h3>
-        <p class="ah-gear__meta">{{ it.meta }}</p>
-        <p class="ah-gear__role">{{ it.role }}</p>
-        <dl class="ah-gear__specs">
-          {% for k, v in it.specs %}<div><dt>{{ k }}</dt><dd>{{ v }}</dd></div>
-          {% endfor %}
-        </dl>
+    <div class="split-head">
+      <h2 class="t2" id="h-gt">{{ p.gt_h2 }}</h2>
+      <p class="lead">{{ p.gt_intro }}</p>
+    </div>
+    <ul class="gear">
+      {% for it in p.gear %}<li>
+        <div class="gear__img" aria-hidden="true"><picture><source type="image/avif" srcset="/assets/img/gear/{{ it.kind }}-800.avif 800w, /assets/img/gear/{{ it.kind }}-1400.avif 1400w" sizes="(max-width:900px) 100vw, 50vw"><img src="/assets/img/gear/{{ it.kind }}-800.webp" srcset="/assets/img/gear/{{ it.kind }}-800.webp 800w, /assets/img/gear/{{ it.kind }}-1400.webp 1400w" sizes="(max-width:900px) 100vw, 50vw" alt="" width="1400" height="1000" loading="lazy" decoding="async"></picture></div>
+        <div class="gear__text">
+          <h3 class="t2 gear__name">{{ it.name }}</h3>
+          <p class="gear__meta">{{ it.type }}<br>{{ it.meta }}</p>
+          <p class="lead">{{ it.role }}</p>
+          <dl class="spec">
+            {% for k, v in it.specs %}<div><dt>{{ k }}</dt><dd>{{ v }}</dd></div>
+            {% endfor %}
+          </dl>
+        </div>
       </li>
       {% endfor %}
     </ul>
+    <p class="small gear__note">{{ p.gt_note|safe }}</p>
   </div>
 </section>
 
-<section class="sec" aria-labelledby="h-ap">
+<section class="band" aria-labelledby="h-ap">
   <div class="wrap">
-    <h2 class="t-h2 t-h2--wide" id="h-ap">{{ p.ap_h2 }}</h2>
+    <h2 class="t2 t2--long" id="h-ap">{{ p.ap_h2 }}</h2>
     <ul class="points">
-      {% for t, txt in p.ap %}<li><h3>{{ t }}</h3><p>{{ txt }}</p></li>
+      {% for t, txt in p.ap %}<li><h3 class="t3">{{ t }}</h3><p>{{ txt }}</p></li>
       {% endfor %}
     </ul>
   </div>
 </section>
 
-<section class="sec" aria-labelledby="h-pr">
+<section class="band band--coal" aria-labelledby="h-pr">
   <div class="wrap">
-    <h2 class="t-h2" id="h-pr">{{ p.pr_h2 }}</h2>
-    <ol class="path">
-      {% for t, txt in p.pr %}<li><h3>{{ t }}</h3><p>{{ txt }}</p></li>
+    <h2 class="t2" id="h-pr">{{ p.pr_h2 }}</h2>
+    <ol class="steps">
+      {% for t, txt in p.pr %}<li><h3 class="t3">{{ t }}</h3><p>{{ txt }}</p></li>
       {% endfor %}
     </ol>
   </div>
 </section>
 
-<section class="sec" aria-labelledby="h-ts">
-  <div class="wrap">
-    <h2 class="t-h2" id="h-ts">{{ p.ts_h2 }}</h2>
-    <dl class="ah-techspecs">
+<section class="band" aria-labelledby="h-ts">
+  <div class="wrap duo">
+    <div class="duo__head"><h2 class="t2" id="h-ts">{{ p.ts_h2 }}</h2></div>
+    <dl class="spec spec--lists">
       {% for cat, items in p.ts if items %}<div>
         <dt>{{ cat }}</dt>
-        <dd><ul{% if items|length > 4 %} class="is-cols"{% endif %}>{% for name, note in items %}<li>{{ name }}{% if note %}<span>{{ note }}</span>{% endif %}</li>{% endfor %}</ul></dd>
+        <dd><ul>{% for name, note in items %}<li>{{ name }}{% if note %}<span>{{ note }}</span>{% endif %}</li>{% endfor %}</ul></dd>
       </div>
       {% endfor %}
     </dl>
   </div>
 </section>
 
-<section class="sec" aria-labelledby="h-cta">
-  <div class="wrap closing">
-    <h2 class="t-h1" id="h-cta">{{ p.cta_h2 }}</h2>
+<section class="band closing" aria-labelledby="h-cta">
+  <div class="wrap closing__in">
+    <h2 class="t1 t1--page" id="h-cta">{{ p.cta_h2 }}</h2>
     <div>
-      <p class="t-lead">{{ p.cta_p }}</p>
-      <div class="cine__cta">
-        <a class="ah-btn" href="{{ contact_href }}">{{ p.cta_btn }}</a>
-        <a class="ah-more" href="{{ services_href }}">{{ p.cta_more }}</a>
-      </div>
+      <p class="lead">{{ p.cta_p }}</p>
+      <p class="hero__cta"><a class="btn" href="{{ contact_href }}">{{ p.cta_btn }}</a><a class="link" href="{{ services_href }}">{{ p.cta_more }}</a></p>
     </div>
   </div>
 </section>

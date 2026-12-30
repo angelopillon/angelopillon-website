@@ -96,9 +96,9 @@ def cjk_font(lang):
 
 
 def _wrap_cjk(draw, text, font, width):
-    """Chinese and Japanese break between any two characters; Latin words and numbers stay whole."""
+    """Chinese and Japanese break between any two characters; Latin words, numbers and katakana words stay whole."""
     lines, cur = [], ""
-    for tok in re.findall(r"[!-\u024f]+|\s+|.", text):
+    for tok in re.findall(r"[!-\u024f]+|[\u30a1-\u30ff]+|\s+|.", text):
         if tok.isspace():
             cur += " " if cur else ""
             continue
@@ -112,53 +112,101 @@ def _wrap_cjk(draw, text, font, width):
     return lines
 
 
-def og_image(path, title, kicker="", cat=None, readout="angelopillon.com", lang=None, fallback=None):
-    F = fonts()
+# Share pictures, "Nero e oro" (December 2026): black, the title in the wide cut of the site, and on the right the object the page is about,
+# taken from the same renders as the pages. Every picture is a palette PNG, so six hundred of them stay light.
+ART = {"news": "stage/oro.webp", "music": "gear/keys-1400.webp", "loudness": "macro/feedback-1600.webp", "mastering": "macro/master-1600.webp", "mixing": "macro/mix-1600.webp",
+       "electronic": "macro/stem-1600.webp", "tutorial": "macro/stem-1600.webp"}
+GOLD, IVORY, SAND = (227, 203, 152), (246, 242, 234), (151, 145, 133)
+
+
+def _tracked(d, xy, text, font, fill, track=0.0):
+    """Text with tracking (a share of the size), kerning kept."""
+    x, y = xy
+    t = track * font.size
+    for i, ch in enumerate(text):
+        d.text((x, y), ch, font=font, fill=fill, anchor="ls")
+        x += (font.getlength(text[i:i + 2]) - font.getlength(text[i + 1:i + 2]) if i + 1 < len(text) else font.getlength(ch)) + t
+    return x
+
+
+def _width(text, font, track=0.0):
+    return font.getlength(text) + track * font.size * max(0, len(text) - 1)
+
+
+def og_image(path, title, kicker="", cat=None, readout="angelopillon.com", lang=None, fallback=None, art=None):
+    F = {"title": _static(ROOT / "assets/fonts/mona-sans-vf.woff2", "mona-118-500", {"wdth": 118, "wght": 500}), "text": _static(ROOT / "assets/fonts/mona-sans-vf.woff2", "mona-104-480", {"wdth": 104, "wght": 480}),
+         "name": _static(ROOT / "assets/fonts/mona-sans-vf.woff2", "mona-112-580", {"wdth": 112, "wght": 580})}
     cjk = cjk_font(lang)
     if lang in CJK_FACE and not cjk and fallback:
-        # no font for these characters here: the image carries the English title instead of empty boxes
+        # no font for these characters here: the picture carries the English title instead of empty boxes
         title, kicker, readout = fallback
     W, H = 1200, 630
-    tint = CAPS.get(cat, SPEC[1])
-    im = _glow(W, H, [(980, 80, 260, tuple(int(c * 0.30) for c in tint)), (1150, 520, 220, (40, 40, 46)), (200, 700, 260, (18, 30, 70))])
+    im = Image.new("RGB", (W, H), (0, 0, 0))
+    src = art or ART.get(cat, "stage/oro.webp")
+    pic = Image.open(ROOT / "assets/img" / src).convert("RGB")
+    if src.startswith("stage/"):
+        pw = 1240
+        pic = pic.resize((pw, round(pic.height * pw / pic.width)), Image.LANCZOS)
+        im.paste(pic, (925 - pw // 2, 300 - pic.height // 2))
+    else:
+        ph = 660
+        pic = pic.resize((round(pic.width * ph / pic.height), ph), Image.LANCZOS)
+        pic = pic.point([min(255, round(v * 1.08)) for v in range(256)] * 3)
+        # the machine stays on the right, the words on the left: nothing is written over it
+        im.paste(pic, (590 if any(k in src for k in ("/mix-", "/master-", "/feedback-")) else W - pic.width + 40, -10))
+    # the picture comes out of the dark
+    fade = Image.new("L", (W, 1))
+    x0, x1, k = (430, 640, 1.35) if src.startswith("stage/") else (600, 840, .95)
+    fade.putdata([255 if x <= x0 else 0 if x >= x1 else round(255 * (1 - (x - x0) / (x1 - x0)) ** k) for x in range(W)])
+    im.paste((0, 0, 0), (0, 0), fade.resize((W, H)))
     d = ImageDraw.Draw(im)
     import brand
-    mw = brand.draw_mark(im, 80, 62, 36, INK)
-    d.text((80 + mw + 16, 64), "Angelo Pillon", font=ImageFont.truetype(F["display"], 30), fill=INK)
-    y = 132
-    if kicker:
-        lab = ImageFont.truetype(cjk[0], 26, index=cjk[1]) if cjk else ImageFont.truetype(F["label"], 26)
-        x = 80
-        if cat in CAPS:
-            d.ellipse((80, y + 9, 96, y + 25), fill=CAPS[cat])
-            x = 110
-        d.text((x, y), kicker, font=lab, fill=INK2)
-        y += 58
-    size = 76
-    while size > 40:
-        f = ImageFont.truetype(cjk[0], size, index=cjk[1]) if cjk else ImageFont.truetype(F["title"], size)
-        lines = _wrap_cjk(d, title, f, 1040) if cjk else _wrap(d, title, f, 1040)
-        if len(lines) <= 3:
+    mw = brand.draw_mark(im, 70, 58, 34, GOLD)
+    _tracked(d, (70 + mw + 16, 85), "Angelo Pillon", ImageFont.truetype(F["name"], 30), IVORY, -.03)
+    tr = 0 if cjk else -.048
+    box = 640 if src.startswith("stage/") else 600
+    def wrap(f, width):
+        if cjk:
+            return _wrap_cjk(d, title, f, width)
+        out, cur = [], ""
+        for w in title.split():
+            t = (cur + " " + w).strip()
+            if _width(t, f, tr) <= width or not cur:
+                cur = t
+            else:
+                out.append(cur)
+                cur = w
+        return out + [cur]
+
+    for size in range(88, 38, -2):
+        f = ImageFont.truetype(cjk[0], int(size * .84), index=cjk[1]) if cjk else ImageFont.truetype(F["title"], size)
+        lines = wrap(f, box)
+        lh = size * (1.12 if cjk else 1.03)
+        if len(lines) * lh <= 372 and max(_width(x, f, tr) for x in lines) <= box and len(lines) <= 6:
             break
-        size -= 4
-    lh = int(size * (1.2 if cjk else 1.02))
-    for i, ln in enumerate(lines[:3]):
-        d.text((80, y + i * lh), ln, font=f, fill=INK)
-    # spectrum trace and readout
-    # a readout with Chinese or Japanese words in it needs the same font as the title
-    wide = cjk and re.search(r"[\u3000-\u9fff\uff00-\uffef]", readout)
-    d.text((80, 518 if wide else 520), readout, font=ImageFont.truetype(cjk[0], 27, index=cjk[1]) if wide else ImageFont.truetype(F["read"], 28), fill=INK2)
-    pts = []
-    for i in range(161):
-        x = i / 160
-        env = math.exp(-((x - 0.5) ** 2) / 0.06)
-        v = 0.5 + env * 0.42 * math.sin(x * 26) + 0.05 * math.sin(x * 71)
-        pts.append((560 + x * 560, 560 - v * 80))
-    for i in range(len(pts) - 1):
-        g = int(255 - 90 * (i / (len(pts) - 1)))
-        d.line([pts[i], pts[i + 1]], fill=(g, g, min(255, g + 4)), width=4)
+    # the same number of lines, as even as they can be: no single word left alone on a line
+    lo, hi = 0, box
+    while hi - lo > 4:
+        mid = (lo + hi) / 2
+        even = wrap(f, mid)
+        if len(even) <= len(lines) and max(_width(x, f, tr) for x in even) <= mid + 1:
+            hi = mid
+        else:
+            lo = mid
+    lines = wrap(f, hi)
+    y = 132 + (400 - len(lines) * lh) / 2 + size * .76
+    for i, ln in enumerate(lines):
+        _tracked(d, (67, y + i * lh), ln, f, IVORY, tr)
+    small = ImageFont.truetype(F["text"], 27)
+    wide = lambda t: cjk and re.search(r"[\u3000-\u9fff\uff00-\uffef]", t)
+    x = 70
+    for t, c in ((kicker.replace(" · ", ", "), GOLD), (readout.replace(" · ", ", ").replace("angelopillon.com, ", ""), SAND)):
+        if not t or t == "angelopillon.com":
+            continue
+        ft = ImageFont.truetype(cjk[0], 25, index=cjk[1]) if wide(t) else small
+        x = _tracked(d, (x, 574), t, ft, c, -.012) + 26
     path.parent.mkdir(parents=True, exist_ok=True)
-    im.save(path, optimize=True)
+    im.quantize(256, method=Image.Quantize.MEDIANCUT, dither=Image.Dither.FLOYDSTEINBERG).save(path, optimize=True)
 
 
 def icons(out_dir):

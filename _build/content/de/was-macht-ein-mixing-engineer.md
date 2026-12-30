@@ -92,4 +92,4 @@ Und zum Geld, mit Daten und Quellen: [Toningenieur-Gehalt](/de/artikel/toningeni
 
 **Wie wird man Mixing Engineer?** Indem man die Technik lernt, viel mischt und von erfahreneren Engineers lernt, im Studio oder aus der Ferne. Es braucht Jahre, die Ohren zu trainieren.
 
-<div class="callout"><p><strong>Willst du hören, was aus deinem Song werden kann?</strong> Mixing und Mastering in der hybriden analogen Kette, für Kunden in 66 Ländern, im Schnitt 4,9 aus über 700 Bewertungen.</p><a class="cta" href="/de/mixing-engineer">Mix und Master</a></div>
+<div class="callout"><p><strong>Willst du hören, was aus deinem Song werden kann?</strong> Mixing und Mastering in der hybriden analogen Kette, für Kunden in 66 Ländern, im Schnitt 4,9 aus über 800 Bewertungen.</p><a class="cta" href="/de/mixing-engineer">Mix und Master</a></div>

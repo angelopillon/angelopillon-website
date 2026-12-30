@@ -1,218 +1,181 @@
 {% from "_tool_card.html" import card %}
-{% import "_units.html" as u %}{% import "_sell.html" as sell_ui %}{# Home, December 2026: the control room after dark. Every section is a band of its own, black and a lifted dark in turn (site.css does that by position),
-   photographs sit in their own frames with nothing written over them, and each object (player, service, review, form) has its own tile. The order follows a buyer: listen, prices, reviews, how it works; then the studio and the engineer; questions; the form. Native scroll. What moves does so inside its own box and only on screen:
-   the VU needles and tape reels of the analog units, and the client globe (three.js, loaded lazily). #}
-<section class="cine cine--home" id="top" style="--fx:62%;--fy:30%">
-  <div class="wrap cine__in">
-    <div class="cine__text">
-      <p class="cine__role">{{ v.kicker }}</p>
-      <h1 class="cine__title"><span>{{ v.h1a }}</span> <span>{{ v.h1b }}</span></h1>
-      <p class="cine__lead">{{ v.lead }}</p>
-      <div class="cine__cta">
-        <a class="ah-btn" href="#contact">{{ v.cta1 }}</a>
-        <a class="ah-more ah-more--play" href="#listen"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="11.2" fill="none" stroke="currentColor" stroke-width="1.2"/><path d="M9.9 7.9v8.2l6.5-4.1z" fill="currentColor"/></svg>{{ c.listen_cta }}</a>
+{% from "_rack.html" import rack, bridge %}{% import "_sell.html" as sell_ui %}{# Home, "Nero e oro" (December 2026).
+   The opening is the work itself: four bars of the mark, black when the track arrives and gold when it is finished, and a track that gets mixed while you listen.
+   Then, in the order a buyer needs: the twelve before/after tracks, the prices, the reviews, how it works; then the chain, the countries, the engineer, labels, questions, the form.
+   Every section is a band with a hard edge. What moves is inside its own object, only while it is on screen, and it moves with the music. Native scroll. #}
+<section class="hero" id="top" data-hero data-version="after">
+  <canvas class="hero__canvas" aria-hidden="true"></canvas>
+  <div class="ident" data-ident aria-hidden="true"><i class="ident__seat" data-seat><picture class="ident__mark"><source type="image/avif" srcset="/assets/img/stage/oro.avif"><img src="/assets/img/stage/oro.webp" alt="" width="1600" height="880" decoding="async"></picture></i><p class="ident__name lit is-dark">Angelo Pillon</p><p class="ident__job lit is-dark">{{ o.job }}</p></div>
+  <div class="wrap hero__in">
+    <div class="hero__text">
+      <div class="hero__rest">
+        <h1 class="t1"><span>{{ o.h1a }}</span> <span>{{ o.h1b }}</span></h1>
+        {% set who, what = o.lead.split(". ", 1) %}<p class="lead"><span class="lead__who">{{ who }}. </span>{{ what }}</p>
+        <p class="hero__cta"><a class="btn" href="#contact">{{ o.cta }}</a><a class="link" href="#services">{{ o.cta2 }}</a></p>
+        <p class="hero__reply">{{ s.t.reply }}</p>
+      </div>
+      <div class="hero__live" data-live-words aria-live="polite" hidden><p class="t1" data-word></p><p class="lead" data-note></p><p class="hero__cta" data-live-cta hidden><a class="btn" href="#contact">{{ o.cta }}</a></p></div>
+    </div>
+    <div class="stage">
+      <div class="stage__mark" data-mark>
+        <picture class="stage__poster">
+          <source type="image/avif" srcset="/assets/img/stage/oro.avif">
+          <img src="/assets/img/stage/oro.webp" alt="" width="1600" height="880" fetchpriority="high" decoding="sync">
+        </picture>
+        <div role="group" aria-label="{{ o.parts_label }}">
+          {% for p in o.parts %}<button class="part" type="button" data-part style="--i:{{ loop.index0 }}" aria-pressed="true"><span>{{ p }}</span></button>
+          {% endfor %}
+        </div>
+      </div>
+      <div class="stage__deck">
+        <button class="play" type="button" data-play aria-label="{{ o.play }}">{{ sell_ui.ico_play() }}</button>
+        <p class="stage__info" data-info><b>{{ o.play }}</b><span>{{ o.note }}</span></p>
+        {{ sell_ui.switch(abt, "after") }}
       </div>
     </div>
-    <figure class="cine__photo">
-      <picture>
-        <source type="image/webp" srcset="/assets/img/cine/console-m-1040.webp">
-        <img src="/assets/img/cine/console-1400.jpg" alt="{{ s.e_alt }}" width="1040" height="920" fetchpriority="high" decoding="async">
-      </picture>
-    </figure>
-    <div class="facts">
-      <dl>
-        {% for val, label in proof %}<div><dt>{{ label }}</dt><dd>{{ val }}</dd></div>
-        {% endfor %}
-      </dl>
-      {% if adm_href %}<a class="adm" href="{{ adm_href }}">{% else %}<div class="adm">{% endif %}
-        <img src="/assets/img/badges/apple-digital-master.webp" width="300" height="94" alt="Apple Digital Master" decoding="async">
-        <span class="adm__text"><b>{{ v.adm_label }}</b>{% if adm_href %}<i>{{ v.adm_more }}</i>{% endif %}</span>
-      {% if adm_href %}</a>{% else %}</div>{% endif %}
-    </div>
   </div>
+  <div class="wrap proof">
+    <dl>
+      {% for val, label in proof %}<div><dt>{{ label }}</dt><dd>{{ val }}</dd></div>
+      {% endfor %}
+    </dl>
+    {% if adm_href %}<a class="adm" href="{{ adm_href }}">{% else %}<div class="adm">{% endif %}<img src="/assets/img/badges/apple-digital-master.webp" width="300" height="94" alt="Apple Digital Master" decoding="async"><span>{{ v.adm_label }}</span>{% if adm_href %}</a>{% else %}</div>{% endif %}
+  </div>
+  <script type="application/json" data-open>{{ open_json }}</script>
 </section>
 
-<section class="platforms" aria-label="{{ v.pf_label }}">
-  <div class="wrap platforms__in">
-    <p>{{ v.pf_label }}</p>
-    <ul>{% for p in platforms %}<li>{% if p.logo %}<img src="{{ p.logo }}?v={{ asset_v }}" alt="{{ p.name }}"{% if p.w %} width="{{ p.w }}" height="{{ p.h }}"{% endif %} style="--lh:{{ p.lh }}" loading="lazy" decoding="async">{% else %}{% if p.icon %}<svg class="dsp-ic" aria-hidden="true" focusable="false"><use href="/assets/img/platforms/icons.svg?v={{ asset_v }}#{{ p.slug }}"></use></svg>{% endif %}{{ p.name }}{% endif %}</li>{% endfor %}</ul>
-  </div>
+{# First the engineer at the desk, then the presentation: the sentence says "I", and by then you know who is speaking. #}
+<figure class="me__photo">
+  <picture>
+    <source media="(max-width:760px)" type="image/avif" srcset="/assets/img/foto/profilo-m.avif">
+    <source media="(max-width:760px)" type="image/webp" srcset="/assets/img/foto/profilo-m.webp">
+    <source type="image/avif" srcset="/assets/img/foto/profilo-1600.avif 1600w, /assets/img/foto/profilo-2800.avif 2800w" sizes="100vw">
+    <source type="image/webp" srcset="/assets/img/foto/profilo-1600.webp 1600w, /assets/img/foto/profilo-2800.webp 2800w" sizes="100vw">
+    <img src="/assets/img/foto/profilo-1600.jpg" alt="{{ s.e_alt }}" width="1600" height="960" loading="lazy" decoding="async">
+  </picture>
+</figure>
+
+{# The presentation: what happens to a track here, in three sentences. The words light up while they are read. #}
+<section class="tale" aria-label="{{ v.manifesto_label }}" data-tale>
+  <p class="wrap">{% for w in v.manifesto.split(" ") %}<span>{{ w }}</span> {% endfor %}</p>
 </section>
 
-<section class="sec sec--listen" id="listen" aria-labelledby="h-listen">
-  {% if ab %}<div class="wrap">
-    <header class="hd">
-      <h2 class="t-h2" id="h-listen">{{ abt.h2 }}</h2>
-      <p class="t-lead">{{ abt.lead }}</p>
-    </header>
-    {{ sell_ui.player(ab, abt) }}
-    <p class="note-line">{{ abt.spotify }} <a class="ah-more" href="https://open.spotify.com/playlist/{{ playlist }}" rel="noopener" target="_blank">{{ c.ls_open }}</a></p>
+<section class="band band--coal listen" id="listen" aria-labelledby="h-listen">
+  <div class="wrap split-head">
+    <h2 class="t2" id="h-listen">{{ lt.h2 }}</h2>
+    <p class="lead">{{ lt.lead }}</p>
   </div>
-  {% else %}<div class="wrap">
-    <header class="hd">
-      <h2 class="t-h2" id="h-listen">{{ c.ls_h2 }}</h2>
-      <p class="t-lead">{{ c.ls_p }}</p>
-    </header>
-    {% if preview %}<div class="ah-tile ah-tile--center"><b>Mixed and Mastered</b></div>
-    {% else %}<iframe class="ah-spotify" title="Spotify: Mixed and Mastered" src="https://open.spotify.com/embed/playlist/{{ playlist }}?utm_source=generator&amp;theme=0" width="100%" height="452" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>{% endif %}
-  </div>{% endif %}
+  {{ sell_ui.player(ab, abt, lt) }}
+  <div class="wrap">{{ sell_ui.want(s.t.want, "", o.cta, s.services[1].name, s.t.like) }}</div>
 </section>
 
-<section class="sec" id="services" aria-labelledby="h-svc">
+<section class="band" id="services" aria-labelledby="h-svc">
   <div class="wrap">
-    <header class="hd">
-      <h2 class="t-h2" id="h-svc">{{ s.sv_h2 }}.</h2>
-      <p class="t-lead">{{ s.sv_intro }}</p>
-    </header>
-    <ul class="prices">
-      {% for it in s.services %}<li class="price">
-        <div class="price__what">
+    <div class="split-head">
+      <h2 class="t2" id="h-svc">{{ s.sv_h2 }}.</h2>
+      <p class="lead">{{ s.sv_intro }}</p>
+    </div>
+    <ul class="offers">
+      {% for it in s.services %}{% set pic = ["master", "mix", "stem", "feedback"][loop.index0] %}<li class="offer">
+        <picture class="offer__img" aria-hidden="true"><source type="image/avif" srcset="/assets/img/macro/{{ pic }}-900.avif 900w, /assets/img/macro/{{ pic }}-1600.avif 1600w" sizes="(max-width:900px) 100vw, 50vw"><img src="/assets/img/macro/{{ pic }}-900.webp" srcset="/assets/img/macro/{{ pic }}-900.webp 900w, /assets/img/macro/{{ pic }}-1600.webp 1600w" sizes="(max-width:900px) 100vw, 50vw" alt="" width="1600" height="1166" loading="lazy" decoding="async"></picture>
+        <div class="offer__in">
           <h3><a href="{{ it.href }}">{{ it.name }}</a></h3>
-          <p>{{ it.desc }}</p>
+          <p class="offer__who">{{ it.who }}</p>
+          <p class="offer__desc">{{ it.desc }}</p>
+          {% if it.tiers %}<ul class="tiers">{% for label, pr in it.tiers %}<li><span>{{ label }}{% if pr == it.pack_price %} <small>{{ it.pack_was }}</small>{% endif %}</span><b>{{ pr }}</b></li>{% endfor %}</ul>{% endif %}
+          <div class="offer__foot">
+            <p class="offer__price"><b>{{ it.price }}</b><span>{{ it.time }}</span></p>
+            <p class="offer__go"><a class="link" href="{{ it.href }}">{{ s.sv_more }}<span class="sr-only">: {{ it.name }}</span></a><a class="btn btn--small" href="#contact" data-svc="{{ it.name }}">{{ o.cta }}<span class="sr-only">: {{ it.name }}</span></a></p>
+          </div>
         </div>
-        {% if it.tiers %}<ul class="price__tiers">{% for label, pr in it.tiers %}<li><span>{{ label }}</span><b>{{ pr }}</b></li>{% endfor %}</ul>{% endif %}
-        <div class="price__sum"><b>{{ it.price }}</b><span>{{ it.time }}</span><div class="price__go"><a class="ah-btn ah-btn--small ah-btn--line" href="#contact" data-svc="{{ it.name }}">{{ sell.start }}<span class="sr-only">: {{ it.name }}</span></a><a class="ah-more" href="{{ it.href }}">{{ s.sv_more }}<span class="sr-only">: {{ it.name }}</span></a></div></div>
       </li>
       {% endfor %}
     </ul>
-    <div class="estimate" data-estimate data-fmt="{{ s.est_fmt }}" data-msg="{{ s.est_msg }}">
-      <div class="estimate__row">
-        <span class="estimate__title">{{ s.est_title }}</span>
-        <label class="field"><span class="sr-only">{{ s.est_service }}</span>
-          <select aria-label="{{ s.est_service }}">{% for it in s.services %}<option value="{{ it.name }}" data-price="{{ it.p }}"{% if it.pack %} data-pack="{{ it.pack }}"{% endif %}>{{ it.name }}</option>{% endfor %}</select>
-        </label>
-        <div class="stepper" role="group" aria-label="{{ s.est_tracks }}"><button type="button" data-minus aria-label="−">−</button><span data-n>1</span><button type="button" data-plus aria-label="+">+</button></div>
-        <span class="estimate__unit">{{ s.est_tracks }}</span>
-        <output aria-live="polite"></output>
-        <button class="ah-btn ah-btn--small" type="button" data-estimate-go>{{ s.est_go }}</button>
-      </div>
-      <p class="estimate__note">{{ s.est_note }}</p>
-    </div>
-    {% if prod %}<a class="teaser" href="{{ prod.path }}">
-      <span class="teaser__text">
-        <span class="teaser__role">Les Paul, Stratocaster, Thinline</span>
-        <span class="teaser__title">{{ prod.tz_h }}</span>
-        <span class="teaser__lead">{{ prod.tz_p }}</span>
-        <span class="ah-more">{{ prod.tz_more }}</span>
-      </span>
-      <span class="teaser__photo" aria-hidden="true">
-        <picture>
-          <source media="(max-width:760px)" type="image/webp" srcset="/assets/img/cine/chitarra-m-920.webp">
-          <source type="image/webp" srcset="/assets/img/cine/chitarra-wide-900.webp 900w, /assets/img/cine/chitarra-wide-1600.webp 1600w" sizes="(max-width:1320px) 54vw, 700px">
-          <img src="/assets/img/cine/chitarra-1600.jpg" alt="" width="1600" height="1066" loading="lazy" decoding="async">
-        </picture>
-      </span>
-    </a>{% endif %}
+    {{ sell_ui.want(s.t.unsure, s.t.unsure_p, o.cta, s.picks[-1].label) }}
   </div>
 </section>
 
-<section class="sec" id="reviews" aria-labelledby="h-rev">
-  <div class="wrap">
-    <div class="voices">
-      <div class="voices__score">
-        <p class="giant">{{ proof[0][0] }}<span>/5</span></p>
-        <h2 class="t-h2" id="h-rev">{{ s.rv_h2 }}.</h2>
-        <p class="t-lead">{{ s.rv_intro }}</p>
-        {% if lang == 'it' and reviews_live %}<p><a class="ah-more" href="/it/recensioni">{{ s.rv_link }}</a></p>{% endif %}
-      </div>
-      <figure class="voices__lead">
-        <blockquote lang="en"><p>“{{ reviews[0].text }}”</p></blockquote>
-        <figcaption><b>{{ reviews[0].who }}</b><span>{{ reviews[0].where[lang] }}, {{ reviews[0].badge[lang] }}</span></figcaption>
-      </figure>
+<section class="band band--coal voices" id="reviews" aria-labelledby="h-rev">
+  <div class="wrap voices__in">
+    <div class="voices__head">
+      <p class="figure">{{ proof[0][0] }}</p>
+      <h2 class="t2" id="h-rev">{{ s.rv_h2 }}.</h2>
+      <p class="lead">{{ s.rv_intro }}</p>
+      {{ sell_ui.steer(s.t, ui.reviews_href) }}
     </div>
-    <div class="voices__all" tabindex="0" role="group" aria-label="{{ s.rv_h2 }}">
-      {% for q in reviews[1:7] %}<figure class="voice">
-        <blockquote lang="en"><p>“{{ q.text }}”</p></blockquote>
-        <figcaption><b>{{ q.who }}</b><span>{{ q.where[lang] }}, {{ q.badge[lang] }}</span></figcaption>
-      </figure>
+    <div class="voices__strip" tabindex="0" role="group" aria-label="{{ s.rv_h2 }}">
+      {% for q in reviews %}{{ sell_ui.voice(q, lang) }}
       {% endfor %}
     </div>
   </div>
 </section>
 
-<section class="sec" id="process" aria-labelledby="h-proc">
+<section class="band" id="process" aria-labelledby="h-proc">
   <div class="wrap">
-    <h2 class="t-h2" id="h-proc">{{ s.pr_h2 }}.</h2>
-    <ol class="path">
-      {% for t, dsc in s.steps %}<li><h3>{{ t }}</h3><p>{{ dsc }}</p></li>
+    <div class="split-head">
+      <h2 class="t2" id="h-proc">{{ s.pr_h2 }}.</h2>
+      <div><p class="lead">{{ s.t.reply }}</p><p class="hero__cta"><a class="btn" href="#contact">{{ o.cta }}</a></p></div>
+    </div>
+    <ol class="steps">
+      {% for t, dsc in s.steps %}<li><h3 class="t3">{{ t }}</h3><p>{{ dsc }}</p></li>
       {% endfor %}
     </ol>
-    <p class="path-cta"><a class="ah-btn" href="#contact">{{ v.cta1 }}</a><span>{{ sell.reply }}</span></p>
   </div>
 </section>
 
-{% set say = v.manifesto.split('. ', 1) %}<section class="sec say" aria-label="{{ v.manifesto_label }}">
-  <div class="wrap"><p class="say__text"><span>{{ say[0] }}{% if say|length > 1 %}.</span> {{ say[1] }}{% else %}</span>{% endif %}</p></div>
-</section>
-
-<section class="sec sec--chain ah-chain" id="chain" aria-labelledby="h-chain" data-live>
-  {{ u.defs() }}
+<section class="band band--coal chain" id="chain" aria-labelledby="h-chain">
   <div class="wrap">
-    <header class="hd">
-      <h2 class="t-h2" id="h-chain">{{ s.ch_h2 }}.</h2>
-      <p class="t-lead">{{ s.ch_intro }}</p>
-    </header>
-    <ul class="ah-units" tabindex="0" aria-label="{{ s.ch_h2 }}">
-      {% for name, role, kind in s.units %}<li class="unit" data-kind="{{ kind }}">
-        <div class="unit__face" aria-hidden="true">{{ u.face(name, kind, loop.index0) }}</div>
-        <h3>{{ name }}</h3>
-        <p>{{ role }}</p>
-      </li>
-      {% endfor %}
-    </ul>
-    <div class="ah-cols">
+    <div class="split-head">
+      <h2 class="t2" id="h-chain">{{ s.ch_h2 }}.</h2>
+      <div class="chain__lead">
+        <p class="lead">{{ s.ch_intro }}</p>
+        <button class="chain__play" type="button" data-play-any data-stop="{{ lt.chain_stop }}" hidden><span class="play play--small">{{ sell_ui.ico_play() }}</span><b>{{ lt.chain_play }}</b></button>
+      </div>
+    </div>
+    {{ bridge() }}
+    {{ rack(s.units) }}
+    <div class="two">
       <p>{{ s.ch_p1 }}</p>
       <p>{{ s.ch_p2 }}</p>
     </div>
+    <p class="small chain__note">{{ s.ch_note }}</p>
   </div>
 </section>
 
-<section class="sec world" id="worldwide" aria-labelledby="h-world">
+<section class="band world" id="worldwide" aria-labelledby="h-world">
   <div class="wrap world__in">
     <div class="world__text">
-      <p class="giant">66</p>
-      <h2 class="t-h2" id="h-world">{{ c.gl_h2 }}</h2>
-      <p class="t-lead">{{ c.gl_p }}</p>
-      <p class="world__list"><span class="sr-only">{{ v.countries_label }}: </span>{% for row in country_rows %}{% set last_row = loop.last %}{% for name in row %}<span>{{ name }}{% if not (last_row and loop.last) %},{% endif %}</span> {% endfor %}{% endfor %}</p>
+      <p class="figure">66</p>
+      <h2 class="t2" id="h-world">{{ c.gl_h2 }}</h2>
+      <p class="lead">{{ c.gl_p }}</p>
+      <ul class="countries" aria-label="{{ v.countries_label }}">{% for cc, name in countries %}<li data-cc="{{ cc }}">{{ name }}</li>{% endfor %}</ul>
     </div>
-    <div class="world__globe">
-      <div class="ah-globe" data-globe="/assets/js/globe.js?v={{ asset_v }}">
-        <img class="ah-globe__poster" src="/assets/img/globe-poster.webp" alt="" width="840" height="840" loading="lazy" decoding="async">
-        <canvas class="ah-globe__canvas" aria-hidden="true"></canvas>
-      </div>
-      <p class="ah-globe__hint">{{ v.drag_hint }}</p>
+    <div class="globe" data-globe="/assets/js/globe.js?v={{ asset_v }}" data-land="/assets/img/land.png">
+      <img class="globe__poster" src="/assets/img/globe-poster.webp?v={{ asset_v }}" alt="" width="1000" height="1000" loading="lazy" decoding="async">
+      <canvas aria-hidden="true"></canvas>
+      <span class="globe__tag" data-tag aria-hidden="true"></span>
     </div>
   </div>
 </section>
 
-<section class="sec" id="engineer" aria-labelledby="h-eng">
-  <div class="wrap me">
-  <figure class="me__photo">
-    <picture>
-      <source media="(max-width:900px)" type="image/webp" srcset="/assets/img/cine/ritratto-wide-900.webp 900w, /assets/img/cine/ritratto-wide-1360.webp 1360w" sizes="94vw">
-      <source type="image/webp" srcset="/assets/img/about/ritratto-m-1000.webp">
-      <img src="/assets/img/about/ritratto-1600.jpg" alt="{{ s.e_alt2 }}" width="1600" height="964" loading="lazy" decoding="async">
-    </picture>
-  </figure>
-  <div class="me__text">
-    <h2 class="t-h2" id="h-eng">{{ s.e_h2 }}</h2>
-    <p>{{ s.e_p1 }}</p>
-    <p>{{ s.e_p2 }}</p>
-    <dl class="ah-spec">
-      {% for k, val in s.spec %}<div><dt>{{ k }}</dt><dd>{{ val }}</dd></div>
-      {% endfor %}
-    </dl>
-    <p class="me__more"><a class="ah-more" href="{{ about.path }}">{{ about.home_more }}</a></p>
-  </div>
+<section class="band--coal me" id="engineer" aria-labelledby="h-eng">
+  <div class="wrap me__text">
+    <h2 class="t2" id="h-eng">{{ s.e_h2 }}</h2>
+    <div>
+      <p>{{ s.e_p1 }}</p>
+      <p>{{ s.e_p2 }}</p>
+      <p><a class="link" href="{{ about.path }}">{{ about.home_more }}</a></p>
+    </div>
   </div>
 </section>
 
-<section class="sec" id="labels" aria-labelledby="h-labels">
+<section class="band" id="labels" aria-labelledby="h-labels">
   <div class="wrap duo">
     <div class="duo__head">
-      <h2 class="t-h2" id="h-labels">{{ v.lb_h2 }}</h2>
-      <p class="t-lead">{{ v.lb_intro }}</p>
-      <p><a class="ah-btn" href="#contact">{{ v.lb_cta }}</a></p>
+      <h2 class="t2" id="h-labels">{{ v.lb_h2 }}</h2>
+      <p class="lead">{{ s.t.lb_intro }}</p>
+      <p><a class="btn" href="#contact" data-svc="{{ s.picks[-1].label }}" data-msg="{{ s.t.lb_msg }}">{{ v.lb_cta }}</a></p>
+      {{ sell_ui.near(label_quote, lang) }}
     </div>
     <dl class="ledger">
       {% for big, label in v.lb_facts %}<div><dt>{{ label }}</dt><dd>{{ big }}</dd></div>
@@ -221,72 +184,73 @@
   </div>
 </section>
 
-<section class="sec" id="faq" aria-labelledby="h-faq">
-  <div class="wrap duo duo--faq">
+<section class="band band--coal" id="faq" aria-labelledby="h-faq">
+  <div class="wrap duo">
     <div class="duo__head">
-      <h2 class="t-h2" id="h-faq">{{ s.fq_h2 }}.</h2>
-      <p class="t-lead">{{ s.fq_intro }}</p>
+      <h2 class="t2" id="h-faq">{{ s.fq_h2 }}.</h2>
+      <p class="lead">{{ s.fq_intro }}</p>
     </div>
     <div class="faq">
-      {% for q, a in s.faqs %}<details><summary>{{ q }}</summary><div><p>{{ a }}</p></div></details>
+      {% for q, a in s.faqs %}<details{% if loop.first %} open{% endif %}><summary>{{ q }}</summary><div><p>{{ a }}</p></div></details>
       {% endfor %}
     </div>
   </div>
 </section>
 
-<section class="sec sec--contact" id="contact" aria-labelledby="h-ct">
-  <div class="wrap duo duo--contact">
+<section class="band contact" id="contact" aria-labelledby="h-ct">
+  <div class="wrap duo">
     <div class="duo__head">
-      <h2 class="t-h1" id="h-ct">{{ c.ct_big }}</h2>
-      <p class="t-lead">{{ s.ct_intro }}</p>
-      {{ sell_ui.nextsteps(sell) }}
-      <div class="channels">{{ channels }}</div>
+      <h2 class="t2" id="h-ct">{{ s.t.ct_h2 }}</h2>
+      <p class="lead">{{ s.t.ct_intro }}</p>
     </div>
     {{ sell_ui.contact(s, lang, form_action, privacy_href) }}
+    <div class="contact__side">
+      {{ sell_ui.nextsteps(sell) }}
+      {{ sell_ui.near(near, lang) }}
+      <p class="channels">{{ channels }}</p>
+    </div>
   </div>
 </section>
 
-<section class="sec" id="articles" aria-labelledby="h-art">
+<section class="band band--coal" id="articles" aria-labelledby="h-art">
   <div class="wrap">
-    <header class="hd hd--links">
-      <h2 class="t-h2" id="h-art">{{ s.ar_h2 }}.</h2>
-      <p class="hd__links">{% for l in s.ar_links %}<a class="ah-more" href="{{ l.href }}">{{ l.label }}</a>{% endfor %}</p>
-    </header>
+    <div class="split-head split-head--links">
+      <h2 class="t2" id="h-art">{{ s.ar_h2 }}.</h2>
+      <p>{% for l in s.ar_links %}<a class="link" href="{{ l.href }}">{{ l.label }}</a>{% endfor %}</p>
+    </div>
     <div class="front">
-      {% for p in posts %}<a class="front__post{% if loop.first %} front__post--lead{% endif %}" href="{{ p.href }}">
-        <span class="front__img{% if p.img and p.img.contain %} front__img--ui{% endif %}" aria-hidden="true">{% if p.img %}<img src="{{ p.img.src }}"{% if loop.first and "w=720" in p.img.src %} srcset="{{ p.img.src }} 720w, {{ p.img.src|replace("w=720", "w=1400") }} 1400w" sizes="(max-width:900px) 100vw, 660px"{% endif %} alt="" loading="lazy" decoding="async">{% else %}{{ p.cover }}{% endif %}</span>
-        <span class="front__body">
-          <span class="front__meta">{{ p.cat_label }}<time datetime="{{ p.date }}">{{ p.date_label }}</time></span>
-          <h3>{{ p.title }}</h3>
-          {% if loop.first and p.dek %}<span class="front__dek">{{ p.dek }}</span>{% endif %}
-        </span>
+      {% for p in posts %}<a class="post{% if loop.first %} post--lead{% endif %}" href="{{ p.href }}">
+        <span class="post__img{% if p.img and p.img.contain %} post__img--ui{% endif %}" aria-hidden="true">{% if p.img %}<img src="{{ p.img.src }}"{% if loop.first and "w=720" in p.img.src %} srcset="{{ p.img.src }} 720w, {{ p.img.src|replace("w=720", "w=1400") }} 1400w" sizes="(max-width:900px) 100vw, 660px"{% endif %} alt="" loading="lazy" decoding="async">{% else %}{{ p.cover }}{% endif %}</span>
+        <span class="post__meta">{{ p.cat_label }} <time datetime="{{ p.date }}">{{ p.date_label }}</time></span>
+        <h3>{{ p.title|nb }}</h3>
+        {% if loop.first and p.dek %}<span class="post__dek">{{ p.dek }}</span>{% endif %}
       </a>
       {% endfor %}
     </div>
   </div>
 </section>
 
-<section class="sec sec--tools" id="tools" aria-labelledby="h-tools">
+<section class="band" id="tools" aria-labelledby="h-tools">
   <div class="wrap">
-    <header class="hd">
-      <h2 class="t-h2" id="h-tools">{{ s.tl_h2 }}.</h2>
-      <p class="t-lead">{{ s.tl_intro }} <a class="ah-more" href="{{ tools_href }}">{{ s.tl_all }}</a></p>
-    </header>
+    <div class="split-head">
+      <h2 class="t2" id="h-tools">{{ s.tl_h2 }}.</h2>
+      <p class="lead">{{ s.tl_intro }} <a class="link nb" href="{{ tools_href }}">{{ s.tl_all }}</a></p>
+    </div>
     <div class="tgrid tgrid--4">{% for t in tools if t.id in ("meter", "stereo", "streaming", "camelot") %}{{ card(t, s.open, "tcard--compact", "h3") }}{% endfor %}</div>
   </div>
 </section>
 
 {# The band that closes the home: every service a master goes to, then Instagram. A service shows its logo once the official file is in assets/img/platforms/. #}
-<section class="endband" aria-label="{{ v.end_label }}">
+<section class="band band--coal outro" aria-label="{{ v.end_label }}">
   <div class="wrap">
-    <div class="endband__dsp">
-      <h2>{{ v.dsp_label }}</h2>
-      <ul class="ah-dsp__list{% if dsps|selectattr("logo")|list %} ah-dsp__list--logos{% endif %}{% if dsps|selectattr("icon")|list %} ah-dsp__list--marks{% endif %}">{% for p in dsps %}<li>{% if p.logo %}<img src="{{ p.logo }}?v={{ asset_v }}" alt="{{ p.name }}"{% if p.w %} width="{{ p.w }}" height="{{ p.h }}"{% endif %} style="--lh:{{ p.lh }}" loading="lazy" decoding="async">{% else %}{% if p.icon %}<svg class="dsp-ic" aria-hidden="true" focusable="false"><use href="/assets/img/platforms/icons.svg?v={{ asset_v }}#{{ p.slug }}"></use></svg>{% endif %}{{ p.name }}{% endif %}</li>{% endfor %}</ul>
-    </div>
+    <h2 class="t3">{{ v.dsp_label }}</h2>
+    <ul class="dsps">{% for p in dsps if p.logo or p.icon %}<li>{% if p.logo %}<img src="{{ p.logo }}?v={{ asset_v }}" alt="{{ p.name }}"{% if p.w %} width="{{ p.w }}" height="{{ p.h }}"{% endif %} style="--lh:{{ p.lh }}" loading="lazy" decoding="async">{% else %}<svg aria-hidden="true" focusable="false"><use href="/assets/img/platforms/icons.svg?v={{ asset_v }}#{{ p.slug }}"></use></svg>{{ p.name }}{% endif %}</li>{% endfor %}</ul>
+    {% set rest = dsps|rejectattr("logo")|rejectattr("icon")|map(attribute="name")|list %}{% if rest %}<p class="dsps__more">{{ v.dsp_more }} {{ rest[:-1]|join(", ") }} {{ v.dsp_and }} {{ rest[-1] }}.</p>{% endif %}
     {% if instagram %}<a class="insta" href="{{ instagram }}" rel="me noopener" target="_blank">
-      <span class="insta__handle"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg>@{{ ig_handle }}</span>
+      <span class="insta__handle"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg>@{{ ig_handle }}</span>
       <span class="insta__text">{{ v.ig_text }}</span>
-      <span class="ah-btn">{{ v.ig_cta }}</span>
+      <span class="btn btn--line">{{ v.ig_cta }}</span>
     </a>{% endif %}
   </div>
 </section>
+{{ sell_ui.mini(abt, lt) }}

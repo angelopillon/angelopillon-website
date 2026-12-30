@@ -1,29 +1,28 @@
+{# The journal: the newest article large, then a list. Every article is a link in the page; the script shows them a page at a time. #}
 <header class="page-head wrap">
   <ol class="crumbs" aria-label="{{ ui.crumbs_label }}"><li><a href="{{ ui.home }}">{{ ui.home_label }}</a></li><li><span aria-current="page">{{ h.crumb }}</span></li></ol>
-  <h1 class="t-h1">{{ h.h1 }}</h1>
-  <p class="t-lead">{{ h.lead }}</p>
+  <h1>{{ h.h1 }}</h1>
+  <p class="lead">{{ h.lead }}</p>
   <nav class="lang-seg" aria-label="{{ h.lang_label }}">{% for l in hub_langs %}<a href="{{ l.href }}" hreflang="{{ l.code }}" lang="{{ l.code }}"{% if l.current %} aria-current="page"{% endif %}>{{ l.name }}<small>{{ l.count }}</small></a>{% endfor %}</nav>
 </header>
-<section class="wrap" data-hub style="padding-bottom:var(--sec)">
-  <div class="hub-tools">
+<section class="wrap hub" data-hub data-page="20">
+  <div class="hub__bar">
     <label class="sr-only" for="hub-q">{{ h.search }}</label>
-    <input class="input" id="hub-q" type="search" placeholder="{{ h.search }}" data-hub-search autocomplete="off">
+    <input class="input hub__search" id="hub-q" type="search" placeholder="{{ h.search }}" data-hub-search autocomplete="off">
+    <div class="chips" role="group" aria-label="{{ h.filter }}">
+      <button class="chip" type="button" data-filter="all" aria-pressed="true">{{ h.all }}</button>
+      {% for c in cats %}<button class="chip" type="button" data-filter="{{ c.id }}" data-cat="{{ c.id }}" aria-pressed="false">{{ c.label }}</button>{% endfor %}
+    </div>
     <span class="hub-count" data-tpl="{{ h.count_tpl }}"></span>
   </div>
-  <div class="chips hub-chips" role="group" aria-label="{{ h.filter }}">
-    <button class="chip" type="button" data-filter="all" aria-pressed="true">{{ h.all }}</button>
-    {% for c in cats %}<button class="chip" type="button" data-filter="{{ c.id }}" data-cat="{{ c.id }}" aria-pressed="false">{{ c.label }}</button>{% endfor %}
-  </div>
   <div class="journal">
-    {% for p in posts %}<a class="jcard" href="{{ p.href }}" data-row data-cat="{{ p.cats }}" data-text="{{ p.search }}">
-      <span class="jcard__media{% if not p.img %} jcard__media--trace{% elif p.img.contain %} jcard__media--ui{% endif %}">{% if p.img %}<img src="{{ p.img.src }}"{% if loop.first and "w=720" in p.img.src %} srcset="{{ p.img.src }} 720w, {{ p.img.src|replace("w=720", "w=1400") }} 1400w" sizes="(max-width:720px) 100vw, 660px"{% endif %} alt="" loading="{{ 'eager' if loop.index < 4 else 'lazy' }}" decoding="async">{% else %}{{ p.cover }}{% endif %}</span>
-      <span class="jcard__body">
-        <span class="jcard__meta"><span>{{ p.cat_label }}</span><time datetime="{{ p.date }}">{{ p.date_label }}</time></span>
-        <h2 class="jcard__title">{{ p.title }}</h2>
-        <p class="jcard__dek">{{ p.dek }}</p>
-      </span>
+    {% for p in posts %}<a class="jrow{% if loop.first %} jrow--lead{% endif %}" href="{{ p.href }}" data-row data-cat="{{ p.cats }}" data-text="{{ p.search }}">
+      <span class="jrow__meta"><b>{{ p.cat_label }}</b><time datetime="{{ p.date }}">{{ p.date_label }}</time></span>
+      <span class="jrow__body"><h2>{{ p.title|nb }}</h2><span class="jrow__dek">{{ p.dek }}</span></span>
+      <span class="post__img{% if p.img and p.img.contain %} post__img--ui{% endif %}" aria-hidden="true">{% if p.img %}<img src="{{ p.img.src }}"{% if loop.first and "w=720" in p.img.src %} srcset="{{ p.img.src }} 720w, {{ p.img.src|replace("w=720", "w=1400") }} 1400w" sizes="(max-width:820px) 100vw, 760px"{% endif %} alt="" loading="{{ 'eager' if loop.first else 'lazy' }}" decoding="async">{% else %}{{ p.cover }}{% endif %}</span>
     </a>
     {% endfor %}
   </div>
   <p class="hub-empty" hidden>{{ h.empty }}</p>
+  <p class="hub__more"><button class="btn btn--line" type="button" data-hub-more hidden>{{ h.more }}</button></p>
 </section>

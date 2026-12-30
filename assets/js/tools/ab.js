@@ -19,7 +19,7 @@
       var box = $("[data-info-" + k + "]"); if (!box) return;
       if (!M[k]) { box.textContent = A.t("empty"); return; }
       var g = 20 * Math.log10(gainFor(k));
-      box.innerHTML = (blind ? A.t("hidden") : "<b>" + esc(N[k]) + "</b>") + "<br>" + A.fmt(M[k].I, 1, "LUFS") + " · " + A.fmtSigned(M[k].TP, 1, "dBTP") + (match && Math.abs(g) > 0.05 ? " · " + A.t("applied", { g: A.fmtSigned(g, 1, "dB") }) : "");
+      box.innerHTML = (blind ? A.t("hidden") : "<b>" + esc(N[k]) + "</b>") + "<br>" + A.fmt(M[k].I, 1, "LUFS") + "&emsp;" + A.fmtSigned(M[k].TP, 1, "dBTP") + (match && Math.abs(g) > 0.05 ? "&emsp;" + A.t("applied", { g: A.fmtSigned(g, 1, "dB") }) : "");
     });
     var reveal = $("[data-reveal]"); if (reveal) reveal.hidden = !blind;
   }
@@ -56,7 +56,7 @@
     stop(); say(A.t("decoding"));
     A.dsp().then(function (D) {
       return D.decode(file, function () {}).then(function (b) { T[k] = b; N[k] = file.name; return D.quick(b, function (ph, p) { say(A.t("busy", { p: Math.round(p * 100) })); }); });
-    }).then(function (m) { M[k] = m; info(); say(T.a && T.b ? A.t("ready") : A.t("addOther")); ui(); var pl = $("[data-player]"); if (pl && (T.a || T.b)) pl.hidden = false; })
+    }).then(function (m) { M[k] = m; info(); say(T.a && T.b ? A.t("ready") : A.t("addOther")); ui(); var pl = $("[data-player]"); if (pl && (T.a || T.b)) pl.hidden = false; if (T.a && T.b) A.pitch("ab", { a: N.a, b: N.b }, "n_ab"); })
       .catch(function () { say(A.t("error"), true); });
   }
   A.dropzone(root.querySelector("[data-drop-a]"), function (f) { load("a", f); });

@@ -16,13 +16,14 @@
     var root_ = parseInt($("[data-root]").value, 10), minor = $("[data-mode]").value === "minor";
     var scale = (minor ? MIN : MAJ).map(function (s) { return (root_ + s) % 12; });
     var cam = minor ? A.CAM_MIN[root_] : A.CAM_MAJ[root_], flats = (minor ? FLAT_MIN : FLAT_MAJ).indexOf(root_) >= 0;
-    $("[data-key-name]").textContent = A.keyLabel(spell(root_, flats), minor ? A.t("minor") : A.t("major")) + " · " + cam;
+    $("[data-key-name]").textContent = A.keyLabel(spell(root_, flats), minor ? A.t("minor") : A.t("major")) + ", " + cam;
+    Array.prototype.forEach.call(d.querySelectorAll("[data-a4-set]"), function (b) { b.setAttribute("aria-pressed", parseFloat(b.getAttribute("data-a4-set")) === ref() ? "true" : "false"); });
     var rows = [];
     for (var m = 21; m <= 47; m++) {
       var pc = m % 12; if (scale.indexOf(pc) < 0) continue;
       var f = freq(m); if (f < 25 || f > 130) continue;
       var deg = scale.indexOf(pc), role = deg === 0 ? A.t("root") : deg === 4 ? A.t("fifth") : deg === 2 ? A.t("third") : "";
-      rows.push("<tr class=\"" + (deg === 0 ? "is-hi" : "") + "\"><td>" + spell(pc, flats) + (Math.floor(m / 12) - 1) + "</td><td class=\"r\">" + f.toFixed(1) + " Hz</td><td class=\"is-dim\">" + role + "</td><td class=\"r\"><button class=\"btn btn--glass btn--small\" type=\"button\" data-tone=\"" + f.toFixed(3) + "\">" + A.t("play") + "</button></td></tr>");
+      rows.push("<tr class=\"" + (deg === 0 ? "is-hi" : "") + "\"><td>" + spell(pc, flats) + (Math.floor(m / 12) - 1) + "</td><td class=\"r\">" + A.num(f) + " Hz</td><td class=\"is-dim\">" + role + "</td><td class=\"r\"><button class=\"btn btn--glass btn--small\" type=\"button\" data-tone=\"" + f.toFixed(3) + "\">" + A.t("play") + "</button></td></tr>");
     }
     $("[data-notes]").innerHTML = rows.join("");
   }

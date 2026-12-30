@@ -2,7 +2,7 @@
 """Tool pages: metadata and interface strings.
 
 English, Italian and German live in this file. Spanish, Portuguese, Chinese and Japanese each have a module of their own,
-tools_<lang>.py, with the same data: META (per tool), L (interface strings per tool), COMMON, PLAT_NOTES, HUB, HUB_OTHER, CTA_TEXT."""
+tools_<lang>.py, with the same data: META (per tool), L (interface strings per tool), COMMON, PLAT_NOTES, HUB, HUB_OTHER."""
 
 import os
 # TOOL_LANGS is a development switch: it limits the build to some of the languages kept in their own modules
@@ -140,7 +140,7 @@ TOOLS = [
                "de": "Wähle Wellenform und Frequenz und drück Play. Note, Periode und Wellenlänge aktualisieren sich, während du die Frequenz änderst."},
          short={"en": "Sine, sweeps and pink noise from 20 Hz to 20 kHz, at a set level and per channel.", "it": "Sinusoide, sweep e rumore rosa da 20 Hz a 20 kHz, a un livello preciso e per canale.",
                 "de": "Sinus, Sweeps und rosa Rauschen von 20 Hz bis 20 kHz, mit festem Pegel und pro Kanal."}),
-    dict(id="speakers", js="speakers.js", mini={"en": "L · R · phase", "it": "SX · DX · fase", "de": "L · R · Phase"},
+    dict(id="speakers", js="speakers.js", mini={"en": "L, R, phase", "it": "SX, DX, fase", "de": "L, R, Phase"},
          path={"en": "/tools/speaker-headphone-test", "it": "/it/strumenti/test-casse-cuffie", "de": "/de/tools/lautsprecher-kopfhoerer-test"},
          name={"en": "Speaker and headphone test", "it": "Test di casse e cuffie", "de": "Lautsprecher- und Kopfhörertest"},
          h1={"en": "Speaker and headphone test", "it": "Test audio per casse e cuffie", "de": "Lautsprecher- und Kopfhörertest"},
@@ -256,12 +256,6 @@ for _t in TOOLS:
         _t[_k]["de"] = _v
 
 # The five tools that make or calculate rather than measure a track close with a line of their own before the contact button
-CTA_OWN = ("tone", "speakers", "metronome", "db", "notes")
-CTA_TEXT = {
-    "en": "Want a trained pair of ears on your track? Mixing and mastering is the job I do every day.",
-    "it": "Vuoi un orecchio allenato sul tuo brano? Mix e mastering sono il lavoro che faccio ogni giorno.",
-    "de": "Du willst geschulte Ohren für deinen Track? Mixing und Mastering sind meine tägliche Arbeit.",
-}
 
 # Tools shown under each tool page, closest in use first
 RELATED = {
@@ -377,14 +371,14 @@ L["it"]["camelot"] = dict(
 L["en"]["keybpm"] = dict(
     key="Key", cam="Camelot", tempo="Tempo", rel="Relative key", conf="Confidence", maj="major", min="minor",
     notes_maj=["C", "D♭", "D", "E♭", "E", "F", "F♯", "G", "A♭", "A", "B♭", "B"], notes_min=["C", "C♯", "D", "E♭", "E", "F", "F♯", "G", "G♯", "A", "B♭", "B"],
-    halfdouble="Half time {h} · double time {d}", compat="Mixes well with", open_wheel="Open on the Camelot wheel", open_delay="Delay times at this tempo",
+    halfdouble="Half time {h}, double time {d}", compat="Mixes well with", open_wheel="Open on the Camelot wheel", open_delay="Delay times at this tempo",
     noTempo="No steady pulse", tooShort="Under 15 seconds: too short to estimate the tempo.", empty="Drop a track to see its key and tempo.",
     conf_High="high", conf_Medium="medium", conf_Low="low", copyAll="Copy key and BPM", lowNote="Low confidence: check the key by ear against the bass line.",
 )
 L["it"]["keybpm"] = dict(
     key="Tonalità", cam="Camelot", tempo="Tempo", rel="Relativa", conf="Affidabilità", maj="maggiore", min="minore",
     notes_maj=["Do", "Re♭", "Re", "Mi♭", "Mi", "Fa", "Fa♯", "Sol", "La♭", "La", "Si♭", "Si"], notes_min=["Do", "Do♯", "Re", "Mi♭", "Mi", "Fa", "Fa♯", "Sol", "Sol♯", "La", "Si♭", "Si"],
-    halfdouble="Metà {h} · doppio {d}", compat="Si mixa bene con", open_wheel="Apri sulla ruota di Camelot", open_delay="Tempi di delay a questo BPM",
+    halfdouble="Metà {h}, doppio {d}", compat="Si mixa bene con", open_wheel="Apri sulla ruota di Camelot", open_delay="Tempi di delay a questo BPM",
     noTempo="Nessun battito stabile", tooShort="Meno di 15 secondi: troppo corto per stimare il tempo.", empty="Trascina un brano per vedere tonalità e BPM.",
     conf_High="alta", conf_Medium="media", conf_Low="bassa", copyAll="Copia tonalità e BPM", lowNote="Affidabilità bassa: verifica la tonalità a orecchio sul basso.",
 )
@@ -475,7 +469,7 @@ L["de"]["camelot"] = dict(
 L["de"]["keybpm"] = dict(
     key="Tonart", cam="Camelot", tempo="Tempo", rel="Paralleltonart", conf="Zuverlässigkeit", maj="Dur", min="Moll",
     notes_maj=["C", "D♭", "D", "E♭", "E", "F", "F♯", "G", "A♭", "A", "B♭", "B"], notes_min=["C", "C♯", "D", "E♭", "E", "F", "F♯", "G", "G♯", "A", "B♭", "B"],
-    halfdouble="Halbes Tempo {h} · doppeltes Tempo {d}", compat="Passt harmonisch zu", open_wheel="Im Camelot-Rad öffnen", open_delay="Delay-Zeiten bei diesem Tempo",
+    halfdouble="Halbes Tempo {h}, doppeltes Tempo {d}", compat="Passt harmonisch zu", open_wheel="Im Camelot-Rad öffnen", open_delay="Delay-Zeiten bei diesem Tempo",
     noTempo="Kein stabiler Puls", tooShort="Unter 15 Sekunden: zu kurz, um das Tempo zu schätzen.", empty="Zieh einen Track hierher, um Tonart und Tempo zu sehen.",
     conf_High="hoch", conf_Medium="mittel", conf_Low="gering", copyAll="Tonart und BPM kopieren", lowNote="Geringe Zuverlässigkeit: Prüf die Tonart nach Gehör an der Basslinie.",
 )
@@ -642,7 +636,7 @@ HINT = "¦"
 import importlib
 _X = {_l: importlib.import_module("tools_" + _l) for _l in EXTRA_LANGS}
 for _l, _m in _X.items():
-    COMMON[_l], PLAT_NOTES[_l], CTA_TEXT[_l] = _m.COMMON, _m.PLAT_NOTES, _m.CTA_TEXT
+    COMMON[_l], PLAT_NOTES[_l] = _m.COMMON, _m.PLAT_NOTES
     L[_l] = {_k: dict(_v) for _k, _v in _m.L.items()}
     for _t in TOOLS:
         for _k, _v in _m.META[_t["id"]].items():

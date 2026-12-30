@@ -91,4 +91,4 @@ E sui soldi, con dati e fonti: [quanto guadagna un fonico](/it/articoli/quanto-g
 
 **Come si diventa fonico di mix?** Studiando la tecnica, mixando molto e imparando da fonici più esperti, in studio o a distanza. Servono anni per formare l’orecchio.
 
-<div class="callout"><p><strong>Vuoi sentire cosa può diventare il tuo brano?</strong> Mix e mastering nella catena ibrida analogica, con clienti in 66 paesi e una media di 4,9 su oltre 700 recensioni.</p><a class="cta" href="/it/mix-e-mastering-online">Mix e mastering online</a></div>
+<div class="callout"><p><strong>Vuoi sentire cosa può diventare il tuo brano?</strong> Mix e mastering nella catena ibrida analogica, con clienti in 66 paesi e una media di 4,9 su oltre 800 recensioni.</p><a class="cta" href="/it/mix-e-mastering-online">Mix e mastering online</a></div>

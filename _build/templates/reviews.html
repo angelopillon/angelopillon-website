@@ -1,60 +1,55 @@
-<header class="page-head wrap rvp-head">
-  <ol class="crumbs" aria-label="{{ ui.crumbs_label }}"><li><a href="{{ ui.home }}">{{ ui.home_label }}</a></li><li><span aria-current="page">{{ p.crumb }}</span></li></ol>
-  <p class="rvp-kicker">{{ p.kicker }}</p>
-  <h1 class="t-h1">{{ p.h1 }}</h1>
-  <p class="t-lead">{{ p.lead }}</p>
-  <dl class="rvp-stats">
-    {% for v, k in p.stats %}<div><dd>{{ v }}</dd><dt>{{ k }}</dt></div>{% endfor %}
-  </dl>
-</header>
-
-<section class="rvp-band">
-  <div class="wrap rvp-feature">
-    {% set f = feature %}
-    <figure class="rvp-big">
-      <blockquote><p>“{{ f.text }}”</p></blockquote>
-      <figcaption><b>{{ f.who }}</b><span>{{ f.where }} · {{ f.badge }}</span></figcaption>
-    </figure>
-    <figure class="rvp-photo"><img src="/assets/img/photo/engineer-desk.webp" alt="Angelo Pillon al lavoro nel suo studio di Milano" width="1166" height="614" loading="lazy" decoding="async"></figure>
-  </div>
-</section>
-
-<section class="rvp-band" aria-labelledby="h-words">
-  <div class="wrap rvp-words">
-    <h2 id="h-words" class="rvp-h2">{{ p.words_h2 }}</h2>
-    <ul>{% for it, en in p.words %}<li><b>{{ it }}</b><span lang="en">“{{ en }}”</span></li>{% endfor %}</ul>
-  </div>
-</section>
-
-{% for g in groups %}
-<section class="rvp-band" id="{{ g.id }}" aria-labelledby="h-{{ g.id }}">
-  <div class="wrap rvp-group">
-    <div class="rvp-group__head"><h2 id="h-{{ g.id }}" class="rvp-h2">{{ g.h2 }}</h2><p>{{ g.intro }}</p></div>
-    <div class="rvp-grid">
-      {% for q in g.quotes if not q.feature %}<figure class="rvp-card">
-        <blockquote{% if q.lang %} lang="{{ q.lang }}"{% endif %}><p>“{{ q.text }}”</p></blockquote>
-        <figcaption><b>{{ q.who }}</b><span>{{ q.where }} · {{ q.badge }}</span></figcaption>
-      </figure>{% endfor %}
+{% import "_sell.html" as sell_ui %}{# The reviews page: the number, then the words, in three groups; then the form, so that whoever is convinced does not have to go looking for it. #}
+{% macro quote(q) %}<figure class="quote quote--{{ q.size }}">
+  <blockquote lang="{{ q.lang }}"><p>{{ q.text }}</p></blockquote>
+  <figcaption><b>{{ q.who }}</b>, {{ q.where }}{% if q.badge %}, {{ q.badge }}{% endif %}</figcaption>
+</figure>{% endmacro %}
+<section class="rv" id="top">
+  <div class="wrap">
+    <ol class="crumbs" aria-label="{{ ui.crumbs_label }}"><li><a href="{{ ui.home }}">{{ ui.home_label }}</a></li><li><span aria-current="page">{{ p.crumb }}</span></li></ol>
+    <div class="rv__head">
+      <h1 class="t1 t1--page">{{ p.h1|nb }}</h1>
+      <div>
+        <p class="lead">{{ p.lead }}</p>
+        <p class="hero__cta"><a class="btn" href="#contact">{{ cta }}</a><a class="link" href="{{ ui.home }}#listen">{{ hear }}</a></p>
+      </div>
     </div>
   </div>
-</section>
-{% if loop.index == 1 %}
-<section class="rvp-band" id="storia" aria-labelledby="h-story">
-  <div class="wrap rvp-story">
-    <figure class="rvp-story__photo"><img src="/assets/img/photo/console-wide.webp" alt="Mani sulla catena analogica dello studio" width="1200" height="389" loading="lazy" decoding="async"></figure>
-    <div class="rvp-story__body">
-      <h2 id="h-story" class="rvp-h2">{{ p.story_h2 }}</h2>
-      <div class="prose">{{ story }}</div>
-    </div>
+  <div class="wrap proof">
+    <dl>
+      {% for val, label in p.stats %}<div><dt>{{ label }}</dt><dd>{{ val }}</dd></div>
+      {% endfor %}
+    </dl>
   </div>
 </section>
-{% endif %}
+
+<section class="band band--coal"><div class="wrap">
+  <figure class="quote quote--feature">
+    <blockquote lang="{{ p.feature.lang }}"><p>{{ p.feature.text }}</p></blockquote>
+    <figcaption><b>{{ p.feature.who }}</b>, {{ p.feature.where }}, {{ p.feature.badge }}</figcaption>
+  </figure>
+</div></section>
+
+{% for g in p.groups %}<section class="band{% if loop.index is even %} band--coal{% endif %}" id="{{ g.id }}" aria-labelledby="h-{{ g.id }}"><div class="wrap">
+  <div class="split-head"><h2 class="t2" id="h-{{ g.id }}">{{ g.h2 }}.</h2><p class="lead">{{ g.intro }}</p></div>
+  <div class="quotes" data-more="{{ p.more }}">
+    {% for q in g.quotes %}{{ quote(q) }}
+    {% endfor %}
+  </div>
+  {% if loop.first %}{{ sell_ui.want(p.want, "", cta) }}{% endif %}
+  {% if loop.last %}<p class="quotes__all"><a class="link" href="{{ profile }}" rel="noopener" target="_blank">{{ p.source }}</a></p>{% endif %}
+</div></section>
 {% endfor %}
 
-<section class="rvp-band">
-  <div class="wrap rvp-cta">
-    <h2 class="t-display">{{ p.cta_h2 }}</h2>
-    <p class="t-lead">{{ p.cta_p }}</p>
-    <a class="btn btn--glow" href="{{ ui.home }}#contact">{{ p.cta_btn }}</a>
+<section class="band band--coal contact" id="contact" aria-labelledby="h-ct">
+  <div class="wrap duo">
+    <div class="duo__head">
+      <h2 class="t2" id="h-ct">{{ tx.ct_h2 }}</h2>
+      <p class="lead">{{ tx.ct_intro }}</p>
+    </div>
+    {{ sell_ui.contact(fs, lang, form_action, ui.privacy_href) }}
+    <div class="contact__side">
+      {{ sell_ui.nextsteps(sell) }}
+      <p class="channels">{{ channels }}</p>
+    </div>
   </div>
 </section>

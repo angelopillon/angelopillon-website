@@ -1,19 +1,20 @@
-{% from "_tool_card.html" import card %}
-<header class="page-head wrap thub-head">
+{% import "_sell.html" as sell_ui %}{% from "_tool_card.html" import card %}
+<header class="page-head wrap">
   <ol class="crumbs" aria-label="{{ ui.crumbs_label }}"><li><a href="{{ ui.home }}">{{ ui.home_label }}</a></li><li><span aria-current="page">{{ ui.tools_label }}</span></li></ol>
-  <p class="thub-eyebrow">{{ h.eyebrow }}</p>
-  <h1 class="t-h1">{{ h.h1_html }}</h1>
-  <p class="t-lead">{{ h.lead }}</p>
-  <dl class="thub-facts">{% for v, k in h.facts %}<div><dt>{{ k }}</dt><dd>{{ v }}</dd></div>{% endfor %}</dl>
+  <h1>{{ h.h1_html }}</h1>
+  <p class="lead">{{ h.lead }}</p>
 </header>
-<section class="wrap thub" aria-label="{{ ui.tools_label }}">
+<div class="wrap proof"><dl>{% for v, k in h.facts %}<div><dt>{{ k }}</dt><dd>{{ v }}</dd></div>{% endfor %}</dl></div>
+<section class="wrap tool thub" aria-label="{{ ui.tools_label }}">
   <div class="tgrid">
     {% for t in tools %}{{ card(t, ui.open, "tcard--wide" if t.id in ("meter", "streaming", "tone") else "") }}
     {% endfor %}
   </div>
 </section>
-<section class="wrap thub-more" style="padding-bottom:var(--sec)">
-  <div class="explain prose">{{ h.body }}</div>
-  <aside class="thub-cta"><p>{{ ui.tool_cta_text }}</p><a class="btn" href="{{ ui.contact_href }}">{{ ui.tool_cta }}</a></aside>
-  <p class="lang-note">{% for o in other_hubs %}{{ o.name }}: <a class="link" href="{{ o.href }}" hreflang="{{ o.lang }}" lang="{{ o.lang }}">{{ o.label }}</a>{% if not loop.last %} · {% endif %}{% endfor %}</p>
+<section class="band band--coal">
+  <div class="wrap">
+    <div class="explain prose">{{ h.body }}</div>
+    {{ sell_ui.pitch(pitch) }}
+    <p class="lang-note">{% for o in other_hubs %}<span>{{ o.name }}: <a class="link" href="{{ o.href }}" hreflang="{{ o.lang }}" lang="{{ o.lang }}">{{ o.label }}</a></span> {% endfor %}</p>
+  </div>
 </section>

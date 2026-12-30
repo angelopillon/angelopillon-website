@@ -13,7 +13,6 @@ COMMON = dict(
 )
 PLAT_NOTES = dict(pClub="Sem normalização: toca como foi masterizada", pLimiter="Aumentada até o limiter do Spotify", pNoUp="Mais baixa que a referência, não é aumentada",
                   pCapped="Aumentada só até onde os picos permitem", pDown="Abaixada", pOn="Na referência")
-CTA_TEXT = "Quer um ouvido treinado na sua faixa? Mixagem e masterização são o trabalho que eu faço todos os dias."
 
 HUB = dict(
     eyebrow="Instrumentos de estúdio, no seu navegador",
@@ -93,7 +92,7 @@ META = {
         lead="Escolha uma forma de onda e uma frequência e aperte play. A nota, o período e o comprimento de onda se atualizam conforme você mexe.",
         short="Senoidal, sweeps e ruído rosa de 20 Hz a 20 kHz, em um nível fixo e por canal."),
     "speakers": dict(
-        mini="E · D · fase", path=P + "teste-caixas-fones", name="Teste de caixas de som e fones", h1="Teste de caixas de som e fones de ouvido",
+        mini="E, D, fase", path=P + "teste-caixas-fones", name="Teste de caixas de som e fones", h1="Teste de caixas de som e fones de ouvido",
         title="Teste de caixas de som e fones: esquerda/direita, polaridade | Angelo Pillon",
         description="Teste as suas caixas de som ou fones de ouvido em um minuto: canal esquerdo e direito, polaridade, até onde os graves descem, até onde os agudos chegam e um sweep completo de 20 Hz a 20 kHz.",
         lead="Antes de confiar em uma mix, confira em que você está ouvindo. Cinco testes curtos, começando com o volume baixo.",
@@ -139,7 +138,7 @@ L["meter"] = dict(
 L["keybpm"] = dict(
     key="Tom", cam="Camelot", tempo="Andamento", rel="Tom relativo", conf="Confiança", maj="maior", min="menor",
     notes_maj=["Dó", "Ré♭", "Ré", "Mi♭", "Mi", "Fá", "Fá♯", "Sol", "Lá♭", "Lá", "Si♭", "Si"], notes_min=["Dó", "Dó♯", "Ré", "Mi♭", "Mi", "Fá", "Fá♯", "Sol", "Sol♯", "Lá", "Si♭", "Si"],
-    halfdouble="Metade {h} · dobro {d}", compat="Mixa bem com", open_wheel="Abrir na roda de Camelot", open_delay="Tempos de delay neste andamento",
+    halfdouble="Metade {h}, dobro {d}", compat="Mixa bem com", open_wheel="Abrir na roda de Camelot", open_delay="Tempos de delay neste andamento",
     noTempo="Sem pulso constante", tooShort="Menos de 15 segundos: curto demais para estimar o andamento.", empty="Solte uma faixa para ver o tom e o andamento.",
     conf_High="alta", conf_Medium="média", conf_Low="baixa", copyAll="Copiar tom e BPM", lowNote="Confiança baixa: confira o tom de ouvido sobre a linha de baixo.",
 )

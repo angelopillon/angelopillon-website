@@ -92,4 +92,4 @@ And on the money side, with data and sources: [mixing engineer salary](/mixing-e
 
 **How do you become a mix engineer?** By learning the technique, mixing a lot and learning from more experienced engineers, in the studio or remotely. It takes years to train your ears.
 
-<div class="callout"><p><strong>Want to hear what your song can become?</strong> Mixing and mastering through the hybrid analogue chain, for clients in 66 countries, rated 4.9 on average from more than 700 reviews.</p><a class="cta" href="/mixing-engineer">Mixing and mastering</a></div>
+<div class="callout"><p><strong>Want to hear what your song can become?</strong> Mixing and mastering through the hybrid analogue chain, for clients in 66 countries, rated 4.9 on average from more than 800 reviews.</p><a class="cta" href="/mixing-engineer">Mixing and mastering</a></div>

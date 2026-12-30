@@ -13,7 +13,6 @@ COMMON = dict(
 )
 PLAT_NOTES = dict(pClub="不做响度标准化：按母带原样播放", pLimiter="被提升并进入 Spotify 的限制器", pNoUp="低于参考响度，不会被提升",
                   pCapped="只提升到峰值允许的程度", pDown="被调低", pOn="正好在参考响度")
-CTA_TEXT = "想让一双受过训练的耳朵来听你的作品？混音和母带处理是我每天的工作。"
 
 HUB = dict(
     eyebrow="录音棚里的工具，就在你的浏览器里",
@@ -93,7 +92,7 @@ META = {
         lead="选择波形和频率，然后按播放。对应的音名、周期和波长会随着你的调整实时更新。",
         short="20 Hz 到 20 kHz 的正弦波、扫频和粉红噪声，电平可设，声道可选。"),
     "speakers": dict(
-        mini="左 · 右 · 相位", path=P + "speaker-headphone-test", name="音箱与耳机测试", h1="音箱与耳机测试",
+        mini="左、右、相位", path=P + "speaker-headphone-test", name="音箱与耳机测试", h1="音箱与耳机测试",
         title="音箱与耳机测试：左右声道、极性、低频下限 | Angelo Pillon",
         description="一分钟检查你的音箱或耳机：左右声道、极性、低频能下潜到多低、高频能延伸到多高，以及一次完整的 20 Hz 到 20 kHz 扫频。",
         lead="在相信一个混音之前，先检查一下你用来听它的设备。五个简短的测试，先从小音量开始。",
@@ -139,7 +138,7 @@ L["meter"] = dict(
 L["keybpm"] = dict(
     key="调性", cam="Camelot", tempo="速度", rel="关系调", conf="可信度", maj="大调", min="小调",
     notes_maj=["C", "D♭", "D", "E♭", "E", "F", "F♯", "G", "A♭", "A", "B♭", "B"], notes_min=["C", "C♯", "D", "E♭", "E", "F", "F♯", "G", "G♯", "A", "B♭", "B"],
-    halfdouble="半速 {h} · 倍速 {d}", compat="适合搭配", open_wheel="在 Camelot 轮盘上打开", open_delay="这个速度下的延迟时间",
+    halfdouble="半速 {h}、倍速 {d}", compat="适合搭配", open_wheel="在 Camelot 轮盘上打开", open_delay="这个速度下的延迟时间",
     noTempo="没有稳定的律动", tooShort="不足 15 秒：太短，无法估算速度。", empty="拖入一首曲目，查看它的调性和速度。",
     conf_High="高", conf_Medium="中", conf_Low="低", copyAll="复制调性和 BPM", lowNote="可信度低：请对照贝斯线用耳朵确认调性。",
 )
