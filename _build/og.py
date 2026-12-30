@@ -116,7 +116,7 @@ def _wrap_cjk(draw, text, font, width):
 # taken from the same renders as the pages. Every picture is a palette PNG, so six hundred of them stay light.
 ART = {"news": "stage/oro.webp", "music": "gear/keys-1400.webp", "loudness": "macro/feedback-1600.webp", "mastering": "macro/master-1600.webp", "mixing": "macro/mix-1600.webp",
        "electronic": "macro/stem-1600.webp", "tutorial": "macro/stem-1600.webp"}
-GOLD, IVORY, SAND = (216, 181, 108), (246, 242, 234), (151, 145, 133)
+GOLD, IVORY, SAND = (227, 203, 152), (246, 242, 234), (151, 145, 133)
 
 
 def _tracked(d, xy, text, font, fill, track=0.0):
