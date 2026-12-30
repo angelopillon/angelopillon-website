@@ -183,6 +183,7 @@ ul[class], ol[class]{ list-style:none; }
 /* ---------- footer ---------- */
 .site-footer{ padding:clamp(56px, 6vw, 92px) 0 calc(34px + env(safe-area-inset-bottom)); background:#000; border-top:1px solid var(--line); }
 .ft-cols{ display:grid; grid-template-columns:minmax(0, 5fr) repeat(3, minmax(0, 2.2fr)); gap:40px clamp(24px, 3vw, 48px); }
+.ft-cols--4{ grid-template-columns:minmax(0, 4.2fr) minmax(0, 2.5fr) minmax(0, 2.6fr) minmax(0, 2.1fr) minmax(0, 1.4fr); }
 .ft-brand b{ display:flex; align-items:center; gap:14px; font-size:clamp(1.5rem, 2.2vw, 2rem); font-weight:520; font-stretch:116%; letter-spacing:-.045em; }
 .ft-brand b svg{ width:auto; height:30px; color:var(--ink); }
 .ft-brand p{ max-width:36ch; margin-top:18px; font-size:1rem; line-height:1.55; color:var(--ink-2); }
@@ -195,9 +196,12 @@ ul[class], ol[class]{ list-style:none; }
 .ft-bottom a, .ft-bottom button{ padding:0; border:0; background:none; color:var(--ink-2); font-size:.9375rem; text-decoration:underline; text-decoration-color:var(--line-2); text-underline-offset:.3em; cursor:pointer; }
 .ft-bottom a:hover, .ft-bottom button:hover{ color:#fff; }
 @media (max-width:900px){
-  .ft-cols{ grid-template-columns:repeat(2, minmax(0, 1fr)); }
+  .ft-cols, .ft-cols--4{ grid-template-columns:repeat(2, minmax(0, 1fr)); }
   .ft-brand{ grid-column:1 / -1; }
 }
+
+/* the narrowest phones */
+@media (max-width:350px){ .nb{ white-space:normal; } .switch button{ min-width:max-content !important; padding-inline:9px !important; font-size:.875rem !important; } .stage__deck .switch{ display:flex !important; } .stage__deck .switch button{ flex:1 1 auto; width:auto; min-width:0 !important; padding-inline:3px !important; font-size:.8125rem !important; } .tcard__text{ hyphens:auto; -webkit-hyphens:auto; } }
 
 /* ---------- small things ---------- */
 .toast{ position:fixed; left:50%; bottom:calc(28px + env(safe-area-inset-bottom)); z-index:80; padding:13px 22px; border-radius:999px; background:var(--ink); color:#000; font-size:.9375rem; font-weight:540; transform:translateX(-50%); }

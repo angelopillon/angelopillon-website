@@ -35,6 +35,6 @@ Ja, vielleicht sogar mehr. Laute, dichte Genres wie EDM, Techno, Hip-Hop und mod
 
 ## Die ehrlichen Grenzen
 
-Das Siegel repariert keinen schwachen Mix, pusht deinen Algorithmus nicht und macht aus einer Wurst mit −6 LUFS keinen dynamischen Track. Es ist die letzte Meile, richtig gemacht, von jemandem, der dafür zertifiziert ist. Wenn die Musik stimmt, sorgt ADM dafür, dass zwischen meinem Studio und den Ohren deiner Hörer nichts verloren geht.
+Das Siegel repariert keinen schwachen Mix, pusht deinen Algorithmus nicht und macht aus einer Wurst mit −6 LUFS keinen dynamischen Track. Es ist die letzte Meile, richtig gemacht, von jemandem, der dafür zertifiziert ist. Wenn die Musik stimmt, sorgt ADM dafür, dass zwischen meinem Studio und den Ohren deiner Hörer nichts verloren geht. Wenn du ein Master in dieser Form willst, fang beim [Online-Mastering](/de/mastering-engineer) an.
 
 <div class="callout"><p><strong>Jeder Master, den ich liefere, entspricht Apple Digital Masters:</strong> hochauflösende Quelle, validierte Codierung, True-Peak-sicher. Ab $60.</p><a class="cta" href="/de/#contact">Zertifizierte Qualität</a></div>

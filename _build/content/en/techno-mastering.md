@@ -81,7 +81,7 @@ Often a single master works everywhere: the same file goes to Beatport, Bandcamp
 <li>If the kick and rumble relationship is delicate, the main stems as well.</li>
 </ul></div>
 
-If the mix already has a limiter you like, send me both versions. I explain why in [premaster mistakes](/premaster-mistakes). To see how far to push the level before sending it, read [how to make your mix louder without squashing it](/how-to-make-your-mix-louder).
+If the mix already has a limiter you like, send me both versions. I explain why in [premaster mistakes](/premaster-mistakes). To see how far to push the level before sending it, read [how to make your mix louder without squashing it](/how-to-make-your-mix-louder). If you need the mix as well, the page is [techno and EDM mixing and mastering](/techno-edm-mixing-mastering).
 
 ## Frequently asked questions
 

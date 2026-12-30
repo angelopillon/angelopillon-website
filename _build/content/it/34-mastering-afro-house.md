@@ -16,7 +16,7 @@ order: 34
 <li>Loudness tra −8 e −6 LUFS short-term nei drop per il club, true peak a −0,3/−0,2 dBTP.</li>
 </ul></div>
 
-Lavoro molto sull'afro house, ed è un genere che si rovina facilmente in mastering. Congas, shaker, djembe e tom sono pieni di transienti: se il limiter li appiattisce, il groove perde la sua spinta e il brano suona più forte ma meno vivo.
+Lavoro molto sull'afro house, ed è un genere che si rovina facilmente in mastering. Congas, shaker, djembe e tom sono pieni di transienti: se il limiter li appiattisce, il groove perde la sua spinta e il brano suona più forte ma meno vivo. Per sentire cosa intendo, nella pagina [mix e mastering afro house](/it/mix-mastering-afro-house) ci sono due brani prima e dopo.
 
 ## Le percussioni prima di tutto
 

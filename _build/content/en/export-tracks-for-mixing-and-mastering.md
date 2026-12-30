@@ -76,7 +76,7 @@ For **stem mastering** you usually need four to eight groups (I accept up to 40)
 
 If you do not know the BPM and key of the track, the [LUFS meter](/loudness-meter) estimates them from the file, together with loudness and true peak. And if you want to understand how to set levels before exporting, start from the [gain staging tutorial](/gain-staging-in-your-daw).
 
-If you are sending the track for stem mastering, you will find how to group the stems in [what stem mastering is and when it is worth it](/what-is-stem-mastering). The full path, from sending to delivery, is in [online mixing and mastering: how it works](/online-mixing-and-mastering-how-it-works).
+If you are sending the track for stem mastering, you will find how to group the stems in [what stem mastering is and when it is worth it](/what-is-stem-mastering). The full path, from sending to delivery, is in [online mixing and mastering: how it works](/online-mixing-and-mastering-how-it-works). To send me your stems start from [online mixing and mastering](/mixing-engineer), for a finished mix from [online mastering](/mastering-engineer).
 
 If the exported file doesn't sound like the session, the checklist is in [why your mix sounds different after export](/why-does-my-mix-sound-different-after-export).
 

@@ -90,7 +90,7 @@ Il Master Assistant non risolve questo problema: analizza il file, non il tuo as
 
 Per capire quanto deve essere forte il tuo master, leggi [quanto forte deve essere il master](/it/articoli/quanto-forte-deve-essere-il-master).
 
-Se vuoi confrontare il costo di un fonico con quello di un algoritmo, ho raccolto le fasce di prezzo del 2026 in [quanto costa mix e mastering](/it/articoli/quanto-costa-mix-e-mastering).
+Se vuoi confrontare il costo di un fonico con quello di un algoritmo, ho raccolto le fasce di prezzo del 2026 in [quanto costa mix e mastering](/it/articoli/quanto-costa-mix-e-mastering). Il mio [mastering online](/it/mastering-online) parte da $60 a brano.
 
 ## Domande frequenti
 

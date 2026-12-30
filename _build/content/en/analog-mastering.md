@@ -67,6 +67,6 @@ And there is a practical side: an analog chain has to be documented carefully, b
 
 ## Hybrid or all in the box?
 
-You can make excellent masters entirely in digital, and I finish some tracks that way. A hybrid chain is not a guarantee of quality: it is a set of extra options. What counts is knowing how to choose them. If you are interested in the comparison in detail, I wrote about it in [Hybrid vs full ITB mastering](/hybrid-vs-itb-mastering).
+You can make excellent masters entirely in digital, and I finish some tracks that way. A hybrid chain is not a guarantee of quality: it is a set of extra options. What counts is knowing how to choose them. If you are interested in the comparison in detail, I wrote about it in [Hybrid vs full ITB mastering](/hybrid-vs-itb-mastering). And if you want to hear it on your track, there is my [online analog mastering](/mastering-engineer).
 
 <div class="callout"><p><strong>Want to hear your track through the hybrid chain?</strong> Mastering from $60, in 48 hours, with the analog stages chosen for your track.</p><a class="cta" href="/#contact">Start a project</a></div>

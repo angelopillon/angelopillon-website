@@ -76,7 +76,7 @@ Fürs **Stem-Mastering** brauchst du meist vier bis acht Gruppen (ich nehme bis 
 
 Kennst du BPM und Tonart des Tracks nicht, schätzt der [LUFS-Meter](/loudness-meter) sie aus der Datei, zusammen mit Lautheit und True Peak. Und wenn du verstehen willst, wie du die Pegel vor dem Export einstellst, fang mit dem [Gain-Staging-Tutorial](/de/artikel/gain-staging-im-daw) an.
 
-Schickst du den Track fürs Stem-Mastering, findest du in [Was ist Stem-Mastering](/de/artikel/was-ist-stem-mastering), wie du die Stems gruppierst. Den ganzen Ablauf, vom Senden bis zur Lieferung, beschreibt [Online-Mixing und -Mastering: so läuft es ab](/de/artikel/online-mixing-und-mastering-ablauf).
+Schickst du den Track fürs Stem-Mastering, findest du in [Was ist Stem-Mastering](/de/artikel/was-ist-stem-mastering), wie du die Stems gruppierst. Den ganzen Ablauf, vom Senden bis zur Lieferung, beschreibt [Online-Mixing und -Mastering: so läuft es ab](/de/artikel/online-mixing-und-mastering-ablauf). Deine Spuren schickst du mir über [Mixing und Mastering online](/de/mixing-engineer), einen fertigen Mix über [Online-Mastering](/de/mastering-engineer).
 
 Klingt die exportierte Datei nicht wie die Session, findest du die Checkliste in [warum dein Mix nach dem Export anders klingt](/de/artikel/mix-klingt-nach-export-anders).
 

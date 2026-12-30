@@ -38,7 +38,7 @@ Un sub a sinusoide pura sparisce sugli altoparlanti piccoli. La soluzione non è
 
 Prima le orecchie, sempre, ma i numeri colgono quello che le orecchie stanche perdono. Dopo il bounce, passa il brano nel mio [analizzatore di fase stereo](/it/strumenti/analizzatore-fase-stereo) gratuito: la tabella per bande mostra quanta parte dell’energia vive nei sub e nelle basse, e se sono davvero mono. Fai lo stesso con un riferimento commerciale del tuo genere. Se le tue basse portano una quota chiaramente più grande del riferimento, stai mangiando margine: il drop colpirà più piano, non più forte.
 
-Come proteggo cassa e rumble nella fase finale lo spiego nella guida al [mastering techno](/it/articoli/mastering-techno).
+Come proteggo cassa e rumble nella fase finale lo spiego nella guida al [mastering techno](/it/articoli/mastering-techno). Se vuoi affidarmi il brano intero, c’è [mix e mastering techno ed EDM](/it/mix-mastering-techno-edm).
 
 Fase, incastro e misure tra i due strumenti, per qualsiasi genere, sono in [cassa e basso nel mix](/it/articoli/cassa-e-basso-nel-mix).
 

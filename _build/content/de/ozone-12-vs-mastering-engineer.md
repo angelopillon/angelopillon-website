@@ -91,7 +91,7 @@ Der Master Assistant löst das nicht: Er analysiert die Datei, nicht dein Hören
 
 Wie laut dein Master sein sollte, steht in [Wie laut sollte ein Master sein](/de/artikel/wie-laut-sollte-ein-master-sein).
 
-Willst du die Kosten eines Engineers mit denen eines Algorithmus vergleichen, findest du die Preisklassen 2026 in [Was kostet Mixing und Mastering](/de/artikel/was-kostet-mixing-und-mastering).
+Willst du die Kosten eines Engineers mit denen eines Algorithmus vergleichen, findest du die Preisklassen 2026 in [Was kostet Mixing und Mastering](/de/artikel/was-kostet-mixing-und-mastering). Mein [Online-Mastering](/de/mastering-engineer) beginnt bei $60 pro Track.
 
 ## Häufige Fragen
 

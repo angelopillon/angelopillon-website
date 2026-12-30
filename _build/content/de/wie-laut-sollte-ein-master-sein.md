@@ -38,6 +38,6 @@ Jeder Track hat einen Punkt, an dem ein weiteres dB Limiting keine Dichte mehr b
 
 Zieh deinen aktuellen Master und eine kommerzielle Referenz in meinen [kostenlosen LUFS-Meter](/loudness-meter) und nutz den Vergleich: Integrated, Short-Term des lautesten Abschnitts, LRA und True Peak nebeneinander. Liegt das Short-Term deines Drops 3 LU oder mehr unter dem der Referenz, ist dieser Abstand genau das, was Hörer in der Playlist spüren, und er lässt sich beheben, ohne deine Dynamik zu zerstören.
 
-Wird dein Mix nicht lauter, ohne Punch zu verlieren, liegt das Problem meist vor dem Mastering: Lies [Einen Mix lauter machen, ohne ihn plattzudrücken](/de/artikel/mix-lauter-machen).
+Wird dein Mix nicht lauter, ohne Punch zu verlieren, liegt das Problem meist vor dem Mastering: Lies [Einen Mix lauter machen, ohne ihn plattzudrücken](/de/artikel/mix-lauter-machen). Ist der Mix fertig und du willst die Entscheidung einem anderen Paar Ohren überlassen: Hier geht es zum [Online-Mastering](/de/mastering-engineer).
 
 <div class="callout"><p><strong>Laut, aber mit Luft zum Atmen?</strong> Diese Balance ist meine Spezialität. Mastering ab $60, mit Versionen für Club und Streaming.</p><a class="cta" href="/de/#contact">Track mastern lassen</a></div>

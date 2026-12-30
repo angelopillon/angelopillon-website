@@ -38,7 +38,7 @@ Tre casi in cui consiglio una versione separata: un **arrangiamento molto dinami
 
 Qualsiasi cosa consegni, controllala: il mio [misuratore LUFS](/it/strumenti/misuratore-lufs) gratuito mostra il loudness integrated rispetto al riferimento di ogni piattaforma, l’andamento short-term del tuo drop e il true peak con un oversampling corretto. Se il master club segna −0,1 dBTP, sistemalo prima che lo faccia il codificatore AAC al posto tuo, e male. E se i numeri dicono che il tuo brano è a metà strada tra le destinazioni, è esattamente la conversazione da fare con il tuo fonico di mastering prima del giorno dell’uscita, non dopo.
 
-Per i dettagli su cassa, sub e loudness da club, leggi la guida al [mastering techno](/it/articoli/mastering-techno).
+Per i dettagli su cassa, sub e loudness da club, leggi la guida al [mastering techno](/it/articoli/mastering-techno). Come porto a livello un brano da club, con tre esempi prima e dopo, è nella pagina [mix e mastering house e tech house](/it/mix-mastering-house-tech-house).
 
 E per la terza piattaforma dei DJ c’è la guida a [SoundCloud: formato, LUFS e qualità](/it/articoli/soundcloud-formato-lufs-qualita-audio).
 

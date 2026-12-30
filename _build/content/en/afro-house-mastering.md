@@ -17,7 +17,7 @@ order: 34
 <li>Between −8 and −6 LUFS short-term in the drops for the club, true peak at −0.3/−0.2 dBTP.</li>
 </ul></div>
 
-I work on a lot of afro house, and it is a genre that is easy to ruin in mastering. Congas, shakers, djembes and toms are full of transients: if the limiter flattens them, the groove loses its push and the track gets louder but less alive.
+I work on a lot of afro house, and it is a genre that is easy to ruin in mastering. Congas, shakers, djembes and toms are full of transients: if the limiter flattens them, the groove loses its push and the track gets louder but less alive. To hear what I mean, the [afro house mixing and mastering](/afro-house-mixing-mastering) page has two tracks before and after.
 
 ## Percussion first
 

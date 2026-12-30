@@ -49,7 +49,7 @@ Mit dem Kammerton A auf 440 Hz. Ich verwende die wissenschaftliche Notation, in 
 
 <p class="warn">Stimm-Tools verwenden in den tiefsten Frequenzen reine Sinuswellen: Fang immer leise an, vor allem auf Kopfhörern, und dreh langsam auf.</p>
 
-Ist die Kick gestimmt, muss sie im nächsten Schritt mit dem Bass auskommen: [Kick und Bass mischen](/de/artikel/kick-und-bass-mischen).
+Ist die Kick gestimmt, muss sie im nächsten Schritt mit dem Bass auskommen: [Kick und Bass mischen](/de/artikel/kick-und-bass-mischen). Wenn du es lieber dem überlässt, der mischt: So arbeite ich an [Techno und EDM](/de/techno-edm-mixing-mastering) und an [Rap und Hip-Hop](/de/rap-hip-hop-mixing-mastering).
 
 ## Häufige Fragen
 

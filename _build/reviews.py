@@ -81,6 +81,16 @@ R = {
     "dylan": Q("dylan_drucker", "US", "fb", "Mix review is very detailed and has a lot of great information. Will be working with Angelo again!"),
     "trampe": Q("trampe13132", "NL", "fb", "Angelo overdelivered"),
     "ignacio": Q("ignacio979", "AR", "fb", "My mix was already quite good before sending it, but his review helped me identify which details to fine-tune to achieve a highly professional production quality that fully meets the current standards of the music and entertainment industry."),
+    # by genre: they appear on the pages of genres.py
+    "depth": Q("rodneyjerkins", "FR", "rep", "He gave the track depth, clarity, punch, and a professional finish while fully respecting its original identity."),
+    "housepop": Q("dsing1", "US", "", "His attention to detail is top-tier, which was especially important for this house/pop track in particular."),
+    "techno": Q("qaisalbawwab", "DE", "rep", "Would highly recommend for any techno/electronic music project for sure!"),
+    "sits": Q("dassiomusic", "CH", "mm", "Very professional sound: clean, punchy, and well balanced. Vocals sit perfectly in the mix, with strong low end and clear instruments. The master translates great across all systems."),
+    "indiepop": Q("ugodipiazza", "IT", "two", "This time the music was an indie electro pop italian song and Angelo made a perfect work."),
+    "edits": Q("angela_sani", "CA", "", "Very detailed, and amazing at vocal edits!"),
+    "lowend": Q("crucialvalor", "US", "rep", "He has been able to give my songs a fuller, clearer and more powerful low end."),
+    "punchy": Q("nghi1991", "US", "", "The final mixes sound clean, punchy, and professional, while still keeping the character of the tracks."),
+    "shows": Q("crucialvalor", "US", "rep", "he has taken all of my projects to the next level - which is helping me get booked for more and more shows!"),
     # written in Italian
     "rdm": Q("rdmjolly", "IT", "mm", "Il mix era pulito, bilanciato e dinamico, con ogni elemento sonoro al posto giusto: voci definite, basse potenti ma controllate, e una spazialità che ha davvero valorizzato l’intera produzione.", "it"),
     "rdm_master": Q("rdmjolly", "IT", "mm", "Anche il mastering ha rispettato perfettamente le esigenze del brano, garantendo un volume competitivo senza sacrificare la qualità o la dinamica.", "it"),

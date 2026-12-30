@@ -56,7 +56,7 @@
     img.src = img.getAttribute("src").replace(/[a-z]+-900/, c[0] + "-900");
     el.querySelector(".pitch__t").textContent = c[1]; el.querySelector(".pitch__d").textContent = fill(c[2]);
     el.querySelector(".pitch__sum b").textContent = o.getAttribute("data-price"); el.querySelector(".pitch__sum span").textContent = o.getAttribute("data-time");
-    go.href = o.getAttribute("href") + "#contact"; go.setAttribute("data-go", c[0]); go.setAttribute("data-note", fill(T.pitch[noteKey])); el.querySelector(".pitch__go .link").href = o.getAttribute("href");
+    go.href = o.getAttribute("href") + "#contact"; go.setAttribute("data-go", c[0]); go.setAttribute("data-note", fill(T.pitch[noteKey])); var more = el.querySelector(".pitch__go .link"); more.href = o.getAttribute("href"); more.textContent = o.getAttribute("data-more");
     el.hidden = false;
   }
 

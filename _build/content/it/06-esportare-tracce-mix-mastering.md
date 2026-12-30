@@ -75,7 +75,7 @@ Per lo **stem mastering** servono di solito da quattro a otto gruppi (ne accetto
 
 Se non conosci BPM e tonalità del brano, il [misuratore LUFS](/it/strumenti/misuratore-lufs) li stima dal file, insieme a loudness e true peak. E se vuoi capire come impostare i livelli prima dell’esportazione, parti dal [tutorial sul gain staging](/it/articoli/gain-staging-daw).
 
-Se mandi il brano per lo stem mastering, trovi come raggruppare gli stem in [stem mastering: cos’è e quando conviene](/it/articoli/stem-mastering-cos-e). Il percorso completo, dall’invio alla consegna, è in [mix e mastering online: come funziona](/it/articoli/mix-e-mastering-online-come-funziona).
+Se mandi il brano per lo stem mastering, trovi come raggruppare gli stem in [stem mastering: cos’è e quando conviene](/it/articoli/stem-mastering-cos-e). Il percorso completo, dall’invio alla consegna, è in [mix e mastering online: come funziona](/it/articoli/mix-e-mastering-online-come-funziona). Per mandarmi le tracce parti da [mix e mastering online](/it/mix-e-mastering-online), per un mix già finito da [mastering online](/it/mastering-online).
 
 Se il file esportato non suona come la sessione, la lista dei controlli è in [perché il mix suona diverso dopo l’esportazione](/it/articoli/mix-suona-diverso-dopo-esportazione).
 

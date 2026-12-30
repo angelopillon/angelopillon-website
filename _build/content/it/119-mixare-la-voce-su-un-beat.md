@@ -38,7 +38,7 @@ La soluzione non è alzare la voce. È far diventare il beat una base.
 | Stem (batteria, basso, melodie) | livello e spazio di ogni gruppo | mix vero |
 | Trackout completi | tutto | mix senza compromessi |
 
-Se la licenza prevede i trackout, la differenza di prezzo è quasi sempre il miglior investimento sul brano.
+Se la licenza prevede i trackout, la differenza di prezzo è quasi sempre il miglior investimento sul brano. È la prima cosa che chiedo quando mi arriva un brano per il [mix e mastering rap e trap](/it/mix-mastering-rap-trap).
 
 ## Il metodo, passo per passo
 

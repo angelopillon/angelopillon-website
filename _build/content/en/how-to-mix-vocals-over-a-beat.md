@@ -39,7 +39,7 @@ The answer isn't turning the vocal up. It is turning the beat back into a backin
 | Stems (drums, bass, melodies) | level and space of each group | a real mix |
 | Full trackouts | everything | a mix with no compromises |
 
-If the licence includes trackouts, the price difference is almost always the best money you can spend on the song.
+If the licence includes trackouts, the price difference is almost always the best money you can spend on the song. It is the first thing I ask for when a track comes in for [rap and hip hop mixing and mastering](/rap-hip-hop-mixing-mastering).
 
 ## The method, step by step
 

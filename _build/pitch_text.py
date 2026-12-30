@@ -8,6 +8,13 @@ import re
 CTA = {"it": "Invia un brano", "en": "Send a track", "de": "Track senden", "es": "Envía un tema", "pt": "Envie uma faixa", "zh": "发送歌曲", "ja": "曲を送る"}
 CTA_THIS = {"it": "Mandami questo brano", "en": "Send me this track", "de": "Diesen Track schicken", "es": "Envíame este tema", "pt": "Enviar esta faixa", "zh": "把这首歌发给我", "ja": "この曲を送る"}
 CTA_PROD = {"it": "Raccontami il brano", "en": "Tell me about the track", "de": "Erzähl mir vom Track"}
+# the words of the link to the page of the service: they say what is behind it, to people and to search engines
+MORE_SVC = {
+    "it": dict(mix="Mix e mastering online: come funziona", master="Mastering online: come funziona", stem="Stem mastering: come funziona", feedback="Feedback sul mix: come funziona"),
+    "en": dict(mix="How online mixing and mastering works", master="How online mastering works", stem="How stem mastering works", feedback="How mix feedback works"),
+    "de": dict(mix="Mixing und Mastering online: so läuft es ab", master="Online-Mastering: so läuft es ab", stem="Stem-Mastering: so läuft es ab", feedback="Mix-Feedback: so läuft es ab"),
+    "es": dict(mix="Mezcla y mastering online: cómo funciona", master="Mastering online: cómo funciona", stem="Stem mastering: cómo funciona", feedback="Feedback de mezcla: cómo funciona"),
+}
 MORE = {"it": "Come funziona", "en": "How it works", "de": "So läuft es ab", "es": "Cómo funciona", "pt": "Como funciona", "zh": "了解流程", "ja": "進め方を見る"}
 
 # price and time in the languages that exist only for the tools (the others take them from the price list)

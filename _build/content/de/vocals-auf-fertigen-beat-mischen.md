@@ -39,7 +39,7 @@ Die Lösung ist nicht, die Stimme lauter zu machen. Der Beat muss wieder zur Beg
 | Stems (Drums, Bass, Melodien) | Pegel und Raum jeder Gruppe | echter Mix |
 | Komplette Trackouts | alles | Mix ohne Kompromisse |
 
-Wenn die Lizenz Trackouts anbietet, ist der Aufpreis fast immer die beste Investition in den Song.
+Wenn die Lizenz Trackouts anbietet, ist der Aufpreis fast immer die beste Investition in den Song. Danach frage ich zuerst, wenn ein Track fürs [Mixing und Mastering für Rap und Hip-Hop](/de/rap-hip-hop-mixing-mastering) reinkommt.
 
 ## Die Methode, Schritt für Schritt
 
