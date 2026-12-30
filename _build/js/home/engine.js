@@ -1,4 +1,4 @@
-/* The sound of the site. One engine for everything that plays: the opening, the twelve before/after tracks, the small player.
+/* The sound of the site. One engine for everything that plays: the opening, the before/after tracks, the small player.
    Before and after are decoded together and started on the same sample, so switching is instant and stays in time.
    Both play at their own level, as they were delivered: nothing is normalised.
 

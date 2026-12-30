@@ -6,6 +6,7 @@
 #      - stesso punto del brano e stessa durata nei due file, così il passaggio è a tempo
 #      - "prima" = il mix ricevuto dal cliente (o le tracce senza mix), "dopo" = il tuo lavoro finito
 #   2. Aggiungi qui sotto una voce per brano e rilancia la build.
+#      Il numero nella frase («Quattordici brani…») e le colonne della lista si aggiornano da soli, in tutte le lingue.
 #
 # Con la lista vuota il player non compare e nella home resta la playlist Spotify.
 #
@@ -47,6 +48,10 @@ tracks:
     service: mix_master
     before: tech-house-2-prima.mp3
     after: tech-house-2-dopo.mp3
+  - title: "EDM II"
+    service: mix_master
+    before: edm-2-prima.mp3
+    after: edm-2-dopo.mp3
   - title: "Melodic Rap"
     service: mix_master
     before: melodic-rap-prima.mp3
@@ -55,14 +60,18 @@ tracks:
     service: mix_master
     before: latin-pop-prima.mp3
     after: latin-pop-dopo.mp3
-  - title: "Alt Pop"
-    service: mix_master
-    before: alt-pop-prima.mp3
-    after: alt-pop-dopo.mp3
   - title: "Pop"
     service: mix_master
     before: pop-prima.mp3
     after: pop-dopo.mp3
+  - title: "Gospel Pop"
+    service: mix_master
+    before: gospel-pop-prima.mp3
+    after: gospel-pop-dopo.mp3
+  - title: "Alt Pop"
+    service: mix_master
+    before: alt-pop-prima.mp3
+    after: alt-pop-dopo.mp3
   - title: "Acoustic Pop"
     service: mix_master
     before: acoustic-pop-prima.mp3

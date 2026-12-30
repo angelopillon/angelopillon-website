@@ -910,50 +910,48 @@ AB_CACHE = B / ".ab_cache.json"
 
 
 def ab_analyse(path):
-    """Loudness (LUFS), length and a loudness envelope for one file, cached on name, size and date."""
+    """Loudness (LUFS), length and level along the track (480 steps, thousandths of full scale) for one file, cached on name, size and date."""
     import subprocess
     import numpy as np
     st = path.stat()
     key = f"{path.name}:{st.st_size}:{int(st.st_mtime)}"
     cache = json.loads(AB_CACHE.read_text()) if AB_CACHE.exists() else {}
-    if key in cache:
+    if "rms" in cache.get(key, {}):
         return cache[key]
     raw = subprocess.run(["ffmpeg", "-v", "error", "-i", str(path), "-ac", "1", "-ar", "8000", "-f", "f32le", "-"], capture_output=True, check=True).stdout
     x = np.frombuffer(raw, np.float32)
     n = 480
     step = max(1, len(x) // n)
     rms = np.sqrt((x[: step * n].reshape(n, step) ** 2).mean(1))
-    env = [int(round(min(1.0, (v * 1.75) ** 0.92) * 255)) for v in rms]
     lufs = None
     log = subprocess.run(["ffmpeg", "-hide_banner", "-nostats", "-i", str(path), "-af", "ebur128", "-f", "null", "-"], capture_output=True, text=True).stderr
     m = re.findall(r"I:\s+(-?[0-9.]+) LUFS", log)
     if m:
         lufs = float(m[-1])
-    out = dict(env=env, lufs=lufs, dur=round(len(x) / 8000, 2))
+    out = dict(rms=[int(round(float(v) * 1000)) for v in rms], lufs=lufs, dur=round(len(x) / 8000, 2))
     cache = {k: v for k, v in cache.items() if not k.startswith(path.name + ":")}
     cache[key] = out
     AB_CACHE.write_text(json.dumps(cache))
     return out
 
 
-def ab_wave_svg(env, bars=44):
-    """Small bar graph of a loudness envelope, as SVG rectangles (100 x 32)."""
-    chunk = len(env) / bars
-    out = []
-    for i in range(bars):
-        part = env[int(i * chunk): max(int(i * chunk) + 1, int((i + 1) * chunk))]
-        h = max(1.2, (max(part) / 255) * 30)
-        out.append(f'<rect x="{i * 100 / bars + 0.35:.2f}" y="{16 - h / 2:.2f}" width="{100 / bars - 0.7:.2f}" height="{h:.2f}" rx=".6"/>')
-    return "".join(out)
+def ab_waves(before, after):
+    """The two waveforms of a pair, on the same scale: the loudest moment of the two is the full height.
+    So the louder version is taller, as you hear it, and a loud master still shows its movement instead of a flat block."""
+    import base64
+    top = max(max(before), max(after)) or 1
+    return [base64.b64encode(bytes(int(round((v / top) ** 0.8 * 255)) for v in x)).decode() for x in (before, after)]
+
+
+def ab_items():
+    f = B / "prima_dopo.yaml"
+    return (yaml.safe_load(f.read_text()) or {}).get("tracks") or [] if f.exists() else []
 
 
 def ab_tracks():
     """Before/after pairs listed in _build/prima_dopo.yaml. An empty list keeps the Spotify playlist on the home."""
-    import base64
-    f = B / "prima_dopo.yaml"
-    items = (yaml.safe_load(f.read_text()) or {}).get("tracks") or [] if f.exists() else []
     out = []
-    for t in items:
+    for t in ab_items():
         for k in ("title", "before", "after"):
             if not t.get(k):
                 sys.exit(f"prima_dopo.yaml: manca '{k}' in {t}")
@@ -963,12 +961,10 @@ def ab_tracks():
         if t.get("service", "mix_master") not in AB_TEXT["en"]["service"]:
             sys.exit(f"prima_dopo.yaml: service non valido in {t['title']}")
         fb, fa = ab_analyse(ROOT / AB_DIR / t["before"]), ab_analyse(ROOT / AB_DIR / t["after"])
-        dur = min(fb["dur"], fa["dur"])
+        dur, (env_b, env_a) = min(fb["dur"], fa["dur"]), ab_waves(fb["rms"], fa["rms"])
         out.append(dict(title=t["title"], artist=t.get("artist", ""), genre=t.get("genre", ""), service=t.get("service", "mix_master"),
                         before=f"/{AB_DIR}/{quote(t['before'])}", after=f"/{AB_DIR}/{quote(t['after'])}",
-                        env_b=base64.b64encode(bytes(fb["env"])).decode(), env_a=base64.b64encode(bytes(fa["env"])).decode(),
-                        lufs_b=fb["lufs"], lufs_a=fa["lufs"], dur=dur, dur_txt=f"{int(dur) // 60}:{int(dur) % 60:02d}",
-                        svg_b=Markup(ab_wave_svg(fb["env"])), svg_a=Markup(ab_wave_svg(fa["env"]))))
+                        env_b=env_b, env_a=env_a, lufs_b=fb["lufs"], lufs_a=fa["lufs"], dur=dur, dur_txt=f"{int(dur) // 60}:{int(dur) % 60:02d}"))
     return out
 
 
@@ -1091,7 +1087,9 @@ def countries(lang):
 
 
 def listen_text(lang):
-    return dict(HT.LISTEN[lang], playlist=S.SPOTIFY_PLAYLIST)
+    """Texts of the before/after section. The sentence counts the tracks, and the list takes the columns that leave the fewest gaps."""
+    t, n = HT.LISTEN[lang], len(ab_items())
+    return dict(t, lead=t["lead"].format(n=HT.number(lang, n)), cols=min((5, 4), key=lambda c: -n % c), playlist=S.SPOTIFY_PLAYLIST)
 
 
 def home_pages(arts):

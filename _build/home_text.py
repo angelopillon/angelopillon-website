@@ -54,13 +54,28 @@ OPEN_TRACK = dict(
     steps=[dict(at=0, mask=[0, 0, 0, 0]), dict(at=2 * BAR, mask=[1, 0, 0, 0]), dict(at=3 * BAR, mask=[1, 1, 0, 0]), dict(at=5 * BAR, mask=[1, 1, 1, 0]),
            dict(at=6 * BAR, mask=[1, 1, 1, 1], soft=True), dict(at=7 * BAR, mask=[1, 1, 1, 1], drop=BAR / 8)])
 
+# The number in the sentence follows the list in _build/prima_dopo.yaml: add a track there and the text is right by itself.
+NUMBERS = {
+    "it": "zero uno due tre quattro cinque sei sette otto nove dieci undici dodici tredici quattordici quindici sedici diciassette diciotto diciannove venti ventuno ventidue ventitré ventiquattro",
+    "en": "zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen twenty twenty-one twenty-two twenty-three twenty-four",
+    "de": "null ein zwei drei vier fünf sechs sieben acht neun zehn elf zwölf dreizehn vierzehn fünfzehn sechzehn siebzehn achtzehn neunzehn zwanzig einundzwanzig zweiundzwanzig dreiundzwanzig vierundzwanzig",
+    "es": "cero uno dos tres cuatro cinco seis siete ocho nueve diez once doce trece catorce quince dieciséis diecisiete dieciocho diecinueve veinte veintiuno veintidós veintitrés veinticuatro",
+}
+
+
+def number(lang, n):
+    """14 -> Quattordici, Fourteen, Vierzehn, Catorce. Above 24 the figure."""
+    w = NUMBERS[lang].split()
+    return w[n].capitalize() if n < len(w) else str(n)
+
+
 LISTEN = {
-    "it": dict(h2="Prima e dopo.", lead="Dodici brani come sono arrivati e come sono usciti dallo studio. Passa da uno all’altro mentre suonano: stesso punto, ognuno al suo volume.",
+    "it": dict(h2="Prima e dopo.", lead="{n} brani come sono arrivati e come sono usciti dallo studio. Passa da uno all’altro mentre suonano: stesso punto, ognuno al suo volume.",
                pick="Scegli un brano", all="La playlist completa è su", spotify="Spotify", mini="Player", close="Chiudi il player", chain_play="Fai suonare la catena", chain_stop="Ferma"),
-    "en": dict(h2="Before and after.", lead="Twelve tracks as they came in and as they left the studio. Switch while they play: same spot, each at its own level.",
+    "en": dict(h2="Before and after.", lead="{n} tracks as they came in and as they left the studio. Switch while they play: same spot, each at its own level.",
                pick="Choose a track", all="The full playlist is on", spotify="Spotify", mini="Player", close="Close the player", chain_play="Play a track through the chain", chain_stop="Stop"),
-    "de": dict(h2="Vorher und nachher.", lead="Zwölf Tracks, wie sie ankamen und wie sie das Studio verlassen haben. Wechsle, während sie laufen: dieselbe Stelle, jede Version in ihrer eigenen Lautstärke.",
+    "de": dict(h2="Vorher und nachher.", lead="{n} Tracks, wie sie ankamen und wie sie das Studio verlassen haben. Wechsle, während sie laufen: dieselbe Stelle, jede Version in ihrer eigenen Lautstärke.",
                pick="Track wählen", all="Die ganze Playlist gibt es auf", spotify="Spotify", mini="Player", close="Player schließen", chain_play="Einen Track durch die Kette spielen", chain_stop="Stopp"),
-    "es": dict(h2="Antes y después.", lead="Doce temas tal como llegaron y tal como salieron del estudio. Cambia mientras suenan: el mismo punto, cada uno a su volumen.",
+    "es": dict(h2="Antes y después.", lead="{n} temas tal como llegaron y tal como salieron del estudio. Cambia mientras suenan: el mismo punto, cada uno a su volumen.",
                pick="Elige un tema", all="La playlist completa está en", spotify="Spotify", mini="Reproductor", close="Cerrar el reproductor", chain_play="Haz sonar un tema por la cadena", chain_stop="Parar"),
 }

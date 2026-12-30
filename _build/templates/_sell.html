@@ -21,7 +21,7 @@
     <p class="ab__status" data-status role="status" aria-live="polite"></p>
   </div>
   <div class="wrap">
-    <div class="tracks" role="group" aria-label="{{ lt.pick }}">
+    <div class="tracks" style="--cols:{{ lt.cols }}" role="group" aria-label="{{ lt.pick }}">
       {% for t in ab %}<button class="track" type="button" data-track data-title="{{ t.title }}" data-before="{{ t.before }}" data-after="{{ t.after }}" data-dur="{{ t.dur }}" data-eb="{{ t.env_b }}" data-ea="{{ t.env_a }}" aria-pressed="{{ 'true' if loop.first else 'false' }}"><span>{{ t.title }}</span> <i aria-hidden="true"><b></b><b></b><b></b><b></b></i> <small>{{ t.dur_txt }}</small></button>
       {% endfor %}
     </div>

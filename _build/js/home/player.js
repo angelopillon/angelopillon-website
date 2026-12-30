@@ -1,4 +1,4 @@
-/* Before and after: the twelve tracks. A row of genres in large type, one waveform across the page, one switch.
+/* Before and after. A row of genres in large type, one waveform across the page, one switch.
    The waveform is drawn with the bars of the mark. It shows the loudness of the version you hear and grows when you switch:
    silver is the track as it arrived, gold is the finished one. */
 const $ = (s, c) => c.querySelector(s), $$ = (s, c) => Array.from(c.querySelectorAll(s));
@@ -11,7 +11,7 @@ export function createPlayer(el, engine, reduced) {
   const canvas = $("canvas", el), g = canvas.getContext("2d"), sw = $$("[data-v]", el);
   const T = el.dataset;
   const tracks = buttons.map((b) => ({ title: b.dataset.title, before: b.dataset.before, after: b.dataset.after, dur: +b.dataset.dur, eb: decode(b.dataset.eb), ea: decode(b.dataset.ea), lib: true }));
-  let cur = 0, version = "before", tint = 0, shown = null, morph = 1, from = null, tintFrom = 0, morphAt = 0, visible = false, dragging = false, hover = -1, W = 0, H = 0, DPR = 1, lvl = 0, raf = 0;
+  let cur = 0, version = "before", tint = 0, shown = null, morph = 1, from = null, tintFrom = 0, morphAt = 0, visible = false, deck = false, dragging = false, hover = -1, W = 0, H = 0, DPR = 1, lvl = 0, raf = 0;
 
   const mine = () => engine.track === tracks[cur];
   const dur = () => (mine() ? engine.duration() : 0) || tracks[cur].dur;
@@ -73,10 +73,11 @@ export function createPlayer(el, engine, reduced) {
   engine.on("play", (v) => { const m = mine(); el.classList.toggle("is-playing", v && m); play.setAttribute("aria-label", v && m ? T.pause : T.playLabel); if (!v) { lvl = 0; if (visible) paint(); } labels(); });
   engine.on("end", () => { labels(); paint(); });
   engine.on("seek", () => { clockUp(); paint(); });
-  engine.on("level", (l) => { if (!mine() || !visible) return; lvl = reduced ? 0 : l.bands[0]; stepMorph(performance.now()); clockUp(); paint(); });
+  engine.on("level", (l) => { if (!mine()) return; if (visible || deck) clockUp(); if (!visible) return; lvl = reduced ? 0 : l.bands[0]; stepMorph(performance.now()); paint(); });
 
   if (window.ResizeObserver) new ResizeObserver(size).observe(canvas); else window.addEventListener("resize", size);
   new IntersectionObserver((es) => { visible = es.some((x) => x.isIntersecting); if (visible) paint(); }).observe(canvas);
+  new IntersectionObserver((es) => { deck = es.some((x) => x.isIntersecting); if (deck) clockUp(); }).observe(time);
   if (!engine.supported) status.textContent = T.error;
   shown = new Float32Array(target()); size(); labels();
   return { el, tracks, get visible() { return visible; }, setVersion, start: () => start(mine() ? undefined : 0) };
