@@ -19,7 +19,7 @@ if (tale && !reduced) {
   const p = tale.querySelector("p"), words = Array.from(p.querySelectorAll("span")); let lit = -1, due = false, near = false;
   const read = () => { due = false; if (!near) return; const r = p.getBoundingClientRect(), vh = window.innerHeight, n = Math.round(Math.max(0, Math.min(1, (vh * 0.86 - r.top) / (r.height + vh * 0.3))) * words.length); if (n === lit) return; lit = n; words.forEach((w, i) => w.classList.toggle("on", i < n)); };
   const ask = () => { if (near && !due) { due = true; requestAnimationFrame(read); } };
-  new IntersectionObserver((es) => { near = es[es.length - 1].isIntersecting; tale.classList.toggle("is-read", near); if (near) read(); }, { rootMargin: "25% 0px" }).observe(tale);
+  new IntersectionObserver((es) => { near = es[es.length - 1].isIntersecting; tale.classList.toggle("is-read", near); if (near) read(); }, { rootMargin: "0px 0px -24px 0px" }).observe(tale);
   window.addEventListener("scroll", ask, { passive: true }); window.addEventListener("resize", ask, { passive: true });
 }
 if (location.hash === "#debug") window.__ap = { engine, open, player };

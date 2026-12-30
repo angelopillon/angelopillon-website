@@ -58,7 +58,7 @@ export function createStage(canvas, box, opts = {}) {
       gold[i] = goldTo[i] = soft(at(POUR[i], 1.5, q)); goldV[i] = 0; g += gold[i] / 4;
       if (q > Math.max(POUR[i], UP[i]) && !e.said["r" + i]) { e.said["r" + i] = 1; ring(i, i < 2 ? 0.05 : 0.15); }
     }
-    light = soft(at(0.05, 1.0, q)) * mixf(2.3, 1, g); az = -1.9 * (1 - soft(at(0, 3.1, q)));
+    light = soft(at(0.05, 1.0, q)) * mixf(2, 1, g); az = -1.9 * (1 - soft(at(0, 3.1, q)));
     if (q > NAME) cue("name");
     if (q > LEAVE) cue("leave");
     if (q > LEAVE + 0.72) cue("page");
