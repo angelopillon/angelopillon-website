@@ -4,7 +4,7 @@
 Facts come from Angelo (November and December 2026): twelve years of guitar, twenty of piano, music theory and piano at the
 Conservatorio Benedetto Marcello in Venice, productions, more than fifteen years full time in the studio.
 The instruments are his own: a Gibson Les Paul Standard with Custombuckers, a Fender Stratocaster with Custom Shop Fat '50s and a
-Fender Telecaster Thinline with Lollar P-90s. The card of the Murphy Lab '56 waits in pull request #58.
+Fender Telecaster Thinline with Lollar P-90s, a Gibson Les Paul Murphy Lab '56 with P-90s.
 The cards say how each one sounds and nothing else, as he asked: no woods, scales, hardware, series, year or finish. This is not a shop.
 Guitar amps are UAD and Neural DSP emulations and are listed as emulations. The outboard is the chain Angelo describes.
 Only gear Angelo owns goes on this page, named as it is: no plugins presented as hardware. His monitors are not named on the site.
@@ -14,7 +14,7 @@ fill them when Angelo sends the list.
 """
 
 # Same order in every language. "kind" picks the photograph in assets/img/gear (sources and licences in CREDITS.md).
-_KINDS = ["burst", "sc", "p90", "keys"]
+_KINDS = ["goldtop", "burst", "sc", "p90", "keys"]
 
 PRODUCTION = {
     "it": dict(
@@ -36,9 +36,11 @@ PRODUCTION = {
             ("Chitarre per il tuo brano", "Mi mandi la sessione o lo stereo con tempo e tonalità. Ti rimando ritmiche doppie, arpeggi, linee, soli e texture in tracce WAV separate, con la DI pulita di ogni parte."),
         ],
         gt_h2="Come suonano.",
-        gt_note='Foto degli strumenti a scopo illustrativo, modificate. Les Paul Standard: <a href="https://commons.wikimedia.org/wiki/File:Gibson_Les_Paul_Standard_pickups_closeup.jpg" rel="noopener">Shixart1985</a>, <a href="https://creativecommons.org/licenses/by/2.0/" rel="license noopener">CC BY 2.0</a>. P-90: <a href="https://commons.wikimedia.org/wiki/File:P90_soapbar.jpg" rel="noopener">Bubba73</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/" rel="license noopener">CC BY-SA 3.0</a>.',
-        gt_intro="Tre chitarre, tre suoni diversi, e il pianoforte da cui è partito tutto. Ogni parte si registra con lo strumento che ha la voce giusta per quel ruolo.",
+        gt_note='Foto degli strumenti a scopo illustrativo, modificate. Les Paul Goldtop: <a href="https://commons.wikimedia.org/wiki/File:Gibson_Les_Paul_Goldtop_retrofit_based_on_1973_Gibson_Les_Paul_Deluxe_(SN_620310)_Switch_tip_(2010-02-28_by_TT_Zop).jpg" rel="noopener">TT Zop</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/" rel="license noopener">CC BY-SA 2.0</a>. Les Paul Standard: <a href="https://commons.wikimedia.org/wiki/File:Gibson_Les_Paul_Standard_pickups_closeup.jpg" rel="noopener">Shixart1985</a>, <a href="https://creativecommons.org/licenses/by/2.0/" rel="license noopener">CC BY 2.0</a>. P-90: <a href="https://commons.wikimedia.org/wiki/File:P90_soapbar.jpg" rel="noopener">Bubba73</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/" rel="license noopener">CC BY-SA 3.0</a>.',
+        gt_intro="Quattro chitarre, quattro suoni diversi, e il pianoforte da cui è partito tutto. Ogni parte si registra con lo strumento che ha la voce giusta per quel ruolo.",
         gear=[
+            dict(name="Gibson Les Paul Murphy Lab ’56", voice="P-90", sound="Graffia,|con il peso di una Les Paul.",
+                 role="L’attacco è quello di un single coil, il peso è quello di una Les Paul. Pulita è chiara e nervosa; basta spingere un po’ l’ampli e diventa ruvida, viva, con i medi che escono dal mix. Da blues, rock and roll e soli che mordono."),
             dict(name="Gibson Les Paul Standard", voice="Custombucker", sound="Cremosa,|e canta.",
                  role="Medi pieni, alti dolci, un attacco che sembra quasi una voce. In crunch diventa densa, eppure le note dell’accordo restano separate. I soli sono rotondi e lunghi, le ritmiche riempiono il brano senza pungere."),
             dict(name="Fender Stratocaster", voice="Custom Shop Fat ’50s", sound="Vetro sopra,|corpo sotto.",
@@ -66,7 +68,7 @@ PRODUCTION = {
         ],
         ts_h2="Strumentazione.",
         ts=[
-            ("Chitarre", [("Gibson Les Paul Standard", "humbucker"), ("Fender Stratocaster", "single coil"), ("Fender Telecaster Thinline", "P90 Lollar")]),
+            ("Chitarre", [("Gibson Les Paul Murphy Lab ’56", "P90"), ("Gibson Les Paul Standard", "humbucker"), ("Fender Stratocaster", "single coil"), ("Fender Telecaster Thinline", "P90 Lollar")]),
             ("Amplificazione", [("Universal Audio UAD", "emulazioni di amplificatori e casse"), ("Neural DSP", "emulazioni di amplificatori, pedali e casse"), ("DI pulita su ogni ripresa", "l’amplificatore si può cambiare anche in mix")]),
             ("Microfoni", []),
             ("Preamp e conversione", [("Universal Audio Apollo", "preamp Unison e conversione")]),
@@ -109,9 +111,11 @@ PRODUCTION = {
             ("Session guitar for your track", "Send me the session or a stereo bounce with tempo and key. You get back doubled rhythm parts, arpeggios, lines, solos and textures as separate WAV tracks, with a clean DI of every part."),
         ],
         gt_h2="How they sound.",
-        gt_note='Instrument photographs are illustrative and have been modified. Les Paul Standard: <a href="https://commons.wikimedia.org/wiki/File:Gibson_Les_Paul_Standard_pickups_closeup.jpg" rel="noopener">Shixart1985</a>, <a href="https://creativecommons.org/licenses/by/2.0/" rel="license noopener">CC BY 2.0</a>. P-90: <a href="https://commons.wikimedia.org/wiki/File:P90_soapbar.jpg" rel="noopener">Bubba73</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/" rel="license noopener">CC BY-SA 3.0</a>.',
-        gt_intro="Three guitars, three different sounds, and the piano where it all started. Every part is recorded on the instrument with the right voice for that role.",
+        gt_note='Instrument photographs are illustrative and have been modified. Les Paul Goldtop: <a href="https://commons.wikimedia.org/wiki/File:Gibson_Les_Paul_Goldtop_retrofit_based_on_1973_Gibson_Les_Paul_Deluxe_(SN_620310)_Switch_tip_(2010-02-28_by_TT_Zop).jpg" rel="noopener">TT Zop</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/" rel="license noopener">CC BY-SA 2.0</a>. Les Paul Standard: <a href="https://commons.wikimedia.org/wiki/File:Gibson_Les_Paul_Standard_pickups_closeup.jpg" rel="noopener">Shixart1985</a>, <a href="https://creativecommons.org/licenses/by/2.0/" rel="license noopener">CC BY 2.0</a>. P-90: <a href="https://commons.wikimedia.org/wiki/File:P90_soapbar.jpg" rel="noopener">Bubba73</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/" rel="license noopener">CC BY-SA 3.0</a>.',
+        gt_intro="Four guitars, four different sounds, and the piano where it all started. Every part is recorded on the instrument with the right voice for that role.",
         gear=[
+            dict(name="Gibson Les Paul Murphy Lab ’56", voice="P-90", sound="It bites,|with Les Paul weight behind it.",
+                 role="The attack is a single coil, the weight is a Les Paul. Clean, it is clear and nervy; push the amp a little and it turns raw and alive, with mids that step out of the mix. For blues, rock and roll and leads with teeth."),
             dict(name="Gibson Les Paul Standard", voice="Custombucker", sound="Creamy,|and it sings.",
                  role="Full mids, sweet highs, an attack that is almost a voice. In crunch it gets dense, yet every note of the chord stays separate. Leads are round and long, rhythm parts fill the track without turning harsh."),
             dict(name="Fender Stratocaster", voice="Custom Shop Fat ’50s", sound="Glass on top,|body below.",
@@ -139,7 +143,7 @@ PRODUCTION = {
         ],
         ts_h2="Studio gear.",
         ts=[
-            ("Guitars", [("Gibson Les Paul Standard", "humbucker"), ("Fender Stratocaster", "single coil"), ("Fender Telecaster Thinline", "Lollar P90")]),
+            ("Guitars", [("Gibson Les Paul Murphy Lab ’56", "P90"), ("Gibson Les Paul Standard", "humbucker"), ("Fender Stratocaster", "single coil"), ("Fender Telecaster Thinline", "Lollar P90")]),
             ("Amplification", [("Universal Audio UAD", "amp and cabinet emulations"), ("Neural DSP", "amp, pedal and cabinet emulations"), ("Clean DI on every take", "the amp can still change in the mix")]),
             ("Microphones", []),
             ("Preamps and conversion", [("Universal Audio Apollo", "Unison preamps and conversion")]),
@@ -182,9 +186,11 @@ PRODUCTION = {
             ("Session-Gitarre für deinen Track", "Schick mir die Session oder einen Stereo-Bounce mit Tempo und Tonart. Du bekommst gedoppelte Rhythmusgitarren, Arpeggios, Linien, Soli und Texturen als einzelne WAV-Spuren zurück, mit sauberem DI-Signal jedes Parts."),
         ],
         gt_h2="So klingen sie.",
-        gt_note='Fotos der Instrumente zur Illustration, bearbeitet. Les Paul Standard: <a href="https://commons.wikimedia.org/wiki/File:Gibson_Les_Paul_Standard_pickups_closeup.jpg" rel="noopener">Shixart1985</a>, <a href="https://creativecommons.org/licenses/by/2.0/" rel="license noopener">CC BY 2.0</a>. P-90: <a href="https://commons.wikimedia.org/wiki/File:P90_soapbar.jpg" rel="noopener">Bubba73</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/" rel="license noopener">CC BY-SA 3.0</a>.',
-        gt_intro="Drei Gitarren, drei verschiedene Sounds und das Klavier, mit dem alles begann. Jeder Part wird mit dem Instrument aufgenommen, dessen Stimme zu dieser Rolle passt.",
+        gt_note='Fotos der Instrumente zur Illustration, bearbeitet. Les Paul Goldtop: <a href="https://commons.wikimedia.org/wiki/File:Gibson_Les_Paul_Goldtop_retrofit_based_on_1973_Gibson_Les_Paul_Deluxe_(SN_620310)_Switch_tip_(2010-02-28_by_TT_Zop).jpg" rel="noopener">TT Zop</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/" rel="license noopener">CC BY-SA 2.0</a>. Les Paul Standard: <a href="https://commons.wikimedia.org/wiki/File:Gibson_Les_Paul_Standard_pickups_closeup.jpg" rel="noopener">Shixart1985</a>, <a href="https://creativecommons.org/licenses/by/2.0/" rel="license noopener">CC BY 2.0</a>. P-90: <a href="https://commons.wikimedia.org/wiki/File:P90_soapbar.jpg" rel="noopener">Bubba73</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/" rel="license noopener">CC BY-SA 3.0</a>.',
+        gt_intro="Vier Gitarren, vier verschiedene Sounds und das Klavier, mit dem alles begann. Jeder Part wird mit dem Instrument aufgenommen, dessen Stimme zu dieser Rolle passt.",
         gear=[
+            dict(name="Gibson Les Paul Murphy Lab ’56", voice="P-90", sound="Sie beißt,|mit dem Gewicht einer Les Paul.",
+                 role="Der Anschlag kommt vom Single Coil, das Gewicht von der Les Paul. Clean ist sie klar und nervös; ein wenig mehr Druck auf den Amp, und sie wird rau und lebendig, mit Mitten, die aus dem Mix heraustreten. Für Blues, Rock and Roll und Soli mit Biss."),
             dict(name="Gibson Les Paul Standard", voice="Custombucker", sound="Cremig,|und sie singt.",
                  role="Volle Mitten, weiche Höhen, ein Anschlag fast wie eine Stimme. Im Crunch wird sie dicht, und trotzdem bleibt jeder Ton des Akkords für sich. Soli sind rund und lang, Rhythmusgitarren füllen den Track, ohne zu stechen."),
             dict(name="Fender Stratocaster", voice="Custom Shop Fat ’50s", sound="Oben Glas,|unten Substanz.",
@@ -212,7 +218,7 @@ PRODUCTION = {
         ],
         ts_h2="Ausstattung.",
         ts=[
-            ("Gitarren", [("Gibson Les Paul Standard", "Humbucker"), ("Fender Stratocaster", "Single Coil"), ("Fender Telecaster Thinline", "Lollar P90")]),
+            ("Gitarren", [("Gibson Les Paul Murphy Lab ’56", "P90"), ("Gibson Les Paul Standard", "Humbucker"), ("Fender Stratocaster", "Single Coil"), ("Fender Telecaster Thinline", "Lollar P90")]),
             ("Verstärkung", [("Universal Audio UAD", "Emulationen von Amps und Boxen"), ("Neural DSP", "Emulationen von Amps, Pedalen und Boxen"), ("Sauberes DI-Signal bei jedem Take", "der Amp lässt sich auch im Mix noch wechseln")]),
             ("Mikrofone", []),
             ("Preamps und Wandlung", [("Universal Audio Apollo", "Unison-Preamps und Wandlung")]),
@@ -255,9 +261,11 @@ PRODUCTION = {
             ("Guitarras para tu tema", "Envíame la sesión o un estéreo con el tempo y la tonalidad. Te devuelvo rítmicas dobladas, arpegios, líneas, solos y texturas en pistas WAV separadas, con la DI limpia de cada parte."),
         ],
         gt_h2="Cómo suenan.",
-        gt_note='Fotos de los instrumentos con fines ilustrativos, modificadas. Les Paul Standard: <a href="https://commons.wikimedia.org/wiki/File:Gibson_Les_Paul_Standard_pickups_closeup.jpg" rel="noopener">Shixart1985</a>, <a href="https://creativecommons.org/licenses/by/2.0/" rel="license noopener">CC BY 2.0</a>. P-90: <a href="https://commons.wikimedia.org/wiki/File:P90_soapbar.jpg" rel="noopener">Bubba73</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/" rel="license noopener">CC BY-SA 3.0</a>.',
-        gt_intro="Tres guitarras, tres sonidos distintos y el piano con el que empezó todo. Cada parte se graba con el instrumento que tiene la voz adecuada para esa función.",
+        gt_note='Fotos de los instrumentos con fines ilustrativos, modificadas. Les Paul Goldtop: <a href="https://commons.wikimedia.org/wiki/File:Gibson_Les_Paul_Goldtop_retrofit_based_on_1973_Gibson_Les_Paul_Deluxe_(SN_620310)_Switch_tip_(2010-02-28_by_TT_Zop).jpg" rel="noopener">TT Zop</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/" rel="license noopener">CC BY-SA 2.0</a>. Les Paul Standard: <a href="https://commons.wikimedia.org/wiki/File:Gibson_Les_Paul_Standard_pickups_closeup.jpg" rel="noopener">Shixart1985</a>, <a href="https://creativecommons.org/licenses/by/2.0/" rel="license noopener">CC BY 2.0</a>. P-90: <a href="https://commons.wikimedia.org/wiki/File:P90_soapbar.jpg" rel="noopener">Bubba73</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/" rel="license noopener">CC BY-SA 3.0</a>.',
+        gt_intro="Cuatro guitarras, cuatro sonidos distintos y el piano con el que empezó todo. Cada parte se graba con el instrumento que tiene la voz adecuada para esa función.",
         gear=[
+            dict(name="Gibson Les Paul Murphy Lab ’56", voice="P-90", sound="Muerde,|con el peso de una Les Paul.",
+                 role="El ataque es de single coil, el peso es de Les Paul. En limpio es clara y nerviosa; basta con empujar un poco el ampli y se vuelve áspera, viva, con medios que salen de la mezcla. Para blues, rock and roll y solos con dientes."),
             dict(name="Gibson Les Paul Standard", voice="Custombucker", sound="Cremosa,|y canta.",
                  role="Medios llenos, agudos dulces, un ataque que casi parece una voz. En crunch se vuelve densa, pero cada nota del acorde se distingue. Los solos son redondos y largos, las rítmicas llenan el tema sin pinchar."),
             dict(name="Fender Stratocaster", voice="Custom Shop Fat ’50s", sound="Cristal arriba,|cuerpo abajo.",
@@ -285,7 +293,7 @@ PRODUCTION = {
         ],
         ts_h2="Equipo.",
         ts=[
-            ("Guitarras", [("Gibson Les Paul Standard", "humbucker"), ("Fender Stratocaster", "single coil"), ("Fender Telecaster Thinline", "P90 Lollar")]),
+            ("Guitarras", [("Gibson Les Paul Murphy Lab ’56", "P90"), ("Gibson Les Paul Standard", "humbucker"), ("Fender Stratocaster", "single coil"), ("Fender Telecaster Thinline", "P90 Lollar")]),
             ("Amplificación", [("Universal Audio UAD", "emulaciones de amplificadores y pantallas"), ("Neural DSP", "emulaciones de amplificadores, pedales y pantallas"), ("DI limpia en cada toma", "el amplificador se puede cambiar también en la mezcla")]),
             ("Micrófonos", []),
             ("Previos y conversión", [("Universal Audio Apollo", "previos Unison y conversión")]),
