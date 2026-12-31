@@ -126,7 +126,8 @@
       {% endfor %}
     </div>
     {% if genres %}<h2 class="t2 genres__h">{{ gu.others }}.</h2>
-    {{ sell_ui.genres(genres) }}
+    {{ sell_ui.genres(genres, rest) }}
+    {% if not rest %}{{ sell_ui.anygenre(gu.any, cta) }}{% endif %}
     {% endif %}
   </div>
 </section>

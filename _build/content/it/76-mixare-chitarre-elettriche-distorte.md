@@ -81,7 +81,7 @@ Le ritmiche distorte stanno meglio asciutte o con una stanza corta: un riverbero
 
 **Chitarre sopra la voce.** Il brano sembra potente in strofa, ma il testo non si capisce più nel ritornello.
 
-Se devi ancora registrarle, parti da [registrare la chitarra elettrica senza ampli](/it/articoli/registrare-la-chitarra-elettrica-senza-ampli).
+Se devi ancora registrarle, parti da [registrare la chitarra elettrica senza ampli](/it/articoli/registrare-la-chitarra-elettrica-senza-ampli). Come lavoro su un brano intero, batteria e voce comprese, è nella pagina [mix e mastering rock e indie](/it/mix-mastering-rock).
 
 ## Domande frequenti
 

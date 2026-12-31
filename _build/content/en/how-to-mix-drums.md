@@ -51,7 +51,7 @@ Start from the close mics and add the overheads at the end, and you often get th
 | Overheads | image and cymbals | gentle high-pass at 100-200 Hz, tame harshness at 2-4 kHz, air at 10-12 kHz | light |
 | Room | energy and space | cut mud at 300-500 Hz | heavy, blended with the fader |
 
-These are starting points. A metal kick is not a jazz kick, and a ballad snare is not a punk snare. If you cannot find a resonance, the [instrument frequency chart](/instrument-frequency-chart-eq) narrows the search.
+These are starting points. A metal kick is not a jazz kick, and a ballad snare is not a punk snare. If you cannot find a resonance, the [instrument frequency chart](/instrument-frequency-chart-eq) narrows the search. In a [rock or indie song](/rock-mixing-mastering) this is almost always where I start.
 
 ## Gate or editing?
 

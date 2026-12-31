@@ -50,7 +50,7 @@ Se parti dai ravvicinati e aggiungi gli overhead alla fine, ottieni spesso il co
 | Overhead | immagine e piatti | passa-alto morbido a 100-200 Hz, togliere asprezza a 2-4 kHz, aria a 10-12 kHz | leggera |
 | Ambiente | energia e stanza | togliere fango a 300-500 Hz | forte, dosata con il fader |
 
-Sono punti di partenza. La cassa del metal non è quella del jazz, e il rullante di una ballad non è quello di un brano punk. Se non sai dove cercare una risonanza, la [mappa delle frequenze degli strumenti](/it/articoli/frequenze-degli-strumenti-eq) ti aiuta a restringere il campo.
+Sono punti di partenza. La cassa del metal non è quella del jazz, e il rullante di una ballad non è quello di un brano punk. Se non sai dove cercare una risonanza, la [mappa delle frequenze degli strumenti](/it/articoli/frequenze-degli-strumenti-eq) ti aiuta a restringere il campo. In un brano [rock o indie](/it/mix-mastering-rock) parto quasi sempre da qui.
 
 ## Gate o editing?
 

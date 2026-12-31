@@ -83,7 +83,7 @@ Ich meide sie, wenn der 1176 die Klangfarbe zu sehr verändert, also fast immer 
 
 ## Wenn du nur einen nutzen kannst
 
-**Nimm den LA-2A**, wenn die Stimme natürlich und warm bleiben soll: Pop, R&amp;B, Soul, Balladen, Singer-Songwriter. Er verzeiht viel und ist schwer falsch einzustellen.
+**Nimm den LA-2A**, wenn die Stimme natürlich und warm bleiben soll: Pop, R&amp;B, [Blues und Soul](/de/blues-soul-mixing-mastering), Balladen, Singer-Songwriter. Er verzeiht viel und ist schwer falsch einzustellen.
 
 **Nimm den 1176**, wenn die Stimme den Mix durchschneiden und Attitüde haben soll: Rap, Trap, Rock, Punk, aggressiver Pop. Mit 4:1 und langsamer Attack kann er auch sehr dezent sein.
 
