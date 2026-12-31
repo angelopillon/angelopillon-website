@@ -82,7 +82,7 @@ Distorted rhythm parts work best dry or with a short room: a long reverb pushes 
 
 **Guitars over the vocal.** The song feels powerful in the verse, but the lyrics disappear in the chorus.
 
-If you still have to record them, start from [recording electric guitar without an amp](/how-to-record-electric-guitar-without-an-amp).
+If you still have to record them, start from [recording electric guitar without an amp](/how-to-record-electric-guitar-without-an-amp). How I work on a whole song, drums and vocal included, is on the page about [rock and indie mixing and mastering](/rock-mixing-mastering).
 
 ## Frequently asked questions
 

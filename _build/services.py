@@ -64,8 +64,9 @@ PAGES["en"] = {
             ("Plugins for precision, analog for weight", [
                 "Corrective work happens in the DAW with UAD, FabFilter and Waves, where every move can be recalled. Then the mix runs through analog stages chosen for the song: SSL Fusion for cohesion and depth, API 2500 for bus compression and punch, a Pultec style EQ for tone, tape for harmonics and low end density, 1176 and LA-2A on vocals and drums.",
                 "The master is part of the job. True peak is limited at −0.3 or −0.2 dBTP and loudness is set for where the track is going: streaming, club or radio."]),
-            ("Genres I mix every week", [
-                "[Techno and EDM](techno), [house and tech house](house), [afro house and melodic house](afro), where the low end and the space around it carry the track. [Pop and R&B](pop), [rap and hip hop](rap), where the vocal has to sit on top without fighting the beat. Rock, when the drums need room and the guitars need width.",
+            ("I mix every genre", [
+                "[Techno and EDM](techno), [house and tech house](house), [afro house and melodic house](afro), where the low end and the space around it carry the track. [Pop and R&B](pop), [rap and hip hop](rap), where the vocal has to sit on top without fighting the beat.",
+                "[Rock and indie](rock), when the drums need room and the guitars need width. [Blues and soul](blues), where the performance comes first. [Gospel and worship](gospel), with a big choir that stays behind the voice. And then funk, jazz, metal, country, folk, reggae, latin, ambient and film music: if it is music, I mix it.",
                 "This service is mix and master only: arrangement and edits such as radio versions come from you, ready to mix. Production and arrangement are a separate service."]),
         ],
         includes=["Full mix from your stems, with the master included", "Vocal tuning as part of the mix", "A first version with notes on what I changed and why",
@@ -163,8 +164,9 @@ PAGES["it"] = {
             ("Plugin per la precisione, analogico per il peso", [
                 "Il lavoro correttivo si fa nel DAW con UAD, FabFilter e Waves, dove ogni scelta si può richiamare. Poi il mix passa negli stadi analogici scelti per quel brano: SSL Fusion per coesione e profondità, API 2500 per compressione di bus e punch, un EQ stile Pultec per il timbro, il nastro per armoniche e densità delle basse, 1176 e LA-2A su voce e batteria.",
                 "Il master fa parte del lavoro. Il true peak è limitato a −0,3 o −0,2 dBTP e la loudness è impostata per la destinazione del brano: streaming, club o radio."]),
-            ("I generi che mixo ogni settimana", [
-                "[Techno ed EDM](techno), [house e tech house](house), [afro house e melodic house](afro), dove le basse e lo spazio attorno reggono il brano. [Pop e R&B](pop), [rap e trap](rap), dove la voce deve stare davanti senza litigare con la base. Rock, quando la batteria ha bisogno di aria e le chitarre di larghezza.",
+            ("Mixo tutti i generi", [
+                "[Techno ed EDM](techno), [house e tech house](house), [afro house e melodic house](afro), dove le basse e lo spazio attorno reggono il brano. [Pop e R&B](pop), [rap e trap](rap), dove la voce deve stare davanti senza litigare con la base.",
+                "[Rock e indie](rock), quando la batteria ha bisogno di aria e le chitarre di larghezza. [Blues e soul](blues), dove l’esecuzione viene prima di tutto. [Gospel e worship](gospel), con un coro grande che resta dietro la voce. E poi funk, jazz, metal, country, folk, reggae, latin, ambient e colonne sonore: se è musica, la mixo.",
                 "Questo servizio è solo mix e mastering: arrangiamento ed edit come le radio edit li prepari tu, pronti per il mix. Produzione e arrangiamento sono un servizio a parte."]),
         ],
         includes=["Mix completo dalle tue tracce, con il master compreso", "Intonazione della voce dentro il mix", "Una prima versione con le note su cosa ho cambiato e perché",
@@ -262,8 +264,9 @@ PAGES["de"] = {
             ("Plugins für Präzision, Analog für Gewicht", [
                 "Die Korrekturen passieren in der DAW mit UAD, FabFilter und Waves, wo jede Einstellung abrufbar bleibt. Danach läuft der Mix durch analoge Stufen, die für den Song gewählt werden: SSL Fusion für Zusammenhalt und Tiefe, API 2500 für Buskompression und Punch, ein EQ im Pultec-Stil für den Klang, Band für Obertöne und Dichte im Bass, 1176 und LA-2A auf Stimme und Drums.",
                 "Das Master gehört dazu. Der True Peak wird bei −0,3 oder −0,2 dBTP begrenzt, die Lautheit richtet sich nach dem Ziel des Tracks: Streaming, Club oder Radio."]),
-            ("Genres, die ich jede Woche mische", [
-                "[Techno und EDM](techno), [House und Tech House](house), [Afro House und Melodic House](afro), wo der Bass und der Raum darum den Track tragen. [Pop und R&B](pop), [Rap und Hip-Hop](rap), wo die Stimme vorne sitzen muss, ohne mit dem Beat zu kämpfen. Rock, wenn die Drums Raum und die Gitarren Breite brauchen.",
+            ("Ich mische jedes Genre", [
+                "[Techno und EDM](techno), [House und Tech House](house), [Afro House und Melodic House](afro), wo der Bass und der Raum darum den Track tragen. [Pop und R&B](pop), [Rap und Hip-Hop](rap), wo die Stimme vorne sitzen muss, ohne mit dem Beat zu kämpfen.",
+                "[Rock und Indie](rock), wenn die Drums Raum und die Gitarren Breite brauchen. [Blues und Soul](blues), wo die Performance zuerst kommt. [Gospel und Worship](gospel), mit einem großen Chor, der hinter der Stimme bleibt. Dazu Funk, Jazz, Metal, Country, Folk, Reggae, Latin, Ambient und Filmmusik: Wenn es Musik ist, mische ich es.",
                 "Diese Leistung ist nur Mixing und Mastering: Arrangement und Edits wie Radio-Versionen kommen von dir, fertig für den Mix. Produktion und Arrangement sind eine eigene Leistung."]),
         ],
         includes=["Kompletter Mix aus deinen Spuren, Master inklusive", "Vocal-Tuning als Teil des Mixes", "Eine erste Version mit Notizen, was ich geändert habe und warum",
@@ -361,8 +364,9 @@ PAGES["es"] = {
             ("Plugins para la precisión, analógico para el peso", [
                 "El trabajo correctivo se hace en el DAW con UAD, FabFilter y Waves, donde cada ajuste se puede recuperar. Después la mezcla pasa por etapas analógicas elegidas para la canción: SSL Fusion para cohesión y profundidad, API 2500 para compresión de bus y pegada, un EQ estilo Pultec para el timbre, cinta para armónicos y densidad en graves, 1176 y LA-2A en voz y batería.",
                 "El master forma parte del trabajo. El true peak se limita a −0,3 o −0,2 dBTP y la sonoridad se ajusta al destino del tema: streaming, club o radio."]),
-            ("Géneros que mezclo cada semana", [
-                "[Techno y EDM](techno), [house y tech house](house), [afro house y melodic house](afro), donde los graves y el espacio a su alrededor sostienen el tema. [Pop, R&B y pop latino](pop), [rap, trap y reggaeton](rap), donde la voz tiene que estar delante sin pelear con la base. Rock, cuando la batería necesita aire y las guitarras anchura.",
+            ("Mezclo todos los géneros", [
+                "[Techno y EDM](techno), [house y tech house](house), [afro house y melodic house](afro), donde los graves y el espacio a su alrededor sostienen el tema. [Pop, R&B y pop latino](pop), [rap, trap y reggaeton](rap), donde la voz tiene que estar delante sin pelear con la base.",
+                "[Rock e indie](rock), cuando la batería necesita aire y las guitarras anchura. [Blues y soul](blues), donde la interpretación va primero. [Gospel y música cristiana](gospel), con un coro grande que se queda detrás de la voz. Y además funk, jazz, metal, country, folk, reggae, salsa, ambient y bandas sonoras: si es música, la mezclo.",
                 "Este servicio es solo mezcla y mastering: los arreglos y las ediciones como las versiones de radio los preparas tú, listos para mezclar. Producción y arreglos son un servicio aparte."]),
         ],
         includes=["Mezcla completa a partir de tus pistas, con el master incluido", "Afinación de voz dentro de la mezcla", "Una primera versión con notas sobre qué cambié y por qué",

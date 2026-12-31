@@ -83,7 +83,7 @@ I avoid it when the 1176 changes the timbre too much, which means almost always 
 
 ## If you can only use one
 
-**Choose the LA-2A** if the vocal has to stay natural and warm: pop, R&amp;B, soul, ballads, singer-songwriter. It forgives a lot and is hard to get wrong.
+**Choose the LA-2A** if the vocal has to stay natural and warm: pop, R&amp;B, [blues and soul](/blues-soul-mixing-mastering), ballads, singer-songwriter. It forgives a lot and is hard to get wrong.
 
 **Choose the 1176** if the vocal has to cut through and have attitude: rap, trap, rock, punk, aggressive pop. With a 4:1 ratio and a slow attack it can also be very discreet.
 

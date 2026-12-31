@@ -39,7 +39,7 @@ I have played piano for twenty years, and it is the instrument I treat with the 
 
 ## The dynamics are the music
 
-Before you compress, turn down by hand the chords that jump out. Then use a slow compressor with an attack above 20 ms, so the note starts freely. If you need more density, [parallel compression](/parallel-compression) works better: the touch stays, the average level goes up.
+Before you compress, turn down by hand the chords that jump out. Then use a slow compressor with an attack above 20 ms, so the note starts freely. If you need more density, [parallel compression](/parallel-compression) works better: the touch stays, the average level goes up. In [blues and soul](/blues-soul-mixing-mastering), where the touch is everything, I compress even less.
 
 ## How wide?
 

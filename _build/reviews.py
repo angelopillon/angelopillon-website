@@ -8,13 +8,13 @@ COUNT, AVERAGE = "809", "4.9"   # read on 30 December 2026: 809 reviews, 4.9 on 
 
 COUNTRY = {
     "it": dict(FR="Francia", PL="Polonia", HU="Ungheria", DE="Germania", US="Stati Uniti", PT="Portogallo", CA="Canada", GB="Regno Unito", SE="Svezia", IT="Italia", NL="Paesi Bassi", BE="Belgio", TR="Turchia",
-               AE="Emirati Arabi Uniti", CH="Svizzera", AT="Austria", CO="Colombia", DK="Danimarca", AU="Australia", IE="Irlanda", AR="Argentina", IN="India"),
+               AE="Emirati Arabi Uniti", CH="Svizzera", AT="Austria", CO="Colombia", DK="Danimarca", AU="Australia", IE="Irlanda", AR="Argentina", IN="India", BR="Brasile", TW="Taiwan"),
     "en": dict(FR="France", PL="Poland", HU="Hungary", DE="Germany", US="United States", PT="Portugal", CA="Canada", GB="United Kingdom", SE="Sweden", IT="Italy", NL="Netherlands", BE="Belgium", TR="Turkey",
-               AE="United Arab Emirates", CH="Switzerland", AT="Austria", CO="Colombia", DK="Denmark", AU="Australia", IE="Ireland", AR="Argentina", IN="India"),
+               AE="United Arab Emirates", CH="Switzerland", AT="Austria", CO="Colombia", DK="Denmark", AU="Australia", IE="Ireland", AR="Argentina", IN="India", BR="Brazil", TW="Taiwan"),
     "de": dict(FR="Frankreich", PL="Polen", HU="Ungarn", DE="Deutschland", US="USA", PT="Portugal", CA="Kanada", GB="Vereinigtes Königreich", SE="Schweden", IT="Italien", NL="Niederlande", BE="Belgien", TR="Türkei",
-               AE="Vereinigte Arabische Emirate", CH="Schweiz", AT="Österreich", CO="Kolumbien", DK="Dänemark", AU="Australien", IE="Irland", AR="Argentinien", IN="Indien"),
+               AE="Vereinigte Arabische Emirate", CH="Schweiz", AT="Österreich", CO="Kolumbien", DK="Dänemark", AU="Australien", IE="Irland", AR="Argentinien", IN="Indien", BR="Brasilien", TW="Taiwan"),
     "es": dict(FR="Francia", PL="Polonia", HU="Hungría", DE="Alemania", US="Estados Unidos", PT="Portugal", CA="Canadá", GB="Reino Unido", SE="Suecia", IT="Italia", NL="Países Bajos", BE="Bélgica", TR="Turquía",
-               AE="Emiratos Árabes Unidos", CH="Suiza", AT="Austria", CO="Colombia", DK="Dinamarca", AU="Australia", IE="Irlanda", AR="Argentina", IN="India"),
+               AE="Emiratos Árabes Unidos", CH="Suiza", AT="Austria", CO="Colombia", DK="Dinamarca", AU="Australia", IE="Irlanda", AR="Argentina", IN="India", BR="Brasil", TW="Taiwán"),
 }
 
 # what the order was. Left empty when the review does not say it
@@ -91,6 +91,14 @@ R = {
     "lowend": Q("crucialvalor", "US", "rep", "He has been able to give my songs a fuller, clearer and more powerful low end."),
     "punchy": Q("nghi1991", "US", "", "The final mixes sound clean, punchy, and professional, while still keeping the character of the tracks."),
     "shows": Q("crucialvalor", "US", "rep", "he has taken all of my projects to the next level - which is helping me get booked for more and more shows!"),
+    "rockel": Q("rob_buk", "GB", "mm", "Angelo has done an amazing job to mix and master my Rock/Electronic track. He has great attention to detail, clear communication and really knows how to transform a track sonically."),
+    "synthrock": Q("ross_darcy09", "GB", "fb", "Highly recommend Angelo for all sorts of genres, especially since I sent him a more synth rock idea."),
+    "drums": Q("eylijah", "TW", "", "The final result exceeded my expectations: the track has excellent loudness and clarity, the drums have a solid punch and definition, and the vocals sound rich and natural."),
+    "band": Q("elvisjoe", "BR", "", "Angelo’s work is a big plus, his expertise and attention to detail transformed our raw recordings into polished tracks that truly captured the essence of our sound."),
+    "warmth": Q("valeharris", "IT", "two", "the use of analog equipment adds depth and warmth to the sound that stands out from standard digital production."),
+    "pianovoice": Q("ugodipiazza", "IT", "ma", "I needed mastering my song (piano and vocal) to add warmth and details. A very good job!"),
+    "natural": Q("harleymarshall", "GB", "rep", "Great natural sounding master"),
+    "bigtrack": Q("lj_galaxy", "AU", "rep", "Angelo did another fantastic mix and master job for me with a very big track with a lot of diverse orchestral elements that I could not balance in a mix. As always, the work that Angelo delivered sounded big, clear, balanced and wonderful, better than I could imagine."),
     # written in Italian
     "rdm": Q("rdmjolly", "IT", "mm", "Il mix era pulito, bilanciato e dinamico, con ogni elemento sonoro al posto giusto: voci definite, basse potenti ma controllate, e una spazialità che ha davvero valorizzato l’intera produzione.", "it"),
     "rdm_master": Q("rdmjolly", "IT", "mm", "Anche il mastering ha rispettato perfettamente le esigenze del brano, garantendo un volume competitivo senza sacrificare la qualità o la dinamica.", "it"),

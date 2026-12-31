@@ -51,7 +51,7 @@ Fängst du mit den Nahmikrofonen an und fügst die Overheads zum Schluss hinzu, 
 | Overheads | Bild und Becken | sanfter Hochpass bei 100-200 Hz, Schärfe bei 2-4 kHz zähmen, Luft bei 10-12 kHz | leicht |
 | Raum | Energie und Raum | Matsch bei 300-500 Hz absenken | stark, mit dem Fader dosiert |
 
-Das sind Ausgangspunkte. Eine Metal-Kick ist keine Jazz-Kick, und die Snare einer Ballade ist keine Punk-Snare. Findest du eine Resonanz nicht, grenzt die [Frequenztabelle der Instrumente](/de/artikel/frequenzen-der-instrumente-eq) die Suche ein.
+Das sind Ausgangspunkte. Eine Metal-Kick ist keine Jazz-Kick, und die Snare einer Ballade ist keine Punk-Snare. Findest du eine Resonanz nicht, grenzt die [Frequenztabelle der Instrumente](/de/artikel/frequenzen-der-instrumente-eq) die Suche ein. Bei [Rock und Indie](/de/rock-mixing-mastering) fange ich fast immer hier an.
 
 ## Gate oder Editing?
 

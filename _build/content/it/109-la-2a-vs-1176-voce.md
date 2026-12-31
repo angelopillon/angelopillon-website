@@ -82,7 +82,7 @@ Io la evito quando il 1176 cambia troppo il timbro, cioè quasi sempre su voci p
 
 ## Se ne puoi usare uno solo
 
-**Scegli l’LA-2A** se la voce deve restare naturale e calda: pop, R&B, soul, ballad, cantautorato. Perdona molto ed è difficile da sbagliare.
+**Scegli l’LA-2A** se la voce deve restare naturale e calda: pop, R&B, [blues e soul](/it/mix-mastering-blues-soul), ballad, cantautorato. Perdona molto ed è difficile da sbagliare.
 
 **Scegli il 1176** se la voce deve tagliare il mix e avere attitudine: rap, trap, rock, punk, pop aggressivo. Con un rapporto 4:1 e attacco lento può essere anche molto discreto.
 

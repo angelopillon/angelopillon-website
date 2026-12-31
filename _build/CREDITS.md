@@ -25,6 +25,16 @@ Every photograph below was squared up, retouched (resting needles and reflection
 | `stem-*` | Channel VU meters | Pexels 8132459 | Pexels licence |
 | `feedback-*` | VU meter | Pexels 35420581 | Pexels licence |
 
+## Genres (home and genre pages), `assets/img/macro/`
+
+| File | What it shows | Source | Licence |
+| --- | --- | --- | --- |
+| `rock-*` | Tube amplifier panel | Pexels 9798761 | Pexels licence |
+| `blues-*` | Resonator guitar | Pexels 39967241 | Pexels licence |
+| `gospel-*` | Hands on an organ | Pexels 6266089 | Pexels licence |
+
+`afro-*`, `house-*`, `techno-*`, `pop-*` and `rap-*` come from Pexels too (30 December 2026).
+
 ## Instruments (Production page), `assets/img/gear/`
 
 | File | What it shows | Source | Licence |

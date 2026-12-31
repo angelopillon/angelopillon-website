@@ -59,14 +59,22 @@
   </div>
 </aside>{% endmacro %}
 
-{# the genres: photograph, name, one line. The name stays below the picture, never over it. #}
-{% macro genres(items) %}<ul class="genres" style="--n:{{ items|length }}">
+{# the genres: photograph, name, one line. The name stays below the picture, never over it.
+   `rest` is the last card, for every genre without a page: it goes to the form. #}
+{% macro genres(items, rest=None) %}<ul class="genres">
   {% for g in items %}<li><a href="{{ g.href }}">
     <picture><source type="image/avif" srcset="/assets/img/macro/{{ g.key }}-900.avif"><img src="/assets/img/macro/{{ g.key }}-900.webp" alt="" width="900" height="656" loading="lazy" decoding="async"></picture>
     <b>{{ g.name|nb }}</b><span>{{ g.line }}</span>
   </a></li>
-  {% endfor %}
+  {% endfor %}{% if rest %}<li><a href="#contact">
+    <picture><source type="image/avif" srcset="/assets/img/macro/mix-900.avif"><img src="/assets/img/macro/mix-900.webp" alt="" width="900" height="656" loading="lazy" decoding="async"></picture>
+    <b>{{ rest[0]|nb }}</b><span>{{ rest[1] }}</span>
+  </a></li>
+  {% endif %}
 </ul>{% endmacro %}
+
+{# under the grid that has no such card: the same thing said in one line #}
+{% macro anygenre(any, cta) %}<p class="genres__any"><b>{{ any[0] }}</b> {{ any[1] }} <a class="link nb" href="#contact">{{ cta }}</a></p>{% endmacro %}
 
 {# one review beside the form: the last thing read before writing #}
 {% macro near(q, lang) %}<figure class="near">
