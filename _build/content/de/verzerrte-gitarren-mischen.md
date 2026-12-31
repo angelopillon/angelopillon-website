@@ -82,7 +82,7 @@ Verzerrte Rhythmusgitarren klingen trocken oder mit einem kurzen Raum am besten:
 
 **Gitarren über dem Gesang.** Der Song wirkt in der Strophe kraftvoll, aber im Refrain versteht man den Text nicht mehr.
 
-Musst du sie noch aufnehmen, fang bei [E-Gitarre aufnehmen ohne Verstärker](/de/artikel/e-gitarre-aufnehmen-ohne-verstaerker) an.
+Musst du sie noch aufnehmen, fang bei [E-Gitarre aufnehmen ohne Verstärker](/de/artikel/e-gitarre-aufnehmen-ohne-verstaerker) an. Wie ich an einem ganzen Song arbeite, mit Drums und Stimme, steht auf der Seite [Mixing und Mastering für Rock und Indie](/de/rock-mixing-mastering).
 
 ## Häufige Fragen
 

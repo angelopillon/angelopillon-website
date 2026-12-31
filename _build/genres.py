@@ -1,10 +1,11 @@
 # -*- coding: utf-8 -*-
 """The pages by genre: one page for each family of music and language, for who looks for "afro house mixing and mastering" and not for "a mix engineer".
-Each one has its own before/after tracks, its own way of working, its own questions. Nothing here is generic text with the name of the genre changed:
-if a new genre has no track to hear and nothing particular to say, it does not get a page.
+Each one has its own way of working and its own questions, and its own before/after tracks as soon as there is one: rock and blues are still waiting for theirs,
+so their pages go without the player instead of playing another genre. Nothing here is generic text with the name of the genre changed.
+Every genre is welcome: the ones without a page are named in UI (`any`, `rest`).
 Every technical value is the same one written in the articles. The prices come from the price list (strings.py)."""
 
-ORDER = ["afro", "house", "techno", "pop", "rap"]
+ORDER = ["afro", "house", "techno", "pop", "rap", "rock", "blues", "gospel"]
 
 # titles of _build/prima_dopo.yaml
 TRACKS = {
@@ -13,6 +14,9 @@ TRACKS = {
     "techno": ["EDM", "Electronic", "EDM II"],
     "pop": ["Pop", "Alt Pop", "Gospel Pop", "Latin Pop", "Acoustic Pop"],
     "rap": ["Melodic Rap"],
+    "rock": [],     # to add one: the two files and the title in prima_dopo.yaml, then the title here, with listen_h and listen_p in the four pages
+    "blues": [],
+    "gospel": ["Gospel Pop"],
 }
 
 # keys of reviews.py: first the one that names the genre, then the one in the language of the page
@@ -22,11 +26,14 @@ QUOTES = {
     "techno": ["techno", "check", "crafted", "shows"],
     "pop": ["sits", "vocal", "indiepop", "edits"],
     "rap": ["lowend", "punchy", "traction", "refs"],
+    "rock": ["rockel", "drums", "band", "synthrock"],
+    "blues": ["warmth", "band", "pianovoice", "natural"],
+    "gospel": ["bigtrack", "vocal", "deep3d", "edits"],
 }
 OWN = {
-    "it": dict(afro="moiozz", house="rdm_master", techno="rdm_master", pop="rdm", rap="rdm"),
-    "de": dict(afro="druck", house="druck", techno="gus", pop="song", rap="rhis"),
-    "es": dict(afro="ganlor", house="ganlor", techno="ganlor", pop="ganlor", rap="ganlor"),
+    "it": dict(afro="moiozz", house="rdm_master", techno="rdm_master", pop="rdm", rap="rdm", rock="moiozz", blues="idea", gospel="rdm"),
+    "de": dict(afro="druck", house="druck", techno="gus", pop="song", rap="rhis", rock="druck", blues="song", gospel="rhis"),
+    "es": dict(afro="ganlor", house="ganlor", techno="ganlor", pop="ganlor", rap="ganlor", rock="ganlor", blues="ganlor", gospel="ganlor"),
 }
 
 # articles to read from each page (group or slug), and the articles whose offer points at the page of the genre
@@ -36,6 +43,9 @@ RELATED = {
     "techno": ["mastering-techno", "low-end-melodic-techno-mixing", "sidechain-compression-edm", "rumble-techno-come-farlo"],
     "pop": ["mixing-vocals-pop-rnb", "compressione-voce", "intonare-la-voce-con-melodyne", "esportare-tracce-mix-mastering"],
     "rap": ["voce-rap-trap-autotune", "mixare-la-voce-su-un-beat", "accordare-kick-808", "esportare-tracce-mix-mastering"],
+    "rock": ["mixare-chitarre-elettriche-distorte", "come-mixare-la-batteria", "come-mixare-il-basso-elettrico", "registrare-la-chitarra-elettrica-senza-ampli"],
+    "blues": ["la-2a-vs-1176-voce", "come-mixare-la-chitarra-acustica", "saturazione-mix-master", "gibson-pearly-gates-les-paul"],
+    "gospel": ["mixare-cori-armonie-ad-lib", "come-mixare-il-pianoforte", "riverbero-sulla-voce-impostazioni", "intonare-la-voce-con-melodyne"],
 }
 ARTICLES = {
     "mastering-afro-house": "afro",
@@ -43,21 +53,30 @@ ARTICLES = {
     "mastering-techno": "techno", "low-end-melodic-techno-mixing": "techno", "sidechain-compression-edm": "techno", "rumble-techno-come-farlo": "techno", "perche-il-drop-suona-debole": "techno",
     "mixing-vocals-pop-rnb": "pop", "mixare-cori-armonie-ad-lib": "pop", "raddoppiare-la-voce": "pop", "quanto-forte-la-voce-nel-mix": "pop",
     "voce-rap-trap-autotune": "rap", "mixare-la-voce-su-un-beat": "rap", "accordare-kick-808": "rap",
+    "mixare-chitarre-elettriche-distorte": "rock", "come-mixare-la-batteria": "rock", "come-mixare-il-basso-elettrico": "rock",
 }
 
 UI = {
-    "it": dict(label="Generi", h2="Il tuo genere.", lead="Ogni genere chiede un mix diverso. Scegli il tuo: i prima e dopo, cosa curo, cosa mandarmi.", others="Altri generi", services="I servizi", all="Tutti i prima e dopo",
+    "it": dict(label="Generi", h2="Il tuo genere.", lead="Ogni genere chiede un mix diverso, e io li mixo tutti. Scegli il tuo: cosa curo, cosa mandarmi, quanto costa.", others="Altri generi", services="I servizi", all="Tutti i prima e dopo",
                solo=("Solo mastering, un brano", "Solo mastering, EP di 4 brani"), more="Mix e mastering {g}",
-               short=dict(afro="afro house", house="house e tech house", techno="techno ed EDM", pop="pop e R&B", rap="rap e trap")),
-    "en": dict(label="Genres", h2="Your genre.", lead="Every genre asks for a different mix. Pick yours: the before and afters, what I look after, what to send me.", others="Other genres", services="Services", all="All the before and afters",
+               short=dict(afro="afro house", house="house e tech house", techno="techno ed EDM", pop="pop e R&B", rap="rap e trap", rock="rock e indie", blues="blues e soul", gospel="gospel e worship"),
+               any=("Il tuo genere non è qui?", "Lo mixo lo stesso: funk, jazz, metal, country, folk, reggae, latin, cantautorato, ambient, colonne sonore."),
+               rest=("Tutti gli altri", "Funk, jazz, metal, country, folk, reggae, latin, colonne sonore.")),
+    "en": dict(label="Genres", h2="Your genre.", lead="Every genre asks for a different mix, and I mix them all. Pick yours: what I look after, what to send me, what it costs.", others="Other genres", services="Services", all="All the before and afters",
                solo=("Mastering only, one song", "Mastering only, EP of 4 songs"), more="{g} mixing and mastering",
-               short=dict(afro="Afro house", house="House and tech house", techno="Techno and EDM", pop="Pop and R&B", rap="Rap and hip hop")),
-    "de": dict(label="Genres", h2="Dein Genre.", lead="Jedes Genre braucht einen anderen Mix. Wähle deins: die Vorher-nachher-Beispiele, worauf ich achte, was ich von dir brauche.", others="Weitere Genres", services="Leistungen", all="Alle Vorher-nachher-Beispiele",
+               short=dict(afro="Afro house", house="House and tech house", techno="Techno and EDM", pop="Pop and R&B", rap="Rap and hip hop", rock="Rock and indie", blues="Blues and soul", gospel="Gospel and worship"),
+               any=("Your genre isn’t here?", "I mix it all the same: funk, jazz, metal, country, folk, reggae, latin, singer-songwriter, ambient, film music."),
+               rest=("Everything else", "Funk, jazz, metal, country, folk, reggae, latin, film music.")),
+    "de": dict(label="Genres", h2="Dein Genre.", lead="Jedes Genre braucht einen anderen Mix, und ich mische sie alle. Wähle deins: worauf ich achte, was ich von dir brauche, was es kostet.", others="Weitere Genres", services="Leistungen", all="Alle Vorher-nachher-Beispiele",
                solo=("Nur Mastering, ein Song", "Nur Mastering, EP mit 4 Songs"), more="Mixing und Mastering für {g}",
-               short=dict(afro="Afro House", house="House und Tech House", techno="Techno und EDM", pop="Pop und R&B", rap="Rap und Hip-Hop")),
-    "es": dict(label="Géneros", h2="Tu género.", lead="Cada género pide una mezcla distinta. Elige el tuyo: los antes y después, qué cuido, qué enviarme.", others="Otros géneros", services="Los servicios", all="Todos los antes y después",
+               short=dict(afro="Afro House", house="House und Tech House", techno="Techno und EDM", pop="Pop und R&B", rap="Rap und Hip-Hop", rock="Rock und Indie", blues="Blues und Soul", gospel="Gospel und Worship"),
+               any=("Dein Genre ist nicht dabei?", "Ich mische es trotzdem: Funk, Jazz, Metal, Country, Folk, Reggae, Latin, Singer-Songwriter, Ambient, Filmmusik."),
+               rest=("Alles andere", "Funk, Jazz, Metal, Country, Folk, Reggae, Latin, Filmmusik.")),
+    "es": dict(label="Géneros", h2="Tu género.", lead="Cada género pide una mezcla distinta, y yo los mezclo todos. Elige el tuyo: qué cuido, qué enviarme, cuánto cuesta.", others="Otros géneros", services="Los servicios", all="Todos los antes y después",
                solo=("Solo mastering, un tema", "Solo mastering, EP de 4 temas"), more="Mezcla y mastering {g}",
-               short=dict(afro="afro house", house="house y tech house", techno="techno y EDM", pop="pop y R&B", rap="rap y trap")),
+               short=dict(afro="afro house", house="house y tech house", techno="techno y EDM", pop="pop y R&B", rap="rap y trap", rock="rock e indie", blues="blues y soul", gospel="gospel y música cristiana"),
+               any=("¿Tu género no está aquí?", "Lo mezclo igual: funk, jazz, metal, country, folk, reggae, salsa, cumbia, cantautor, ambient, bandas sonoras."),
+               rest=("Todos los demás", "Funk, jazz, metal, country, folk, reggae, salsa, bandas sonoras.")),
 }
 
 PAGES = {}
@@ -192,6 +211,79 @@ PAGES["it"] = {
               ("Ho solo il beat in stereo. Si può fare lo stesso?", "Sì, con un WAV senza tag. Posso fare spazio alla voce con EQ dinamico e mid/side. Se la licenza prevede i trackout usali: è lì che comincia un mix vero."),
               ("Ti mando la voce con o senza Auto-Tune?", "Tutte e due. Quella processata mi dice il suono che vuoi, con quella pulita correggo un salto sbagliato senza toccare il resto."),
               ("Mixi rap anche in altre lingue?", "Sì. Parlo italiano, inglese, tedesco e spagnolo e lavoro con artisti di 66 paesi. Mandami anche il testo: mi aiuta a controllare che ogni parola arrivi.")]),
+    "rock": dict(
+        path="/it/mix-mastering-rock", name="Rock e indie", line="Batteria viva, chitarre larghe.",
+        title="Mix e mastering rock e indie online | Angelo Pillon",
+        description="Mix e mastering rock e indie: una batteria che spinge, un muro di chitarre senza fango, la voce sempre sopra. Da un fonico che suona la chitarra. Da $125.",
+        h1="Mix e mastering per rock e indie",
+        lead="Una batteria che spinge, chitarre larghe che non coprono niente, una voce che resta sopra anche nel ritornello. Suono rock e blues da dodici anni, anche dal vivo: so come deve arrivare una band. Mandami le tracce.",
+        sections=[
+            ("Prima la fase, poi la batteria", [
+                "Una batteria fuori fase non diventa potente con nessun EQ. Per questo è il primo controllo: rullante sopra e sotto, cassa dentro e fuori, microfoni vicini contro overhead, uno alla volta, finché torna il peso. Gli overhead sono la fotografia del kit: parto da lì, e i microfoni vicini rinforzano.",
+                "Se il batterista non colpisce sempre con la stessa forza, metto un campione sotto il colpo vero, allineato in fase. Sotto, non al posto: la mano resta la sua. Alla fine il bus prende 2-4 dB di compressione e una copia schiacciata in parallelo, per la densità."]),
+            ("Un muro di chitarre senza fango", [
+                "Il muro nasce da due o quattro esecuzioni diverse, aperte a destra e a sinistra, non dal gain. Sotto gli 80-120 Hz lascio posto a basso e cassa, tra 200 e 400 Hz tolgo quello che impasta, e chiudo con un passa-basso morbido tra 8 e 12 kHz: lassù c’è quasi solo il fruscio della distorsione.",
+                "La voce vive tra 1 e 4 kHz, proprio dove le chitarre sono più dense. Un EQ dinamico le abbassa in quella zona solo mentre canti. Negli stacchi tornano piene."]),
+            ("Basso, voce e una stanza corta", [
+                "Del basso uso la DI per il fondo e l’ampli per il carattere, allineati tra loro: anche mezzo millisecondo di ritardo svuota le basse. Sulla voce il riverbero è corto, tra 0,8 e 1,5 secondi, altrimenti copre le chitarre.",
+                "Ti manca una chitarra? La suono io, ma è un altro lavoro: lo trovi in [produzione e chitarre](prod)."]),
+        ],
+        includes=["Mix completo dalle tue tracce, con il master compreso", "Fase della batteria controllata microfono per microfono", "Intonazione della voce principale e dei cori",
+                  "Una prima versione con le note su cosa ho cambiato e perché", "Master in WAV per streaming, radio e video"],
+        need=["Tracce in WAV, esportate tutte dallo stesso punto", "Chitarre e basso con il suono dell’ampli, più la DI pulita se ce l’hai", "BPM del brano, se avete suonato a click", "Una o due canzoni che amate, come riferimento"],
+        faqs=[("Quanto costano mix e mastering di un brano rock?", "Dipende dalle tracce: $125 fino a 10 stem, $185 fino a 30, $240 fino a 60 con revisioni illimitate e catena analogica completa. Una batteria microfonata ne occupa già 8 o 10 da sola. Il master è compreso. Se il mix è pronto, il mastering costa $60 a brano e $180 per un EP di quattro."),
+              ("Abbiamo registrato in sala prove. Si può fare lo stesso?", "Sì. Conta più come avete suonato che dove. Lavoro su fase, rientri e rumori, e se una traccia conviene rifarla te lo dico prima di iniziare."),
+              ("Puoi cambiare il suono delle chitarre dopo che le ho registrate?", "Se mi mandi la DI, sì: la faccio passare in un altro ampli e in un’altra cassa, senza farti risuonare la parte. Per questo la chiedo sempre."),
+              ("Quanto deve essere forte un master rock?", "Di solito tra −10 e −8 LUFS integrati, con il true peak a −0,3 o −0,2 dBTP. Oltre, il rullante perde il colpo e il brano sembra più piccolo, non più grande.")]),
+    "blues": dict(
+        path="/it/mix-mastering-blues-soul", name="Blues e soul", line="L’esecuzione prima di tutto.",
+        title="Mix e mastering blues e soul online | Angelo Pillon",
+        description="Mix e mastering blues e soul: la dinamica resta viva, la voce racconta, la band sta in una stanza sola. Nastro e valvole, da un chitarrista blues. Da $125.",
+        h1="Mix e mastering per blues e soul",
+        lead="Nel blues e nel soul il disco è l’esecuzione: il mix deve farla arrivare, non correggerla. Suono blues da dodici anni, anche sul palco. Mandami le tracce: ti torna un suono caldo, vicino e vivo.",
+        sections=[
+            ("La dinamica è metà della canzone", [
+                "Tra un sussurro e una nota tirata possono passare più di 20 dB. Se li appiattisci, il pezzo smette di raccontare. Prima muovo il volume a mano, frase per frase, poi un compressore ottico fa 2-3 dB costanti: la voce resta davanti e si sente ancora quando spinge.",
+                "Le note che calano e le note tra una nota e l’altra fanno parte della lingua. L’intonazione è compresa, ma qui la uso poco: tocco solo quello che è uscito storto davvero."]),
+            ("Chi parla e chi risponde", [
+                "Chitarra, armonica, organo e fiati entrano dove la voce respira. Il mix è soprattutto questo: qualche decibel in più sulla risposta, uno in meno quando la voce torna. Lo faccio con le automazioni, a mano, seguendo la canzone.",
+                "Un ampli tirato comprime già da solo, quindi in serie aggiungo poco o niente. Il rumore delle dita lo abbasso dove disturba, ma non lo tolgo: senza, la chitarra smette di sembrare vera."]),
+            ("Una stanza sola, nastro e valvole", [
+                "La band deve suonare nello stesso posto. Uso un ambiente comune con mandate diverse: chi sta davanti è più asciutto, chi sta dietro più bagnato. Nel soul basso e batteria stanno appoggiati dietro il tempo, e quel ritardo è il groove: non lo raddrizzo.",
+                "La voce passa da un LA-2A, il bus dal nastro, che arrotonda i colpi e compatta le basse. Sono gli stessi attrezzi dei dischi con cui questa musica è cresciuta."]),
+        ],
+        includes=["Mix completo dalle tue tracce, con il master compreso", "Volume mosso a mano, frase per frase", "Nastro e compressione a valvole, dosati a orecchio",
+                  "Una prima versione con le note su cosa ho cambiato e perché", "Master in WAV per streaming, radio e video"],
+        need=["Tracce in WAV, esportate tutte dallo stesso punto", "Se avete suonato insieme, tutti i microfoni, anche quelli d’ambiente", "Chitarre con il suono dell’ampli, più la DI se ce l’hai", "Un disco che ami, come riferimento"],
+        faqs=[("Quanto costano mix e mastering di un brano blues o soul?", "$125 fino a 10 stem, $185 fino a 30, $240 fino a 60 con revisioni illimitate. Il master è compreso. Se il mix è già pronto, il mastering costa $60 a brano e $180 per un EP di quattro."),
+              ("Abbiamo registrato tutti insieme, con i rientri nei microfoni. È un problema?", "No, spesso è proprio il suono giusto. I rientri danno fastidio quando la fase è sbagliata: allineo i microfoni e li uso come stanza, invece di combatterli."),
+              ("Suonerà moderno o vintage?", "Lo decide il tuo riferimento. Posso tenere il suono scuro e raccolto di un disco degli anni ’60 oppure aprirlo per le orecchie di oggi, con le stesse macchine. Dimmelo quando mi scrivi."),
+              ("Quanto deve essere forte un master blues?", "Meno di quanto pensi. Un blues acustico respira tra −16 e −12 LUFS, uno elettrico e più rock può salire fino a −10 o −8. Le piattaforme pareggiano il volume, la dinamica persa invece non torna.")]),
+    "gospel": dict(
+        path="/it/mix-mastering-gospel-worship", name="Gospel e worship", line="Un coro grande, la voce davanti.",
+        title="Mix e mastering gospel e worship online | Angelo Pillon",
+        description="Mix e mastering gospel e worship: un coro grande che non copre il solista, organo e band al loro posto, crescendo che arrivano. Con un prima e dopo. Da $125.",
+        h1="Mix e mastering per gospel e worship",
+        lead="Un coro che riempie la stanza, il solista davanti, la band che sale insieme a loro. Mandami le tracce: intono, mixo e masterizzo, e il brano torna pronto per lo streaming, la radio e il video.",
+        listen_h="Gospel Pop, prima e dopo.",
+        listen_p="Un brano come è arrivato e come è uscito dallo studio. Passa da una versione all’altra mentre suona: stesso punto, ognuna al suo volume.",
+        sections=[
+            ("Il coro dietro la voce, non sotto", [
+                "Il coro lo mixo a gruppi, non a tracce: soprani, contralti, tenori, risposte, ognuno sul suo bus. Taglio le basse più in alto che sul solista, tra 150 e 250 Hz, e tolgo 2-3 dB tra 2 e 4 kHz, dove lui ha le parole. Il coro resta enorme e il testo si capisce.",
+                "Otto voci che dicono «s» insieme sono otto volte più fastidiose di una. Qui il de-esser è più deciso, e le consonanti finali le allineo a mano."]),
+            ("Un crescendo che arriva", [
+                "Un brano gospel parte piano e finisce in piedi. Se la strofa è già al massimo, il finale non ha dove andare. Costruisco la salita con le automazioni: un paio di dB in più sul coro, più ampiezza, più stanza. E il master lascia lo spazio per sentirla, invece di schiacciarla."]),
+            ("Organo, pianoforte, una sala sola", [
+                "Organo e pianoforte occupano le stesse note. Decido chi porta il brano in ogni momento, e all’altro tolgo 2-3 dB tra 200 e 400 Hz, con un varco dove canta la voce. Ho studiato pianoforte al conservatorio: il tocco non si perde.",
+                "Solista e coro vanno nello stesso riverbero, con più mandata per il coro: sembrano nella stessa chiesa, uno davanti e gli altri dietro. Nei brani lenti la coda sta tra 2,2 e 3,5 secondi."]),
+        ],
+        includes=["Mix completo dalle tue tracce, con il master compreso", "Intonazione e tempo del solista e del coro", "Crescendo costruiti con le automazioni, senza toccare l’arrangiamento",
+                  "Una prima versione con le note su cosa ho cambiato e perché", "Master in WAV per streaming, radio e video"],
+        need=["Un file WAV per ogni voce, o per ogni sezione del coro", "La voce solista senza effetti", "Organo, pianoforte e band su tracce separate", "Il testo e un brano che ami, come riferimento"],
+        faqs=[("Quanto costa mixare un brano gospel con il coro?", "Dipende dalle tracce: $125 fino a 10 stem, $185 fino a 30, $240 fino a 60 con revisioni illimitate. Master e intonazione sono compresi."),
+              ("Intoni anche il coro?", "Sì, sezione per sezione. Quando tante voci cantano insieme, una piccola stonatura diventa un battimento che sporca tutto: per questo lo tengo più stretto del solista. Ma restano persone, non una tastiera."),
+              ("Abbiamo registrato dal vivo in chiesa. Si può usare?", "Sì. Il riverbero della sala è già nelle tracce, quindi ne aggiungo poco o niente e lavoro su rientri e rumori. Se avete i microfoni d’ambiente mandali: la sala e le persone fanno parte del disco."),
+              ("Mi prepari anche la base senza il solista?", "Sì, dallo stesso mix, così potete cantarci sopra dal vivo. Dimmelo quando mi scrivi e la metto nel preventivo.")]),
 }
 
 # ------------------------------------------------------------------ English
@@ -324,6 +416,79 @@ PAGES["en"] = {
               ("I only have the beat as a stereo file. Can you still mix it?", "Yes, with an untagged WAV. I can make room for the voice with dynamic EQ and mid/side processing. If your licence includes the trackouts, use them: that is where a real mix starts."),
               ("Should I send the vocal with or without Auto-Tune?", "Both. The processed one tells me the sound you want, the clean one lets me fix a wrong jump without touching the rest."),
               ("Do you mix rap in other languages?", "Yes. I speak English, Italian, German and Spanish and work with artists from 66 countries. Send me the lyrics too: they help me check that every word comes through.")]),
+    "rock": dict(
+        path="/rock-mixing-mastering", name="Rock and indie", line="Drums with life, wide guitars.",
+        title="Rock & Indie Mixing and Mastering Online | Angelo Pillon",
+        description="Rock and indie mixed and mastered online: drums that hit, a wall of guitars without mud, the vocal always on top. By an engineer who plays guitar. From $125.",
+        h1="Rock and indie mixing and mastering",
+        lead="Drums that hit, wide guitars that cover nothing, a vocal that stays on top even in the chorus. I have played rock and blues for twelve years, on stage too: I know how a band should come across. Send me the stems.",
+        sections=[
+            ("Phase first, then the drums", [
+                "Drums that are out of phase never get powerful, whatever EQ you use. So that is the first check: snare top and bottom, kick in and out, close mics against overheads, one at a time, until the weight comes back. The overheads are the photograph of the kit: I start there, and the close mics support them.",
+                "If the drummer doesn’t always hit with the same strength, I put a sample under the real hit, aligned in phase. Under it, not in its place: the hand stays the drummer’s. At the end the bus gets 2-4 dB of compression and a crushed copy in parallel, for density."]),
+            ("A wall of guitars without the mud", [
+                "The wall comes from two or four different performances, panned left and right, not from the gain. Below 80-120 Hz I leave the room to bass and kick, between 200 and 400 Hz I take out what clouds the mix, and a gentle low-pass between 8 and 12 kHz closes it: up there it is mostly distortion hiss.",
+                "The vocal lives between 1 and 4 kHz, right where the guitars are densest. A dynamic EQ lowers them in that area only while you are singing. In the breaks they come back full."]),
+            ("Bass, vocal and a short room", [
+                "On bass I use the DI for the bottom and the amp for the character, aligned with each other: even half a millisecond of delay empties the low end. On the vocal the reverb is short, between 0.8 and 1.5 seconds, or it covers the guitars.",
+                "Missing a guitar part? I can play it, but that is a separate job: you find it under [production and guitars](prod)."]),
+        ],
+        includes=["Full mix from your stems, with the master included", "Drum phase checked mic by mic", "Tuning of the lead vocal and the backing vocals",
+                  "A first version with notes on what I changed and why", "WAV master for streaming, radio and video"],
+        need=["Stems in WAV, all exported from the same start point", "Guitars and bass with the amp sound, plus the clean DI if you have it", "BPM of the song, if you played to a click", "One or two songs you love, as a reference"],
+        faqs=[("How much does it cost to mix and master a rock song?", "It depends on the tracks: $125 for up to 10 stems, $185 up to 30, $240 up to 60 with unlimited revisions and the full analog chain. A miked drum kit alone already takes 8 or 10. The master is included. If your mix is ready, mastering is $60 a song and $180 for an EP of four."),
+              ("We recorded in our rehearsal room. Can you still mix it?", "Yes. How you played matters more than where. I work on phase, bleed and noise, and if a track is worth recording again I tell you before I start."),
+              ("Can you change the guitar sound after I have recorded it?", "If you send me the DI, yes: I run it through another amp and another cabinet, without asking you to play the part again. That is why I always ask for it."),
+              ("How loud should a rock master be?", "Usually between −10 and −8 LUFS integrated, with true peak at −0.3 or −0.2 dBTP. Past that the snare loses its hit and the song feels smaller, not bigger.")]),
+    "blues": dict(
+        path="/blues-soul-mixing-mastering", name="Blues and soul", line="The performance comes first.",
+        title="Blues and Soul Mixing and Mastering Online | Angelo Pillon",
+        description="Blues and soul mixed and mastered online: dynamics that stay alive, one room for the whole band, tape and tubes, by a blues guitarist. From $125.",
+        h1="Blues and soul mixing and mastering",
+        lead="In blues and soul the record is the performance: the mix has to let it through, not correct it. I have played blues for twelve years, on stage too. Send me the stems and you get back a sound that is warm, close and alive.",
+        sections=[
+            ("Dynamics are half of the song", [
+                "Between a whisper and a held note there can be more than 20 dB. Flatten them and the song stops telling its story. First I ride the level by hand, phrase by phrase, then an optical compressor does a steady 2-3 dB: the voice stays in front and you still hear it when it pushes.",
+                "Falling notes, and the notes between the notes, are part of the language. Tuning is included, but here I use it sparingly: I only touch what really came out wrong."]),
+            ("Who speaks and who answers", [
+                "Guitar, harmonica, organ and horns come in where the voice breathes. That is most of the mix: a few decibels more on the answer, one less when the voice comes back. I do it with automation, by hand, following the song.",
+                "A cranked amp already compresses by itself, so in series I add little or nothing. Finger noise I lower where it distracts, but I don’t remove it: without it the guitar stops sounding real."]),
+            ("One room, tape and tubes", [
+                "The band has to sound as if it were in one place. I use a shared space with different sends: whoever is in front is drier, whoever is behind is wetter. In soul, bass and drums lean behind the beat, and that delay is the groove: I don’t straighten it.",
+                "The voice goes through an LA-2A, the bus through tape, which rounds the hits and tightens the low end. They are the same tools as the records this music grew up with."]),
+        ],
+        includes=["Full mix from your stems, with the master included", "Levels ridden by hand, phrase by phrase", "Tape and tube compression, dosed by ear",
+                  "A first version with notes on what I changed and why", "WAV master for streaming, radio and video"],
+        need=["Stems in WAV, all exported from the same start point", "If you played together, every mic, the room ones too", "Guitars with the amp sound, plus the DI if you have it", "A record you love, as a reference"],
+        faqs=[("How much does it cost to mix and master a blues or soul song?", "$125 for up to 10 stems, $185 up to 30, $240 up to 60 with unlimited revisions. The master is included. If your mix is ready, mastering is $60 a song and $180 for an EP of four."),
+              ("We recorded live in one room, with bleed in every mic. Is that a problem?", "No, it is often exactly the right sound. Bleed hurts when the phase is wrong: I align the mics and use it as the room, instead of fighting it."),
+              ("Will it sound modern or vintage?", "Your reference decides. I can keep the dark, close sound of a ’60s record or open it up for today’s ears, with the same machines. Tell me when you write."),
+              ("How loud should a blues master be?", "Less than you think. An acoustic blues breathes between −16 and −12 LUFS, an electric, rockier one can go up to −10 or −8. Platforms even out the volume, but lost dynamics don’t come back.")]),
+    "gospel": dict(
+        path="/gospel-worship-mixing-mastering", name="Gospel and worship", line="A big choir, the voice in front.",
+        title="Gospel & Worship Mixing and Mastering | Angelo Pillon",
+        description="Gospel, worship and Christian music mixed and mastered online: a big choir that never covers the lead, organ and band in place, builds that land. From $125.",
+        h1="Gospel and worship mixing and mastering",
+        lead="A choir that fills the room, the lead in front, the band rising with them. Send me the stems: I tune, mix and master, and the song comes back ready for streaming, radio and video.",
+        listen_h="Gospel Pop, before and after.",
+        listen_p="One song as it came in and as it left the studio. Switch while it plays: same spot, each version at its own level.",
+        sections=[
+            ("The choir behind the voice, not under it", [
+                "I mix the choir in groups, not in tracks: sopranos, altos, tenors, responses, each on its own bus. I cut the lows higher than on the lead, between 150 and 250 Hz, and take 2-3 dB out between 2 and 4 kHz, where the lead has the words. The choir stays huge and you understand the lyrics.",
+                "Eight voices saying “s” together are eight times as annoying as one. Here the de-esser works harder, and I line up the final consonants by hand."]),
+            ("A build that lands", [
+                "A gospel song starts quietly and ends on its feet. If the verse is already at full level, the ending has nowhere to go. I build the rise with automation: a couple of dB more on the choir, more width, more room. And the master leaves the space to feel it, instead of squashing it."]),
+            ("Organ, piano, one hall", [
+                "Organ and piano sit on the same notes. I decide who carries the song at each moment, and from the other I take 2-3 dB between 200 and 400 Hz, with a gap where the voice sings. I studied piano at the conservatory: the touch is not lost.",
+                "Lead and choir go into the same reverb, with a higher send for the choir: they seem to be in the same church, one in front and the others behind. In slow songs the tail is between 2.2 and 3.5 seconds."]),
+        ],
+        includes=["Full mix from your stems, with the master included", "Tuning and timing of the lead and the choir", "Builds made with automation, without touching the arrangement",
+                  "A first version with notes on what I changed and why", "WAV master for streaming, radio and video"],
+        need=["One WAV file for each voice, or for each section of the choir", "The lead vocal without effects", "Organ, piano and band on separate tracks", "The lyrics and a song you love, as a reference"],
+        faqs=[("How much does it cost to mix a gospel song with a choir?", "It depends on the tracks: $125 for up to 10 stems, $185 up to 30, $240 up to 60 with unlimited revisions. The master and the tuning are included."),
+              ("Do you tune the choir too?", "Yes, section by section. When many voices sing together, a small tuning error turns into a beating that clouds everything, so I keep the choir tighter than the lead. They still sound like people, not like a keyboard."),
+              ("We recorded live in church. Can you use it?", "Yes. The reverb of the room is already in the tracks, so I add little or none and work on bleed and noise. If you have the ambience mics, send them: the room and the people are part of the record."),
+              ("Can you also prepare the backing track without the lead?", "Yes, from the same mix, so you can sing over it live. Tell me when you write and I include it in the quote.")]),
 }
 
 # ------------------------------------------------------------------ Deutsch
@@ -456,6 +621,79 @@ PAGES["de"] = {
               ("Ich habe den Beat nur als Stereodatei. Geht das?", "Ja, mit einem WAV ohne Tag. Mit dynamischem EQ und Mid/Side schaffe ich Platz für die Stimme. Wenn deine Lizenz die Trackouts enthält, nimm sie: Dort fängt ein richtiger Mix an."),
               ("Soll ich die Stimme mit oder ohne Auto-Tune schicken?", "Beides. Die bearbeitete zeigt mir den Sound, den du willst, mit der sauberen korrigiere ich einen falschen Sprung, ohne den Rest anzufassen."),
               ("Mischst du auch Deutschrap?", "Ja. Ich spreche Deutsch, Englisch, Italienisch und Spanisch und arbeite mit Künstlern aus 66 Ländern. Schick mir auch den Text: So prüfe ich, ob jedes Wort ankommt.")]),
+    "rock": dict(
+        path="/de/rock-mixing-mastering", name="Rock und Indie", line="Lebendige Drums, breite Gitarren.",
+        title="Rock und Indie mischen und mastern lassen | Angelo Pillon",
+        description="Rock und Indie online mischen und mastern lassen: Drums mit Druck, eine Gitarrenwand ohne Matsch, die Stimme immer oben. Vom Gitarristen gemischt. Ab $125.",
+        h1="Mixing und Mastering für Rock und Indie",
+        lead="Drums, die schieben, breite Gitarren, die nichts zudecken, eine Stimme, die auch im Refrain oben bleibt. Ich spiele seit zwölf Jahren Rock und Blues, auch live: Ich weiß, wie eine Band rüberkommen muss. Schick mir die Spuren.",
+        sections=[
+            ("Erst die Phase, dann die Drums", [
+                "Drums, die nicht in Phase sind, bekommen mit keinem EQ Druck. Deshalb prüfe ich das zuerst: Snare oben und unten, Kick innen und außen, Nahmikrofone gegen Overheads, eines nach dem anderen, bis das Gewicht zurückkommt. Die Overheads sind das Foto vom Set: Damit fange ich an, die Nahmikrofone stützen sie.",
+                "Wenn der Drummer nicht immer gleich stark zuschlägt, lege ich ein Sample unter den echten Schlag, in Phase ausgerichtet. Darunter, nicht an seine Stelle: Die Hand bleibt seine. Am Ende bekommt der Drumbus 2-4 dB Kompression und parallel dazu eine plattgedrückte Kopie, für die Dichte."]),
+            ("Eine Gitarrenwand ohne Matsch", [
+                "Die Wand entsteht aus zwei oder vier verschiedenen Takes, links und rechts verteilt, nicht aus dem Gain. Unter 80-120 Hz lasse ich Bass und Kick den Platz, zwischen 200 und 400 Hz nehme ich heraus, was matscht, und ein weicher Tiefpass zwischen 8 und 12 kHz macht oben zu: Dort ist fast nur noch das Rauschen der Verzerrung.",
+                "Die Stimme lebt zwischen 1 und 4 kHz, genau da, wo die Gitarren am dichtesten sind. Ein dynamischer EQ senkt sie in diesem Bereich nur ab, während du singst. In den Pausen sind sie wieder voll da."]),
+            ("Bass, Stimme und ein kurzer Raum", [
+                "Beim Bass nehme ich die DI für das Fundament und den Amp für den Charakter, aufeinander ausgerichtet: Schon eine halbe Millisekunde Versatz höhlt die Tiefen aus. Auf der Stimme bleibt der Hall kurz, zwischen 0,8 und 1,5 Sekunden, sonst deckt er die Gitarren zu.",
+                "Dir fehlt eine Gitarre? Ich spiele sie ein, das ist aber eine eigene Leistung: Du findest sie unter [Produktion und Gitarren](prod)."]),
+        ],
+        includes=["Kompletter Mix aus deinen Spuren, Master inklusive", "Phase der Drums geprüft, Mikrofon für Mikrofon", "Tuning von Leadstimme und Backing Vocals",
+                  "Eine erste Version mit Notizen, was ich geändert habe und warum", "WAV-Master für Streaming, Radio und Video"],
+        need=["Spuren in WAV, alle vom selben Startpunkt exportiert", "Gitarren und Bass mit Ampsound, dazu die saubere DI, wenn du sie hast", "BPM des Songs, wenn ihr zum Klick gespielt habt", "Ein oder zwei Songs, die ihr liebt, als Referenz"],
+        faqs=[("Was kosten Mixing und Mastering für einen Rocksong?", "Das hängt von den Spuren ab: $125 für bis zu 10 Stems, $185 bis 30, $240 bis 60 mit unbegrenzten Revisionen und der kompletten Analogkette. Ein mikrofoniertes Schlagzeug braucht allein schon 8 oder 10. Das Master ist dabei. Ist dein Mix fertig, kostet das Mastering $60 pro Song und $180 für eine EP mit vier Songs."),
+              ("Wir haben im Proberaum aufgenommen. Geht das trotzdem?", "Ja. Wie ihr gespielt habt, zählt mehr als wo. Ich arbeite an Phase, Übersprechen und Störgeräuschen, und wenn es sich lohnt, eine Spur neu aufzunehmen, sage ich es dir vorher."),
+              ("Kannst du den Gitarrensound nach der Aufnahme noch ändern?", "Wenn du mir die DI schickst, ja: Ich schicke sie durch einen anderen Amp und eine andere Box, ohne dass du die Stelle noch einmal spielen musst. Deshalb frage ich immer danach."),
+              ("Wie laut sollte ein Rock-Master sein?", "Meist zwischen −10 und −8 LUFS integriert, mit True Peak bei −0,3 oder −0,2 dBTP. Darüber verliert die Snare ihren Schlag, und der Song wirkt kleiner, nicht größer.")]),
+    "blues": dict(
+        path="/de/blues-soul-mixing-mastering", name="Blues und Soul", line="Zuerst kommt die Performance.",
+        title="Blues und Soul mischen und mastern lassen | Angelo Pillon",
+        description="Blues und Soul online mischen und mastern lassen: lebendige Dynamik, ein Raum für alle, Bandmaschine und Röhren. Vom Bluesgitarristen gemischt. Ab $125.",
+        h1="Mixing und Mastering für Blues und Soul",
+        lead="Im Blues und im Soul ist die Platte die Performance: Der Mix muss sie durchlassen, nicht korrigieren. Ich spiele seit zwölf Jahren Blues, auch auf der Bühne. Schick mir die Spuren, und du bekommst einen Sound zurück, der warm, nah und lebendig ist.",
+        sections=[
+            ("Die Dynamik ist der halbe Song", [
+                "Zwischen einem Flüstern und einem gehaltenen Ton können mehr als 20 dB liegen. Drückst du sie platt, hört der Song auf zu erzählen. Zuerst fahre ich den Pegel von Hand, Phrase für Phrase, dann macht ein optischer Kompressor konstant 2-3 dB: Die Stimme bleibt vorne, und man hört trotzdem, wenn sie Druck gibt.",
+                "Fallende Töne und die Töne zwischen den Tönen gehören zur Sprache. Das Tuning ist dabei, aber hier setze ich es sparsam ein: Ich fasse nur an, was wirklich danebengegangen ist."]),
+            ("Wer spricht und wer antwortet", [
+                "Gitarre, Mundharmonika, Orgel und Bläser setzen ein, wo die Stimme Luft holt. Das ist der größte Teil des Mixes: ein paar Dezibel mehr auf der Antwort, eines weniger, wenn die Stimme zurückkommt. Das mache ich mit Automation, von Hand, am Song entlang.",
+                "Ein aufgerissener Amp komprimiert schon von allein, also kommt in Reihe wenig oder nichts dazu. Griffgeräusche senke ich ab, wo sie stören, aber ich lösche sie nicht: Ohne sie klingt die Gitarre nicht mehr echt."]),
+            ("Ein Raum, Bandmaschine und Röhren", [
+                "Die Band muss klingen, als stünde sie an einem Ort. Ich nehme einen gemeinsamen Raum mit verschiedenen Sends: Wer vorne steht, ist trockener, wer hinten steht, bekommt mehr Hall. Im Soul liegen Bass und Drums ein Stück hinter dem Beat, und genau das ist der Groove: Das ziehe ich nicht gerade.",
+                "Die Stimme läuft durch einen LA-2A, der Bus durch die Bandmaschine, die die Schläge abrundet und die Tiefen verdichtet. Es sind dieselben Werkzeuge wie auf den Platten, mit denen diese Musik groß geworden ist."]),
+        ],
+        includes=["Kompletter Mix aus deinen Spuren, Master inklusive", "Pegel von Hand gefahren, Phrase für Phrase", "Bandmaschine und Röhrenkompression, nach Gehör dosiert",
+                  "Eine erste Version mit Notizen, was ich geändert habe und warum", "WAV-Master für Streaming, Radio und Video"],
+        need=["Spuren in WAV, alle vom selben Startpunkt exportiert", "Wenn ihr zusammen gespielt habt: alle Mikrofone, auch die im Raum", "Gitarren mit Ampsound, dazu die DI, wenn du sie hast", "Eine Platte, die du liebst, als Referenz"],
+        faqs=[("Was kosten Mixing und Mastering für einen Blues- oder Soulsong?", "$125 für bis zu 10 Stems, $185 bis 30, $240 bis 60 mit unbegrenzten Revisionen. Das Master ist dabei. Ist dein Mix schon fertig, kostet das Mastering $60 pro Song und $180 für eine EP mit vier Songs."),
+              ("Wir haben live in einem Raum aufgenommen, mit Übersprechen in jedem Mikrofon. Ist das ein Problem?", "Nein, oft ist es genau der richtige Sound. Übersprechen stört, wenn die Phase nicht stimmt: Ich richte die Mikrofone aufeinander aus und nutze es als Raum, statt dagegen anzukämpfen."),
+              ("Klingt es am Ende modern oder vintage?", "Das entscheidet deine Referenz. Ich kann den dunklen, nahen Sound einer Platte aus den 60ern behalten oder ihn für heutige Ohren öffnen, mit denselben Geräten. Sag es mir, wenn du schreibst."),
+              ("Wie laut sollte ein Blues-Master sein?", "Leiser, als du denkst. Ein akustischer Blues atmet zwischen −16 und −12 LUFS, ein elektrischer, rockiger kann bis −10 oder −8 gehen. Die Plattformen gleichen die Lautstärke an, verlorene Dynamik kommt nicht zurück.")]),
+    "gospel": dict(
+        path="/de/gospel-worship-mixing-mastering", name="Gospel und Worship", line="Ein großer Chor, die Stimme vorne.",
+        title="Gospel und Worship mischen und mastern | Angelo Pillon",
+        description="Gospel, Worship und Lobpreis online mischen und mastern lassen: ein großer Chor, der die Solostimme nie zudeckt, Orgel und Band an ihrem Platz. Ab $125.",
+        h1="Mixing und Mastering für Gospel und Worship",
+        lead="Ein Chor, der den Raum füllt, die Solostimme vorne, die Band, die mit ihnen hochgeht. Schick mir die Spuren: Ich tune, mische und mastere, und der Song kommt fertig für Streaming, Radio und Video zurück.",
+        listen_h="Gospel Pop, vorher und nachher.",
+        listen_p="Ein Song, wie er ankam und wie er das Studio verlassen hat. Wechsle, während er läuft: dieselbe Stelle, jede Version in ihrer eigenen Lautstärke.",
+        sections=[
+            ("Der Chor hinter der Stimme, nicht darunter", [
+                "Den Chor mische ich in Gruppen, nicht in Spuren: Sopran, Alt, Tenor, Antworten, jede auf ihrem eigenen Bus. Den Hochpass setze ich höher als bei der Solostimme, zwischen 150 und 250 Hz, und zwischen 2 und 4 kHz nehme ich 2-3 dB heraus, weil dort ihre Worte liegen. Der Chor bleibt riesig, und man versteht den Text.",
+                "Acht Stimmen, die zusammen „s“ singen, stören achtmal so sehr wie eine. Hier arbeitet der De-Esser kräftiger, und die Endkonsonanten richte ich von Hand aus."]),
+            ("Eine Steigerung, die ankommt", [
+                "Ein Gospelsong fängt leise an und hört im Stehen auf. Ist die Strophe schon am Anschlag, hat das Ende keinen Platz mehr nach oben. Ich baue die Steigerung mit Automation: ein paar dB mehr auf dem Chor, mehr Breite, mehr Raum. Und das Master lässt den Platz, damit man sie spürt, statt sie plattzudrücken."]),
+            ("Orgel, Klavier, ein gemeinsamer Saal", [
+                "Orgel und Klavier liegen auf denselben Tönen. Ich entscheide, wer den Song in jedem Moment trägt, und beim anderen nehme ich zwischen 200 und 400 Hz 2-3 dB heraus, mit einer Lücke, wo die Stimme singt. Ich habe am Konservatorium Klavier studiert: Der Anschlag geht nicht verloren.",
+                "Solostimme und Chor gehen in denselben Hall, der Chor mit mehr Send: Sie stehen in derselben Kirche, eine vorne, die anderen dahinter. In langsamen Songs liegt die Hallfahne zwischen 2,2 und 3,5 Sekunden."]),
+        ],
+        includes=["Kompletter Mix aus deinen Spuren, Master inklusive", "Tuning und Timing von Solostimme und Chor", "Steigerungen mit Automation, ohne dein Arrangement anzufassen",
+                  "Eine erste Version mit Notizen, was ich geändert habe und warum", "WAV-Master für Streaming, Radio und Video"],
+        need=["Eine WAV-Datei pro Stimme oder pro Chorgruppe", "Die Solostimme ohne Effekte", "Orgel, Klavier und Band auf getrennten Spuren", "Den Text und einen Song, den du liebst, als Referenz"],
+        faqs=[("Was kostet es, einen Gospelsong mit Chor mischen zu lassen?", "Das hängt von den Spuren ab: $125 für bis zu 10 Stems, $185 bis 30, $240 bis 60 mit unbegrenzten Revisionen. Master und Tuning sind dabei."),
+              ("Tunst du auch den Chor?", "Ja, Gruppe für Gruppe. Wenn viele Stimmen zusammen singen, wird aus einer kleinen Abweichung eine Schwebung, die alles trübt. Deshalb halte ich den Chor enger als die Solostimme. Es bleiben aber Menschen, kein Keyboard."),
+              ("Wir haben live in der Kirche aufgenommen. Kannst du das verwenden?", "Ja. Der Hall des Raums ist schon in den Spuren, also gebe ich wenig oder keinen dazu und arbeite an Übersprechen und Störgeräuschen. Wenn ihr Raummikrofone habt, schick sie mit: Der Raum und die Menschen gehören zur Aufnahme."),
+              ("Machst du auch das Playback ohne Solostimme?", "Ja, aus demselben Mix, damit ihr live darüber singen könnt. Sag es mir, wenn du schreibst, dann kommt es ins Angebot.")]),
 }
 
 # ------------------------------------------------------------------ Español
@@ -588,11 +826,84 @@ PAGES["es"] = {
               ("Solo tengo el beat en estéreo. ¿Se puede?", "Sí, con un WAV sin tag. Puedo hacerle sitio a la voz con EQ dinámico y mid/side. Si tu licencia incluye los trackouts, úsalos: ahí empieza una mezcla de verdad."),
               ("¿Te envío la voz con Auto-Tune o sin él?", "Las dos. La procesada me dice el sonido que quieres; con la limpia corrijo un salto equivocado sin tocar lo demás."),
               ("¿Hablamos en español?", "Sí. Hablo español, italiano, inglés y alemán, y trabajo con artistas de 66 países. Envíame también la letra: me ayuda a comprobar que se entiende cada palabra.")]),
+    "rock": dict(
+        path="/es/mezcla-mastering-rock", name="Rock e indie", line="Batería viva, guitarras anchas.",
+        title="Mezcla y mastering rock e indie online | Angelo Pillon",
+        description="Mezcla y mastering de rock e indie: una batería que empuja, un muro de guitarras sin barro, la voz siempre encima. De un ingeniero guitarrista. Desde $125.",
+        h1="Mezcla y mastering para rock e indie",
+        lead="Una batería que empuja, guitarras anchas que no tapan nada, una voz que sigue encima hasta en el estribillo. Toco rock y blues desde hace doce años, también en directo: sé cómo tiene que llegar una banda. Envíame las pistas.",
+        sections=[
+            ("Primero la fase, luego la batería", [
+                "Una batería fuera de fase no se vuelve potente con ningún EQ. Por eso es lo primero que compruebo: caja por arriba y por abajo, bombo dentro y fuera, micrófonos cercanos contra overheads, uno a uno, hasta que vuelve el peso. Los overheads son la foto del kit: empiezo por ahí, y los micrófonos cercanos refuerzan.",
+                "Si el baterista no golpea siempre con la misma fuerza, pongo un sample debajo del golpe real, alineado en fase. Debajo, no en su lugar: la mano sigue siendo la suya. Al final el bus recibe 2-4 dB de compresión y una copia aplastada en paralelo, para la densidad."]),
+            ("Un muro de guitarras sin barro", [
+                "El muro nace de dos o cuatro tomas distintas, abiertas a izquierda y derecha, no de la ganancia. Por debajo de 80-120 Hz dejo sitio al bajo y al bombo, entre 200 y 400 Hz quito lo que empasta, y cierro con un paso bajo suave entre 8 y 12 kHz: ahí arriba casi solo queda el siseo de la distorsión.",
+                "La voz vive entre 1 y 4 kHz, justo donde las guitarras son más densas. Un EQ dinámico las baja en esa zona solo mientras cantas. En los cortes vuelven enteras."]),
+            ("Bajo, voz y una sala corta", [
+                "Del bajo uso la DI para el fondo y el ampli para el carácter, alineados entre sí: hasta medio milisegundo de retraso vacía los graves. En la voz la reverb es corta, entre 0,8 y 1,5 segundos; si no, tapa las guitarras.",
+                "¿Te falta una guitarra? La toco yo, pero es otro trabajo: lo encuentras en [producción y guitarras](prod)."]),
+        ],
+        includes=["Mezcla completa a partir de tus pistas, con el master incluido", "Fase de la batería comprobada micrófono a micrófono", "Afinación de la voz principal y de los coros",
+                  "Una primera versión con notas sobre qué he cambiado y por qué", "Master en WAV para streaming, radio y vídeo"],
+        need=["Pistas en WAV, exportadas todas desde el mismo punto", "Guitarras y bajo con el sonido del ampli, y también la DI limpia si la tienes", "BPM del tema, si se grabó con claqueta", "Una o dos canciones que te encanten, como referencia"],
+        faqs=[("¿Cuánto cuestan la mezcla y el mastering de un tema de rock?", "Depende de las pistas: $125 hasta 10 stems, $185 hasta 30, $240 hasta 60 con revisiones ilimitadas y la cadena analógica completa. Una batería con micrófonos ya ocupa 8 o 10 por sí sola. El master está incluido. Si tu mezcla ya está lista, el mastering cuesta $60 por tema y $180 un EP de cuatro."),
+              ("Grabamos en la sala de ensayo. ¿Se puede igual?", "Sí. Importa más la interpretación que el lugar. Trabajo la fase, las filtraciones entre micrófonos y los ruidos, y si conviene repetir una pista te lo digo antes de empezar."),
+              ("¿Puedes cambiar el sonido de las guitarras después de grabarlas?", "Si me envías la DI, sí: la paso por otro ampli y otra pantalla, sin que tengas que volver a tocar la parte. Por eso la pido siempre."),
+              ("¿A qué volumen debe estar un master de rock?", "Normalmente entre −10 y −8 LUFS integrados, con el true peak a −0,3 o −0,2 dBTP. Más allá, la caja pierde el golpe y el tema parece más pequeño, no más grande.")]),
+    "blues": dict(
+        path="/es/mezcla-mastering-blues-soul", name="Blues y soul", line="La interpretación va primero.",
+        title="Mezcla y mastering blues y soul online | Angelo Pillon",
+        description="Mezcla y mastering de blues y soul: dinámica viva, una voz que cuenta, toda la banda en una misma sala. Cinta y válvulas, de un guitarrista. Desde $125.",
+        h1="Mezcla y mastering para blues y soul",
+        lead="En el blues y en el soul el disco es la interpretación: la mezcla tiene que dejarla llegar, no corregirla. Toco blues desde hace doce años, también en el escenario. Envíame las pistas y te vuelve un sonido cálido, cercano y vivo.",
+        sections=[
+            ("La dinámica es media canción", [
+                "Entre un susurro y una nota sostenida puede haber más de 20 dB. Si los aplastas, la canción deja de contar. Primero muevo el volumen a mano, frase a frase, y luego un compresor óptico hace 2-3 dB constantes: la voz se queda delante y se sigue oyendo cuando aprieta.",
+                "Las notas que caen y las notas entre las notas son parte del idioma. La afinación está incluida, pero aquí la uso poco: toco solo lo que salió mal de verdad."]),
+            ("Quién habla y quién responde", [
+                "Guitarra, armónica, órgano y metales entran donde la voz respira. La mezcla es sobre todo eso: unos decibelios más en la respuesta, uno menos cuando vuelve la voz. Lo hago con automatizaciones, a mano, siguiendo la canción.",
+                "Un ampli apretado ya comprime por sí solo, así que en serie añado poco o nada. El ruido de los dedos lo bajo donde molesta, pero no lo quito: sin él la guitarra deja de parecer real."]),
+            ("Una sola sala, cinta y válvulas", [
+                "La banda tiene que sonar en un mismo lugar. Uso un espacio común con envíos distintos: quien está delante va más seco, quien está detrás más mojado. En el soul, bajo y batería van apoyados detrás del tiempo, y ese retraso es el groove: no lo enderezo.",
+                "La voz pasa por un LA-2A y el bus por la cinta, que redondea los golpes y compacta los graves. Son las mismas herramientas de los discos con los que creció esta música."]),
+        ],
+        includes=["Mezcla completa a partir de tus pistas, con el master incluido", "Volumen movido a mano, frase a frase", "Cinta y compresión a válvulas, dosificadas de oído",
+                  "Una primera versión con notas sobre qué he cambiado y por qué", "Master en WAV para streaming, radio y vídeo"],
+        need=["Pistas en WAV, exportadas todas desde el mismo punto", "Si se grabó en grupo, todos los micrófonos, también los de ambiente", "Guitarras con el sonido del ampli, y también la DI si la tienes", "Un disco que te encante, como referencia"],
+        faqs=[("¿Cuánto cuestan la mezcla y el mastering de un tema de blues o soul?", "$125 hasta 10 stems, $185 hasta 30, $240 hasta 60 con revisiones ilimitadas. El master está incluido. Si tu mezcla ya está lista, el mastering cuesta $60 por tema y $180 un EP de cuatro."),
+              ("Grabamos todos juntos y cada micrófono recoge a los demás. ¿Es un problema?", "No, muchas veces es justo el sonido correcto. Las filtraciones molestan cuando la fase está mal: alineo los micrófonos y las uso como sala, en vez de pelear con ellas."),
+              ("¿Sonará moderno o vintage?", "Lo decide tu referencia. Puedo mantener el sonido oscuro y cercano de un disco de los 60 o abrirlo para los oídos de hoy, con las mismas máquinas. Dímelo cuando me escribas."),
+              ("¿A qué volumen debe estar un master de blues?", "Menos de lo que piensas. Un blues acústico respira entre −16 y −12 LUFS, uno eléctrico y más rockero puede subir hasta −10 o −8. Las plataformas igualan el volumen, pero la dinámica perdida no vuelve.")]),
+    "gospel": dict(
+        path="/es/mezcla-mastering-gospel-musica-cristiana", name="Gospel y música cristiana", line="Un coro grande, la voz delante.",
+        title="Mezcla y mastering gospel y música cristiana | Angelo Pillon",
+        description="Mezcla y mastering de gospel, worship y música cristiana: un coro grande que no tapa la voz solista, órgano y banda en su sitio. Antes y después. Desde $125.",
+        h1="Mezcla y mastering para gospel y música cristiana",
+        lead="Un coro que llena la sala, la voz solista delante, la banda que sube con ellos. Envíame las pistas: afino, mezclo y masterizo, y la canción vuelve lista para streaming, radio y vídeo.",
+        listen_h="Gospel Pop, antes y después.",
+        listen_p="Una canción tal como llegó y tal como salió del estudio. Cambia mientras suena: el mismo punto, cada versión a su volumen.",
+        sections=[
+            ("El coro detrás de la voz, no debajo", [
+                "El coro lo mezclo por grupos, no por pistas: sopranos, contraltos, tenores, respuestas, cada uno en su bus. Corto los graves más arriba que en la voz solista, entre 150 y 250 Hz, y quito 2-3 dB entre 2 y 4 kHz, donde ella tiene las palabras. El coro sigue siendo enorme y la letra se entiende.",
+                "Ocho voces diciendo «s» a la vez molestan ocho veces más que una. Aquí el de-esser trabaja con más decisión, y las consonantes finales las alineo a mano."]),
+            ("Un crescendo que llega", [
+                "Una canción de gospel empieza bajito y termina de pie. Si la estrofa ya está al máximo, el final no tiene adónde ir. Construyo la subida con automatizaciones: un par de dB más en el coro, más amplitud, más sala. Y el master deja espacio para sentirla, en vez de aplastarla."]),
+            ("Órgano, piano, una misma sala", [
+                "Órgano y piano ocupan las mismas notas. Decido quién lleva la canción en cada momento, y al otro le quito 2-3 dB entre 200 y 400 Hz, con un hueco donde canta la voz. Estudié piano en el conservatorio: el toque no se pierde.",
+                "Voz solista y coro van a la misma reverb, con más envío para el coro: parecen en la misma iglesia, una delante y los demás detrás. En las canciones lentas la cola está entre 2,2 y 3,5 segundos."]),
+        ],
+        includes=["Mezcla completa a partir de tus pistas, con el master incluido", "Afinación y timing de la voz solista y del coro", "Crescendos hechos con automatizaciones, sin tocar el arreglo",
+                  "Una primera versión con notas sobre qué he cambiado y por qué", "Master en WAV para streaming, radio y vídeo"],
+        need=["Un archivo WAV por voz, o por sección del coro", "La voz solista sin efectos", "Órgano, piano y banda en pistas separadas", "La letra y una canción que te encante, como referencia"],
+        faqs=[("¿Cuánto cuesta mezclar una canción de gospel con coro?", "Depende de las pistas: $125 hasta 10 stems, $185 hasta 30, $240 hasta 60 con revisiones ilimitadas. El master y la afinación están incluidos."),
+              ("¿Afinas también el coro?", "Sí, sección por sección. Cuando cantan muchas voces juntas, una pequeña desafinación se convierte en un batimiento que lo ensucia todo: por eso lo mantengo más ajustado que la voz solista. Pero siguen siendo personas, no un teclado."),
+              ("Grabamos en vivo en la iglesia. ¿Se puede usar?", "Sí. La reverb de la sala ya está en las pistas, así que añado poca o ninguna y trabajo las filtraciones y los ruidos. Si hay micrófonos de ambiente, envíalos: la sala y la gente son parte del disco."),
+              ("¿Preparas también la pista sin la voz solista?", "Sí, desde la misma mezcla, para cantar encima en vivo. Dímelo cuando me escribas y la incluyo en el presupuesto.")]),
 }
 
 
 def tiles(lang, skip=None):
-    """The five genres as cards: photograph, name, one line."""
+    """The genres as cards: photograph, name, one line."""
     return [dict(key=k, href=PAGES[lang][k]["path"], name=PAGES[lang][k]["name"], line=PAGES[lang][k]["line"]) for k in ORDER if k != skip]
 
 

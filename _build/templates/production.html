@@ -1,4 +1,4 @@
-{# Produzione e arrangiamento: the guitar-first production page. Native scroll, nothing moves. Rows of the tech specs with no items are skipped. #}
+{# Produzione e arrangiamento: the guitar-first production page. Native scroll, nothing moves. Every instrument says how it sounds, with no spec table. Rows of the studio list with no items are skipped. #}
 <section class="ph ph--guitar" id="top">
   <div class="ph__img">
     <picture>
@@ -50,13 +50,9 @@
       {% for it in p.gear %}<li>
         <div class="gear__img" aria-hidden="true"><picture><source type="image/avif" srcset="/assets/img/gear/{{ it.kind }}-800.avif 800w, /assets/img/gear/{{ it.kind }}-1400.avif 1400w" sizes="(max-width:900px) 100vw, 50vw"><img src="/assets/img/gear/{{ it.kind }}-800.webp" srcset="/assets/img/gear/{{ it.kind }}-800.webp 800w, /assets/img/gear/{{ it.kind }}-1400.webp 1400w" sizes="(max-width:900px) 100vw, 50vw" alt="" width="1400" height="1000" loading="lazy" decoding="async"></picture></div>
         <div class="gear__text">
-          <h3 class="t2 gear__name">{{ it.name }}</h3>
-          <p class="gear__meta">{{ it.type }}<br>{{ it.meta }}</p>
+          <h3 class="gear__name">{{ it.name }}{% if it.voice %} <span>{{ it.voice }}</span>{% endif %}</h3>
+          <p class="t2 gear__sound">{% for s in it.sound.split("|") %}<span>{{ s|nb }}</span>{% if not loop.last %} {% endif %}{% endfor %}</p>
           <p class="lead">{{ it.role }}</p>
-          <dl class="spec">
-            {% for k, v in it.specs %}<div><dt>{{ k }}</dt><dd>{{ v }}</dd></div>
-            {% endfor %}
-          </dl>
         </div>
       </li>
       {% endfor %}
@@ -87,7 +83,7 @@
 
 <section class="band" aria-labelledby="h-ts">
   <div class="wrap duo">
-    <div class="duo__head"><h2 class="t2" id="h-ts">{{ p.ts_h2 }}</h2></div>
+    <div class="duo__head"><h2 class="t2 t2--list" id="h-ts">{{ p.ts_h2 }}</h2></div>
     <dl class="spec spec--lists">
       {% for cat, items in p.ts if items %}<div>
         <dt>{{ cat }}</dt>

@@ -70,7 +70,7 @@ Ad-libs are the freest part and the easiest to get wrong. They work when they an
 
 ## If you record the backing vocals yourself
 
-Change something with every take: distance from the mic, intention, sometimes even the microphone. Two singers can record together on either side of a figure-of-eight microphone, and a whole group can sing in front of a stereo pair, like the one in the photo at the top: in those cases the singers do the balancing by moving. For lead vocals and doubles, the basic rules are those of [how to record vocals at home](/how-to-record-vocals-at-home).
+Change something with every take: distance from the mic, intention, sometimes even the microphone. Two singers can record together on either side of a figure-of-eight microphone, and a whole group can sing in front of a stereo pair, like the one in the photo at the top: in those cases the singers do the balancing by moving. For lead vocals and doubles, the basic rules are those of [how to record vocals at home](/how-to-record-vocals-at-home). With a real choir, divided into sections, the work changes: it is on the page about [gospel and worship mixing and mastering](/gospel-worship-mixing-mastering).
 
 ## The most common mistakes
 

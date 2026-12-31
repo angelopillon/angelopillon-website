@@ -69,7 +69,7 @@ Gli ad-lib sono la parte più libera e più facile da sbagliare. Funzionano quan
 
 ## Se i cori li registri tu
 
-Varia qualcosa a ogni ripresa: distanza dal microfono, intenzione, a volte anche il microfono. Due cantanti possono registrare insieme ai lati di un microfono a figura a otto, e un gruppo intero può cantare davanti a una coppia stereo, come quella nella foto in alto: in questi casi il bilanciamento lo fanno i cantanti, spostandosi. Per la voce principale e le doppie, le regole di base sono quelle di [come registrare la voce a casa](/it/articoli/come-registrare-la-voce-a-casa).
+Varia qualcosa a ogni ripresa: distanza dal microfono, intenzione, a volte anche il microfono. Due cantanti possono registrare insieme ai lati di un microfono a figura a otto, e un gruppo intero può cantare davanti a una coppia stereo, come quella nella foto in alto: in questi casi il bilanciamento lo fanno i cantanti, spostandosi. Per la voce principale e le doppie, le regole di base sono quelle di [come registrare la voce a casa](/it/articoli/come-registrare-la-voce-a-casa). Con un coro vero, diviso per sezioni, il lavoro cambia: lo racconto in [mix e mastering gospel e worship](/it/mix-mastering-gospel-worship).
 
 ## Gli errori più comuni
 

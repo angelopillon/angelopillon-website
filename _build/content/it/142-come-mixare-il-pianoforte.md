@@ -38,7 +38,7 @@ Suono il pianoforte da vent’anni, e in un mix è lo strumento che tratto con p
 
 ## La dinamica è la musica
 
-Prima di comprimere, abbassa a mano gli accordi che saltano fuori. Poi usa un compressore lento, con attacco sopra i 20 ms, così la nota nasce libera. Se serve più densità, meglio la [compressione parallela](/it/articoli/compressione-parallela): il tocco resta, il volume medio sale.
+Prima di comprimere, abbassa a mano gli accordi che saltano fuori. Poi usa un compressore lento, con attacco sopra i 20 ms, così la nota nasce libera. Se serve più densità, meglio la [compressione parallela](/it/articoli/compressione-parallela): il tocco resta, il volume medio sale. Nel [blues e nel soul](/it/mix-mastering-blues-soul), dove il tocco è tutto, comprimo ancora meno.
 
 ## Quanto largo?
 

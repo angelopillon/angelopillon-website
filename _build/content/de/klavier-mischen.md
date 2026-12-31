@@ -39,7 +39,7 @@ Ich spiele seit zwanzig Jahren Klavier, und im Mix behandle ich kein Instrument 
 
 ## Die Dynamik ist die Musik
 
-Zieh vor dem Komprimieren die Akkorde von Hand leiser, die herausspringen. Nimm dann einen langsamen Kompressor mit einer Attack über 20 ms, damit der Ton frei entsteht. Brauchst du mehr Dichte, passt [Parallelkompression](/de/artikel/parallelkompression) besser: Der Anschlag bleibt, der Durchschnittspegel steigt.
+Zieh vor dem Komprimieren die Akkorde von Hand leiser, die herausspringen. Nimm dann einen langsamen Kompressor mit einer Attack über 20 ms, damit der Ton frei entsteht. Brauchst du mehr Dichte, passt [Parallelkompression](/de/artikel/parallelkompression) besser: Der Anschlag bleibt, der Durchschnittspegel steigt. In [Blues und Soul](/de/blues-soul-mixing-mastering), wo der Anschlag alles ist, komprimiere ich noch weniger.
 
 ## Wie breit?
 

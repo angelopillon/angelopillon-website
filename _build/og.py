@@ -164,7 +164,7 @@ def og_image(path, title, kicker="", cat=None, readout="angelopillon.com", lang=
     mw = brand.draw_mark(im, 70, 58, 34, GOLD)
     _tracked(d, (70 + mw + 16, 85), "Angelo Pillon", ImageFont.truetype(F["name"], 30), IVORY, -.03)
     tr = 0 if cjk else -.048
-    box = 640 if src.startswith("stage/") else 536 if re.search(r"macro/(afro|house|techno|pop|rap)-", src) else 600   # the pictures of the genres fill their side
+    box = 640 if src.startswith("stage/") else 536 if re.search(r"macro/(afro|house|techno|pop|rap|rock|blues|gospel)-", src) else 600   # the pictures of the genres fill their side
     def wrap(f, width):
         if cjk:
             return _wrap_cjk(d, title, f, width)

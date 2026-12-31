@@ -416,10 +416,10 @@ def ui_for(lang):
 
 
 def genre_links(text, lang):
-    """[words](afro) in a text becomes a link to the page of that genre."""
+    """[words](afro) in a text becomes a link to the page of that genre, [words](prod) to the production page."""
     if "](" not in text:
         return text
-    return Markup(re.sub(r"\[([^\]]+)\]\((\w+)\)", lambda m: f'<a href="{GN.PAGES[lang][m[2]]["path"]}">{m[1]}</a>', str(escape(text))))
+    return Markup(re.sub(r"\[([^\]]+)\]\((\w+)\)", lambda m: f'<a href="{(PD.PRODUCTION[lang] if m[2] == "prod" else GN.PAGES[lang][m[2]])["path"]}">{m[1]}</a>', str(escape(text))))
 
 
 def service_links(lang):
@@ -1258,22 +1258,23 @@ def genre_pages(arts):
         pool = [a for a in arts if a["lang"] == S.ARTICLE_LANG[lang]]
         for k in GN.ORDER:
             p = GN.PAGES[lang][k]
-            tracks = [ab[t] for t in GN.TRACKS[k]]
-            lt = dict(listen_text(lang), h2=p["listen_h"], lead=p["listen_p"], cols=len(tracks), more=gu["all"])
+            tracks = [ab[t] for t in GN.TRACKS[k]]   # none yet: the page goes without the player
+            lt = dict(listen_text(lang), h2=p["listen_h"], lead=p["listen_p"], cols=len(tracks), more=gu["all"]) if tracks else None
+            shown = dict(p, sections=[(h, [genre_links(t, lang) for t in ps]) for h, ps in p["sections"]])
             wanted = GN.RELATED[k]
             related = sorted([a for a in pool if a["group"] in wanted or a["slug"] in wanted], key=lambda a: min(wanted.index(x) for x in (a["group"], a["slug"]) if x in wanted))[:4]
             keys = list(GN.QUOTES[k])
             own = GN.OWN.get(lang, {}).get(k)
             if own:
                 keys.insert(1, own)
-            main = env.get_template("service.html").render(ui=ui, u=dict(u, other_h=gu["services"]), p=p, card=card, key=k, cta=HT.OPEN[lang]["cta"], lt=lt, photo_alt=home["e_alt"], proof=proof, steps=tx["steps"], others=service_links(lang),
+            main = env.get_template("service.html").render(ui=ui, u=dict(u, other_h=gu["services"]), p=shown, card=card, key=k, cta=HT.OPEN[lang]["cta"], lt=lt, photo_alt=home["e_alt"], proof=proof, steps=tx["steps"], others=service_links(lang),
                                                           related=[read_card(a) for a in related], ct_h2=tx["ct_h2"], ct_intro=tx["ct_intro"], tx=tx, near=RV.card(RV.NEAR[lang], lang), lang=lang, ab=tracks, abt=AB_TEXT[lang], quotes=[RV.card(x, lang) for x in keys],
-                                                          rv_h2=home["rv_h2"], rv_intro=home["rv_intro"], sell=SELL[lang], fs=form_strings(lang), form_action=form_action(lang), channels=channels_html(lang), genres=GN.tiles(lang, k), gu=gu)
+                                                          rv_h2=home["rv_h2"], rv_intro=home["rv_intro"], sell=SELL[lang], fs=form_strings(lang), form_action=form_action(lang), channels=channels_html(lang), genres=GN.tiles(lang, k), rest=gu["rest"], gu=gu)
             prices = [int(re.sub(r"[^0-9]", "", pr)) for _, pr in card["tiers"]]
             svc = {"@context": "https://schema.org", "@type": "Service", "name": p["h1"], "serviceType": "Mixing and mastering", "category": GN.PAGES["en"][k]["name"], "description": p["description"], "url": SITE + p["path"], "inLanguage": lang, "areaServed": "Worldwide", "provider": STUDIO,
                    "offers": {"@type": "AggregateOffer", "priceCurrency": "USD", "lowPrice": str(min(prices)), "highPrice": str(max(prices)), "offerCount": str(len(card["tiers"]))}}
             faq = {"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": lang, "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in p["faqs"]]}
-            add_page(path=p["path"], lang=lang, title=p["title"], description=p["description"], main=main, alt_key="gen-" + k, nav_current="services", body_class="is-service", css=["core.css", "pages.css"], scripts=["/assets/js/home.js"], contact_here=True,
+            add_page(path=p["path"], lang=lang, title=p["title"], description=p["description"], main=main, alt_key="gen-" + k, nav_current="services", body_class="is-service", css=["core.css", "pages.css"], scripts=(["/assets/js/home.js"] if tracks else []), contact_here=True,
                      jsonld=[svc, faq, crumbs_ld([(ui["home_label"], S.HOMES[lang]), (p["name"], p["path"])])],
                      og_image=f"/assets/og/{lang}-gen-{k}.png", og_title=p["h1"], og_args=dict(title=p["h1"], kicker=card["price"], readout=card["time"], art=f"macro/{k}-1600.webp"))
 
@@ -1495,13 +1496,13 @@ def write_llms():
     lines += [f"- {k}: {v}" for k, v in a["spec"]]
     lines += ["- Sound: modern but full of life, loud and energetic, never dull or mechanical; roundness and melody come first",
               "- Technical focus: phase and mono compatibility, stereo imaging, depth and three-dimensionality, loudness and true peak, translation on every system",
-              "- Genres: techno, house, deep, melodic and afro house, EDM, pop, R&B, hip hop, rap, rock", "",
+              "- Genres: all of them. Techno, house, deep, melodic and afro house, EDM, pop, R&B, hip hop, rap, rock, indie, blues, soul, gospel and worship, then funk, jazz, metal, country, folk, reggae, latin, ambient, film music", "",
               "## About (one page per language)", ""]
     lines += [f"- [{AB.ABOUT[l]['title']}]({SITE}{AB.ABOUT[l]['path']})" for l in S.LANGS]
     lines += ["", "## Services", ""]
     for l in S.LANGS:
         lines += [f"- [{SV.PAGES[l][k]['name']} ({l})]({SITE}{SV.PAGES[l][k]['path']})" for k in SV.ORDER]
-    lines += ["", "## Mixing and mastering by genre (with before and after examples)", ""]
+    lines += ["", "## Mixing and mastering by genre (most pages have before and after examples)", ""]
     for l in S.LANGS:
         lines += [f"- [{GN.PAGES[l][k]['h1']}]({SITE}{GN.PAGES[l][k]['path']}): {GN.PAGES[l][k]['description']}" for k in GN.ORDER]
     lines += ["", "## Free audio tools (run in the browser, nothing is uploaded)", ""]

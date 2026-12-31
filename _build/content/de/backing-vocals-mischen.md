@@ -70,7 +70,7 @@ Ad-libs sind der freieste Teil und am leichtesten falsch zu machen. Sie funktion
 
 ## Wenn du die Backings selbst aufnimmst
 
-Verändere bei jedem Take etwas: Abstand zum Mikrofon, Ausdruck, manchmal sogar das Mikrofon. Zwei Sänger können gemeinsam an den beiden Seiten eines Mikrofons mit Achtercharakteristik aufnehmen, und eine ganze Gruppe kann vor einem Stereopaar singen, wie dem auf dem Foto oben: In diesen Fällen balancieren die Sänger selbst, indem sie sich bewegen. Für Leadstimme und Doubles gelten die Grundregeln aus [Gesang zu Hause aufnehmen](/de/artikel/gesang-zuhause-aufnehmen).
+Verändere bei jedem Take etwas: Abstand zum Mikrofon, Ausdruck, manchmal sogar das Mikrofon. Zwei Sänger können gemeinsam an den beiden Seiten eines Mikrofons mit Achtercharakteristik aufnehmen, und eine ganze Gruppe kann vor einem Stereopaar singen, wie dem auf dem Foto oben: In diesen Fällen balancieren die Sänger selbst, indem sie sich bewegen. Für Leadstimme und Doubles gelten die Grundregeln aus [Gesang zu Hause aufnehmen](/de/artikel/gesang-zuhause-aufnehmen). Mit einem echten Chor, nach Gruppen geteilt, ändert sich die Arbeit: Das steht unter [Mixing und Mastering für Gospel und Worship](/de/gospel-worship-mixing-mastering).
 
 ## Die häufigsten Fehler
 
