@@ -29,7 +29,8 @@ Every photograph below was squared up, retouched (resting needles and reflection
 
 | File | What it shows | Source | Licence |
 | --- | --- | --- | --- |
-| `hb-*` | Les Paul goldtop, humbuckers | Pexels 39967238 | Pexels licence |
+| `goldtop-*` | Les Paul goldtop, P-90 soapbar | Wikimedia Commons, "Gibson Les Paul Goldtop retrofit based on 1973 Gibson Les Paul Deluxe (SN 620310) Switch tip (2010-02-28 by TT Zop).jpg", TT Zop | **CC BY-SA 2.0**: author, licence and "modified" must stay next to the picture. The derived files `goldtop-*` are under the same licence. |
+| `burst-*` | Les Paul sunburst, humbuckers | Wikimedia Commons, "Gibson Les Paul Standard pickups closeup.jpg", Shixart1985 | **CC BY 2.0**: author, licence and "modified" must stay next to the picture. |
 | `sc-*` | White Stratocaster | Pexels 30888306 | Pexels licence |
 | `keys-*` | Piano keys | Pexels 9400310 | Pexels licence |
 | `p90-*` | P-90 soapbar pickup | Wikimedia Commons, "P90 soapbar.jpg", Bubba73 | **CC BY-SA 3.0**: author, licence and "modified" must stay next to the picture. They are in the note under the instruments (`gt_note` in `production.py`). The derived files `p90-*` are under the same licence. |
